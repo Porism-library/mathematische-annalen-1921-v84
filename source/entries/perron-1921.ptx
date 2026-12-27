@@ -1,8 +1,997 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="perron-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über Summengleichungen und Poincarésche Differenzengleichungen</title>
+    <!-- Byline as printed: "Von Oskar Perron in Heidelberg." -->
     <author>Oskar Perron</author>
-    <p>
-        Not yet transcribed (printed pages 1-15).
-    </p>
+
+    <introduction>
+        <!-- page 1 (PDF 7) -->
+        <p>
+            Das Ziel dieser Arbeit ist der Existenzbeweis für die Lösungen gewisser
+            Summengleichungen (<xref ref="perron-1921-theorem-summengleichung" text="custom">Satz 2</xref>).
+            Das Ergebnis ist von Wichtigkeit für die Theorie der linearen
+            Differentialgleichungen unendlich hoher Ordnung, wie ich in einer weiteren
+            Arbeit zeigen werde. Hier behandele ich als Anwendung nur die homogene
+            Summengleichung mit konstanten Koeffizienten und die Poincarésche
+            Differenzengleichung.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="perron-1921-section-allgemeine-transformation">
+        <title>Eine allgemeine Transformation</title>
+
+        <p>
+            Als Summengleichung bezeichnet Herr Horn ein System von unendlich vielen
+            linearen Gleichungen mit unendlich vielen Unbekannten, das dadurch
+            ausgezeichnet ist, daß allemal in der <m>(\mu + 1)</m>-ten Gleichung die
+            <m>\mu</m> ersten Unbekannten fehlen<!-- Original: footnote 1 --><fn>J. Horn,
+            Volterrasche Integralgleichungen und Summengleichungen.
+            <pubtitle>Journal für die reine und angewandte Mathematik</pubtitle> 140 (1911),
+            S. 120<ndash/>174. <ndash/> Analytische Lösungen von Summengleichungen.
+            <pubtitle>Archiv der Mathematik und Physik</pubtitle> (3) 26 (1918),
+            S. 132<ndash/>145. <ndash/> Vgl. auch eine Arbeit des Verfassers: Zur Theorie der
+            Summengleichungen. <pubtitle>Mathematische Zeitschrift</pubtitle> 8 (1920),
+            S. 159<ndash/>170.</fn>; also
+            <!-- Original: (1) -->
+            <md xml:id="perron-1921-equation-1" number="yes">
+                \sum_{\nu=0}^{\infty} a_{\mu\nu}\, x_{\mu+\nu} = c_\mu \qquad (\mu = 0, 1, 2, \ldots).
+            </md>
+            Von den Koeffizienten <m>a_{\mu\nu}</m>, <m>c_\mu</m> setzen wir voraus:
+            <!-- Original: (2) -->
+            <md xml:id="perron-1921-equation-2" number="yes">
+                |a_{\mu\nu}| \lt K \theta^{\nu},
+            </md>
+            <!-- Original: (3) -->
+            <md xml:id="perron-1921-equation-3" number="yes">
+                \limsup_{\mu=\infty} \sqrt[\mu]{|c_\mu|} \leqq 1,
+            </md>
+            <!-- page 2 (PDF 8) -->
+            wo <m>K, \theta</m> positive Zahlen sind und zwar <m>\theta \lt 1</m>. Gesucht
+            sind Lösungen, für welche
+            <!-- Original: (4) -->
+            <md xml:id="perron-1921-equation-4" number="yes">
+                \limsup_{\nu=\infty} \sqrt[\nu]{|x_\nu|} \leqq 1
+            </md>
+            ist; für solche wird die Reihe
+            <xref ref="perron-1921-equation-1" text="custom">(1)</xref> <em>absolut</em>
+            konvergieren.
+        </p>
+
+        <p>
+            Nun sei
+            <md>
+                f(z) = \sum_{\nu=0}^{\infty} \gamma_\nu z^\nu
+            </md>
+            eine beliebige Potenzreihe, die für <m>|z| \leqq 1</m> regulär und ohne
+            Nullstelle ist, so daß die reziproke Funktion
+            <md>
+                \frac{1}{f(z)} = \sum_{\nu=0}^{\infty} \gamma'_\nu z^\nu
+            </md>
+            ebenfalls für <m>|z| \leqq 1</m> regulär und ohne Nullstelle ist. Die
+            Konvergenzradien sind daher <em>größer</em> als 1, und folglich ist
+            <!-- Original: (5) -->
+            <md xml:id="perron-1921-equation-5" number="yes">
+                \limsup_{\nu=\infty} \sqrt[\nu]{|\gamma_\nu|} \lt 1,
+            </md>
+            <!-- Original: (5a) -->
+            <md xml:id="perron-1921-equation-5a">
+                \limsup_{\nu=\infty} \sqrt[\nu]{|\gamma'_\nu|} \lt 1. \tag{5a}
+            </md>
+            Ferner besteht die Gleichung
+            <!-- Original: (6) (6a), two labels printed side by side on one display -->
+            <md xml:id="perron-1921-equation-6">
+                \sum_{\kappa=0}^{\lambda} \gamma_{\lambda-\kappa}\, \gamma'_\kappa
+                = \sum_{\kappa=0}^{\lambda} \gamma'_{\lambda-\kappa}\, \gamma_\kappa
+                = \begin{cases} 1 \text{ für } \lambda = 0 \\ 0 \text{ für } \lambda \gt 0. \end{cases}
+                \tag*{(6) (6a)}
+            </md>
+            Setzt man daher
+            <!-- Original: (7) -->
+            <md xml:id="perron-1921-equation-7">
+                \sum_{\lambda=0}^{\nu} a_{\mu+\lambda,\,\nu-\lambda}\, \gamma_\lambda = a'_{\mu\nu}, \tag{7}
+            </md>
+            <!-- Original: (8) -->
+            <md xml:id="perron-1921-equation-8">
+                \sum_{\lambda=0}^{\infty} c_{\mu+\lambda}\, \gamma_\lambda = c'_\mu, \tag{8}
+            </md>
+            so ergibt sich leicht:
+            <!-- Original: (2a) -->
+            <md xml:id="perron-1921-equation-2a">
+                |a'_{\mu\nu}| \lt K' \theta'^{\nu}, \tag{2a}
+            </md>
+            <!-- Original: (3a) -->
+            <md xml:id="perron-1921-equation-3a">
+                \limsup_{\mu=\infty} \sqrt[\mu]{|c'_\mu|} \leqq 1, \tag{3a}
+            </md>
+            wo auch <m>K', \theta'</m> positive Zahlen sind und <m>\theta' \lt 1</m>. Aus
+            <xref ref="perron-1921-equation-7" text="custom">(7)</xref> folgt:
+            <!-- The "(6)" at the end: its closing parenthesis is broken in the print (PDF 8). -->
+            <md>
+                <mrow>\sum_{\kappa=0}^{\nu} a'_{\mu+\kappa,\,\nu-\kappa}\, \gamma'_\kappa
+                \amp = \sum_{\kappa=0}^{\nu} \sum_{\lambda=0}^{\nu-\kappa} a_{\mu+\kappa+\lambda,\,\nu-\kappa-\lambda}\, \gamma_\lambda \gamma'_\kappa</mrow>
+                <mrow>\amp = \sum_{\lambda=0}^{\nu} \sum_{\kappa=0}^{\lambda} a_{\mu+\lambda,\,\nu-\lambda}\, \gamma_{\lambda-\kappa} \gamma'_\kappa = a_{\mu\nu} \quad \text{(wegen (6));}</mrow>
+            </md>
+            <!-- page 3 (PDF 9) -->
+            ferner aus <xref ref="perron-1921-equation-8" text="custom">(8)</xref>, da die
+            nachstehende Doppelreihe wegen
+            <xref ref="perron-1921-equation-3" text="custom">(3)</xref>,
+            <xref ref="perron-1921-equation-5" text="custom">(5)</xref>,
+            <xref ref="perron-1921-equation-5a" text="custom">(5a)</xref> absolut, also
+            unbedingt konvergiert:
+            <md>
+                <mrow>\sum_{\kappa=0}^{\infty} c'_{\mu+\kappa}\, \gamma'_\kappa
+                \amp = \sum_{\kappa=0}^{\infty} \sum_{\lambda=0}^{\infty} c_{\mu+\kappa+\lambda}\, \gamma_\lambda \gamma'_\kappa</mrow>
+                <mrow>\amp = \sum_{\lambda=0}^{\infty} \sum_{\kappa=0}^{\lambda} c_{\mu+\lambda}\, \gamma_{\lambda-\kappa} \gamma'_\kappa = c_\mu \qquad \text{(wegen (6)).}</mrow>
+            </md>
+            Also ist
+            <!-- Original: (7a) -->
+            <md xml:id="perron-1921-equation-7a">
+                \sum_{\kappa=0}^{\nu} a'_{\mu+\kappa,\,\nu-\kappa}\, \gamma'_\kappa = a_{\mu\nu}, \tag{7a}
+            </md>
+            <!-- Original: (8a) -->
+            <md xml:id="perron-1921-equation-8a">
+                \sum_{\kappa=0}^{\infty} c'_{\mu+\kappa}\, \gamma'_\kappa = c_\mu. \tag{8a}
+            </md>
+            Bildet man jetzt die Summengleichung
+            <!-- Original: (1a) -->
+            <md xml:id="perron-1921-equation-1a">
+                \sum_{\nu=0}^{\infty} a'_{\mu\nu}\, x_{\mu+\nu} = c'_\mu \qquad (\mu = 0, 1, 2, \ldots), \tag{1a}
+            </md>
+            <em>so ist diese mit</em> <xref ref="perron-1921-equation-1" text="custom">(1)</xref>
+            <em>insofern äquivalent, als jede Lösung von</em>
+            <xref ref="perron-1921-equation-1" text="custom">(1)</xref><em>, die der
+            Nebenbedingung</em> <xref ref="perron-1921-equation-4" text="custom">(4)</xref>
+            <em>genügt, auch Lösung von</em>
+            <xref ref="perron-1921-equation-1a" text="custom">(1a)</xref> <em>ist und
+            umgekehrt.</em> Um das einzusehen, genügt es zu zeigen, daß
+            <xref ref="perron-1921-equation-1a" text="custom">(1a)</xref> aus
+            <xref ref="perron-1921-equation-1" text="custom">(1)</xref> folgt; das Umgekehrte
+            ergibt sich dann durch Vertauschung der gestrichenen mit den ungestrichenen
+            Buchstaben. Setzt man in <xref ref="perron-1921-equation-1" text="custom">(1)</xref>
+            <m>\mu + \lambda</m> an Stelle von <m>\mu</m>, multipliziert mit
+            <m>\gamma_\lambda</m> und summiert nach <m>\lambda</m>, so folgt:
+            <md>
+                \sum_{\lambda=0}^{\infty} \sum_{\nu=0}^{\infty} a_{\mu+\lambda,\,\nu}\, x_{\mu+\lambda+\nu}\, \gamma_\lambda
+                = \sum_{\lambda=0}^{\infty} c_{\mu+\lambda}\, \gamma_\lambda = c'_\mu,
+            </md>
+            und da die Doppelreihe wegen
+            <xref ref="perron-1921-equation-2" text="custom">(2)</xref>,
+            <xref ref="perron-1921-equation-4" text="custom">(4)</xref>,
+            <xref ref="perron-1921-equation-5" text="custom">(5)</xref> wieder absolut
+            konvergiert, durch Umstellung der Glieder:
+            <md>
+                c'_\mu = \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\nu} a_{\mu+\lambda,\,\nu-\lambda}\, \gamma_\lambda\, x_{\mu+\nu}
+                = \sum_{\nu=0}^{\infty} a'_{\mu\nu}\, x_{\mu+\nu} \qquad \text{(nach (7)).}
+            </md>
+            Das ist aber die Gleichung
+            <xref ref="perron-1921-equation-1a" text="custom">(1a)</xref>, die also
+            wirklich eine Folge von <xref ref="perron-1921-equation-1" text="custom">(1)</xref>
+            ist.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="perron-1921-section-homogene-summengleichung">
+        <title>Die homogene Summengleichung mit konstanten Koeffizienten</title>
+
+        <p>
+            Um sogleich eine Anwendung einzuschalten, beweisen wir
+        </p>
+
+        <!-- Original: Satz 1 -->
+        <theorem xml:id="perron-1921-theorem-konstante-koeffizienten">
+            <statement>
+                <p>
+                    Die Koeffizienten der homogenen Summengleichung
+                    <md>
+                        \sum_{\nu=0}^{\infty} a_\nu\, x_{\mu+\nu} = 0 \qquad (\mu = 0, 1, 2, \ldots)
+                    </md>
+                    <!-- page 4 (PDF 10) -->
+                    <!-- "a_0 \neq 0": the page prints the old sign for "ungleich", which looks like "+". -->
+                    seien so beschaffen, daß <m>a_0 \neq 0</m> ist, und daß die Funktion
+                    <md>
+                        F(z) = \sum_{\nu=0}^{\infty} a_\nu z^\nu
+                    </md>
+                    im Bereich <m>|z| \leqq q</m> regulär ist und daselbst
+                    <m>n\,(\geqq 0)</m> Nullstellen hat (mehrfache mehrfach gezählt). Dann
+                    hat die Summengleichung genau <m>n</m> linear unabhängige Lösungen, für
+                    welche <m>\limsup_{\nu=\infty} \sqrt[\nu]{|x_\nu|} \leqq q</m> ist. Diese
+                    Lösungen sind
+                    <!-- The commas of this display are broken in the print (PDF 10). -->
+                    <md>
+                        x_\nu = \rho_\lambda^\nu,\ \nu \rho_\lambda^\nu,\ \ldots,\ \nu^{m_\lambda-1} \rho_\lambda^\nu,
+                    </md>
+                    wenn <m>\rho_\lambda</m> die Nullstellen von <m>F(z)</m> sind, und
+                    <m>m_\lambda</m> die Ordnung der Nullstelle <m>\rho_\lambda</m> bedeutet.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Daß die angegebenen Ausdrücke wirklich Lösungen der Summengleichung sind, ist
+            leicht zu verifizieren. Daß es keine weiteren gibt, ist das Bemerkenswerte an
+            dem Satz, der übrigens nicht neu ist. Für <m>n = 0</m>, wo der Satz aussagt, daß
+            nur die triviale Lösung <m>x_\nu = 0</m> vorhanden ist, hat ihn bereits Herr
+            Helge von Koch bewiesen<!-- Original: footnote 2 --><fn>H. von Koch, On regular
+            and irregular solutions of some infinite systems of linear equations.
+            <pubtitle>Proceedings of the fifth international congress of
+            mathematicians</pubtitle> 1 (1912), S. 352<ndash/>365.</fn>, und für beliebiges
+            <m>n</m> auf einem Weg, der von dem unseren nicht verschieden ist, Herr
+            Schürer<!-- Original: footnote 3 --><fn>Fritz Schürer<!-- the second e of the name lacks its crossbar in the print (reads "Schürcr"), PDF 10 -->,
+            Eine gemeinsame Methode zur Behandlung gewisser Funktionalgleichungsprobleme.
+            <pubtitle>Berichte der sächs. Gesellschaft der Wissenschaften zu
+            Leipzig</pubtitle> 70 (1918), S. 185<ndash/>240.</fn>. Offenbar genügt es,
+            <m>q = 1</m> anzunehmen, da der Satz durch die Substitution
+            <md>
+                a_\nu = b_\nu q^{-\nu}, \qquad x_\nu = q^\nu y_\nu
+            </md>
+            auf diesen Fall zurückgeführt wird. Da also jetzt die Reihe <m>F(z)</m> für
+            <m>|z| \leqq 1</m> regulär sein soll, ist
+            <md>
+                |a_\nu| \lt K \theta^\nu \qquad (0 \lt \theta \lt 1),
+            </md>
+            so daß die Voraussetzung <xref ref="perron-1921-equation-2" text="custom">(2)</xref>
+            erfüllt ist (es ist <m>a_{\mu\nu} = a_\nu</m>). Bezeichnet
+            <md>
+                P(z) = z^n + g_1 z^{n-1} + \ldots + g_n = \sum_{\nu=0}^{n} g_{n-\nu} z^\nu
+            </md>
+            das Polynom <m>n</m>-ten Grades, das den höchsten Koeffizienten 1 und gerade die
+            <m>n</m> Nullstellen von <m>F(z)</m> hat, so ist die Funktion
+            <md>
+                \frac{P(z)}{F(z)} = f(z) = \sum_{\nu=0}^{\infty} \gamma_\nu z^\nu
+            </md>
+            für <m>|z| \leqq 1</m> regulär und ohne Nullstelle; sie erfüllt also die
+            Voraussetzungen
+            <!-- page 5 (PDF 11) -->
+            des vorigen Paragraphen. Die Summengleichung läßt sich daher transformieren, und
+            zwar ist nach <xref ref="perron-1921-equation-7" text="custom">(7)</xref>
+            <md>
+                a'_{\mu\nu} = \sum_{\lambda=0}^{\nu} a_{\nu-\lambda}\, \gamma_\lambda.
+            </md>
+            Aus der vorausgehenden Gleichung folgt aber, indem man mit dem Nenner
+            <m>F(z)</m> multipliziert,
+            <md>
+                \sum_{\nu=0}^{n} g_{n-\nu} z^\nu = \sum_{\nu=0}^{\infty} a_\nu z^\nu \cdot \sum_{\nu=0}^{\infty} \gamma_\nu z^\nu,
+            </md>
+            so daß
+            <md>
+                a'_{\mu\nu} = \sum_{\lambda=0}^{\nu} a_{\nu-\lambda}\, \gamma_\lambda
+                = \begin{cases} g_{n-\nu} \text{ für } \nu = 0, 1, \ldots, n \\ \quad 0 \text{ für } \nu \gt n \end{cases}
+            </md>
+            ist. Die transformierte Summengleichung ist daher diese:
+            <md>
+                \sum_{\nu=0}^{n} g_{n-\nu}\, x_{\mu+\nu} = 0 \qquad (\mu = 0, 1, 2, \ldots),
+            </md>
+            oder in extenso geschrieben:
+            <md>
+                x_{\mu+n} + g_1 x_{\mu+n-1} + \ldots + g_n x_\mu = 0 \quad (\mu = 0, 1, 2, \ldots).
+            </md>
+            Sie ist also eine lineare Differenzengleichung mit konstanten Koeffizienten;
+            deren Lösungen sind aber, wie allgemein bekannt ist, gerade die in
+            <xref ref="perron-1921-theorem-konstante-koeffizienten" text="custom">Satz 1</xref>
+            angegebenen.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="perron-1921-section-weitere-transformation">
+        <title>Eine weitere Transformation</title>
+
+        <p>
+            Wir kehren jetzt in bezug auf <m>c_\mu, x_\nu</m> zu den Voraussetzungen des
+            <xref ref="perron-1921-section-allgemeine-transformation" text="custom">§ 1</xref>
+            zurück und setzen außerdem <m>a_{\mu\nu} = a_\nu + b_{\mu\nu}</m>; wir betrachten
+            also die Summengleichung
+            <!-- Original: (9) -->
+            <md xml:id="perron-1921-equation-9">
+                \sum_{\nu=0}^{\infty} (a_\nu + b_{\mu\nu})\, x_{\mu+\nu} = c_\mu \qquad (\mu = 0, 1, 2, \ldots). \tag{9}
+            </md>
+            Dabei soll für alle <m>\mu</m>
+            <!-- Original: (10); the sign printed like "+" before 0 is the old "ungleich" sign -->
+            <md xml:id="perron-1921-equation-10">
+                a_0 + b_{\mu 0} \neq 0 \tag{10}
+            </md>
+            sein, damit in der <m>(\mu + 1)</m>-ten Gleichung die <m>(\mu + 1)</m>-te
+            Unbekannte <m>x_\mu</m> wirklich vorkommt; außerdem sei
+            <!-- Original: (11) -->
+            <md xml:id="perron-1921-equation-11">
+                |b_{\mu\nu}| \lt k_\mu \theta^\nu \qquad (0 \lt \theta \lt 1), \tag{11}
+            </md>
+            <!-- Original: (12) -->
+            <md xml:id="perron-1921-equation-12">
+                \lim_{\mu=\infty} k_\mu = 0. \tag{12}
+            </md>
+            <!-- page 6 (PDF 12) -->
+            Endlich sei die Funktion
+            <!-- Original: (13) -->
+            <md xml:id="perron-1921-equation-13">
+                F(z) = \sum_{\nu=0}^{\infty} a_\nu z^\nu \tag{13}
+            </md>
+            für <m>|z| \leqq 1</m> regulär, so daß, indem nötigenfalls die Zahl
+            <m>\theta</m> durch eine größere (aber <m>\lt 1</m>) ersetzt wird, neben der
+            Ungleichung <xref ref="perron-1921-equation-11" text="custom">(11)</xref> auch
+            folgende gilt:
+            <!-- Original: (14) -->
+            <md xml:id="perron-1921-equation-14">
+                |a_\nu| \lt G \theta^\nu. \tag{14}
+            </md>
+            Dann sind die Voraussetzungen des
+            <xref ref="perron-1921-section-allgemeine-transformation" text="custom">§ 1</xref>
+            erfüllt. Ist <m>n\,(\geqq 0)</m> die Anzahl der Nullstellen der Funktion
+            <m>F(z)</m> im Bereich <m>|z| \leqq 1</m> (mehrfache mehrfach gezählt), so sei
+            <!-- Original: (15) -->
+            <md xml:id="perron-1921-equation-15">
+                P(z) = z^n + g_1 z^{n-1} + \ldots + g_n = \sum_{\nu=0}^{n} g_{n-\nu} z^\nu \tag{15}
+            </md>
+            das Polynom <m>n</m>-ten Grades, das den höchsten Koeffizienten 1 und gerade die
+            <m>n</m> Nullstellen von <m>F(z)</m> hat. Setzt man dann
+            <!-- Original: (16) -->
+            <md xml:id="perron-1921-equation-16">
+                \frac{P(z)}{F(z)} = f(z) = \sum_{\nu=0}^{\infty} \gamma_\nu z^\nu, \tag{16}
+            </md>
+            so ist <m>f(z)</m> für <m>|z| \leqq 1</m> regulär und ohne Nullstellen. Man kann
+            also die Transformation des
+            <xref ref="perron-1921-section-allgemeine-transformation" text="custom">§ 1</xref>
+            anwenden, wodurch die Summengleichung
+            <xref ref="perron-1921-equation-9" text="custom">(9)</xref> übergeht in:
+            <!-- Original: (17) -->
+            <md xml:id="perron-1921-equation-17">
+                \sum_{\nu=0}^{\infty} (a'_\nu + b'_{\mu\nu})\, x_{\mu+\nu} = c'_\mu \qquad (\mu = 0, 1, 2, \ldots). \tag{17}
+            </md>
+            Dabei ist analog zu <xref ref="perron-1921-equation-7" text="custom">(7)</xref>
+            und <xref ref="perron-1921-equation-8" text="custom">(8)</xref>
+            <!-- Original: (18) -->
+            <md xml:id="perron-1921-equation-18">
+                a'_\nu = \sum_{\lambda=0}^{\nu} a_{\nu-\lambda}\, \gamma_\lambda, \tag{18}
+            </md>
+            <!-- Original: (19) -->
+            <md xml:id="perron-1921-equation-19">
+                b'_{\mu\nu} = \sum_{\lambda=0}^{\nu} b_{\mu+\lambda,\,\nu-\lambda}\, \gamma_\lambda, \tag{19}
+            </md>
+            <!-- Original: (20) -->
+            <md xml:id="perron-1921-equation-20">
+                c'_\mu = \sum_{\lambda=0}^{\infty} c_{\mu+\lambda}\, \gamma_\lambda; \tag{20}
+            </md>
+            insbesondere also wegen <xref ref="perron-1921-equation-10" text="custom">(10)</xref>:
+            <!-- Original: (21) -->
+            <md xml:id="perron-1921-equation-21">
+                a'_0 + b'_{\mu 0} = (a_0 + b_{\mu 0})\, \gamma_0 \neq 0. \tag{21}
+            </md>
+        </p>
+
+        <p>
+            Nun folgt aus <xref ref="perron-1921-equation-16" text="custom">(16)</xref> durch
+            Multiplikation mit dem Nenner <m>F(z)</m>:
+            <md>
+                \sum_{\nu=0}^{n} g_{n-\nu} z^\nu = \sum_{\nu=0}^{\infty} a_\nu z^\nu \cdot \sum_{\nu=0}^{\infty} \gamma_\nu z^\nu,
+            </md>
+            <!-- page 7 (PDF 13) -->
+            so daß
+            <md>
+                a'_\nu = \sum_{\lambda=0}^{\nu} a_{\nu-\lambda}\, \gamma_\lambda
+                = \begin{cases} g_{n-\nu} \text{ für } \nu = 0, 1, \ldots, n \\ \quad 0 \text{ für } \nu \gt n \end{cases}
+            </md>
+            <!-- "transformierte": the r is broken in the print (PDF 13). -->
+            ist. Die transformierte Summengleichung
+            <xref ref="perron-1921-equation-17" text="custom">(17)</xref> nimmt daher die
+            Form an:
+            <!-- Original: (22) -->
+            <md xml:id="perron-1921-equation-22">
+                x_{\mu+n} + g_1 x_{\mu+n-1} + \ldots + g_n x_\mu + \sum_{\nu=0}^{\infty} b'_{\mu\nu}\, x_{\mu+\nu} = c'_\mu \quad (\mu = 0, 1, 2, \ldots). \tag{22}
+            </md>
+            Dabei ist wegen <xref ref="perron-1921-equation-21" text="custom">(21)</xref>
+            <!-- Original: (23) -->
+            <md xml:id="perron-1921-equation-23">
+                g_n + b'_{\mu 0} \neq 0. \tag{23}
+            </md>
+            Für <m>b'_{\mu\nu}</m> ergibt sich aus
+            <xref ref="perron-1921-equation-11" text="custom">(11)</xref>,
+            <xref ref="perron-1921-equation-12" text="custom">(12)</xref> und
+            <xref ref="perron-1921-equation-5" text="custom">(5)</xref> sogleich die
+            Abschätzung
+            <!-- Original: (24) -->
+            <md xml:id="perron-1921-equation-24">
+                |b'_{\mu\nu}| \lt k'_\mu \theta'^{\nu}, \tag{24}
+            </md>
+            wobei auch <m>\theta' \lt 1</m>, und
+            <!-- Original: (25) -->
+            <md xml:id="perron-1921-equation-25">
+                \lim_{\mu=\infty} k'_\mu = 0 \tag{25}
+            </md>
+            ist. Ebenso ist wieder
+            <!-- Original: (26) -->
+            <md xml:id="perron-1921-equation-26">
+                \limsup_{\mu=\infty} \sqrt[\mu]{|c'_\mu|} \leqq 1. \tag{26}
+            </md>
+        </p>
+
+        <p>
+            Bei der Auflösung des Gleichungssystems
+            <xref ref="perron-1921-equation-22" text="custom">(22)</xref> genügt es offenbar,
+            diese Gleichungen für <m>\mu \geqq M</m> zu befriedigen, wo <m>M</m> ein beliebig
+            großer Index sein darf. Darin kommen nämlich die Unbekannten <m>x_\mu</m> nur für
+            <m>\mu \geqq M</m> vor; hat man aber diese gefunden, so ergeben sich die
+            fehlenden <m>x_{M-1}, x_{M-2}, \ldots, x_0</m> wegen
+            <xref ref="perron-1921-equation-23" text="custom">(23)</xref> nachträglich aus
+            <xref ref="perron-1921-equation-22" text="custom">(22)</xref>, indem man der Reihe
+            nach <m>\mu = M - 1, M - 2, \ldots, 0</m> setzt. Wir wollen nun die Gleichungen
+            <xref ref="perron-1921-equation-22" text="custom">(22)</xref> für
+            <m>\mu \geqq M</m> umgestalten, wobei wir uns eine geeignete Wahl des Index
+            <m>M</m> für später vorbehalten. Dazu setzen wir
+            <!-- Original: (27) -->
+            <md xml:id="perron-1921-equation-27">
+                \frac{z^n}{P(z)} = \sum_{\nu=0}^{\infty} \frac{\delta_\nu}{z^\nu}. \tag{27}
+            </md>
+            Von dieser Reihe ist offenbar
+            <md>
+                \frac{z^n}{(z-1)^n} = \sum_{\nu=0}^{\infty} \binom{n+\nu-1}{\nu} \frac{1}{z^\nu}
+            </md>
+            eine Majorante, so daß
+            <!-- Original: (28) -->
+            <md xml:id="perron-1921-equation-28">
+                |\delta_\nu| \leqq \binom{n+\nu-1}{\nu} \tag{28}
+            </md>
+            sein wird. Außerdem folgt aus
+            <xref ref="perron-1921-equation-27" text="custom">(27)</xref>:
+            <!-- Original: (29) -->
+            <md xml:id="perron-1921-equation-29">
+                1 = \sum_{\nu=0}^{n} \frac{g_\nu}{z^\nu} \cdot \sum_{\nu=0}^{\infty} \frac{\delta_\nu}{z^\nu}, \tag{29}
+            </md>
+            so daß speziell <m>\delta_0 = 1</m> ist.
+        </p>
+
+        <!-- page 8 (PDF 14) -->
+        <p>
+            Setzt man nun in <xref ref="perron-1921-equation-22" text="custom">(22)</xref>
+            der Reihe nach <m>\mu = M, M + 1, \ldots, \mu</m>, so folgt:
+            <!-- The page sets the factors in a column to the right of a vertical rule. -->
+            <md>
+                \begin{array}{rl|l}
+                x_{M+n} + g_1 x_{M+n-1} + \ldots + g_n x_M \amp = c'_M - \sum\limits_{\nu=0}^{\infty} b'_{M\nu}\, x_{M+\nu} \amp \delta_{\mu-M} \\
+                x_{M+n+1} + g_1 x_{M+n} + \ldots + g_n x_{M+1} \amp = c'_{M+1} - \sum\limits_{\nu=0}^{\infty} b'_{M+1,\,\nu}\, x_{M+1+\nu} \amp \delta_{\mu-M-1} \\
+                \cdots\cdots\cdots\cdots\cdots\cdots\cdots \amp \cdots\cdots\cdots\cdots\cdots\cdots\cdots \amp \cdots \\
+                x_{\mu+n} + g_1 x_{\mu+n-1} + \ldots + g_n x_\mu \amp = c'_\mu - \sum\limits_{\nu=0}^{\infty} b'_{\mu\nu}\, x_{\mu+\nu} \amp \delta_0.
+                \end{array}
+            </md>
+            Multipliziert man mit den beigeschriebenen Faktoren und addiert dann, so fallen
+            links die Unbekannten <m>x_{M+n}, x_{M+n+1}, \ldots, x_{\mu+n-1}</m> wegen der
+            Identität <xref ref="perron-1921-equation-29" text="custom">(29)</xref> heraus und
+            es folgt, da <m>\delta_0 = 1</m> ist:
+            <!-- Original: (30) -->
+            <md xml:id="perron-1921-equation-30">
+                \left\{
+                \begin{aligned}
+                \amp x_{\mu+n} + \sum_{\nu=0}^{n-1} \sum_{\lambda=0}^{\nu} g_{n-\nu+\lambda}\, \delta_{\mu-M-\lambda}\, x_{M+\nu} \\
+                \amp \quad = \sum_{\lambda=0}^{\mu-M} c'_{\mu-\lambda}\, \delta_\lambda - \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} b'_{\mu-\lambda,\,\nu}\, \delta_\lambda\, x_{\mu+\nu-\lambda},
+                \end{aligned}
+                \right. \tag{30}
+            </md>
+            wobei links die <m>\delta</m> mit negativem Index (die nur für
+            <m>\mu \lt M + n - 1</m> auftreten) durch Null zu ersetzen
+            sind<!-- Original: footnote 4 --><fn>Wenn <m>n = 0</m>, so tritt in
+            <xref ref="perron-1921-equation-30" text="custom">(30)</xref> natürlich Null an
+            Stelle der links stehenden Doppelsumme. Die auch später nötigen leichten
+            Modifikationen für <m>n = 0</m> überlassen wir dem Leser.</fn>.
+        </p>
+
+        <p>
+            Das System der Gleichungen
+            <xref ref="perron-1921-equation-30" text="custom">(30)</xref> für
+            <m>\mu = M, M + 1, M + 2, \ldots</m> ist offenbar dem System
+            <xref ref="perron-1921-equation-22" text="custom">(22)</xref> für
+            <m>\mu = M, M + 1, M + 2, \ldots</m> völlig äquivalent. Die Nebenbedingung
+            <xref ref="perron-1921-equation-4" text="custom">(4)</xref> ist dabei nicht
+            erforderlich; wir wollen daher vorläufig auch solche Lösungen von
+            <xref ref="perron-1921-equation-22" text="custom">(22)</xref> und
+            <xref ref="perron-1921-equation-30" text="custom">(30)</xref> zulassen, welche
+            diese Nebenbedingung nicht erfüllen.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="perron-1921-section-allgemeine-loesung">
+        <title>Die allgemeine Lösung der Summengleichung</title>
+
+        <p>
+            Bedeutet <m>\zeta</m> irgendeine Zahl in dem Intervall
+            <!-- Original: (31) -->
+            <md xml:id="perron-1921-equation-31">
+                1 \lt \zeta \lt \frac{1}{\theta'}, \tag{31}
+            </md>
+            so wird nach <xref ref="perron-1921-equation-25" text="custom">(25)</xref>, wenn
+            <m>M</m> genügend groß ist,
+            <!-- Original: (32) -->
+            <md xml:id="perron-1921-equation-32">
+                k'_\nu \lt \frac{1}{2} (1 - \theta' \zeta)(\zeta - 1)^n \qquad \text{für } \nu \geqq M \tag{32}
+            </md>
+            sein, und diese Ungleichungen bleiben offenbar richtig, wenn man <m>\zeta</m>
+            durch
+            <!-- page 9 (PDF 15) -->
+            eine hinreichend benachbarte Zahl ersetzt; man kann also zwei Zahlen
+            <m>\zeta_1</m> und <m>\zeta_2</m> in den Intervallen
+            <md>
+                1 \lt \zeta_1 \lt \zeta \lt \zeta_2 \lt \frac{1}{\theta'}
+            </md>
+            so bestimmen, daß auch die Ungleichungen gelten:
+            <!-- Original: (32a) -->
+            <md xml:id="perron-1921-equation-32a">
+                k'_\nu \lt \frac{1}{2} (1 - \theta' \zeta_1)(\zeta_1 - 1)^n \qquad \text{für } \nu \geqq M, \tag{32a}
+            </md>
+            <!-- Original: (32b) -->
+            <md xml:id="perron-1921-equation-32b">
+                k'_\nu \lt \frac{1}{2} (1 - \theta' \zeta_2)(\zeta_2 - 1)^n \qquad \text{für } \nu \geqq M. \tag{32b}
+            </md>
+        </p>
+
+        <p>
+            Nun beweisen wir: <em>Wenn die Zahl</em> <m>\zeta</m> <em>und der Index</em>
+            <m>M</m> <em>den Forderungen</em>
+            <xref ref="perron-1921-equation-31" text="custom">(31)</xref>,
+            <xref ref="perron-1921-equation-32" text="custom">(32)</xref> <em>gemäß gewählt
+            werden, so hat die Summengleichung</em>
+            <xref ref="perron-1921-equation-22" text="custom">(22)</xref> <em>nach
+            willkürlicher Vorgabe der</em> <m>n</m> <em>Werte</em>
+            <md>
+                x_M, x_{M+1}, \ldots, x_{M+n-1}
+            </md>
+            <em>genau eine Lösung mit der Nebenbedingung</em>
+            <md>
+                \limsup_{\nu=\infty} \sqrt[\nu]{|x_\nu|} \leqq \zeta.
+            </md>
+        </p>
+
+        <p>
+            Nach den Feststellungen des
+            <xref ref="perron-1921-section-weitere-transformation" text="custom">§ 3</xref>
+            genügt es, das Gleichungssystem
+            <xref ref="perron-1921-equation-30" text="custom">(30)</xref> statt der
+            Summengleichung <xref ref="perron-1921-equation-22" text="custom">(22)</xref> zu
+            betrachten. Da ist zunächst leicht zu beweisen, daß es <em>höchstens eine</em>
+            solche Lösung gibt. Sind nämlich <m>x_\nu</m>, <m>y_\nu</m> zwei solche Lösungen,
+            so genügt ihre Differenz <m>x_\nu - y_\nu = z_\nu</m> dem homogenen
+            Gleichungssystem
+            <!-- Original: (33) -->
+            <md xml:id="perron-1921-equation-33">
+                z_{\mu+n} = -\sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} b'_{\mu-\lambda,\,\nu}\, \delta_\lambda\, z_{\mu+\nu-\lambda} \qquad (\mu \geqq M), \tag{33}
+            </md>
+            und es ist
+            <!-- Original: (34) -->
+            <md xml:id="perron-1921-equation-34">
+                z_M = 0,\ z_{M+1} = 0,\ \ldots,\ z_{M+n-1} = 0. \tag{34}
+            </md>
+            Außerdem gibt es wegen
+            <md>
+                \limsup_{\nu=\infty} \sqrt[\nu]{|x_\nu|} \leqq \zeta \lt \zeta_2, \qquad
+                \limsup_{\nu=\infty} \sqrt[\nu]{|y_\nu|} \leqq \zeta \lt \zeta_2
+            </md>
+            eine Zahl <m>C</m> so, daß
+            <!-- Original: (35); printed "z_\mu = |x_\mu - y_\mu|", without bars round z_\mu (PDF 15) -->
+            <md xml:id="perron-1921-equation-35">
+                z_\mu = |x_\mu - y_\mu| \leqq C \zeta_2^\mu \qquad \text{für } \mu \geqq M \tag{35}
+            </md>
+            ist. Dabei sei <m>C</m> die kleinste Zahl, die das leistet (die Menge all dieser
+            <m>C</m> enthält ja offenbar ihre untere Grenze). Schätzt man jetzt die rechte
+            Seite der Formel <xref ref="perron-1921-equation-33" text="custom">(33)</xref> mit
+            Hilfe von <xref ref="perron-1921-equation-24" text="custom">(24)</xref>,
+            <xref ref="perron-1921-equation-28" text="custom">(28)</xref>,
+            <xref ref="perron-1921-equation-35" text="custom">(35)</xref> ab, so ergibt
+            sich:
+        </p>
+
+        <!-- This display and the next (pages 9 and 10) are what "Seite 9 unten, 10 oben" on page 11 refers to. -->
+        <p xml:id="perron-1921-p-abschaetzung-seite-9">
+            <md>
+                <mrow>|z_{\mu+n}| \amp \leqq \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \theta'^{\nu} \binom{n+\lambda-1}{\lambda} C \zeta_2^{\mu+\nu-\lambda}</mrow>
+                <mrow>\amp = \frac{C \zeta_2^\mu}{1 - \theta' \zeta_2} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda} \binom{n+\lambda-1}{\lambda} \zeta_2^{-\lambda}.</mrow>
+            </md>
+            <!-- page 10 (PDF 16) -->
+            Wegen <xref ref="perron-1921-equation-32b" text="custom">(32b)</xref> folgt
+            hieraus weiter:
+            <md>
+                <mrow>|z_{\mu+n}| \amp \leqq \frac{1}{2} C \zeta_2^\mu (\zeta_2 - 1)^n \sum_{\lambda=0}^{\infty} \binom{n+\lambda-1}{\lambda} \zeta_2^{-\lambda}</mrow>
+                <mrow>\amp = \frac{1}{2} C \zeta_2^{\mu+n}.</mrow>
+            </md>
+            Zusammen mit <xref ref="perron-1921-equation-34" text="custom">(34)</xref> besagt
+            das aber:
+            <md>
+                |z_\mu| \leqq \frac{1}{2} C \zeta_2^\mu \qquad \text{für } \mu \geqq M.
+            </md>
+            Diese Ungleichung lehrt, daß man in
+            <xref ref="perron-1921-equation-35" text="custom">(35)</xref> die Zahl <m>C</m>
+            durch <m>\frac{1}{2} C</m> ersetzen darf, und da <m>C</m> schon so klein wie
+            möglich gewählt war, muß <m>\frac{1}{2} C \geqq C</m>, also <m>C = 0</m> sein.
+            Aber dann ist nach <xref ref="perron-1921-equation-35" text="custom">(35)</xref>
+            <m>x_\mu = y_\mu</m> für <m>\mu \geqq M</m>, womit gezeigt ist, daß es
+            <em>höchstens eine</em> Lösung der angegebenen Art gibt.
+        </p>
+
+        <p>
+            Um nun zu zeigen, daß es wirklich eine gibt, bezeichnen wir die vorgeschriebenen
+            Anfangswerte mit
+            <md>
+                x_M = \xi_M,\ x_{M+1} = \xi_{M+1},\ \ldots,\ x_{M+n-1} = \xi_{M+n-1},
+            </md>
+            und suchen das System <xref ref="perron-1921-equation-30" text="custom">(30)</xref>
+            durch sukzessive Näherungen zu lösen, indem wir setzen:
+            <!-- Original: (36) -->
+            <md xml:id="perron-1921-equation-36">
+                x_\mu^{(0)} = 0 \qquad (\text{für } \mu \geqq M + n), \tag{36}
+            </md>
+            <!-- Original: (37) -->
+            <md xml:id="perron-1921-equation-37">
+                x_\mu^{(s)} = \xi_\mu \qquad (\text{für } M \leqq \mu \leqq M + n - 1), \tag{37}
+            </md>
+            <!-- Original: (38), printed "38)" without its opening parenthesis (PDF 16) -->
+            <md xml:id="perron-1921-equation-38">
+                \left\{
+                \begin{aligned}
+                x_{\mu+n}^{(s+1)} \amp = \sum_{\lambda=0}^{\mu-M} c'_{\mu-\lambda}\, \delta_\lambda - \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} b'_{\mu-\lambda,\,\nu}\, \delta_\lambda\, x_{\mu+\nu-\lambda}^{(s)} \\
+                \amp \quad - \sum_{\nu=0}^{n-1} \sum_{\lambda=0}^{\nu} g_{n-\nu+\lambda}\, \delta_{\mu-M-\lambda}\, \xi_{M+\nu} \qquad (\text{für } \mu \geqq M).
+                \end{aligned}
+                \right. \tag{38}
+            </md>
+            Wir zeigen zunächst, daß die sukzessive gebildeten Reihen konvergieren, indem
+            <!-- Original: (39) -->
+            <md xml:id="perron-1921-equation-39">
+                |x_\mu^{(s)}| \lt C \zeta_1^\mu \qquad (\text{für } \mu \geqq M) \tag{39}
+            </md>
+            ist, wo <m>C</m> von <m>\mu</m> und <m>s</m> nicht abhängt. Wegen
+            <xref ref="perron-1921-equation-26" text="custom">(26)</xref> und
+            <xref ref="perron-1921-equation-28" text="custom">(28)</xref> ist jedenfalls
+            <md>
+                <mrow>|c'_\mu| \lt K_1 \zeta_1^\mu,</mrow>
+                <mrow>\left| \sum_{\nu=0}^{n-1} \sum_{\lambda=0}^{\nu} g_{n-\nu+\lambda}\, \delta_{\mu-M-\lambda}\, \xi_{M+\nu} \right| \lt K_2 \zeta_1^\mu,</mrow>
+            </md>
+            wo <m>K_1, K_2</m> von <m>\mu</m> nicht abhängen. Nun bedarf die Ungleichung
+            <xref ref="perron-1921-equation-39" text="custom">(39)</xref> für
+            <m>M \leqq \mu \leqq M + n - 1</m> wegen
+            <xref ref="perron-1921-equation-37" text="custom">(37)</xref> keines Beweises.
+            Für <m>s = 0</m> ist sie wegen
+            <xref ref="perron-1921-equation-36" text="custom">(36)</xref> erfüllt. Gilt sie
+            aber für einen bestimmten Wert von <m>s</m>, so ergibt sich aus
+            <xref ref="perron-1921-equation-38" text="custom">(38)</xref>:
+            <!-- page 11 (PDF 17) -->
+            <md>
+                <mrow>|x_{\mu+n}^{(s+1)}| \lt \sum_{\lambda=0}^{\mu-M} K_1 \zeta_1^{\mu-\lambda} \binom{n+\lambda-1}{\lambda} + \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \theta'^{\nu} \binom{n+\lambda-1}{\lambda} C \zeta_1^{\mu+\nu-\lambda}</mrow>
+                <mrow>+ K_2 \zeta_1^\mu,</mrow>
+            </md>
+            und wenn man hier genau wie
+            <xref ref="perron-1921-p-abschaetzung-seite-9" text="custom">Seite 9 unten, 10 oben</xref>
+            weiter abschätzt, wobei nur die Ungleichung
+            <xref ref="perron-1921-equation-32a" text="custom">(32a)</xref> statt
+            <xref ref="perron-1921-equation-32b" text="custom">(32b)</xref> zu benutzen ist,
+            erhält man:
+            <md>
+                |x_{\mu+n}^{(s+1)}| \lt \frac{K_1}{(\zeta_1 - 1)^n} \zeta_1^{\mu+n} + \frac{1}{2} C \zeta_1^{\mu+n} + K_2 \zeta_1^{\mu+n} \lt C \zeta_1^{\mu+n},
+            </md>
+            sofern die Zahl <m>C</m> größer als
+            <md>
+                2 \left( \frac{K_1}{(\zeta_1 - 1)^n} + K_2 \right)
+            </md>
+            angenommen wird. Damit ist die Allgemeingültigkeit von
+            <xref ref="perron-1921-equation-39" text="custom">(39)</xref> bewiesen.
+        </p>
+
+        <p>
+            Aus <xref ref="perron-1921-equation-38" text="custom">(38)</xref> folgt weiter:
+            <!-- Original: (40) -->
+            <md xml:id="perron-1921-equation-40">
+                x_{\mu+n}^{(s+1)} - x_{\mu+n}^{(s)} = -\sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} b'_{\mu-\lambda,\,\nu}\, \delta_\lambda \bigl( x_{\mu+\nu-\lambda}^{(s)} - x_{\mu+\nu-\lambda}^{(s-1)} \bigr). \tag{40}
+            </md>
+        </p>
+
+        <p>
+            Wir behaupten nun, daß
+            <!-- Original: (41) -->
+            <md xml:id="perron-1921-equation-41">
+                |x_\mu^{(s)} - x_\mu^{(s-1)}| \lt \frac{2 C \zeta_1^\mu}{2^{s-1}} \qquad \text{für } \mu \geqq M \tag{41}
+            </md>
+            ist. Für <m>M \leqq \mu \leqq M + n - 1</m> bedarf das wegen
+            <xref ref="perron-1921-equation-37" text="custom">(37)</xref> keines Beweises.
+            Ferner ist die Ungleichung
+            <xref ref="perron-1921-equation-41" text="custom">(41)</xref> gewiß für
+            <m>s = 1</m> richtig (wegen
+            <xref ref="perron-1921-equation-39" text="custom">(39)</xref>). Gilt sie aber für
+            einen gewissen Wert von <m>s</m>, so schließt man aus
+            <xref ref="perron-1921-equation-40" text="custom">(40)</xref>:
+            <!-- "S. 9, 10" inside the display is a page reference to the estimate on pages 9-10 (perron-1921-p-abschaetzung-seite-9); it stays plain text, since a display cannot hold a link. -->
+            <md>
+                <mrow>|x_{\mu+n}^{(s+1)} - x_{\mu+n}^{(s)}| \amp \lt \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \theta'^{\nu} \binom{n+\lambda-1}{\lambda} \frac{2 C \zeta_1^{\mu+\nu-\lambda}}{2^{s-1}}</mrow>
+                <mrow>\amp \leqq \frac{2 C}{2^s} \zeta_1^{\mu+n} \qquad \text{(wieder analog wie S. 9, 10),}</mrow>
+            </md>
+            und damit ist die Allgemeingültigkeit von
+            <xref ref="perron-1921-equation-41" text="custom">(41)</xref> bewiesen.
+        </p>
+
+        <p>
+            Aus <xref ref="perron-1921-equation-41" text="custom">(41)</xref> folgt sogleich
+            die Existenz der Grenzwerte
+            <!-- Original: (42) -->
+            <md xml:id="perron-1921-equation-42">
+                \lim_{s=\infty} x_\mu^{(s)} = x_\mu \tag{42}
+            </md>
+            und zwar ist
+            <!-- Original: (43) -->
+            <md xml:id="perron-1921-equation-43">
+                |x_\mu^{(s)} - x_\mu| \lt \frac{2 C \zeta_1^\mu}{2^{s-1}}. \tag{43}
+            </md>
+            Hieraus wieder schließt man:
+            <md>
+                <mrow>\amp \left| \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} b'_{\mu-\lambda,\,\nu}\, \delta_\lambda \bigl( x_{\mu+\nu-\lambda}^{(s)} - x_{\mu+\nu-\lambda} \bigr) \right|</mrow>
+                <mrow>\amp \leqq \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \theta'^{\nu} \binom{n+\lambda-1}{\lambda} \frac{2 C \zeta_1^{\mu+\nu-\lambda}}{2^{s-1}}</mrow>
+                <mrow>\amp \leqq \frac{C}{2^{s-1}} \zeta_1^{\mu+n} \qquad \text{(wieder analog wie S. 9, 10).}</mrow>
+            </md>
+            <!-- page 12 (PDF 18) -->
+            Daher ist
+            <md>
+                \lim_{s=\infty} \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} b'_{\mu-\lambda,\,\nu}\, \delta_\lambda\, x_{\mu+\nu-\lambda}^{(s)}
+                = \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} b'_{\mu-\lambda,\,\nu}\, \delta_\lambda\, x_{\mu+\nu-\lambda},
+            </md>
+            und folglich geht Gleichung
+            <xref ref="perron-1921-equation-38" text="custom">(38)</xref>, wenn man <m>s</m>
+            über alle Grenzen wachsen läßt, über in
+            <xref ref="perron-1921-equation-30" text="custom">(30)</xref>. Die gefundenen
+            <m>x_\mu</m> sind also Lösungen des Systems
+            <xref ref="perron-1921-equation-30" text="custom">(30)</xref> und folglich auch der
+            Summengleichung <xref ref="perron-1921-equation-22" text="custom">(22)</xref>. Sie
+            genügen aber auch der geforderten Nebenbedingung. Denn aus
+            <xref ref="perron-1921-equation-43" text="custom">(43)</xref> und
+            <xref ref="perron-1921-equation-39" text="custom">(39)</xref> folgt sofort:
+            <!-- Original: (44) -->
+            <md xml:id="perron-1921-equation-44">
+                \limsup_{\mu=\infty} \sqrt[\mu]{|x_\mu|} \leqq \zeta_1 \lt \zeta. \tag{44}
+            </md>
+        </p>
+
+        <p>
+            Damit ist die zu Beginn dieses Paragraphen aufgestellte Behauptung vollständig
+            bewiesen. Aus ihr folgt aber in Verbindung mit
+            <xref ref="perron-1921-equation-44" text="custom">(44)</xref> noch mehr, nämlich:
+            <em>Wenn eine Lösung von</em>
+            <xref ref="perron-1921-equation-22" text="custom">(22)</xref> <em>der
+            Ungleichung</em>
+            <md>
+                \limsup_{\mu=\infty} \sqrt[\mu]{|x_\mu|} \leqq \zeta
+            </md>
+            <em>genügt, so findet hierbei niemals Gleichheit statt.</em> Da nun <m>\zeta</m>
+            jede Zahl des Intervalles
+            <xref ref="perron-1921-equation-31" text="custom">(31)</xref> bedeuten darf, also
+            nur beliebig wenig größer als 1 zu sein braucht, so erkennt man, daß an Stelle
+            von <xref ref="perron-1921-equation-44" text="custom">(44)</xref> sogar die
+            schärfere Ungleichung gilt:
+            <md>
+                \limsup_{\mu=\infty} \sqrt[\mu]{|x_\mu|} \leqq 1.
+            </md>
+            Für Lösungen, die dieser Nebenbedingung genügen, ist die Summengleichung
+            <xref ref="perron-1921-equation-22" text="custom">(22)</xref> äquivalent mit der
+            ursprünglichen Summengleichung
+            <xref ref="perron-1921-equation-9" text="custom">(9)</xref>, so daß wir auch diese
+            gelöst haben.
+        </p>
+
+        <p>
+            Ist die Summengleichung <xref ref="perron-1921-equation-9" text="custom">(9)</xref>
+            homogen, sind also alle <m>c_\mu</m> und folglich auch <m>c'_\mu</m> gleich Null,
+            so gibt es genau <m>n</m> linear unabhängige Lösungen
+            <md>
+                x_{\nu 1}, x_{\nu 2}, \ldots, x_{\nu n},
+            </md>
+            die man etwa durch die Anfangswerte
+            <md>
+                \begin{pmatrix}
+                x_{M1} \amp x_{M+1,1} \amp \ldots\ldots \amp x_{M+n-1,1} \\
+                x_{M2} \amp x_{M+1,2} \amp \ldots\ldots \amp x_{M+n-1,2} \\
+                \cdot \amp \cdot \amp \cdot \quad \cdot \quad \cdot \amp \cdot \\
+                x_{Mn} \amp x_{M+1,n} \amp \ldots\ldots \amp x_{M+n-1,n}
+                \end{pmatrix}
+                =
+                \begin{pmatrix}
+                1 \amp 0 \amp \ldots\ldots \amp 0 \\
+                0 \amp 1 \amp \ldots\ldots \amp 0 \\
+                \cdot \amp \cdot \amp \cdot \quad \cdot \amp \cdot \\
+                0 \amp 0 \amp \ldots\ldots \amp 1
+                \end{pmatrix}
+            </md>
+            festlegen kann. Die allgemeine Lösung hat dann die Form
+            <md>
+                x_\nu = \sum_{\lambda=1}^{n} C_\lambda\, x_{\nu\lambda},
+            </md>
+            wo die <m>C_\lambda</m> willkürliche Konstanten sind. Bei der inhomogenen
+            Summengleichung ist die Differenz von zwei Lösungen offenbar eine Lösung der
+            homogenen<!-- page 13 (PDF 19) -->. Wenn also <m>x_\nu = x_{\nu 0}</m> eine
+            partikuläre Lösung ist, so hat die allgemeine Lösung die Form
+            <md>
+                x_\nu = x_{\nu 0} + \sum_{\lambda=1}^{n} C_\lambda\, x_{\nu\lambda}.
+            </md>
+        </p>
+
+        <p>
+            Unsere Resultate zusammenfassend, erhalten wir den
+        </p>
+
+        <!-- Original: Satz 2 -->
+        <theorem xml:id="perron-1921-theorem-summengleichung">
+            <statement>
+                <p>
+                    Die Koeffizienten der Summengleichung
+                    <md>
+                        \sum_{\nu=0}^{\infty} (a_\nu + b_{\mu\nu})\, x_{\mu+\nu} = c_\mu \qquad (\mu = 0, 1, 2, \ldots)
+                    </md>
+                    mögen die Bedingungen erfüllen:
+                    <md>
+                        <mrow>a_0 + b_{\mu 0} \amp \neq 0 \amp\amp (\mu = 0, 1, 2, \ldots),</mrow>
+                        <mrow>|b_{\mu\nu}| \amp \leqq k_\mu \theta^\nu, \amp\amp (\theta \lt 1),</mrow>
+                        <mrow>\lim_{\mu=\infty} k_\mu \amp = 0,</mrow>
+                        <mrow>\limsup_{\mu=\infty} \sqrt[\mu]{|c_\mu|} \amp \leqq 1,</mrow>
+                    </md>
+                    und die Funktion
+                    <md>
+                        F(z) = \sum_{\nu=0}^{\infty} a_\nu z^\nu
+                    </md>
+                    sei im Bereich <m>|z| \leqq 1</m> regulär. Ist <m>n\,(\geqq 0)</m> die
+                    Anzahl ihrer Nullstellen in diesem Bereich (mehrfache mehrfach gezählt),
+                    so enthält die allgemeine Lösung der Summengleichung mit der
+                    Nebenbedingung
+                    <md>
+                        \limsup_{\mu=\infty} \sqrt[\mu]{|x_\mu|} \leqq 1
+                    </md>
+                    genau <m>n</m> willkürliche Konstanten <m>C_\lambda</m> und hat die Form
+                    <md>
+                        x_\nu = x_{\nu 0} + \sum_{\lambda=1}^{n} C_\lambda\, x_{\nu\lambda}.
+                    </md>
+                </p>
+                <p>
+                    Ist <m>M</m> ein genügend großer Index, so gibt es eine und nur eine
+                    derartige Lösung, für welche die <m>n</m> Unbekannten
+                    <md>
+                        x_M, x_{M+1}, \ldots, x_{M+n-1}
+                    </md>
+                    vorgegebene Werte haben.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Für <m>n = 0</m> besagt der Satz natürlich, daß genau <em>eine</em> Lösung mit der
+            angegebenen Nebenbedingung vorhanden ist; es bleibt keine Unbekannte willkürlich.
+        </p>
+    </section>
+
+    <!-- page 14 (PDF 20) -->
+    <!-- Original: § 5 -->
+    <section xml:id="perron-1921-section-poincaresche-differenzengleichung">
+        <title>Die Poincarésche Differenzengleichung</title>
+
+        <p>
+            Die Differenzengleichung <m>r</m>-ter Ordnung
+            <!-- Original: (45) -->
+            <md xml:id="perron-1921-equation-45">
+                \alpha_{\mu 0} D_\mu + \alpha_{\mu 1} D_{\mu+1} + \ldots + \alpha_{\mu,\,r-1} D_{\mu+r-1} + D_{\mu+r} = 0 \quad (\mu = 0, 1, 2, \ldots) \tag{45}
+            </md>
+            heißt eine Poincarésche, wenn die Grenzwerte
+            <!-- Original: (46) -->
+            <md xml:id="perron-1921-equation-46">
+                \lim_{\mu=\infty} \alpha_{\mu\nu} = \alpha_\nu \qquad (\nu = 0, 1, \ldots, r - 1) \tag{46}
+            </md>
+            existieren. Dann gilt
+        </p>
+
+        <!-- Original: Satz 3 -->
+        <theorem xml:id="perron-1921-theorem-poincare">
+            <statement>
+                <p>
+                    Sind <m>q_1, q_2, \ldots, q_\sigma</m> die voneinander verschiedenen
+                    absoluten Beträge der Wurzeln der <q>charakteristischen Gleichung</q>
+                    <md>
+                        \alpha_0 + \alpha_1 z + \ldots + \alpha_{r-1} z^{r-1} + z^r = 0,
+                    </md>
+                    und ist allgemein <m>e_\lambda</m> die Anzahl der Wurzeln vom absoluten
+                    Betrag <m>q_\lambda</m>, mehrfache mehrfach gezählt, so daß
+                    <md>
+                        e_1 + e_2 + \ldots + e_\sigma = r
+                    </md>
+                    ist, dann hat die Differenzengleichung
+                    <xref ref="perron-1921-equation-45" text="custom">(45)</xref>, sofern
+                    <m>\alpha_{\mu 0}</m> für alle <m>\mu</m> von Null verschieden ist, ein
+                    Fundamentalsystem von Integralen, die derart in <m>\sigma</m> Klcssen
+                    zerfallen, daß allgemein für die Integrale der <m>\lambda</m>-ten Klasse
+                    und deren lineare Verbindungen die Beziehung
+                    <md>
+                        \limsup_{\mu=\infty} \sqrt[\mu]{|D_\mu|} = q_\lambda
+                    </md>
+                    statthat. Die Anzahl der Integrale der <m>\lambda</m>-ten Klasse ist
+                    gleich <m>e_\lambda</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Für diesen Satz habe ich vor zwölf Jahren einen sehr komplizierten Beweis
+            erbracht<!-- Original: footnote 5 --><fn>Über die Poincarésche lineare
+            Differenzengleichung, <pubtitle>Journal für die reine und angewandte
+            Mathematik</pubtitle> 137 (1909), S. 6<ndash/>64.</fn>. Nur im Fall
+            <m>\sigma = r</m>, d. h. wenn die absoluten Beträge der Wurzeln alle voneinander
+            verschieden sind, konnte ich ihn wesentlich einfacher gestalten und zugleich ein
+            weitergehendes Resultat gewinnen<!-- Original: footnote 6 --><fn>Über einen Satz
+            des Herrn Poincaré, <pubtitle>Journal für die reine und angewandte
+            Mathematik</pubtitle> 136<!-- last digit blotted in the print (PDF 20) --> (1909),
+            S. 17<ndash/>37.</fn>. Ich will jetzt den allgemeinen
+            <xref ref="perron-1921-theorem-poincare" text="custom">Satz 3</xref> von neuem
+            beweisen, indem ich zeige, daß er fast unmittelbar aus
+            <xref ref="perron-1921-theorem-summengleichung" text="custom">Satz 2</xref> folgt.
+        </p>
+
+        <p>
+            Die Zahlen <m>q_\lambda</m> mögen der Größe nach geordnet sein:
+            <md>
+                0 \leqq q_1 \lt q_2 \lt \ldots \lt q_\sigma.
+            </md>
+            Ist dann <m>p</m> eine beliebige positive Zahl, und setzt man
+            <!-- Original: (47) -->
+            <md xml:id="perron-1921-equation-47">
+                \left\{
+                \begin{aligned}
+                \alpha_\nu \amp = \frac{a_\nu}{p^\nu}, \qquad \alpha_{\mu\nu} - \alpha_\nu = \frac{b_{\mu\nu}}{p^\nu} \quad (\nu = 0, 1, \ldots, r - 1), \\
+                \alpha_r \amp = 1 = \frac{a_r}{p^r}, \qquad\quad 0 = \frac{b_{\mu r}}{p^r},
+                \end{aligned}
+                \right. \tag{47}
+            </md>
+            <!-- page 15 (PDF 21) -->
+            <!-- Original: (48) -->
+            <md xml:id="perron-1921-equation-48">
+                D_\mu = p^\mu x_\mu \qquad (\mu = 0, 1, 2, \ldots), \tag{48}
+            </md>
+            so geht die Differenzengleichung
+            <xref ref="perron-1921-equation-45" text="custom">(45)</xref> über in folgende:
+            <!-- Original: (49) -->
+            <md xml:id="perron-1921-equation-49">
+                \sum_{\nu=0}^{r} (a_\nu + b_{\mu\nu})\, x_{\mu+\nu} = 0. \tag{49}
+            </md>
+            Diese neue Gleichung fassen wir als homogene Summengleichung auf, deren
+            Koeffizienten <m>a_\nu</m>, <m>b_{\mu\nu}</m> dann offenbar die Voraussetzungen
+            des <xref ref="perron-1921-theorem-summengleichung" text="custom">Satzes 2</xref>
+            erfüllen (für <m>\nu \gt r</m> verschwinden sie). Die Anzahl der Nullstellen der
+            Funktion
+            <md>
+                F(z) = \sum_{\nu=0}^{r} a_\nu z^\nu = \sum_{\nu=0}^{r} \alpha_\nu p^\nu z^\nu
+            </md>
+            im Bereich <m>|z| \leqq 1</m> hängt von der Wahl der positiven Zahl <m>p</m> ab.
+            Wählt man <m>p</m> kleiner als <m>q_1</m> (falls nicht <m>q_1 = 0</m> ist), so
+            sind keine Nullstellen vorhanden, also auch keine Lösungen, für die
+            <md>
+                \limsup_{\mu=\infty} \sqrt[\mu]{|x_\mu|} \leqq 1, \quad \text{d. h.} \quad
+                \limsup_{\mu=\infty} \sqrt[\mu]{|D_\mu|} \leqq p \lt q_1
+            </md>
+            ist. Wählt man für <m>p</m> eine Zahl zwischen <m>q_1</m> und <m>q_2</m>, so sind
+            <m>e_1</m> Nullstellen vorhanden, also auch <m>e_1</m> Lösungen, für die
+            <md>
+                \limsup_{\mu=\infty} \sqrt[\mu]{|x_\mu|} \leqq 1, \quad \text{d. h.} \quad
+                \limsup_{\mu=\infty} \sqrt[\mu]{|D_\mu|} \leqq p \lt q_2
+            </md>
+            ist, und da <m>p</m> beliebig nahe an <m>q_1</m> liegen darf, so ist für diese
+            Lösungen
+            <md>
+                \limsup_{\mu=\infty} \sqrt[\mu]{|D_\mu|} = q_1.
+            </md>
+            Wählt man sodann für <m>p</m> eine Zahl zwischen <m>q_2</m> und <m>q_3</m>, so
+            sind <m>e_1 + e_2</m> Nullstellen vorhanden, also auch <m>e_1 + e_2</m> Lösungen,
+            für die
+            <md>
+                \limsup_{\mu=\infty} \sqrt[\mu]{|x_\mu|} \leqq 1, \quad \text{d. h.} \quad
+                \limsup_{\mu=\infty} \sqrt[\mu]{|D_\mu|} \leqq p \lt q_3
+            </md>
+            ist. Hier sind natürlich die <m>e_1</m> vorhin gefundenen Lösungen dabei; für die
+            <m>e_2</m> andern muß, weil <m>p</m> beliebig nahe an <m>q_2</m> liegen darf,
+            <md>
+                \limsup_{\mu=\infty} \sqrt[\mu]{|D_\mu|} = q_2
+            </md>
+            sein. So fortschließend erhält man den gesamten Inhalt von
+            <xref ref="perron-1921-theorem-poincare" text="custom">Satz 3</xref>.
+        </p>
+
+        <p>
+            (Eingegangen am 15. 2. 1921.)
+        </p>
+    </section>
 </chapter>
