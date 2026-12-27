@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Mathematische Annalen, Berlin, Julius Springer, 1921. -->
+<!-- Catalog record: books/mathematische-annalen-1921-v84.yml.  Scan: internet-archive sim_mathematische-annalen_1921_84. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="de-DE" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-mathematische-annalen-1921-v84">
+        <title>Mathematische Annalen</title>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+
+        </frontmatter>
+
+        <!-- Original: Über Summengleichungen und Poincarésche Differenzengleichungen, printed pages 1-15 -->
+        <xi:include href="entries/perron-1921.ptx"/>
+        <!-- Original: Lineare Differentialgleichungen unendlich hoher Ordnung mit ganzen rationalen Koeffizienten (2. Mitteilung), printed pages 16-30 -->
+        <xi:include href="entries/hilb-1921.ptx"/>
+        <!-- Original: Lineare Differentialgleichungen unendlich hoher Ordnung mit ganzen rationalen Koeffizienten, printed pages 31-42 -->
+        <xi:include href="entries/perron-1921-2.ptx"/>
+        <!-- Original: Lineare Differentialgleichungen unendlich hoher Ordnung mit ganzen rationalen Koeffizienten (3. Mitteilung), printed pages 43-52 -->
+        <xi:include href="entries/hilb-1921-2.ptx"/>
+        <!-- Original: Zahlentheoretische Abschätzungen, printed pages 53-79 -->
+        <xi:include href="entries/van-der-corput-1921.ptx"/>
+        <!-- Original: Über Näherungswerte algebraischer Zahlen, printed pages 80-99 -->
+        <xi:include href="entries/siegel-1921.ptx"/>
+        <!-- Original: Arithmetische Eigenschaften der unendlichen Reihe $\sum_{\nu=0}^{\infty} x^{\nu} a^{-\frac{\nu(\nu-1)}{2}}$ (2. Abhandlung), printed pages 100-114 -->
+        <xi:include href="entries/tschakaloff-1921.ptx"/>
+        <!-- Original: Über das Fundamentallemma der Variationsrechnung, printed pages 115-116 -->
+        <xi:include href="entries/razmadze-1921.ptx"/>
+        <!-- Original: Zur Theorie der trigonometrischen Reihen, printed pages 117-136 -->
+        <xi:include href="entries/neder-1921.ptx"/>
+        <!-- Original: Über wiederholbare Funktionen, printed pages 137-142 -->
+        <xi:include href="entries/schauffler-1921.ptx"/>
+        <!-- Original: Ebene Bipotentiale, die nur von einer Veränderlichen abhängen, printed pages 143-148 -->
+        <xi:include href="entries/poschl-1921.ptx"/>
+        <!-- Original: Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, printed pages 149-160 -->
+        <xi:include href="entries/polya-1921.ptx"/>
+        <!-- Original: Singuläre Punkte ebener algebraischer Kurven, printed pages 161-201 -->
+        <xi:include href="entries/jung-1921.ptx"/>
+        <!-- Original: Über Kreise und Kugeln im Riemannschen Raum. II, printed pages 202-215 -->
+        <xi:include href="entries/baule-1921.ptx"/>
+        <!-- Original: Über eine Verschärfung der isoperimetrischen Ungleichheit des Kreises in der Ebene und auf der Kugeloberfläche nebst einer Anwendung auf eine Minkowskische Ungleichheit für konvexe Körper, printed pages 216-227 -->
+        <xi:include href="entries/bonnesen-1921.ptx"/>
+        <!-- Original: Über eine Beziehung zwischen dreidimensionalen Somenmannigfaltigkeiten und Vektorfeldern, printed pages 228-231 -->
+        <xi:include href="entries/muhlendyck-1921.ptx"/>
+        <!-- Original: Über die Randwerte einer analytischen Funktion, printed pages 232-244 -->
+        <xi:include href="entries/szego-1921.ptx"/>
+        <!-- Original: Über die Summabilität von Potenzreihen auf dem Rande des Borelschen Summabilitätspolygons, printed pages 245-251 -->
+        <xi:include href="entries/doetsch-1921.ptx"/>
+        <!-- Original: Über die Ausdehnung eines Lemmas von Fejér auf die einfach unbestimmten Integrale, printed pages 252-257 -->
+        <xi:include href="entries/alexandrow-1921.ptx"/>
+        <!-- Original: Über die Erhaltungssätze der Elektrodynamik, printed pages 258-276 -->
+        <xi:include href="entries/bessel-hagen-1921.ptx"/>
+        <!-- Original: Untersuchungen zur Quantentheorie, printed pages 277-302 -->
+        <xi:include href="entries/kneser-1921.ptx"/>
+        <!-- Original: Über die Singularitäten algebraischer Gebilde (Zweite Abhandlung), printed pages 303-320 -->
+        <xi:include href="entries/schmeidler-1921.ptx"/>
+
+    </book>
+</pretext>
