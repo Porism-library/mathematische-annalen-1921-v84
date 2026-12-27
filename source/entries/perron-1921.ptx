@@ -40,14 +40,14 @@
             Von den Koeffizienten <m>a_{\mu\nu}</m>, <m>c_\mu</m> setzen wir voraus:
             <!-- Original: (2) -->
             <md xml:id="perron-1921-equation-2" number="yes">
-                |a_{\mu\nu}| \lt K \theta^{\nu},
+                |a_{\mu\nu}| \lt K \vartheta^{\nu},
             </md>
             <!-- Original: (3) -->
             <md xml:id="perron-1921-equation-3" number="yes">
                 \limsup_{\mu=\infty} \sqrt[\mu]{|c_\mu|} \leqq 1,
             </md>
             <!-- page 2 (PDF 8) -->
-            wo <m>K, \theta</m> positive Zahlen sind und zwar <m>\theta \lt 1</m>. Gesucht
+            wo <m>K, \vartheta</m> positive Zahlen sind und zwar <m>\vartheta \lt 1</m>. Gesucht
             sind Lösungen, für welche
             <!-- Original: (4) -->
             <md xml:id="perron-1921-equation-4" number="yes">
@@ -98,13 +98,13 @@
             so ergibt sich leicht:
             <!-- Original: (2a) -->
             <md xml:id="perron-1921-equation-2a">
-                |a'_{\mu\nu}| \lt K' \theta'^{\nu}, \tag{2a}
+                |a'_{\mu\nu}| \lt K' \vartheta'^{\nu}, \tag{2a}
             </md>
             <!-- Original: (3a) -->
             <md xml:id="perron-1921-equation-3a">
                 \limsup_{\mu=\infty} \sqrt[\mu]{|c'_\mu|} \leqq 1, \tag{3a}
             </md>
-            wo auch <m>K', \theta'</m> positive Zahlen sind und <m>\theta' \lt 1</m>. Aus
+            wo auch <m>K', \vartheta'</m> positive Zahlen sind und <m>\vartheta' \lt 1</m>. Aus
             <xref ref="perron-1921-equation-7" text="custom">(7)</xref> folgt:
             <!-- The "(6)" at the end: its closing parenthesis is broken in the print (PDF 8). -->
             <md>
@@ -229,7 +229,7 @@
             auf diesen Fall zurückgeführt wird. Da also jetzt die Reihe <m>F(z)</m> für
             <m>|z| \leqq 1</m> regulär sein soll, ist
             <md>
-                |a_\nu| \lt K \theta^\nu \qquad (0 \lt \theta \lt 1),
+                |a_\nu| \lt K \vartheta^\nu \qquad (0 \lt \vartheta \lt 1),
             </md>
             so daß die Voraussetzung <xref ref="perron-1921-equation-2" text="custom">(2)</xref>
             erfüllt ist (es ist <m>a_{\mu\nu} = a_\nu</m>). Bezeichnet
@@ -296,7 +296,7 @@
             Unbekannte <m>x_\mu</m> wirklich vorkommt; außerdem sei
             <!-- Original: (11) -->
             <md xml:id="perron-1921-equation-11">
-                |b_{\mu\nu}| \lt k_\mu \theta^\nu \qquad (0 \lt \theta \lt 1), \tag{11}
+                |b_{\mu\nu}| \lt k_\mu \vartheta^\nu \qquad (0 \lt \vartheta \lt 1), \tag{11}
             </md>
             <!-- Original: (12) -->
             <md xml:id="perron-1921-equation-12">
@@ -309,12 +309,12 @@
                 F(z) = \sum_{\nu=0}^{\infty} a_\nu z^\nu \tag{13}
             </md>
             für <m>|z| \leqq 1</m> regulär, so daß, indem nötigenfalls die Zahl
-            <m>\theta</m> durch eine größere (aber <m>\lt 1</m>) ersetzt wird, neben der
+            <m>\vartheta</m> durch eine größere (aber <m>\lt 1</m>) ersetzt wird, neben der
             Ungleichung <xref ref="perron-1921-equation-11" text="custom">(11)</xref> auch
             folgende gilt:
             <!-- Original: (14) -->
             <md xml:id="perron-1921-equation-14">
-                |a_\nu| \lt G \theta^\nu. \tag{14}
+                |a_\nu| \lt G \vartheta^\nu. \tag{14}
             </md>
             Dann sind die Voraussetzungen des
             <xref ref="perron-1921-section-allgemeine-transformation" text="custom">§ 1</xref>
@@ -392,9 +392,9 @@
             Abschätzung
             <!-- Original: (24) -->
             <md xml:id="perron-1921-equation-24">
-                |b'_{\mu\nu}| \lt k'_\mu \theta'^{\nu}, \tag{24}
+                |b'_{\mu\nu}| \lt k'_\mu \vartheta'^{\nu}, \tag{24}
             </md>
-            wobei auch <m>\theta' \lt 1</m>, und
+            wobei auch <m>\vartheta' \lt 1</m>, und
             <!-- Original: (25) -->
             <md xml:id="perron-1921-equation-25">
                 \lim_{\mu=\infty} k'_\mu = 0 \tag{25}
@@ -497,13 +497,13 @@
             Bedeutet <m>\zeta</m> irgendeine Zahl in dem Intervall
             <!-- Original: (31) -->
             <md xml:id="perron-1921-equation-31">
-                1 \lt \zeta \lt \frac{1}{\theta'}, \tag{31}
+                1 \lt \zeta \lt \frac{1}{\vartheta'}, \tag{31}
             </md>
             so wird nach <xref ref="perron-1921-equation-25" text="custom">(25)</xref>, wenn
             <m>M</m> genügend groß ist,
             <!-- Original: (32) -->
             <md xml:id="perron-1921-equation-32">
-                k'_\nu \lt \frac{1}{2} (1 - \theta' \zeta)(\zeta - 1)^n \qquad \text{für } \nu \geqq M \tag{32}
+                k'_\nu \lt \frac{1}{2} (1 - \vartheta' \zeta)(\zeta - 1)^n \qquad \text{für } \nu \geqq M \tag{32}
             </md>
             sein, und diese Ungleichungen bleiben offenbar richtig, wenn man <m>\zeta</m>
             durch
@@ -511,16 +511,16 @@
             eine hinreichend benachbarte Zahl ersetzt; man kann also zwei Zahlen
             <m>\zeta_1</m> und <m>\zeta_2</m> in den Intervallen
             <md>
-                1 \lt \zeta_1 \lt \zeta \lt \zeta_2 \lt \frac{1}{\theta'}
+                1 \lt \zeta_1 \lt \zeta \lt \zeta_2 \lt \frac{1}{\vartheta'}
             </md>
             so bestimmen, daß auch die Ungleichungen gelten:
             <!-- Original: (32a) -->
             <md xml:id="perron-1921-equation-32a">
-                k'_\nu \lt \frac{1}{2} (1 - \theta' \zeta_1)(\zeta_1 - 1)^n \qquad \text{für } \nu \geqq M, \tag{32a}
+                k'_\nu \lt \frac{1}{2} (1 - \vartheta' \zeta_1)(\zeta_1 - 1)^n \qquad \text{für } \nu \geqq M, \tag{32a}
             </md>
             <!-- Original: (32b) -->
             <md xml:id="perron-1921-equation-32b">
-                k'_\nu \lt \frac{1}{2} (1 - \theta' \zeta_2)(\zeta_2 - 1)^n \qquad \text{für } \nu \geqq M. \tag{32b}
+                k'_\nu \lt \frac{1}{2} (1 - \vartheta' \zeta_2)(\zeta_2 - 1)^n \qquad \text{für } \nu \geqq M. \tag{32b}
             </md>
         </p>
 
@@ -582,8 +582,8 @@
         <!-- This display and the next (pages 9 and 10) are what "Seite 9 unten, 10 oben" on page 11 refers to. -->
         <p xml:id="perron-1921-p-abschaetzung-seite-9">
             <md>
-                <mrow>|z_{\mu+n}| \amp \leqq \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \theta'^{\nu} \binom{n+\lambda-1}{\lambda} C \zeta_2^{\mu+\nu-\lambda}</mrow>
-                <mrow>\amp = \frac{C \zeta_2^\mu}{1 - \theta' \zeta_2} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda} \binom{n+\lambda-1}{\lambda} \zeta_2^{-\lambda}.</mrow>
+                <mrow>|z_{\mu+n}| \amp \leqq \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \vartheta'^{\nu} \binom{n+\lambda-1}{\lambda} C \zeta_2^{\mu+\nu-\lambda}</mrow>
+                <mrow>\amp = \frac{C \zeta_2^\mu}{1 - \vartheta' \zeta_2} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda} \binom{n+\lambda-1}{\lambda} \zeta_2^{-\lambda}.</mrow>
             </md>
             <!-- page 10 (PDF 16) -->
             Wegen <xref ref="perron-1921-equation-32b" text="custom">(32b)</xref> folgt
@@ -653,7 +653,7 @@
             <xref ref="perron-1921-equation-38" text="custom">(38)</xref>:
             <!-- page 11 (PDF 17) -->
             <md>
-                <mrow>|x_{\mu+n}^{(s+1)}| \lt \sum_{\lambda=0}^{\mu-M} K_1 \zeta_1^{\mu-\lambda} \binom{n+\lambda-1}{\lambda} + \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \theta'^{\nu} \binom{n+\lambda-1}{\lambda} C \zeta_1^{\mu+\nu-\lambda}</mrow>
+                <mrow>|x_{\mu+n}^{(s+1)}| \lt \sum_{\lambda=0}^{\mu-M} K_1 \zeta_1^{\mu-\lambda} \binom{n+\lambda-1}{\lambda} + \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \vartheta'^{\nu} \binom{n+\lambda-1}{\lambda} C \zeta_1^{\mu+\nu-\lambda}</mrow>
                 <mrow>+ K_2 \zeta_1^\mu,</mrow>
             </md>
             und wenn man hier genau wie
@@ -697,7 +697,7 @@
             <xref ref="perron-1921-equation-40" text="custom">(40)</xref>:
             <!-- "S. 9, 10" inside the display is a page reference to the estimate on pages 9-10 (perron-1921-p-abschaetzung-seite-9); it stays plain text, since a display cannot hold a link. -->
             <md>
-                <mrow>|x_{\mu+n}^{(s+1)} - x_{\mu+n}^{(s)}| \amp \lt \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \theta'^{\nu} \binom{n+\lambda-1}{\lambda} \frac{2 C \zeta_1^{\mu+\nu-\lambda}}{2^{s-1}}</mrow>
+                <mrow>|x_{\mu+n}^{(s+1)} - x_{\mu+n}^{(s)}| \amp \lt \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \vartheta'^{\nu} \binom{n+\lambda-1}{\lambda} \frac{2 C \zeta_1^{\mu+\nu-\lambda}}{2^{s-1}}</mrow>
                 <mrow>\amp \leqq \frac{2 C}{2^s} \zeta_1^{\mu+n} \qquad \text{(wieder analog wie S. 9, 10),}</mrow>
             </md>
             und damit ist die Allgemeingültigkeit von
@@ -719,7 +719,7 @@
             Hieraus wieder schließt man:
             <md>
                 <mrow>\amp \left| \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} b'_{\mu-\lambda,\,\nu}\, \delta_\lambda \bigl( x_{\mu+\nu-\lambda}^{(s)} - x_{\mu+\nu-\lambda} \bigr) \right|</mrow>
-                <mrow>\amp \leqq \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \theta'^{\nu} \binom{n+\lambda-1}{\lambda} \frac{2 C \zeta_1^{\mu+\nu-\lambda}}{2^{s-1}}</mrow>
+                <mrow>\amp \leqq \sum_{\nu=0}^{\infty} \sum_{\lambda=0}^{\mu-M} k'_{\mu-\lambda}\, \vartheta'^{\nu} \binom{n+\lambda-1}{\lambda} \frac{2 C \zeta_1^{\mu+\nu-\lambda}}{2^{s-1}}</mrow>
                 <mrow>\amp \leqq \frac{C}{2^{s-1}} \zeta_1^{\mu+n} \qquad \text{(wieder analog wie S. 9, 10).}</mrow>
             </md>
             <!-- page 12 (PDF 18) -->
@@ -821,7 +821,7 @@
                     mögen die Bedingungen erfüllen:
                     <md>
                         <mrow>a_0 + b_{\mu 0} \amp \neq 0 \amp\amp (\mu = 0, 1, 2, \ldots),</mrow>
-                        <mrow>|b_{\mu\nu}| \amp \leqq k_\mu \theta^\nu, \amp\amp (\theta \lt 1),</mrow>
+                        <mrow>|b_{\mu\nu}| \amp \leqq k_\mu \vartheta^\nu, \amp\amp (\vartheta \lt 1),</mrow>
                         <mrow>\lim_{\mu=\infty} k_\mu \amp = 0,</mrow>
                         <mrow>\limsup_{\mu=\infty} \sqrt[\mu]{|c_\mu|} \amp \leqq 1,</mrow>
                     </md>

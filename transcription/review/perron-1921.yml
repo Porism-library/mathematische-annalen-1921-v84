@@ -1,0 +1,19 @@
+entry: perron-1921
+decisions:
+  - pdf_page: 7
+    where: "whole entry: the index beside mu (a_{\\mu\\nu}, \\sum_{\\nu=0}, x_\\nu, ...), PDF 7-21"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "new rule: settled from the scan. Where the index stands at text size ('für ν > r', PDF 21) it has a pointed bottom and a hook at the upper left: Greek ν, not the rounded italic v. The transcription's \\nu everywhere is right. In conventions.md the v/ν rule is now marked settled and no longer asks for each occurrence to be flagged."
+  - pdf_page: 7
+    pdf_pages: [7, 8, 10, 11, 12, 13, 14, 15, 17, 19]
+    where: "whole entry: the constant theta in (2), (2a), (11), (14), (24), (31), (32), (32a), (32b), the estimates on PDF 15-17 and Satz 2 on PDF 19, and the inline mentions"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\theta", "\\vartheta"]
+    note: "new rule: Perron prints the curly script theta ϑ (zoomed on PDF 7 display (2), PDF 8 line 1, PDF 19 Satz 2). All 21 \\theta became \\vartheta. The conventions rule 'the book prints closed \\theta' cited PDF 122, which has no theta at all, so the rule now says theta differs between articles and must be read from each one's shape."
+summary: "The one finding (ν or v) is settled as ν from a text-size instance on PDF 21, and the convention is marked settled. An unreported error was fixed across the entry: the page prints ϑ, so every \\theta became \\vartheta, and the theta rule in conventions.md was corrected."
