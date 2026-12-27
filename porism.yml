@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: mathematische-annalen-1921-v84
+scan: {provider: internet-archive, provider_id: "sim_mathematische-annalen_1921_84", sha256: c642ea49d5d483dff08d6f9044924a7afa77bafe6593892c797406f66084a881}
