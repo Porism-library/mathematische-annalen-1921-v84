@@ -1,0 +1,31 @@
+entry: alexandrow-1921
+decisions:
+  - pdf_page: 260
+    where: "§ 1, the Zusatz after the proof (corollary alexandrow-1921-zusatz)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: dropped
+    note: "the page heads the statement with the letterspaced word \"Zusatz.\", which the text cites later on PDF 263; added <title>Zusatz</title> to the corollary so the printed heading is kept"
+  - pdf_page: 263
+    where: "§ 2, display u(x, y) = ... (potential equation), first integral"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'e^{-\nu y}\, d y'
+    corrected: 'e^{-\nu y}\, d\nu'
+    prints: '$e^{-\nu y}\, dy$'
+    means: '$e^{-\nu y}\, d\nu$'
+    reason: 'The outer integral runs over $\nu$ from $0$ to $\infty$, while $y > 0$ is a fixed parameter on which the result depends, as in the corresponding formula for $u(x, t)$ just above.'
+    note: "the page clearly prints an italic y in the differential, unlike the dν of the parallel display above it; the integration variable is ν (limits 0 to ∞, y a fixed parameter in the result), so only dν works and nothing else changes. The old 'As printed' comment was removed and <!-- CORRECTED 1 --> put after 'für y > 0'."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 261
+    where: "§ 1, second display after \"Es konvergiert also mit t → 0\" (also § 2 on PDF 261 and 263)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "the page prints e^{-ν²t}, and the transcription keeps it. This is not a slip: the lemma with ψ(t) = e^{-t²} gives ∫φ(ν)e^{-ν²s}dν → J as s = t² → 0, which is the same statement with s renamed t. The later r^{ν²} and the heat-equation formula u(x,t) depend on the printed form, so no note is needed. The existing source comment stays."
+summary: "Two of the three findings were settled on the scan: the printed heading \"Zusatz\" is now kept as the corollary's title, and the dy for dν on PDF 263 is marked as a misprint to correct (CORRECTED 1). The e^{-ν²t} on PDF 261/263 was rejected: as t → 0 it is the lemma with t² renamed t, not a misprint."
