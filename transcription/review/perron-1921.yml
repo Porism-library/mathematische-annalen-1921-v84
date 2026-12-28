@@ -16,4 +16,14 @@ decisions:
     cause: glyph
     glyphs: ["\\theta", "\\vartheta"]
     note: "new rule: Perron prints the curly script theta ϑ (zoomed on PDF 7 display (2), PDF 8 line 1, PDF 19 Satz 2). All 21 \\theta became \\vartheta. The conventions rule 'the book prints closed \\theta' cited PDF 122, which has no theta at all, so the rule now says theta differs between articles and must be read from each one's shape."
+  - pdf_page: 15
+    where: 'p. 9, (35)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z_\mu = |x_\mu - y_\mu| \leqq'
+    corrected: '|z_\mu| = |x_\mu - y_\mu| \leqq'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding (ν or v) is settled as ν from a text-size instance on PDF 21, and the convention is marked settled. An unreported error was fixed across the entry: the page prints ϑ, so every \\theta became \\vartheta, and the theta rule in conventions.md was corrected."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

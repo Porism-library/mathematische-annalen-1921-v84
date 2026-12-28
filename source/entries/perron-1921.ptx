@@ -565,10 +565,10 @@
                 \limsup_{\nu=\infty} \sqrt[\nu]{|x_\nu|} \leqq \zeta \lt \zeta_2, \qquad
                 \limsup_{\nu=\infty} \sqrt[\nu]{|y_\nu|} \leqq \zeta \lt \zeta_2
             </md>
-            eine Zahl <m>C</m> so, daß
+            eine Zahl <m>C</m> so, daß<fn xml:id="perron-1921-corrected-1">The original prints <m>z_\mu</m> without bars, an apparent misprint. The right-hand side is an absolute value.</fn>
             <!-- Original: (35); printed "z_\mu = |x_\mu - y_\mu|", without bars round z_\mu (PDF 15) -->
             <md xml:id="perron-1921-equation-35">
-                z_\mu = |x_\mu - y_\mu| \leqq C \zeta_2^\mu \qquad \text{für } \mu \geqq M \tag{35}
+                |z_\mu| = |x_\mu - y_\mu| \leqq C \zeta_2^\mu \qquad \text{für } \mu \geqq M \tag{35}
             </md>
             ist. Dabei sei <m>C</m> die kleinste Zahl, die das leistet (die Menge all dieser
             <m>C</m> enthält ja offenbar ihre untere Grenze). Schätzt man jetzt die rechte
@@ -894,7 +894,7 @@
                     ist, dann hat die Differenzengleichung
                     <xref ref="perron-1921-equation-45" text="custom">(45)</xref>, sofern
                     <m>\alpha_{\mu 0}</m> für alle <m>\mu</m> von Null verschieden ist, ein
-                    Fundamentalsystem von Integralen, die derart in <m>\sigma</m> Klcssen
+                    Fundamentalsystem von Integralen, die derart in <m>\sigma</m> Klassen
                     zerfallen, daß allgemein für die Integrale der <m>\lambda</m>-ten Klasse
                     und deren lineare Verbindungen die Beziehung
                     <md>
