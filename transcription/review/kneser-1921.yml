@@ -1,0 +1,270 @@
+entry: kneser-1921
+decisions:
+  - pdf_page: 284
+    where: "§ 1, first paragraph, q_1, ..., q_{i-1}, q_i + 1, q_{+1}, ..., q_n"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the 300-dpi zoom shows q_{ +1} with the i missing; the transcription had supplied it with only a comment. Restored as printed (q_{+1}); the slip is handed on as CORRECTED 1."
+  - pdf_page: 284
+    where: "§ 1, first paragraph, q_{+1}"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'q_{+1}'
+    corrected: 'q_{i+1}'
+    prints: '$q_{+1}$'
+    means: '$q_{i+1}$'
+    reason: 'The list $q_1, \ldots, q_{i-1}, q_i + 1, \ldots, q_n$ changes only the $i$-th coordinate, so the next term is $q_{i+1}$.'
+    note: "the subscript's i has dropped out, leaving a blank; the sequence forces q_{i+1}"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 286
+    where: "§ 2, \"ein Polynom zweiten Grades in q̇_1, ..., q_n\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the zoom shows no dot over the last q (both dots print two lines above); the transcription had supplied it silently. Restored as printed; handed on as CORRECTED 2."
+  - pdf_page: 286
+    where: "§ 2, \"ein Polynom zweiten Grades in q̇_1, ..., q_n\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\dot{q}_1, \ldots, q_n'
+    corrected: '\dot{q}_1, \ldots, \dot{q}_n'
+    prints: '$\dot{q}_1, \ldots, q_n$'
+    means: '$\dot{q}_1, \ldots, \dot{q}_n$'
+    reason: 'The Lagrangian is a polynomial in the velocities, listed as $\dot{q}_1, \ldots, \dot{q}_n$ two lines earlier.'
+    note: "no dot over q_n at 300 dpi; the sentence is about the velocities"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 286
+    where: "§ 2, display (3')"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\dot{q}_i = H_{r_i}'
+    corrected: '\dot{q}_i = H_{p_i}'
+    prints: '$\dot{q}_i = H_{r_i}$'
+    means: '$\dot{q}_i = H_{p_i}$'
+    reason: 'Here $H = H(q, p)$ no longer contains the $r$, and the canonical equations of (3) are $\dot{q}_i = H_{p_i}$, $\dot{p}_i = -H_{q_i}$.'
+    note: "the zoom shows a clear r subscript; H is a function of q, p only, so the canonical equation needs H_{p_i}"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 288
+    where: "§ 3, display p_i(q_1, ..., q_{i-1}, q̊_i, q_{i+1}, ..., q_n) = p̊_i"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "at 300 dpi the last letter is a q with a weak tail, not σ; q_n is right as transcribed"
+  - pdf_page: 288
+    where: "§ 3, display (7), first fraction inside the bracket"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '\Bigl(\frac{H_{p_k p_l}}{H_{p_k}}(l)'
+    corrected: '\Bigl(\frac{H_{q_k p_l}}{H_{p_k}}(l)'
+    prints: '$H_{p_k p_l}/H_{p_k}$'
+    means: '$H_{q_k p_l}/H_{p_k}$'
+    reason: 'The bracket is the derivative of $H_{q_k}/H_{p_k}$ with respect to $p_l$, whose first term is $H_{q_k p_l}/H_{p_k}$; only then does the right side vanish by [[kneser-1921-eq-6]].'
+    note: "the zoom shows H_{p_k p_l}; differentiating H_{q_k}/H_{p_k} by p_l gives H_{q_k p_l}/H_{p_k}, and with it the right side times H_{p_k}^2 H_{p_l} is exactly the expression of (6)"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 288
+    where: "§ 3, display after \"Jetzt ist\", last factor"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The 400-dpi photograph (zoom p288-jetzt-tail-photo2) settles what is printed: a plain minus before the bracket (no vertical stroke; compare the + in p288-jetzt-start-photo) and the last fraction H_{p_k}/H_{q_k}(k), p_k over q_k, the reverse of the q_k over p_k printed three times in (7') just above (p288-7prime-photo). The transcription matches the print. What the photograph cannot settle is the correction, and that part rests on the mathematics alone. Since ∂p_k/∂q_k = −H_{q_k}/H_{p_k}(k), the correct term is '+ ( ... ) H_{q_k}/H_{p_k}(k)': the fraction is inverted AND the sign is wrong (the reviewer's change of the fraction alone does not make the right side vanish by (6)). Two changes are needed, so this is not a single certain slip; a person must decide whether to correct both or leave it with the note. Text kept as printed."
+    reading: 1
+    reader_note: 'In the display after "Jetzt ist" the original ends with $-\bigl(\dots\bigr)\frac{H_{p_k}}{H_{q_k}}(k)$. Since $\partial p_k/\partial q_k = -H_{q_k}/H_{p_k}(k)$, the computation gives $+\bigl(\dots\bigr)\frac{H_{q_k}}{H_{p_k}}(k)$, and only this vanishes by (6) as the text says. We keep the printed form.'
+  - pdf_page: 289
+    where: "§ 3, last paragraph, \"ist es kennzeichnend, daß sich der Punkt\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the zoom shows a dot-like mark, most likely a comma with a broken tail (next line lower-case 'daß'); comma kept, now with a comment saying what the page shows"
+  - pdf_page: 291
+    where: "§ 4, \"Setzt man q_i = q_i\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '<m>q_i = q_i</m>'
+    corrected: '<m>q_i = \mathring{q}_i</m>'
+    prints: '$q_i = q_i$'
+    means: '$q_i = \mathring{q}_i$'
+    reason: 'Only at $q_i = \mathring{q}_i$ is $S'' = 0$, and the next sentence speaks of "der Stelle $q_i = \mathring{q}_i$".'
+    note: "no ring on the second q_i at 300 dpi; S' = ∫ from q̊_i vanishes only there, and the following sentences use q_i = q̊_i"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 291
+    where: "§ 4, \"Die Elemente des linken unteren Teilquadrates bleiben an der Stelle q_i = q̊_i ungeändert\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: 'Die Elemente des linken unteren Teilquadrates'
+    corrected: 'Die Elemente des linken oberen Teilquadrates'
+    prints: '"linken unteren"'
+    means: '"linken oberen"'
+    reason: 'The sentence concerns $\partial^2 S''/\partial P_i \partial q_k$, the upper left block of the determinant; the lower left block has just been shown to vanish.'
+    note: "the page repeats 'linken unteren' from the previous sentence (a compositor's repetition); the display that follows computes ∂/∂q_k ∂S'/∂P_i, the upper-left block, and the final determinant is the product of the upper-left and lower-right blocks"
+  - pdf_page: 292
+    where: "§ 4, \"denn wenn die Werte Q_i = a angenommen werden\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '<m>Q_i = a</m>'
+    corrected: '<m>Q_i = a_i</m>'
+    prints: '$Q_i = a$'
+    means: '$Q_i = a_i$'
+    reason: 'The values are then shifted to $Q_i = a_i + m_i$.'
+    note: "the zoom shows a with no subscript; the next clause has a_i + m_i"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 292
+    where: "§ 4, display \"R_i - Q_i| < M\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'R_i - Q_i| \lt M'
+    corrected: '|R_i - Q_i| \lt M'
+    prints: '$R_i - Q_i| < M$'
+    means: '$|R_i - Q_i| < M$'
+    reason: 'The bound on the bounded functions $R_i - Q_i$ is on their absolute value, as the cube $-(M+1) \leqq R_i \leqq M+1$ requires.'
+    note: "the zoom shows the closing bar only"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 293
+    where: "§ 4, \"Bereichs aller rellen Q\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: 'aller rellen'
+    corrected: 'aller reellen'
+    prints: '"rellen"'
+    means: '"reellen"'
+    note: "the zoom shows 'rellen'"
+  - pdf_page: 294
+    where: "§ 5, \"m_1 𝔑'_1 + ... + m_{s'} 𝔑_{s'}\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 10
+    source: page
+    printed: 'm_{s''} \mathfrak{N}_{s''}'
+    corrected: 'm_{s''} \mathfrak{N}''_{s''}'
+    prints: '$m_{s''} \mathfrak{N}_{s''}$'
+    means: '$m_{s''} \mathfrak{N}''_{s''}$'
+    reason: 'The second function is formed from the mean motions $\mathfrak{N}''_1, \ldots, \mathfrak{N}''_{s''}$ of the second coordinate system.'
+    note: "the zoom shows no prime on the last 𝔑; the sum runs over 𝔑'_1, ..., 𝔑'_{s'}"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 295
+    where: "§ 5, display Q'_i = Q''_i + φ_i(...), P'_i = ψ_i(...) (i = 1, ..., n)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "the page prints the two lines with '(i = 1, ..., n).' to their right but no brace; the \\left. ... \\right\\} was removed, the aligned pair kept"
+  - pdf_page: 295
+    where: "§ 5, display of the transformation, P_i = Σ α_ik P''_k"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 11
+    source: page
+    printed: 'P_i = \sum_{i=1}^{s} \alpha_{ik} P''''_k'
+    corrected: 'P_i = \sum_{k=1}^{s} \alpha_{ik} P''''_k'
+    prints: '$P_i = \sum_{i=1}^{s} \alpha_{ik} P''''_k$'
+    means: '$P_i = \sum_{k=1}^{s} \alpha_{ik} P''''_k$'
+    reason: 'The free index is $i$, so the sum runs over $k$, as in the same formula on the next page.'
+    note: "the zoom shows i = 1 under the sum; PDF 296 repeats the formula as Σ_{k=1}^{s} α_ik P''_k"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 295
+    where: "§ 5, display Q'_k = Σ α_ik Q_i + C_k"
+    reviewers: []
+    severity: minor
+    verdict: question
+    note: "The 400-dpi photograph confirms both signs as transcribed. The definition prints 'C_k = Σ α_ik Q_i − Q'_k' with a plain minus (p295-Ck-def-photo2). The display prints '+ C_k' with a clear vertical stroke (p295-Qk-display-photo), as does '+ C'_k' in the inverse display (p295-Qk-inverse-photo). So the print is settled, and the doubt rests on the mathematics alone. C_k is defined just before as Σ α_ik Q_i − Q'_k, which gives Q'_k = Σ α_ik Q_i − C_k, but the page prints + C_k. C_k is only an arbitrary constant afterwards, so nothing depends on the sign, and the slip could equally be in the definition. Left as printed; decide whether a note is wanted."
+  - pdf_page: 296
+    where: "§ 5, display ∂φ_i/∂Q''_k = 0 after \"Ist i ≦ s, so bleibt nur\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\frac{\partial \varphi_i}{\partial Q''''_k} = 0'
+    corrected: '\frac{\partial \psi_i}{\partial Q''''_k} = 0'
+    prints: '$\partial \varphi_i / \partial Q''''_k = 0$'
+    means: '$\partial \psi_i / \partial Q''''_k = 0$'
+    reason: 'For $i \leqq s$ nothing depends on $Q''''_i$, so the condition reduces to $\partial \psi_i/\partial Q''''_k = 0$, which is what gives "$P''_1, \ldots, P''_s$ hängen nur von den $P''''$ ab", since $P''_i = \psi_i$.'
+    note: "the 300-dpi zoom shows the loop of φ (the ψ of the display above is an open cup); the reduction of the exactness condition for i ≤ s gives ∂ψ_i/∂Q''_k = 0 Left as printed: a second reviewer does not read the page so (The 400 dpi crop shows ∂ψ_i/∂Q''_k = 0, not φ. The glyph matches the ψ_i in the bracket above, not the ∂φ_l beside it. ψ is also correct: 'd. h. P'_1, ..., P'_s hängen nur von den P'' ab' needs P'_i = ψ_i to be free of Q''. The φ is a transcription error, not a misprint)."
+    reading: 2
+    reader_note: The original prints $\partial \varphi_i / \partial Q''_k = 0$, perhaps a misprint for $\partial \psi_i / \partial Q''_k = 0$. For $i \leqq s$ nothing depends on $Q''_i$, so the condition reduces to $\partial \psi_i/\partial Q''_k = 0$, which is what gives "$P'_1, \ldots, P'_s$ hängen nur von den $P''$ ab", since $P'_i = \psi_i$.
+  - pdf_page: 296
+    where: "§ 5, display after \"Weiter wird\", right-hand side"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 13
+    source: page
+    printed: '\frac{\partial}{\partial Q''''_i} \sum_{l=1}^{n} \frac{\partial \varphi_l}{\partial P''''_k}'
+    corrected: '\frac{\partial}{\partial Q''''_i} \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial P''''_k}'
+    prints: '$\frac{\partial}{\partial Q''''_i} \sum_{l} \frac{\partial \varphi_l}{\partial P''''_k}$'
+    means: '$\frac{\partial}{\partial Q''''_i} \sum_{l} \psi_l \frac{\partial \varphi_l}{\partial P''''_k}$'
+    reason: 'The coefficient of $dP''''_k$ in the differential above is $\sum_l \psi_l\, \partial \varphi_l/\partial P''''_k$, and exactness equates the cross derivatives of the two coefficients.'
+    note: "the zoom shows the sum without ψ_l; the coefficient of dP''_k in the preceding differential has it"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 296
+    where: "§ 5, \"d. h. für i ≦ s ist ∂φ_i/∂P''_k = 1 oder 0\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\frac{\partial \varphi_i}{\partial P''''_k} = 1'
+    corrected: '\frac{\partial \psi_i}{\partial P''''_k} = 1'
+    prints: '$\partial \varphi_i / \partial P''''_k = 1$'
+    means: '$\partial \psi_i / \partial P''''_k = 1$'
+    reason: 'For $i \leqq s$ the display gives $\partial \psi_i/\partial P''''_k - \delta_{ik} = 0$, from which $\psi_i = P''''_i + a_i$ follows.'
+    note: "the zoom shows φ, as in the display above; the conclusion ψ_i = P''_i + a_i needs ∂ψ_i/∂P''_k = δ_ik Left as printed: a second reviewer does not read the page so (The page prints ∂ψ_i/∂P''_k = 1 or 0, not φ. ψ is right: it gives the following ψ_i = P''_i + a_i. The φ is a transcription error, not a misprint)."
+    reading: 3
+    reader_note: The original prints $\partial \varphi_i / \partial P''_k = 1$, perhaps a misprint for $\partial \psi_i / \partial P''_k = 1$. For $i \leqq s$ the display gives $\partial \psi_i/\partial P''_k - \delta_{ik} = 0$, from which $\psi_i = P''_i + a_i$ follows.
+  - pdf_page: 298
+    where: "§ 6, display defining the Lagrange brackets [w_k, w_i]"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 15
+    source: page
+    printed: '\frac{\partial p_l}{\partial w_i} \frac{\partial q_k}{\partial w_k}'
+    corrected: '\frac{\partial p_l}{\partial w_i} \frac{\partial q_l}{\partial w_k}'
+    prints: '$\frac{\partial p_l}{\partial w_i} \frac{\partial q_k}{\partial w_k}$'
+    means: '$\frac{\partial p_l}{\partial w_i} \frac{\partial q_l}{\partial w_k}$'
+    reason: 'Expanding the left side term by term gives $\sum_l \partial p_l/\partial w_i \cdot \partial q_l/\partial w_k$; the summation index is $l$.'
+    note: "at 300 dpi the subscript has the branched shape of the k of w_k, unlike the tall l of q_l in the second term; the left side expands to ∂p_l/∂w_i ∂q_l/∂w_k"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 305
+    where: "§ 9, adiabatic hypothesis, \"in quantentheoretische erlaubte Zustände\""
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'in quantentheoretische'
+    corrected: 'in quantentheoretisch'
+    prints: '"quantentheoretische"'
+    means: '"quantentheoretisch"'
+    note: "the zoom shows 'quantentheoretische'; the first line of the same statement has the adverb 'Quantentheoretisch erlaubte' Left as printed: PreTeXt allows no note there."
+summary: "All 19 findings settled on the page images. Sixteen slips of the original are passed on as CORRECTED 1–16. Two of them (q_{i+1} on PDF 284 and the dot on q̇_n on PDF 286) had been silently mended and are restored as printed. The added brace on PDF 295 was removed, and the comma on PDF 289 now carries a comment. The q_n on PDF 288 was already right. Two questions remain; the 400-dpi photographs confirm the print at both, so each turns on the mathematics alone. In the display after 'Jetzt ist' (PDF 288), the printed fraction and its sign are both wrong (READING 1). On PDF 295, the sign of C_k disagrees with its definition. The 'n·n−1 over 2' on PDF 287 is the old vinculum notation and stays as printed with its comment."

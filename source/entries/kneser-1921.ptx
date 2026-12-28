@@ -110,7 +110,7 @@
                 werden; dagegen kann verschiedenen Werten <m>q</m> der gleiche Zustand
                 entsprechen. Der Einfachheit halber soll nur der Fall der
                 <q>winkelartigen</q> Koordinate <m>q_i</m> betrachtet werden, in dem zu den
-                Werten <m>q_1, \ldots, q_{i-1}, q_i + 1, q_{i+1}, \ldots, q_n</m><!-- The i of the subscript of q_{i+1} is missing on the page (PDF 284), its space left blank; supplied. -->
+                Werten <m>q_1, \ldots, q_{i-1}, q_i + 1, q_{i+1}, \ldots, q_n</m><fn xml:id="kneser-1921-corrected-1">The original prints <m>q_{+1}</m>, an apparent misprint. The list <m>q_1, \ldots, q_{i-1}, q_i + 1, \ldots, q_n</m> changes only the <m>i</m>-th coordinate, so the next term is <m>q_{i+1}</m>.</fn>
                 derselbe Zustand des Systems <m>\mathfrak{S}</m> gehört wie zu den Werten
                 <m>q_1, \ldots, q_i, \ldots, q_n</m>. Ein Beispiel hierfür ist das Azimut
                 bei Polarkoordinaten eines Punktes, das noch mit <m>2\pi</m> zu dividieren
@@ -198,18 +198,17 @@
                 Koordinatensystem die Geschwindigkeiten <m>\dot{q}_1, \ldots, \dot{q}_n</m>
                 sich als reguläre Funktionen der Größen <m>q, p</m> darstellen, wenn diese
                 die Werte des Gültigkeitsgebiets annehmen. Das ist z. B. der Fall, wenn
-                <m>L</m> ein Polynom zweiten Grades in <m>\dot{q}_1, \ldots, \dot{q}_n</m>
+                <m>L</m> ein Polynom zweiten Grades in <m>\dot{q}_1, \ldots, \dot{q}_n</m><fn xml:id="kneser-1921-corrected-2">The original prints <m>\dot{q}_1, \ldots, q_n</m>, an apparent misprint. The Lagrangian is a polynomial in the velocities, listed as <m>\dot{q}_1, \ldots, \dot{q}_n</m> two lines earlier.</fn>
                 mit definitem quadratischem Teil ist. Die Variationsforderung hat dann die
                 kanonische Form
                 <!-- Original: (3) -->
                 <md>
                     <mrow xml:id="kneser-1921-eq-3">\delta \int \Bigl(\sum_{k} p_k \dot{q}_k - H(q, p)\Bigr)\, dt = 0; \tag{3}</mrow>
                 </md>
-                die Variationsgleichungen sind
+                die Variationsgleichungen sind<fn xml:id="kneser-1921-corrected-3">The original prints <m>\dot{q}_i = H_{r_i}</m>, an apparent misprint. Here <m>H = H(q, p)</m> no longer contains the <m>r</m>, and the canonical equations of (3) are <m>\dot{q}_i = H_{p_i}</m>, <m>\dot{p}_i = -H_{q_i}</m>.</fn>
                 <!-- Original: (3') -->
-                <!-- As printed: the subscript of H in the first equation is an r (H_{r_i}, PDF 286, zoomed); H_{p_i} would be expected. -->
                 <md>
-                    <mrow xml:id="kneser-1921-eq-3p">\dot{q}_i = H_{r_i}, \qquad \dot{p}_i = - H_{q_i}. \tag{3'}</mrow>
+                    <mrow xml:id="kneser-1921-eq-3p">\dot{q}_i = H_{p_i}, \qquad \dot{p}_i = - H_{q_i}. \tag{3'}</mrow>
                 </md>
                 Sogleich ergibt sich das Energieintegral
                 <md>
@@ -328,11 +327,11 @@
                 <m>q</m> definiert, die offenbar nur von <m>q_1, \ldots, q_i</m> abhängt. Daß
                 <m>p_i</m> von <m>q_i</m> allein abhängt, zeigt sich so. Weiß man, daß
                 <m>p_1</m> nur von <m>q_1</m>, <m>p_2</m> nur von <m>q_2, \ldots, p_{i-1}</m>
-                nur von <m>q_{i-1}</m> abhängt, so ist für jedes <m>k \leqq l \leqq i</m>
+                nur von <m>q_{i-1}</m> abhängt, so ist für jedes <m>k \leqq l \leqq i</m><fn xml:id="kneser-1921-corrected-4">The original prints <m>H_{p_k p_l}/H_{p_k}</m>, an apparent misprint. The bracket is the derivative of <m>H_{q_k}/H_{p_k}</m> with respect to <m>p_l</m>, whose first term is <m>H_{q_k p_l}/H_{p_k}</m>; only then does the right side vanish by <xref ref="kneser-1921-eq-6" text="custom">(6)</xref>.</fn>
                 <!-- Original: (7) -->
-                <!-- As printed: the numerator of the first fraction in the bracket is H_{p_k p_l} (both subscripts p, PDF 288, zoomed at 1200 dpi); the derivative of H_{q_k}/H_{p_k} by p_l would give H_{q_k p_l}. In the last fraction the page prints the k of H_{p_k p_l} on the line ("H_{pk p_l}"), set here as a subscript. -->
+                <!-- In the last fraction the page prints the k of H_{p_k p_l} on the line ("H_{pk p_l}"), set here as a subscript. -->
                 <md>
-                    <mrow xml:id="kneser-1921-eq-7">\frac{\partial}{\partial q_l} \frac{H_{q_k}}{H_{p_k}}(l) = \frac{H_{q_k q_l}}{H_{p_k}}(l) - \frac{H_{q_k} H_{p_k q_l}}{H_{p_k}^2}(l) + \frac{\partial p_l}{\partial q_l} \Bigl(\frac{H_{p_k p_l}}{H_{p_k}}(l) - \frac{H_{q_k} H_{p_k p_l}}{H_{p_k}^2}(l)\Bigr). \tag{7}</mrow>
+                    <mrow xml:id="kneser-1921-eq-7">\frac{\partial}{\partial q_l} \frac{H_{q_k}}{H_{p_k}}(l) = \frac{H_{q_k q_l}}{H_{p_k}}(l) - \frac{H_{q_k} H_{p_k q_l}}{H_{p_k}^2}(l) + \frac{\partial p_l}{\partial q_l} \Bigl(\frac{H_{q_k p_l}}{H_{p_k}}(l) - \frac{H_{q_k} H_{p_k p_l}}{H_{p_k}^2}(l)\Bigr). \tag{7}</mrow>
                 </md>
                 Nun ist
                 <md>
@@ -347,8 +346,8 @@
                 <md>
                     <mrow xml:id="kneser-1921-eq-7p">\frac{H_{q_k}}{H_{p_k}}(i) = \frac{H_{q_k}}{H_{p_k}}(i - 1) = \ldots = \frac{H_{q_k}}{H_{p_k}}(k). \tag{7'}</mrow>
                 </md>
-                Jetzt ist
-                <!-- As printed: the last factor is H_{p_k}/H_{q_k}(k) (PDF 288, zoomed at 1000 dpi); with the minus sign before the bracket, the argument needs ∂p_k/∂q_k = −H_{q_k}/H_{p_k}(k). -->
+                Jetzt ist<fn xml:id="kneser-1921-reading-1">In the display after <q>Jetzt ist</q> the original ends with <m>-\bigl(\dots\bigr)\frac{H_{p_k}}{H_{q_k}}(k)</m>. Since <m>\partial p_k/\partial q_k = -H_{q_k}/H_{p_k}(k)</m>, the computation gives <m>+\bigl(\dots\bigr)\frac{H_{q_k}}{H_{p_k}}(k)</m>, and only this vanishes by (6) as the text says. We keep the printed form. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/24" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <!-- As printed: the last factor is H_{p_k}/H_{q_k}(k) after a minus sign (PDF 288, zoomed at 1000 dpi); since ∂p_k/∂q_k = −H_{q_k}/H_{p_k}(k), the argument needs "+ (...) H_{q_k}/H_{p_k}(k)", i.e. both the sign and the fraction differ. -->
                 <md>
                     <mrow>\frac{\partial^2 p_i}{\partial q_i \partial q_k} = - \frac{\partial}{\partial q_k} \frac{H_{q_i}}{H_{p_i}}(i)</mrow>
                     <mrow>= - \frac{H_{q_i q_k}}{H_{p_i}}(i) + \frac{H_{q_i} H_{p_i q_k}}{H_{p_i}^2}(i) - \Bigl(\frac{H_{q_i p_k}}{H_{p_i}}(i) - \frac{H_{q_i} H_{p_i p_k}}{H_{p_i}^2}(i)\Bigr) \frac{H_{p_k}}{H_{q_k}}(k).</mrow>
@@ -380,7 +379,7 @@
                 überblicken. Man löst die Gleichung <m>H(q_i, p_i) = \alpha</m> nach
                 <m>p_i</m> auf und erhält <m>p_i</m> als Funktion von <m>q_i</m>, die durch
                 die Kurve <m>H = \alpha</m> in der <m>q_i</m>-<m>p_i</m>-Ebene dargestellt
-                wird. Für die Trennung der Variablen ist es kennzeichnend, daß sich der
+                wird. Für die Trennung der Variablen ist es kennzeichnend,<!-- The mark after "kennzeichnend" looks like a full stop on the page (PDF 289), probably a comma with a broken tail; the next line begins with lower-case "daß". Read as a comma. --> daß sich der
                 Punkt <m>(q_i, p_i)</m> nicht nur augenblicklich in der Richtung dieser
                 Kurve bewegt, sondern dauernd auf ihr verbleibt. Liegt auf der Kurve kein
                 Punkt <m>H_{q_i} = H_{p_i} = 0</m> und führt sie aus dem Gültigkeitsgebiet
@@ -529,10 +528,10 @@
                 Funktion der <m>q</m> und <m>P</m> nach <m>P_i</m>, dann als Funktion der
                 <m>q</m> und <m>p</m> nach <m>q_k</m> bzw. <m>p_k</m><!-- The k of p_k is a blot on the page (PDF 291). -->,
                 und <m>P_i</m> als Funktion der <m>q</m> und <m>p</m> differenziert wird.
-                Setzt man <m>q_i = q_i</m><!-- As printed (PDF 291, zoomed at 900 dpi): no ring over the second q_i; q_i = \mathring{q}_i is meant, as in the next sentences. -->,
+                Setzt man <m>q_i = \mathring{q}_i</m><fn xml:id="kneser-1921-corrected-5">The original prints <m>q_i = q_i</m>, an apparent misprint. Only at <m>q_i = \mathring{q}_i</m> is <m>S' = 0</m>, and the next sentence speaks of <q>der Stelle <m>q_i = \mathring{q}_i</m></q>.</fn>,
                 so ist <m>S' = 0</m> für alle Werte <m>P</m> oder <m>\mathring{p}</m>; daher
                 verschwinden an dieser Stelle die Elemente des linken unteren
-                Teilquadrates. Die Elemente des linken unteren Teilquadrates bleiben an der
+                Teilquadrates. Die Elemente des linken oberen Teilquadrates<fn xml:id="kneser-1921-corrected-6">The original prints <q>linken unteren</q>, an apparent typo. The sentence concerns <m>\partial^2 S'/\partial P_i \partial q_k</m>, the upper left block of the determinant; the lower left block has just been shown to vanish.</fn> bleiben an der
                 Stelle <m>q_i = \mathring{q}_i</m> ungeändert, wenn man die Reihenfolge der
                 Differentiationen umkehrt: es ist
                 <!-- The p_l in this display carry no ring on the page (PDF 291, zoomed at 1200 dpi). -->
@@ -567,7 +566,7 @@
                 <m>Q</m> jedes Wertsystem annehmen, und zwar ist nur von den Wertsystemen
                 die Rede, die durch Fortsetzung im Reellen erreichbar sind. Es genügt, dies
                 von den Werten <m>0 \leqq Q_i \leqq 1</m> zu beweisen; denn wenn die Werte
-                <m>Q_i = a</m><!-- As printed (PDF 292, zoomed): a without the subscript i that a_i + m_i has next. -->
+                <m>Q_i = a_i</m><fn xml:id="kneser-1921-corrected-7">The original prints <m>Q_i = a</m>, an apparent misprint. The values are then shifted to <m>Q_i = a_i + m_i</m>.</fn>
                 angenommen werden, so werden es auch die Werte <m>Q_i = a_i + m_i</m> mit
                 ganzzahligen <m>m_i</m>. Man führe auf der Kurve <m>H = \alpha</m> in der
                 <m>q_i</m>-<m>p_i</m>-Ebene einen Parameter <m>R_i</m> ein, der sich stetig
@@ -580,10 +579,9 @@
                     <mrow>(\delta_{ik} = 1, \text{ wenn } i = k, \quad \delta_{ik} = 0, \text{ wenn } i \neq k),</mrow>
                 </md>
                 so daß <m>R_i - Q_i</m> eindeutige stetige periodische Funktionen der
-                <m>R</m> und als solche beschränkt sind. Ist also durchweg
-                <!-- As printed (PDF 292, zoomed at 900 dpi): no opening bar before R_i; |R_i - Q_i| < M is meant. -->
+                <m>R</m> und als solche beschränkt sind. Ist also durchweg<fn xml:id="kneser-1921-corrected-8">The original prints <m>R_i - Q_i| &lt; M</m>, an apparent misprint. The bound on the bounded functions <m>R_i - Q_i</m> is on their absolute value, as the cube <m>-(M+1) \leqq R_i \leqq M+1</m> requires.</fn>
                 <md>
-                    <mrow>R_i - Q_i| \lt M,</mrow>
+                    <mrow>|R_i - Q_i| \lt M,</mrow>
                 </md>
                 so betrachte man die Funktionen <m>Q_i</m> in dem Würfel
                 <md>
@@ -602,7 +600,7 @@
                 nach den <m>q, p</m> überall 1 ist, können die <m>q, p</m> in der Umgebung
                 jedes Wertsystems der <m>Q</m> als reguläre Funktionen der <m>Q</m> (bei
                 festen <m>P</m>) dargestellt werden. Eine in der Umgebung jedes Punktes des
-                einfach zusammenhängenden Bereichs aller rellen<!-- As printed: "rellen" for "reellen". -->
+                einfach zusammenhängenden Bereichs aller reellen<fn xml:id="kneser-1921-corrected-9">The original prints <q>rellen</q>, an apparent typo.</fn>
                 <m>Q</m> eindeutige Funktion ist aber überhaupt im Reellen eindeutig: so hat
                 man <m>q, p</m> als im Reellen durchweg reguläre Funktionen der <m>Q</m>. Nun
                 konnte man durch Fortsetzung im Reellen bei Rückkehr zu denselben Werten
@@ -722,7 +720,7 @@
                 sind die Nullstellen der abzählbar unendlich vielen nicht identisch
                 verschwindenden analytischen Funktionen
                 <m>m_1 \mathfrak{N}_1 + \ldots + m_s \mathfrak{N}_s</m> und
-                <m>m_1 \mathfrak{N}'_1 + \ldots + m_{s'} \mathfrak{N}_{s'}</m><!-- The page prints no prime on the last N (PDF 294). -->
+                <m>m_1 \mathfrak{N}'_1 + \ldots + m_{s'} \mathfrak{N}'_{s'}</m><fn xml:id="kneser-1921-corrected-10">The original prints <m>m_{s'} \mathfrak{N}_{s'}</m>, an apparent misprint. The second function is formed from the mean motions <m>\mathfrak{N}'_1, \ldots, \mathfrak{N}'_{s'}</m> of the second coordinate system.</fn>
                 (mit allen ganzzahligen Werten <m>m</m>, außer
                 <m>m_1 = m_2 = \ldots = 0</m>). Sie bilden die Vereinigungsmenge von abzählbar
                 unendlich vielen Mengen des Maßes Null, die selbst das Maß Null hat.
@@ -767,15 +765,14 @@
                 <m>Q_{s+1}, \ldots, Q_n</m>, <m>P_1, \ldots, P_n</m>. Da die <m>Q'</m> stetig
                 von den <m>Q, P</m> abhängen, sind die ganzen Zahlen <m>\alpha_{ik}</m>
                 überall dieselben. Führt man daher <m>Q'', P''</m> ein durch die kanonische
-                Transformation
-                <!-- The second sum is printed with the index i = 1 under it (PDF 295), though it runs over k. -->
+                Transformation<fn xml:id="kneser-1921-corrected-11">The original prints <m>P_i = \sum_{i=1}^{s} \alpha_{ik} P''_k</m>, an apparent misprint. The free index is <m>i</m>, so the sum runs over <m>k</m>, as in the same formula on the next page.</fn>
                 <md>
-                    <mrow>Q''_k = \sum_{i=1}^{s} \alpha_{ik} Q_i, \qquad P_i = \sum_{i=1}^{s} \alpha_{ik} P''_k \qquad (i, k = 1, \ldots, s)</mrow>
+                    <mrow>Q''_k = \sum_{i=1}^{s} \alpha_{ik} Q_i, \qquad P_i = \sum_{k=1}^{s} \alpha_{ik} P''_k \qquad (i, k = 1, \ldots, s)</mrow>
                     <mrow>Q''_i = Q_i, \qquad P''_i = P_i \qquad (i = s + 1, \ldots, n),</mrow>
                 </md>
                 so ist
                 <md>
-                    <mrow>\left.\begin{aligned} Q'_i \amp = Q''_i + \varphi_i(P''_1, \ldots, P''_n, Q''_{s+1}, \ldots, Q''_n) \\ P'_i \amp = \phantom{Q''_i + {}} \psi_i(P''_1, \ldots, P''_n, Q''_{s+1}, \ldots, Q''_n) \end{aligned}\right\} \quad (i = 1, \ldots, n).</mrow>
+                    <mrow>\begin{aligned} Q'_i \amp = Q''_i + \varphi_i(P''_1, \ldots, P''_n, Q''_{s+1}, \ldots, Q''_n) \\ P'_i \amp = \phantom{Q''_i + {}} \psi_i(P''_1, \ldots, P''_n, Q''_{s+1}, \ldots, Q''_n) \end{aligned} \qquad (i = 1, \ldots, n).</mrow>
                 </md>
                 <!-- page 290 (PDF 296) -->
                 Damit dies eine kanonische Transformation ist, muß
@@ -786,18 +783,16 @@
                 <md>
                     <mrow>\frac{\partial}{\partial Q''_k} \Bigl(\psi_i - P''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_i}\Bigr) = \frac{\partial}{\partial Q''_i} \Bigl(\psi_k - P''_k + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_k}\Bigr)</mrow>
                 </md>
-                Ist <m>i \leqq s</m>, so bleibt nur
-                <!-- The letter differentiated here has the closed loop of the phi of this page, not the open cup of its psi (PDF 296, zoomed at 900 dpi); the conclusion about P'_1, ..., P'_s would need psi. -->
+                Ist <m>i \leqq s</m>, so bleibt nur<fn xml:id="kneser-1921-reading-2">The original prints <m>\partial \varphi_i / \partial Q''_k = 0</m>, perhaps a misprint for <m>\partial \psi_i / \partial Q''_k = 0</m>. For <m>i \leqq s</m> nothing depends on <m>Q''_i</m>, so the condition reduces to <m>\partial \psi_i/\partial Q''_k = 0</m>, which is what gives <q><m>P'_1, \ldots, P'_s</m> hängen nur von den <m>P''</m> ab</q>, since <m>P'_i = \psi_i</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/24" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <md>
                     <mrow>\frac{\partial \varphi_i}{\partial Q''_k} = 0,</mrow>
                 </md>
-                d. h. <m>P'_1, \ldots, P'_s</m> hängen nur von den <m>P''</m> ab. Weiter wird
-                <!-- As printed (PDF 296): no psi_l before the fraction in the sum on the right. -->
+                d. h. <m>P'_1, \ldots, P'_s</m> hängen nur von den <m>P''</m> ab. Weiter wird<fn xml:id="kneser-1921-corrected-12">The original prints <m>\frac{\partial}{\partial Q''_i} \sum_{l} \frac{\partial \varphi_l}{\partial P''_k}</m>, an apparent misprint. The coefficient of <m>dP''_k</m> in the differential above is <m>\sum_l \psi_l\, \partial \varphi_l/\partial P''_k</m>, and exactness equates the cross derivatives of the two coefficients.</fn>
                 <md>
-                    <mrow>\frac{\partial}{\partial P''_k} \Bigl(\psi_i - P''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_i}\Bigr) = \frac{\partial}{\partial Q''_i} \sum_{l=1}^{n} \frac{\partial \varphi_l}{\partial P''_k},</mrow>
+                    <mrow>\frac{\partial}{\partial P''_k} \Bigl(\psi_i - P''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_i}\Bigr) = \frac{\partial}{\partial Q''_i} \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial P''_k},</mrow>
                 </md>
                 d. h. für <m>i \leqq s</m> ist
-                <m>\frac{\partial \varphi_i}{\partial P''_k} = 1</m><!-- The letter is read as phi by its shape, as in the display above (PDF 296); psi_i = P''_i + a_i follows. -->
+                <m>\frac{\partial \varphi_i}{\partial P''_k} = 1</m><fn xml:id="kneser-1921-reading-3">The original prints <m>\partial \varphi_i / \partial P''_k = 1</m>, perhaps a misprint for <m>\partial \psi_i / \partial P''_k = 1</m>. For <m>i \leqq s</m> the display gives <m>\partial \psi_i/\partial P''_k - \delta_{ik} = 0</m>, from which <m>\psi_i = P''_i + a_i</m> follows. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/24" visual="the question on GitHub">See the question on GitHub</url></fn>
                 oder 0, je nachdem ob <m>i = k</m> oder <m>i \neq k</m> ist;
                 <md>
                     <mrow>\psi_i = P''_i + a_i,</mrow>
@@ -935,10 +930,9 @@
                 <xref ref="kneser-1921-vorschrift-D" text="custom"><m>(\mathfrak{D})</m></xref>
                 angewandt werden kann. Damit <m>\Sigma p\, dq</m> ein vollständiges
                 Differential ist (und dies ist bei Einstein nicht bewiesen), müssen die
-                Größen
-                <!-- The first q in the bracket carries the subscript k (∂q_k/∂w_k) on the page (PDF 298, zoomed at 1200 dpi, the subscript tiny); ∂q_l/∂w_k would be expected. -->
+                Größen<fn xml:id="kneser-1921-corrected-13">The original prints <m>\frac{\partial p_l}{\partial w_i} \frac{\partial q_k}{\partial w_k}</m>, an apparent misprint. Expanding the left side term by term gives <m>\sum_l \partial p_l/\partial w_i \cdot \partial q_l/\partial w_k</m>; the summation index is <m>l</m>.</fn>
                 <md>
-                    <mrow>\frac{\partial}{\partial w_i} \sum_{l=1}^{n} p_l \frac{\partial q_l}{\partial w_k} - \frac{\partial}{\partial w_k} \sum_{l=1}^{n} p_l \frac{\partial q_l}{\partial w_i} = \sum_{l} \Bigl(\frac{\partial p_l}{\partial w_i} \frac{\partial q_k}{\partial w_k} - \frac{\partial p_l}{\partial w_k} \frac{\partial q_l}{\partial w_i}\Bigr) = [w_k, w_i],</mrow>
+                    <mrow>\frac{\partial}{\partial w_i} \sum_{l=1}^{n} p_l \frac{\partial q_l}{\partial w_k} - \frac{\partial}{\partial w_k} \sum_{l=1}^{n} p_l \frac{\partial q_l}{\partial w_i} = \sum_{l} \Bigl(\frac{\partial p_l}{\partial w_i} \frac{\partial q_l}{\partial w_k} - \frac{\partial p_l}{\partial w_k} \frac{\partial q_l}{\partial w_i}\Bigr) = [w_k, w_i],</mrow>
                 </md>
                 die Lagrangeschen Klammerausdrücke, verschwinden. Sie sind konstant längs
                 jeder Bahnkurve; denn es ist
@@ -1381,7 +1375,7 @@
             <!-- Original: the adiabatic hypothesis, an italic statement without heading or label. -->
             <p xml:id="kneser-1921-adiabatenhypothese">
                 <em>Quantentheoretisch erlaubte Zustände gehen bei adiabatischer
-                Beeinflussung in quantentheoretische<!-- As printed: "quantentheoretische" for "quantentheoretisch". --> erlaubte Zustände über.</em>
+                Beeinflussung in quantentheoretische erlaubte Zustände über.</em>
             </p>
 
             <p>
