@@ -1,0 +1,53 @@
+entry: bonnesen-1921
+decisions:
+  - pdf_page: 230
+    where: "§ 7, display after 'es zwei Werte ϱ = ϱ_1 und ϱ = ϱ_2 gibt,'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: >-
+      The full-size photograph (zoom photo-chain) clearly prints 0 < ϱ_1 < r < R < ϱ_2 < π, as
+      transcribed. The italic r and R there match the r and R of the two inequalities just above
+      (photo-cosR) and of R − r < ϱ_2 − ϱ_1 below (photo-R-minus-r-2), and the subscripts 1 and 2
+      match those in p(ϱ_1) = p(ϱ_2) = 2π. Nothing in the print is in doubt. What remains is the
+      mathematics, which is what this question rests on: the two
+      inequalities printed just before it, which the photograph also confirms, are
+      (2π − f) cos R + p sin R > 2π and (2π − f) cos r + p sin r > 2π, that is
+      p(π/2 − R) > 2π and p(π/2 − r) > 2π (by (13)), which give
+      ϱ_1 < π/2 − R < π/2 − r < ϱ_2, not the printed chain. The next line R − r < ϱ_2 − ϱ_1
+      holds either way. More than one correction is possible and it looks like the author's own
+      slip, not the printer's, so it is not marked as a misprint. A mathematician should decide
+      whether readers get a note.
+    reader_note: >-
+      Possible mathematical error: the chain $0 < \varrho_1 < r < R < \varrho_2 < \pi$ does not
+      follow from the preceding inequalities, which say $p(\frac{\pi}{2} - R) > 2\pi$ and
+      $p(\frac{\pi}{2} - r) > 2\pi$ and so give
+      $\varrho_1 < \frac{\pi}{2} - R < \frac{\pi}{2} - r < \varrho_2$. The conclusion
+      $R - r < \varrho_2 - \varrho_1$ that the proof uses follows from this as well.
+  - pdf_page: 231
+    where: "§ 7 (end), 'Das Verhältnis der Koeffizienten ... ist 320,6 : 1'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: >-
+      The full-size photograph (zoom photo-ratio) clearly prints 320,6 : 1, as transcribed. The
+      3, 2, 0 and 6 have the same shapes as the digits of "60 (1905) S. 117—136" on the same page
+      (photo-digits-1905), so 320 cannot be a damaged 330 or 333. The photograph also confirms
+      the coefficient 1/(2(1+2π)^2) in Bernstein's planar formula (photo-plane-frac) and the
+      4(1+2π) in his spherical one (photo-bernstein). Nothing in the print is in doubt. The
+      question rests on the arithmetic alone: the coefficients printed in (7) (π) and in
+      Bernstein's planar formula (1/(2(1+2π)^2)), the latter checked as the a → ∞ limit of his
+      spherical inequality, give the ratio 2π(1+2π)^2 ≈ 333,3. The figure is probably the
+      author's arithmetic, not a typesetting slip, so it is not marked as a misprint. A
+      mathematician should decide whether readers get a note.
+    reader_note: >-
+      Possible mathematical error: with the coefficients $\pi$ in (7) and $\frac{1}{2(1+2\pi)^2}$
+      in Bernstein's planar formula, the ratio is $2\pi(1+2\pi)^2 \approx 333{,}3$, not
+      $320{,}6$ as printed.
+summary: >-
+  The one reviewer found no transcription errors, and I found none either. Its two possible
+  slips in the original (the chain 0 < ϱ_1 < r < R < ϱ_2 < π on p. 224 and the ratio 320,6 : 1
+  on p. 225) are printed clearly as transcribed, as the archive's full-size photographs
+  confirm. Both look like the author's own mistakes, so
+  they are left as questions marked "Possible mathematical error" for a mathematician. The
+  entry file is unchanged.
