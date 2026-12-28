@@ -1,8 +1,2975 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="jung-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Singuläre Punkte ebener algebraischer Kurven</title>
+    <!-- Title as printed: "Singuläre Punkte ebener algebraischer Kurven." -->
+    <!-- Byline as printed: "Von Heinrich W. E. Jung in Halle a. d. S." -->
     <author>Heinrich W. E. Jung</author>
-    <p>
-        Not yet transcribed (printed pages 161-201).
-    </p>
+
+    <!-- Original: unnumbered heading "Einleitung." -->
+    <introduction>
+        <!-- The original heads this part "Einleitung."; PreTeXt's introduction holds no title, so the heading is not printed. -->
+        <!-- page 161 (PDF 167) -->
+        <p>
+            Wie Herr Max Noether gezeigt hat<!-- Original: footnote 1 --><fn xml:id="jung-1921-fn-1"><pubtitle>Math. Ann.</pubtitle> 9 und 23, sowie <pubtitle>Rend. d. Circolo Mat. di Palermo</pubtitle> 4 (1890).</fn>,
+            kann man jeden singulären Punkt einer ebenen algebraischen Kurve in eine Anzahl von
+            gewöhnlichen mehrfachen Punkten auflösen, und ihn also aus diesen bestehend denken.
+            Diese Punkte liegen dem singulären Punkte unendlich nah. Die Auflösung geschieht
+            durch eine Reihe von einfachen quadratischen Cremonatransformationen. Es kann dann
+            der Beitrag, den der singuläre Punkt zur Ordnung des Divisors der mehrfachen Punkte
+            liefert, so berechnet werden, als ob die Kurve die gewöhnlichen mehrfachen Punkte
+            hätte, aus denen der singuläre Punkt besteht, und als ob diese Punkte getrennt lägen.
+            Sind zwei Kurven <m>C_1</m>, <m>C_2</m> gegeben, die sich in einem Punkte <m>S</m>
+            treffen, der für eine oder beide Kurven singulär ist, so kann man den Punkt
+            <m>S</m> in eine endliche Zahl von ihm unendlich benachbarten Punkten
+            <m>O_1, O_2, \ldots, O_p</m> zerlegen, und zwar so, daß in jedem dieser Punkte die
+            Kurven <m>C_1</m> und <m>C_2</m> gewöhnliche mehrfache Punkte haben. Es kann dabei
+            eintreten, daß durch einige der Punkte die Kurve <m>C_1</m> oder <m>C_2</m>
+            überhaupt nicht hindurchgeht. Man kann dann die Zahl der Schnittpunkte von
+            <m>C_1</m> und <m>C_2</m> in <m>S</m> so berechnen, daß man <m>S</m> durch die
+            Punkte <m>O_1, O_2, \ldots, O_p</m> ersetzt und diese als getrennt liegend annimmt.
+            In anderen Fällen kann es sein, daß man einen singulären Punkt nicht ohne weiteres
+            durch die gewöhnlichen mehrfachen Punkte ersetzen darf, aus denen er nach<!-- The page shows "nach" with a damaged a. --> Herrn
+            Noether besteht. Das darf man z. B. nicht bei der Berechnung des Beitrages eines
+            solchen Punktes zur Ordnung des Divisors der stationären Punkte, da ja gewöhnliche
+            mehrfache Punkte hierzu keinen Beitrag liefern.
+        </p>
+
+        <p>
+            Die Noethersche Methode ist nichts anderes als eine passende Abänderung in der
+            Definition der Stellen in einem rationalen Körper von
+            <!-- page 162 (PDF 168) -->
+            zwei unabhängigen Veränderlichen und läßt sich ohne weiteres auf beliebige
+            algebraische Körper anwenden. Man kann damit Kurvenscharen auf einer algebraischen
+            Fläche mit festen Punkten verwandeln in solche ohne Basispunkte, was eine große
+            Vereinfachung bedeutet.
+        </p>
+
+        <p>
+            Die hier vorliegenden Verhältnisse in einer übersichtlichen und durchsichtigen Form
+            darzustellen, ist der Zweck der folgenden Arbeit. Über denselben Gegenstand ist eine
+            Arbeit von Herrn Paul Roth erschienen<!-- Original: footnote 2 --><fn xml:id="jung-1921-fn-2">P. Roth, <pubtitle>Monatshefte für Math. u. Physik</pubtitle> 27, S. 121<ndash/>162.</fn>,
+            die aber nicht von der Einfachheit ist, die sich erreichen läßt. Ich beschränke mich
+            auf rationale Körper. Die Verallgemeinerung auf beliebige algebraische Körper macht
+            keine Schwierigkeiten.
+        </p>
+    </introduction>
+
+    <!-- Original: 1. -->
+    <section xml:id="jung-1921-section-1">
+        <title>Der Körper <m>T</m> der rationalen Funktionen von <m>x</m>, <m>y</m>. Primteiler erster Art</title>
+
+        <p>
+            Wir betrachten den Körper <m>T</m> der rationalen Funktionen von zwei unabhängigen
+            Veränderlichen <m>x</m>, <m>y</m>. Ist <m>x_0</m>, <m>y_0</m> irgendein Wertepaar
+            von <m>x</m>, <m>y</m>, so setzen wir für die Umgebung von <m>x_0</m>, <m>y_0</m>
+            <!-- Original: (1) -->
+            <md xml:id="jung-1921-eq-1" number="yes">
+                x - x_0 = u, \qquad y - y_0 = v.
+            </md>
+            Hierin sind <m>x - x_0</m> oder <m>y - y_0</m> zu ersetzen durch <m>x^{-1}</m>,
+            <m>y^{-1}</m>, wenn <m>x_0</m> oder <m>y_0</m> unendlich ist. Es werden dann die
+            Funktionen aus <m>T</m> rationale Funktionen der beiden Hilfsgrößen <m>u</m>,
+            <m>v</m>. Dadurch wird, wie wir sagen, eine <em>Stelle <m>S</m> von <m>T</m> mit
+            ihrer Umgebung</em> definiert. Jedem endlichen Wertepaare <m>u</m>, <m>v</m>
+            entspricht eine Stelle von <m>T</m> in der Umgebung von <m>S</m> und dem
+            Wertsystem <m>u = v = 0</m> entspricht die Stelle <m>S</m> selbst.
+        </p>
+
+        <p>
+            Es sei <m>G(x,y)</m> ein irreduzibles Polynom von <m>x</m>, <m>y</m>. Für die
+            Umgebung einer Stelle <m>S</m> wird
+            <md>
+                G(x, y) = \frac{P(u, v)}{u^p v^q},
+            </md>
+            wo <m>P(u,v)</m> eine irreduzible ganze rationale Funktion von <m>u</m>, <m>v</m>
+            sein soll und <m>p</m> und <m>q</m> ganze nicht negative Zahlen. Es sind <m>p</m>,
+            <m>q</m> beide Null, wenn <m>x</m> und <m>y</m> an der Stelle <m>S</m> beide
+            endlich sind. Wir ordnen jedem irreduziblen Polynom <m>G</m> einen
+            <em>Primteiler <m>P</m></em> (<em>erster Stufe</em>) <em>erster Art</em> zu und
+            nennen <m>P(u,v)</m> <em>die zugeordnete Funktion von <m>P</m> für die Stelle
+            <m>S</m></em>. Wir sagen, der Primteiler geht durch <m>S</m>, wenn <m>P(u,v)</m>
+            für <m>u = v = 0</m> verschwindet. Die zugeordneten Funktionen sollen nur bestimmt
+            sein bis auf einen Faktor, der eine Einheit für die Stelle <m>S</m> ist, d. h. eine
+            gewöhnliche Potenzreihe von <m>u</m>, <m>v</m>, die für <m>u = v = 0</m> nicht
+            verschwindet. Geht also <m>P</m> nicht durch <m>S</m>, so kann z. B. die
+            zugeordnete Funktion für <m>S</m> gleich 1 angenommen werden. Wir wollen auch
+            umgekehrt jedem
+            <!-- page 163 (PDF 169) -->
+            irreduziblen Polynom <m>P(u,v)</m> einen Primteiler entsprechen lassen. Dann kommen
+            zu den bisher definierten noch zwei Primteiler hinzu. Ist nämlich an der Stelle
+            <m>S</m> etwa <m>x_0</m> unendlich, also <m>\frac{1}{x} = u</m>, so ist <m>u</m>
+            die zugeordnete Funktion eines Primteilers, den wir mit <m>L</m> bezeichnen. Er ist
+            auch definiert durch <m>x = \infty</m>, <m>y</m> beliebig. Entsprechend bezeichnen
+            wir den Primteiler, der durch <m>x</m> beliebig, <m>y = \infty</m>, definiert ist,
+            mit <m>M</m>.
+        </p>
+
+        <p>
+            Es sei <m>P</m> ein Primteiler und <m>S</m> eine Stelle, durch die <m>P</m> geht.
+            <m>P(u,v)</m> sei die zugeordnete Funktion von <m>P</m> für die Stelle <m>S</m>. Es
+            sei <m>R</m> eine Funktion aus <m>T</m> und <m>R(u,v)</m> die Darstellung von
+            <m>R</m> in der Umgebung von <m>S</m>. Wenn dann <m>R(u,v)</m> das Polynom
+            <m>P(u,v)</m> in der <m>\alpha</m>-ten Potenz enthält, sagen wir <m>R</m> enthält
+            den Primteiler <m>P</m> in der <m>\alpha</m>-ten Potenz. Es gilt der Satz,
+            <em>daß sich jede Funktion aus <m>R</m><!-- As printed: "aus R"; the sense asks for "aus T". --> auf eine und nur eine Art in eine
+            endliche Zahl von Primteilern erster Art zerlegen läßt.</em>
+        </p>
+
+        <p>
+            Ein Produkt von irgendwelchen Primteilern, jeden in einer ganzzahligen Potenz
+            genommen, heißt <em>Divisor</em>. Ist keine der Potenzen negativ, so heißt der
+            Divisor <em>ganz</em>. Die Divisoren werden in <em>Klassen</em> eingeteilt, indem
+            zwei Divisoren dann und nur dann zu derselben Klasse gehören, wenn ihr Quotient eine
+            Funktion des Körpers <m>T</m> ist. Divisoren derselben Klasse heißen zueinander
+            <em>äquivalent</em> (<m>\sim</m>).
+        </p>
+
+        <p>
+            Die Funktionen des Körpers <m>T</m> bilden eine Klasse, die die
+            <em>Hauptklasse</em> heißt. Sie enthält auch den Divisor 1. Von besonderer
+            Wichtigkeit ist noch die <em>Differentialklasse</em> oder die <em>kanonische
+            Klasse</em>, die folgendermaßen definiert ist. In der Umgebung jeder Stelle
+            <m>S</m> haben wir
+            <!-- Original: (2) -->
+            <md xml:id="jung-1921-eq-2" number="yes">
+                dx\, dy = Q(u,v)\, du\, dv.
+            </md>
+            Enthält <m>Q(u,v)</m> die <m>\alpha</m>-te Potenz der zugeordneten Funktion eines
+            Primteilers <m>P</m>, so nehmen wir <m>P</m> in einen zu bildenden Divisor <m>K</m>
+            in der <m>\alpha</m>-ten Potenz auf. Die Klasse <m>(K)</m>, der <m>K</m> angehört,
+            ist die kanonische Klasse. Es ist übrigens, wie man leicht sieht,
+            <!-- Original: (3) -->
+            <md xml:id="jung-1921-eq-3" number="yes">
+                K = L^{-2} M^{-2}.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="jung-1921-section-2">
+        <title>Primteiler zweiter Art</title>
+
+        <p>
+            Ist <m>G(x,y)</m> das Polynom, dessen Zähler der Primteiler <m>P</m> ist, so
+            entspricht dem Primteiler <m>P</m> die Kurve <m>G(x,y) = 0</m> oder auch der
+            algebraische Körper einer Veränderlichen, in den <m>T</m> für <m>G = 0</m>
+            übergeht. Wir bezeichnen diesen Körper auch mit <m>P</m>, ja wir nennen ihn geradezu
+            den Primteiler <m>P</m>. Den Übergang von <m>T</m> zum Körper <m>P</m> drücken wir
+            dadurch aus, daß wir sagen, wir setzen <m>P = 0</m>. Der Körper <m>P</m> steht zu
+            <m>T</m> in der Beziehung, daß jeder Funktion aus <m>T</m> eine aus <m>P</m>
+            entspricht und daß die Gleichungen, die zwischen den Funktionen aus <m>T</m>
+            bestehen, auch zwischen
+            <!-- page 164 (PDF 170) -->
+            den ihnen entsprechenden Funktionen aus <m>P</m> bestehen. Wir werden so dazu
+            geführt, jeden Körper <m>P</m> einer Veränderlichen, der in dieser Beziehung zu
+            <m>T</m> steht, einen Primteiler erster Stufe zu nennen. Eine Funktion <m>R</m> aus
+            <m>T</m> enthält dann <m>P</m> in positiver Potenz, wenn ihr in <m>P</m> die Zahl 0
+            entspricht, wenn sie also für <m>P = 0</m> zu Null wird.
+        </p>
+
+        <p>
+            Es sind zwei Fälle zu unterscheiden.
+        </p>
+
+        <p>
+            a) Es werden <m>x</m> und <m>y</m> für <m>P = 0</m> nicht beide konstant. Dann ist
+            <m>P</m> einer der in Nr. <xref ref="jung-1921-section-1" text="custom">1</xref>
+            definierten Primteiler erster Art.
+        </p>
+
+        <p>
+            b) Es werden <m>x</m> und <m>y</m> für <m>P = 0</m> beide konstant, etwa gleich
+            <m>x_0</m>, <m>y_0</m>. Wir bezeichnen die Stelle <m>x_0</m>, <m>y_0</m> mit
+            <m>S</m>. Es müssen dann für <m>P = 0</m> die Hilfsgrößen <m>u</m>, <m>v</m> beide
+            verschwinden. Da aber für <m>P = 0</m> jede Funktion aus <m>T</m> in eine ganz
+            bestimmte Funktion des Körpers <m>P</m> übergeht und nicht etwa unbestimmt werden
+            darf, so müssen <m>u</m> und <m>v</m> in voneinander abhängiger Weise der Null
+            zustreben. Dies führt zu folgender Definition.
+        </p>
+
+        <p>
+            Es sei
+            <!-- Original: (4) -->
+            <md xml:id="jung-1921-eq-4" number="yes">
+                v_1(u) = a_1 u^{\alpha_1} + a_2 u^{\alpha_2} + \cdots + a_{\nu-1} u^{\alpha_{\nu-1}} + t u^{\alpha_\nu},
+            </md>
+            wo <m>\alpha_1 \lt \alpha_2 \lt \ldots \lt \alpha_\nu</m> positive rationale Zahlen
+            sein sollen, wo die <m>a_i</m> Konstante sind und <m>t</m> ein Parameter ist. Wir
+            stellen in der Umgebung von <m>S</m> alle Funktionen aus <m>T</m> als rationale
+            Funktionen von <m>u, v</m> dar, setzen <m>v = v_1(u)</m> und entwickeln nach
+            steigenden Potenzen von <m>u</m>. Setzen wir dann <m>u = 0</m>, so gehen die
+            Funktionen aus <m>T</m> über in rationale Funktionen von <m>t</m>. Wir erhalten so
+            einen Körper einer Veränderlichen, der nach unserer Definition ein Primteiler von
+            <m>T</m> ist. Sein Geschlecht ist Null. Wir sagen, er <em>gehört zur Stelle
+            <m>S</m></em> und nennen die definierten <em>Primteiler von der zweiten Art</em>.
+            Wir bezeichnen sie mit <m>\mathfrak{B}</m> unter Hinzufügung eines Index. Der durch
+            <xref ref="jung-1921-eq-4" text="custom">(4)</xref> definierte Primteiler heiße
+            <m>\mathfrak{B}_1</m>.
+        </p>
+
+        <p>
+            Es sei in <xref ref="jung-1921-eq-4" text="custom">(4)</xref> der Hauptnenner aller
+            <m>\alpha_i</m> gleich <m>\beta_1''</m> und der der ersten <m>\nu - 1</m> gleich
+            <m>\gamma</m> und es sei <m>\beta_1'' = \delta\gamma</m>. Wenn wir dann <m>u</m>
+            <m>\gamma</m>-mal den Punkt <m>u = 0</m> umlaufen lassen, so ändert sich in
+            <xref ref="jung-1921-eq-4" text="custom">(4)</xref> nur der letzte Summand, der eine
+            primitive <m>\delta</m>-te Einheitswurzel <m>\omega</m> als Faktor aufnimmt.
+            Dasselbe erreichen wir dadurch, daß wir <m>t</m> durch <m>t\omega</m> ersetzen. Es
+            seien <m>v_2, v_3, \ldots, v_{\beta_1''}</m> die zu
+            <xref ref="jung-1921-eq-4" text="custom">(4)</xref> konjugierten Entwicklungen. Wir
+            setzen
+            <md>
+                \mathsf{B}_1 = (v - v_1)(v - v_2) \ldots (v - v_{\beta_1''}) = \operatorname{Norm}(v - v_1)
+            </md>
+            und nennen <m>\mathsf{B}_1</m> die <em>Eichfunktion</em> von
+            <m>\mathfrak{B}_1</m>. Ist <m>\alpha_\nu = \beta_1'/\beta_1''</m>, so ist
+            <m>\mathsf{B}_1</m> eine ganze rationale Funktion von <m>u, v</m> vom Grade
+            <m>(\beta_1', \beta_1'')</m>. Lassen wir <m>u</m> den Punkt <m>u = 0</m>
+            <m>\gamma</m>-mal umlaufen, so ändert sich <m>\mathsf{B}_1</m> nicht, da die
+            <m>v_i</m> sich nur vertauschen. Nach dem eben Bemerkten darf sich also
+            <m>\mathsf{B}_1</m> auch
+            <!-- page 165 (PDF 171) -->
+            nicht ändern, wenn man <m>t</m> durch <m>t\omega</m> ersetzt. Es ist also
+            <m>\mathsf{B}_1</m> eine ganze rationale Funktion von <m>t^\delta</m>. Wir setzen
+            <!-- Original: (5) -->
+            <md xml:id="jung-1921-eq-5" number="yes">
+                t^\delta = \tau_1, \qquad \mathsf{B}_1 \equiv \mathsf{B}_1(u, v; \tau_1) \equiv \operatorname{Norm}(v - v_1).
+            </md>
+        </p>
+
+        <p>
+            Es sei <m>R</m> eine Funktion aus <m>T</m>, die für <m>\mathfrak{B}_1 = 0</m> nicht
+            konstant wird. Es ist dann, nach steigenden Potenzen von <m>u</m> entwickelt,
+            <md>
+                R(u, v_1) = r(t) + (u),
+            </md>
+            wo <m>(u)</m> für <m>u = 0</m> verschwindet. Lassen wir <m>u</m> wieder den Punkt
+            <m>u = 0</m> <m>\gamma</m>-mal umlaufen, so ändert sich <m>r(t)</m> nicht, da es
+            von <m>u</m> gar nicht abhängt. Es darf sich also auch <m>r(t)</m> nicht ändern,
+            wenn man <m>t</m> durch <m>t\omega</m> ersetzt, d. h. es ist <m>r(t)</m> eine
+            rationale Funktion von <m>\tau_1</m>. Es werden also für <m>\mathfrak{B}_1 = 0</m>
+            die Funktionen aus <m>T</m> rationale Funktionen von <m>\tau_1</m>. Andererseits
+            gehört <m>\tau_1</m> dem Körper <m>\mathfrak{B}_1</m> an. Denn die Funktion
+            <md>
+                \frac{\mathsf{B}_1(u, v; \tau_1')}{\mathsf{B}_1(u, v; \tau_1'')}
+            </md>
+            geht für <m>\mathfrak{B}_1 = 0</m> in <m>(\tau_1 - \tau_1')/(\tau_1 - \tau_1'')</m>
+            über.
+        </p>
+
+        <p>
+            Ist <m>R</m> wieder eine Funktion aus <m>T</m> und beginnt die Entwicklung von
+            <m>R(u, v_1(u))</m> nach steigenden Potenzen von <m>u</m> mit der
+            <m>\lambda</m>-ten Potenz von <m>u^{\frac{1}{\beta_1''}}</m>, so sagen wir, <m>R</m>
+            ist durch die <m>\lambda</m>-te Potenz von <m>\mathfrak{B}_1</m> teilbar. Also ist
+            <m>\mathfrak{B}_1</m> in einer Funktion aus <m>T</m> immer in einer ganzzahligen
+            Potenz enthalten, wenn es überhaupt darin enthalten ist. Andererseits gibt es immer
+            eine rationale Funktion von <m>u</m>, <m>v</m>, also eine Funktion aus <m>T</m>, die
+            für <m>v = v_1(u)</m> genau durch die erste Potenz von
+            <m>u^{\frac{1}{\beta_1''}}</m>, also auch von <m>\mathfrak{B}_1</m> teilbar wird.
+            Wir können also die Teilbarkeit durch einen Divisor erster oder zweiter Art
+            gleichmäßig so definieren: <em>Ist <m>P</m> ein Primteiler des Körpers <m>T</m>, so
+            gibt es immer eine Funktion <m>\Pi</m> aus <m>T</m>, die von möglichst niedriger
+            Ordnung Null wird für <m>P = 0</m>. Ist dann <m>R</m> irgendeine Funktion aus
+            <m>T</m>, und wird <m>R \Pi^{-\lambda}</m> für <m>P = 0</m> weder Null noch
+            unendlich, so ist <m>R</m> genau durch <m>P^\lambda</m> teilbar oder enthält
+            <m>P</m> genau in der <m>\lambda</m>-ten Potenz.</em>
+        </p>
+
+        <p>
+            Wird eine Funktion <m>R</m> aus <m>T</m> an einer Stelle <m>S</m> Null, so enthält
+            sie offenbar jeden zu dieser Stelle gehörenden Primteiler zweiter Art in positiver
+            Potenz, woraus folgt, daß jede Funktion aus <m>T</m> unendlich viele Primteiler
+            zweiter Art enthält. Man kann zwar von jedem Primteiler zweiter Art angeben, ob und
+            in welcher Potenz er in einer Funktion aus <m>T</m> enthalten ist, aber man kann
+            nicht explizit alle in einer Funktion aus <m>T</m> enthaltenen Primteiler zweiter Art
+            angeben. Das ist auch nicht notwendig, da ja eine Funktion aus <m>T</m> schon durch
+            die in ihr enthaltenen Primteiler erster Art vollkommen bestimmt ist. Wir können die
+            Prim<!-- page 166 (PDF 172) -->teiler zweiter Art, die in einer Funktion enthalten
+            sind, auf die in ihr enthaltenen Primteiler erster Art verteilen, indem wir die
+            Teilbarkeit eines Primteilers <m>P</m> erster Art durch einen zweiter Art in
+            folgender Weise definieren. <em>Ist <m>P(u, v)</m> die zugeordnete Funktion von
+            <m>P</m> für die Stelle <m>S</m>, zu der der Primteiler zweiter Art
+            <m>\mathfrak{B}_1</m> gehört, und ist <m>P(u, v_1(u))</m> durch
+            <m>u^{\frac{\lambda}{\beta_1''}}</m> teilbar, so sagen wir, der Primteiler ist durch
+            die <m>\lambda</m>-te Potenz von <m>\mathfrak{B}_1</m> teilbar.</em> So sieht man
+            deutlich, wie die Primteiler zweiter Art durch die der ersten Art mitbestimmt sind.
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="jung-1921-section-3">
+        <title>Andere Definition der Stellen des Körpers <m>T</m></title>
+
+        <p>
+            Es sei wieder <m>S</m> eine Stelle von <m>T</m> und <m>u, v</m> seien die
+            Hilfsgrößen, durch die wir in der Umgebung von <m>S</m> die Funktionen aus <m>T</m>
+            darstellen. Wir können dann statt <m>u, v</m> auf mannigfache Art neue Hilfsgrößen,
+            die wir mit <m>\lambda, \mu</m> bezeichnen wollen, einführen. Die Transformationen,
+            die wir dazu verwenden, sind von der Art, wie sie Herr Noether zur Auflösung von
+            Singularitäten algebraischer Kurven verwandt hat; und wir werden sie hier auch dazu
+            benutzen. Zunächst setzen wir
+            <!-- Original: (6) -->
+            <md xml:id="jung-1921-eq-6" number="yes">
+                u = a_1 u' + b_1 v', \qquad v = c_1 u' + d_1 v', \qquad a_1 d_1 - b_1 c_1 \neq 0.
+            </md>
+            Es entspricht jedem Wertepaar <m>u, v</m> ein Wertepaar <m>u', v'</m> und
+            umgekehrt, da ja nur endliche Werte in Frage kommen. Wir setzen dann
+            <!-- Original: (7) -->
+            <md xml:id="jung-1921-eq-7" number="yes">
+                \text{I. } u' = u_1 v_1, \quad v' = u_1; \qquad \text{II. } u' = u^{(1)}, \quad v' = u^{(1)} v^{(1)}
+            </md>
+            und verwenden I für <m>|v_1| \lt r</m>, II für
+            <m>|v^{(1)}| \leqq \frac{1}{r}</m>, wo <m>r</m> eine positive Zahl sein soll. Es
+            gilt also
+            <md>
+                \text{I, wenn } \left|\frac{u'}{v'}\right| \lt r, \qquad \text{II, wenn } \left|\frac{u'}{v'}\right| \geqq r,
+            </md>
+            so daß jedem Wertepaar <m>u', v'</m> in der Umgebung von <m>S</m> ein Wertepaar
+            <m>u_1, v_1</m> oder <m>u^{(1)}, v^{(1)}</m> entspricht und umgekehrt. Definieren
+            wir jetzt eine Stelle durch die Werte, die <m>u_1, v_1</m> oder
+            <m>u^{(1)}, v^{(1)}</m> dort haben, so entspricht jeder Stelle in der Umgebung von
+            <m>S</m> wieder eine Stelle, aber <em><m>S</m> selbst entsprechen unendlich viele
+            Stellen</em>, da jeder Stelle, wo <m>u_1</m> oder <m>u^{(1)}</m> gleich Null ist,
+            während <m>v_1</m> oder <m>v^{(1)}</m> endlich ist, die Stelle <m>u' = v' = 0</m>,
+            d. h. <m>S</m> entspricht. Alle diese Stellen nennen wir <em>Stellen erster
+            Ordnung</em> oder genauer Stellen, die <m>S</m> in erster Ordnung unendlich nahe
+            sind, eine Bezeichnung, die von Herrn Noether eingeführt ist. <m>S</m> selbst nennen
+            wir eine <em>Stelle nullter Ordnung</em>. Es sei <m>S_1</m> eine Stelle erster
+            Ordnung und es habe dort <m>v_1</m> den Wert <m>l_1</m>. Dann setzen wir
+            <md>
+                u_1 = \lambda, \qquad v_1 = l_1 + \mu
+            </md>
+            <!-- page 167 (PDF 173) -->
+            und haben wegen <xref ref="jung-1921-eq-6" text="custom">(6)</xref> und
+            <xref ref="jung-1921-eq-7" text="custom">(7)</xref>
+            <!-- Original: (8) -->
+            <md xml:id="jung-1921-eq-8" number="yes">
+                u = (a_1 l_1 + b_1 + a_1 \mu) \lambda, \qquad v = (c_1 l_1 + d_1 + c_1 \mu).<!-- As printed: the second equation has no factor \lambda; (6) and (7) give v = (c_1 l_1 + d_1 + c_1 \mu)\lambda. -->
+            </md>
+            Für kleine Werte von <m>\lambda, \mu</m> erhalten wir dann alle Stellen, die in der
+            Umgebung von <m>S_1</m> liegen. Da die Funktionen aus <m>T</m> in der Umgebung von
+            <m>S</m> rational in <m>u, v</m> sind, so sind sie in der Umgebung von <m>S_1</m>
+            rationale Funktionen der Hilfsgrößen <m>\lambda, \mu</m>. Natürlich liefert uns die
+            Stelle <m>S_1</m> mit ihrer Umgebung nicht die ganze Umgebung von <m>S</m>. Aber eine
+            endliche Zahl von Stellen erster Ordnung mit ihren Umgebungen liefert uns die ganze
+            Umgebung von <m>S</m>, z. B. die beiden Stellen <m>u_1 = 0</m>, <m>v_1 = 0</m> und
+            <m>u^{(1)} = 0</m>, <m>v^{(1)} = 0</m> bei passender Definition ihrer Umgebungen.
+            Die Stellen erster Ordnung haben die wesentliche Eigenschaft der Stellen nullter
+            Ordnung, nämlich, daß in ihrer Umgebung die Funktionen aus <m>T</m> rationale
+            Funktionen zweier Hilfsgrößen werden, die dem Körper <m>T</m> selbst angehören, und
+            dasselbe gilt auch von den nun zu definierenden Stellen höherer Ordnung.
+        </p>
+
+        <p>
+            Gerade so wie wir die Stelle <m>S</m> in unendlich viele Stellen erster Ordnung
+            zersprengt haben, können wir auch eine oder mehrere Stellen erster Ordnung in
+            unendlich viele Stellen verwandeln, die wir dann mit Herrn Noether <em>Stellen
+            zweiter Ordnung</em> nennen; und so können wir fortfahren. Wir erhalten das
+            Ergebnis:
+        </p>
+
+        <!-- Original: unlabelled statement set in italics (PDF 173) -->
+        <theorem xml:id="jung-1921-theorem-stellen">
+            <statement>
+                <p>
+                    Ist <m>S</m> eine Stelle des Körpers <m>T</m> und sind <m>u, v</m> die zu ihr
+                    gehörigen Hilfsgrößen, so können wir statt <m>u, v</m> neue Hilfsgrößen
+                    <m>\lambda, \mu</m> einführen, die rationale Funktionen von <m>u, v</m> sind,
+                    durch Gleichungen von der Form
+                    <!-- Original: (9) -->
+                    <md xml:id="jung-1921-eq-9" number="yes">
+                        u = g(\lambda, \mu), \qquad v = h(\lambda, \mu),
+                    </md>
+                    wo <m>g</m> und <m>h</m> ganze rationale Funktionen von <m>\lambda, \mu</m>
+                    sind, und zwar so, daß kleinen Werten von <m>\lambda, \mu</m> Werte von
+                    <m>u, v</m> in der Umgebung von <m>S</m> entsprechen. Durch eine endliche
+                    Zahl von solchen Transformationen erhält man alle Stellen von <m>T</m> in der
+                    Umgebung von <m>S</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Durch Benutzung der Transformation
+            <xref ref="jung-1921-eq-9" text="custom">(9)</xref> werden die Funktionen aus
+            <m>T</m> rationale Funktionen von <m>\lambda, \mu</m>, und für kleine Werte von
+            <m>\lambda, \mu</m> wird uns dadurch eine Stelle von <m>T</m> mit ihrer Umgebung
+            definiert. Wir bezeichnen diese Stelle mit <m>S_0</m>; sie sei etwa von der
+            <m>r</m>-ten Ordnung. Jede der Transformationen der Form
+            <xref ref="jung-1921-eq-9" text="custom">(9)</xref> definiert uns so eine aus
+            <m>S</m> hervorgegangene Stelle höherer Ordnung. Es sind jetzt die Stellen des
+            Körpers <m>T</m> anders definiert als in Nr.
+            <xref ref="jung-1921-section-1" text="custom">1</xref>, indem die Stelle <m>S</m> als
+            solche verschwunden ist und statt ihrer unendlich viele andere Stellen aufgetreten
+            sind. Wenn auch die in Nr. <xref ref="jung-1921-section-1" text="custom">1</xref>
+            verwandte Definition die einfachste und natürlichste ist, so ist doch die hier
+            benutzte Definition der früheren durchaus gleichberechtigt. Welche Definition in
+            einem gegebenen Fall die praktischere
+            <!-- page 168 (PDF 174) -->
+            ist, hängt ganz von den Umständen ab, wie wir noch weiter unten sehen werden.
+            Die Abänderung in der Definition der Stellen ist aufzufassen als eine
+            Cremona-Transformation, wenn sie auch nicht von der üblichen Art ist, da ja die
+            unabhängigen Veränderlichen dieselben bleiben und nur für eine Stelle (oder mehrere)
+            neue Hilfsgrößen eingeführt werden. Es sind eben die Stellen eines algebraischen
+            Körpers zweier Veränderlichen durch Angabe der unabhängigen Veränderlichen noch
+            nicht definiert.
+        </p>
+
+        <p>
+            Die einzelnen Transformationen, die zu
+            <xref ref="jung-1921-eq-9" text="custom">(9)</xref> führen, können wir in der Form
+            annehmen
+            <!-- Original: (10) -->
+            <md xml:id="jung-1921-eq-10" number="yes">
+                \left\{
+                \begin{aligned}
+                u \amp = (\alpha_1 + a_1 v_1) u_1, \amp v \amp = (\gamma_1 + c_1 v_1) u_1,\\
+                u_1 \amp = (\alpha_2 + a_2 v_2) u_2, \amp v_1 \amp = (\gamma_2 + c_2 v_2) u_2,\\
+                \amp \cdots\cdots\cdots\cdots\cdots \amp \amp \cdots\cdots\cdots\cdots\cdots\\
+                u_{r-1} \amp = (\alpha_r + a_r v_r) u_r, \amp v_{r-1} \amp = (\gamma_r + c_r v_r) u_r,
+                \end{aligned}
+                \right.
+            </md>
+            <!-- Original: (11) -->
+            <md xml:id="jung-1921-eq-11" number="yes">
+                u_r = \lambda, \qquad v_r = \mu.
+            </md>
+        </p>
+
+        <p>
+            Hieraus ergeben sich folgende Eigenschaften der Polynome <m>g, h</m> in
+            <xref ref="jung-1921-eq-9" text="custom">(9)</xref>. Zunächst haben <m>g</m> und
+            <m>h</m> den gemeinsamen Faktor <m>\lambda</m>. Denn nach den Gleichungen
+            <xref ref="jung-1921-eq-10" text="custom">(10)</xref> haben <m>u</m> und <m>v</m> den
+            Faktor <m>u_1</m>, und <m>u_1</m> ist durch <m>u_2</m>, <m>u_2</m> durch
+            <m>u_3</m> usw. teilbar, schließlich <m>u_{r-1}</m> durch <m>u_r = \lambda</m>.
+            Ferner ist ein Faktor von <m>g</m> oder <m>h</m>, der für <m>\lambda = \mu = 0</m>
+            verschwindet, immer gleich <m>\lambda</m> oder <m>\mu</m>. Wir können also die
+            Polynome <m>g</m> und <m>h</m> in der Form schreiben:
+            <!-- Original: (12) -->
+            <md xml:id="jung-1921-eq-12" number="yes">
+                g = \lambda^{p_1} \mu^{q_1} E_1(\lambda, \mu), \qquad h = \lambda^{p_2} \mu^{q_2} E_2(\lambda, \mu),<!-- The print is broken after g: only a dot and the exponent p_1 are visible; "= \lambda" is supplied from the second equation. -->
+            </md>
+            wo <m>E_1</m> und <m>E_2</m> Polynome sind, die für <m>\lambda = \mu = 0</m> nicht
+            verschwinden, und wo <m>p_1 p_2 \gt 0</m>. Das beweisen wir durch den Schluß von
+            <m>r - 1</m> auf <m>r</m>. Daß für <m>r = 1</m> die Behauptung richtig ist, sieht man
+            sofort. Nun sei sie auch richtig für <m>r - 1</m> quadratische Transformationen, wie
+            sie in <xref ref="jung-1921-eq-10" text="custom">(10)</xref> angegeben sind. Dann
+            ergibt sich aus den <m>r - 1</m> letzten der Gleichungspaare
+            <xref ref="jung-1921-eq-10" text="custom">(10)</xref>
+            <md>
+                u_1 = \lambda^{r_1} \mu^{s_1} e_1(\lambda, \mu), \qquad v_1 = \lambda^{r_2} \mu^{s_2} e_2(\lambda, \mu),
+            </md>
+            wo <m>e_1</m> und <m>e_2</m> für <m>\lambda = \mu = 0</m> nicht verschwinden. In
+            Verbindung mit dem ersten der Gleichungspaare
+            <xref ref="jung-1921-eq-10" text="custom">(10)</xref> ergibt sich
+            <md>
+                <mrow>u = g(\lambda, \mu) = \lambda^{r_1} \mu^{s_1} (\alpha_1 + a_1 \lambda^{r_2} \mu^{s_2} e_2) e_1,</mrow>
+                <mrow>v = h(\lambda, \mu) = \lambda^{r_1} \mu^{s_1} (\gamma_1 + c_1 \lambda^{r_2} \mu^{s_2} e_2) e_1,</mrow>
+            </md>
+            woraus sich die Richtigkeit unserer Behauptung auch für <m>r</m> quadratische
+            Transformationen der Art <xref ref="jung-1921-eq-10" text="custom">(10)</xref>
+            ergibt.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="jung-1921-section-4">
+        <title>Kurven</title>
+
+        <!-- page 169 (PDF 175) -->
+        <p>
+            Es sei <m>P</m> ein Primteiler, der durch die Stelle <m>S</m> geht, und
+            <m>P(u, v)</m> sei seine zugeordnete Funktion für <m>S</m>, so daß
+            <m>P(0, 0) = 0</m>. Wir betrachten <m>P</m> in der Umgebung der Stelle <m>S_0</m>,
+            die wir durch die Transformation
+            <xref ref="jung-1921-eq-9" text="custom">(9)</xref> erhalten. Wir unterscheiden zwei
+            Fälle. Im ersten sei in <xref ref="jung-1921-eq-12" text="custom">(12)</xref>
+            <m>q_1 q_2 = 0</m>, im zweiten <m>q_1 q_2 \gt 0</m>. Im ersten Fall wird für die
+            Umgebung von <m>S_0</m>
+            <!-- Original: (13) -->
+            <md xml:id="jung-1921-eq-13" number="yes">
+                P(u, v) = \lambda^p \mathfrak{P}(\lambda, \mu), \qquad (p \gt 0),
+            </md>
+            im zweiten
+            <!-- Original: (14) -->
+            <md xml:id="jung-1921-eq-14" number="yes">
+                P(u, v) = \lambda^p \mu^q \mathfrak{P}(\lambda, \mu), \qquad (p \gt 0,\ q \gt 0),
+            </md>
+            wo beidemal <m>\mathfrak{P}(\lambda, \mu)</m> ein Polynom ist. Der Körper <m>T</m>
+            ist der Körper der rationalen Funktionen von <m>x, y</m> oder von <m>u, v</m> oder
+            von <m>\lambda, \mu</m>. Es geht <m>T</m> über in den Primteiler <m>P</m>, wenn wir
+            festsetzen, daß zwischen <m>u</m> und <m>v</m> die Gleichung <m>P(u, v) = 0</m>
+            bestehen soll. Aus <xref ref="jung-1921-eq-13" text="custom">(13)</xref> und
+            <xref ref="jung-1921-eq-14" text="custom">(14)</xref> folgt, daß <m>P(u, v)</m> Null
+            wird, wenn <m>\lambda = 0</m> oder <m>\mathfrak{P}(\lambda, \mu) = 0</m> und im
+            zweiten Falle auch, wenn <m>\mu = 0</m>. Setzen wir aber fest, daß zwischen
+            <m>\lambda</m> und <m>\mu</m> eine algebraische Gleichung bestehen soll, so geht der
+            Körper <m>T</m>, der ja auch aus allen rationalen Funktionen von <m>\lambda, \mu</m>
+            besteht, über in einen Körper einer Veränderlichen, also in einen Primteiler. Der
+            Körper, der durch <m>\lambda = 0</m> definiert wird, kann nicht der Körper <m>P</m>
+            sein, da für <m>\lambda = 0</m> <m>u</m> und <m>v</m> beide Null werden. Es kann also
+            der durch <m>\lambda = 0</m> definierte Körper nur ein Primteiler zweiter Art sein.
+            Er heiße <m>\mathfrak{B}_1</m>. Ebenso kann im zweiten Falle der durch
+            <m>\mu = 0</m> definierte Körper nur ein Primteiler zweiter Art sein. Daraus folgt,
+            daß der Primteiler <m>\mathfrak{P}</m> in der Umgebung von <m>S_0</m> durch
+            <m>\mathfrak{P}(\lambda, \mu) = 0</m> definiert wird.
+        </p>
+
+        <p>
+            Der Körper <m>P</m> ist natürlich ganz unabhängig davon, wie wir die Stellen von
+            <m>T</m> definieren. Aber der Primteiler <m>P</m> ändert sich doch bei anderer
+            Definition der Stellen. Lassen wir dieselben Definitionen gelten wie vorher, so ist
+            <m>\mathfrak{P}(\lambda, \mu)</m> die zugeordnete Funktion von <m>P</m> für die
+            Stelle <m>S_0</m>. Diese wird nicht Null für <m>\lambda = 0</m>, d. h.
+            <m>\mathfrak{B}_1 = 0</m>, während vorher die zugeordnete Funktion <m>P(u, v)</m>
+            von <m>P</m> für <m>\mathfrak{B}_1 = 0</m> verschwand. Während also vorher nach
+            unserer Definition der Primteiler erster Art <m>P</m> den Primteiler zweiter Art
+            <m>\mathfrak{B}_1</m> enthält, ist das bei der neuen Definition der Stellen nicht
+            mehr der Fall. Damit steht in Zusammenhang, daß jetzt der Primteiler
+            <m>\mathfrak{B}_1</m> durch eine Gleichung zwischen den Hilfsgrößen
+            <m>\lambda, \mu</m>, nämlich durch <m>\lambda = 0</m>, definiert wird. Es hat also
+            <m>\mathfrak{B}_1</m> für die Stelle <m>S_0</m> eine zugeordnete Funktion, nämlich
+            <m>\lambda</m>. <em>Es ist mit anderen Worten <m>\mathfrak{B}_1</m> ein Primteiler
+            erster Art geworden.</em> Um bequem unterscheiden zu können, ob wir einen Primteiler
+            nach der ursprünglichen oder nach der neuen Definition
+            <!-- page 170 (PDF 176) -->
+            betrachten, nennen wir ihn im zweiten Falle <em>Primkurve</em>. Wir bezeichnen
+            ferner die dem Primteiler erster Art <m>P</m> entsprechende Kurve mit
+            <m>\mathfrak{P}</m>. Die einem Primteiler zweiter Art entsprechende Kurve bezeichnen
+            wir genau wie den Primteiler. Es sei noch einmal ausdrücklich hervorgehoben, daß die
+            algebraischen Körper <m>P</m> und <m>\mathfrak{P}</m> identisch sind, wenn
+            <m>\mathfrak{P}</m> die dem Primteiler <m>P</m> entsprechende Kurve ist.
+        </p>
+
+        <p>
+            Wir teilen die Kurven auch in Kurven erster und zweiter Art ein, je nachdem sie
+            zugeordnete Funktionen haben oder nicht. Dann entspricht einem Primteiler erster Art
+            immer eine Kurve erster Art. Dagegen gibt es Primteiler zweiter Art, denen eine
+            Kurve erster Art entspricht. Ist <m>\mathfrak{B}_\alpha</m> einer dieser Primteiler
+            und ist <m>S_0</m> eine der neuen Stellen, durch die <m>\mathfrak{B}_\alpha</m> geht,
+            so muß für <m>\mathfrak{B}_\alpha = 0</m> sowohl <m>u</m> wie <m>v</m>
+            verschwinden, es muß also die zugeordnete Funktion
+            <m>\mathfrak{B}_\alpha(\lambda, \mu)</m> von <m>\mathfrak{B}_\alpha</m> für die
+            Stelle <m>S_0</m> ein gemeinsamer Teiler von <m>u</m> und <m>v</m> sein, also nach
+            dem oben Bewiesenen entweder <m>\lambda</m> oder <m>\mu</m>. Da, wie wir oben gesehen
+            haben, eine endliche Zahl von neuen Stellen mit ihren Umgebungen uns die ganze
+            Umgebung der transformierten Stelle <m>S</m> liefert, so <em>gibt es nur eine
+            endliche Zahl von Primteilern zweiter Art, die in Kurven erster Art
+            übergehen</em>. Diese seien
+            <!-- Original: (15) -->
+            <md xml:id="jung-1921-eq-15" number="yes">
+                \mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_\varrho.
+            </md>
+            Es sei <m>\mathsf{B}_k(u, v; \tau_\kappa)</m><!-- The subscript of tau is printed as a Greek kappa, unlike the Latin k of B_k. --> die Eichfunktion von
+            <m>\mathfrak{B}_k</m>; sie sei in <m>u, v</m> vom Grade <m>(\beta_k', \beta_k'')</m>.
+        </p>
+
+        <p>
+            Ist <m>P</m> irgendein Primteiler erster Art, und ist <m>\mathfrak{B}_\alpha</m> in
+            <m>P</m> in der Potenz <m>\gamma_\alpha</m> enthalten, so setzen wir
+            <!-- Original: (16) -->
+            <md xml:id="jung-1921-eq-16" number="yes">
+                \mathfrak{B}_1^{\gamma_1} \mathfrak{B}_2^{\gamma_2} \ldots \mathfrak{B}_\varrho^{\gamma_\varrho} = s(P).
+            </md>
+            Die Primkurve <m>\mathfrak{P}</m> unterscheidet sich vom Primteiler <m>P</m> nur
+            dadurch, daß sie die Primteiler <m>\mathfrak{B}_\alpha</m> nicht mehr enthält, so daß
+            die Gleichung besteht
+            <!-- Original: (17) -->
+            <md xml:id="jung-1921-eq-17" number="yes">
+                P = \mathfrak{P} s(P) = \mathfrak{P} \mathfrak{B}_1^{\gamma_1} \mathfrak{B}_2^{\gamma_2} \ldots \mathfrak{B}_\varrho^{\gamma_\varrho}.
+            </md>
+            Diese Gleichung hat nicht nur eine symbolische Bedeutung. Ist nämlich <m>P(u, v)</m>
+            die zugeordnete Funktion von <m>P</m> für die Stelle <m>S</m> und sind
+            <m>\mathfrak{P}(\lambda, \mu)</m>, <m>\mathfrak{B}_i(\lambda, \mu)</m> die
+            zugeordneten Funktionen von <m>\mathfrak{P}</m> und <m>\mathfrak{B}_i</m> für die aus
+            <m>S</m> durch die Substitution <xref ref="jung-1921-eq-9" text="custom">(9)</xref>
+            hervorgehende Stelle <m>S_0</m>, so besteht die Gleichung
+            <!-- Original: (18) -->
+            <md xml:id="jung-1921-eq-18" number="yes">
+                P(u, v) = \mathfrak{P}(\lambda, \mu) \mathfrak{B}_1^{\gamma_1}(\lambda, \mu) \mathfrak{B}_2^{\gamma_2}(\lambda, \mu) \ldots \mathfrak{B}_\varrho^{\gamma_\varrho}(\lambda, \mu),
+            </md>
+            wenn wir die zugeordnete Funktion einer Kurve für eine Stelle gleich 1 annehmen, wenn
+            die Kurve durch diese Stelle nicht geht. Wir sagen: <em><m>\mathfrak{P}</m>
+            entspricht <m>P</m> und <m>\mathfrak{P} s P</m> geht aus <m>P</m> hervor.</em>
+        </p>
+
+        <p>
+            Wir hatten die an der Stelle <m>S_0</m> durch <m>\lambda = 0</m> definierte
+            Primkurve mit <m>\mathfrak{B}_1</m> bezeichnet. Es ist <m>\mathfrak{B}_1</m> auch ein
+            Primteiler zweiter Art. Wie ist
+            <!-- page 171 (PDF 177) -->
+            seine Definition als solcher? Wir schreiben die zur Stelle <m>S_0</m> führenden
+            Transformationsformeln <xref ref="jung-1921-eq-9" text="custom">(9)</xref> in der
+            Form
+            <!-- Original: (19) -->
+            <md xml:id="jung-1921-eq-19" number="yes">
+                u = g(\lambda, \mu) = g_0 \lambda^{p_1} + g_1 \lambda^{p_1 + 1} + \cdots, \qquad v = h(\lambda, \mu).
+            </md>
+            Aus der ersten dieser Gleichungen ergibt sich <m>\lambda</m> als gewöhnliche
+            Potenzreihe von <m>u^{\frac{1}{p_1}}</m>. Setzen wir dies in die zweite Gleichung
+            ein, so folgt für <m>v</m> eine Darstellung
+            <!-- Original: (20) -->
+            <md xml:id="jung-1921-eq-20" number="yes">
+                v = v^{(1)} \equiv a_1 u^{\alpha_1} + a_2 u^{\alpha_2} + \cdots + a_\nu u^{\alpha_\nu} + \cdots.
+            </md>
+            Hierin seien <m>a_1, a_2, \ldots, a_{\nu-1}</m> von <m>\mu</m> unabhängig, also
+            Zahlen, während <m>a_\nu</m> von <m>\mu</m> wirklich abhängig sei. Um den Körper
+            <m>\mathfrak{B}_1</m> aus dem Körper <m>T</m> zu erhalten, haben wir zwei
+            Möglichkeiten. Einmal können wir die Funktionen aus <m>T</m> mit Hilfe von
+            <xref ref="jung-1921-eq-19" text="custom">(19)</xref> als rationale Funktionen von
+            <m>\lambda, \mu</m> darstellen und dann <m>\lambda = 0</m> setzen, oder wir können
+            die Funktionen aus <m>T</m> als rationale Funktionen von <m>u, v</m> darstellen, für
+            <m>v</m> die Entwicklung <m>v^{(1)}</m> aus
+            <xref ref="jung-1921-eq-20" text="custom">(20)</xref> einführen und dann
+            <m>u = 0</m> setzen. Bei der zweiten Methode werden die Funktionen aus <m>T</m>
+            rationale Funktionen des einen Koeffizienten <m>a_\nu</m>. Die folgenden
+            Koeffizienten in <xref ref="jung-1921-eq-20" text="custom">(20)</xref> fallen für
+            <m>u = 0</m> fort, da sie eine höhere Potenz von <m>u</m> zum Faktor haben als
+            <m>a_\nu</m>. Daraus ergibt sich, daß
+            <!-- Original: (21) -->
+            <md xml:id="jung-1921-eq-21" number="yes">
+                v_1 = a_1 u^{\alpha_1} + a_2 u^{\alpha_2} + \cdots + a_{\nu-1} u^{\alpha_{\nu-1}} + t u^{\alpha_\nu}
+            </md>
+            die den Primteiler <m>\mathfrak{B}_1</m> definierende Funktion sein muß. Den
+            Hauptnenner der Exponenten <m>\alpha_i</m> bezeichnen wir wieder wie oben mit
+            <m>\beta_1''</m> und setzen auch wieder
+            <!-- Original: (22) -->
+            <md xml:id="jung-1921-eq-22" number="yes">
+                \alpha_\nu = \frac{\beta_1'}{\beta_1''}
+            </md>
+            und verwenden überhaupt die früheren Bezeichnungen.
+        </p>
+
+        <p>
+            Es ist <m>\lambda</m> offenbar eine Funktion aus <m>T</m>, die für
+            <m>\mathfrak{B}_1 = 0</m> von möglichst niedriger Ordnung verschwindet. Sie muß also
+            genau durch <m>u^{\frac{1}{\beta_1''}}</m> teilbar sein. Aus
+            <xref ref="jung-1921-eq-19" text="custom">(19)</xref> folgt daher, daß
+            <!-- Original: (23) -->
+            <md xml:id="jung-1921-eq-23" number="yes">
+                p_1 = \beta_1''.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="jung-1921-section-5">
+        <title>Kurvenklassen. Die kanonische Kurvenklasse</title>
+
+        <p>
+            Gerade so wie sich jede Funktion aus <m>T</m> auf eine und nur eine Art in
+            Primteiler erster Art zerlegen läßt, läßt sie sich auch eindeutig in Primkurven erster
+            Art zerlegen. Die zweite Zerlegung geht aus der ersten durch die Transformation
+            <xref ref="jung-1921-eq-17" text="custom">(17)</xref> hervor. Das Produkt
+            irgendwelcher Primkurven, jede in einer ganzzahligen Potenz, nennen wir eine
+            <em>Kurve</em>. Wir rechnen zwei Kurven in dieselbe Klasse, wenn ihr Quotient eine
+            Funktion des Körpers <m>T</m> ist. Zwei derselben Klasse angehörende Kurven nennen
+            <!-- page 172 (PDF 178) -->
+            wir äquivalent (<m>\sim</m>). Unter den Klassen sind wieder hervorzuheben einmal die
+            Hauptklasse (1), die den Funktionen aus <m>T</m> entspricht und die die Zahl 1
+            enthält, und dann die Differentialklasse, die wir mit <m>(\mathfrak{K})</m>
+            bezeichnen. Diese ist nicht identisch mit der kanonischen Klasse <m>(K)</m> der
+            Primteiler, wie wir jetzt zeigen.
+        </p>
+
+        <p>
+            Für die Umgebung einer von <m>S</m> verschiedenen Stelle ist es genau wie vorher.
+            Für die Umgebung von <m>S</m> haben wir zunächst wie in
+            <xref ref="jung-1921-eq-2" text="custom">(2)</xref>
+            <md>
+                dx\, dy = Q(u, v)\, du\, dv.
+            </md>
+            Hier ist <m>Q</m> die zugeordnete Funktion eines Divisors, den wir mit <m>K</m>
+            bezeichnet haben. Für die Umgebung einer der Stellen, die aus <m>S</m> hervorgehen,
+            etwa der Stelle <m>S_0</m>, haben wir weiter
+            <md>
+                du\, dv = B(\lambda, \mu)\, d\lambda\, d\mu.
+            </md>
+            Enthält <m>B(\lambda, \mu)</m> einen irreduziblen Faktor
+            <m>\mathfrak{P}(\lambda, \mu)</m>, der für <m>\lambda = \mu = 0</m> verschwindet in
+            der <m>p</m>-ten Potenz, so nehmen wir die Primkurve <m>\mathfrak{P}</m>, deren
+            zugeordnete Funktion <m>\mathfrak{P}(\lambda, \mu)</m> ist, in eine zu bildende Kurve
+            <m>\mathfrak{B}</m> in der <m>p</m>-ten Potenz auf. Dies haben wir für alle Stellen
+            zu tun, die aus <m>S</m> hervorgehen. Setzen wir dann
+            <!-- Original: (24) -->
+            <md xml:id="jung-1921-eq-24" number="yes">
+                \mathfrak{K} = K \mathfrak{B},
+            </md>
+            so ist für die Umgebung jeder von <m>S</m> verschiedenen Stelle, da für diese
+            Stellen <m>\mathfrak{B} = 1</m> ist,
+            <md>
+                dx\, dy = \mathfrak{K}\, du\, dv
+            </md>
+            und für jede aus <m>S</m> hervorgegangene Stelle ist
+            <md>
+                dx\, dy = \mathfrak{K}\, d\lambda\, d\mu,
+            </md>
+            wo in beiden Fällen unter <m>\mathfrak{K}</m> die zugeordnete Funktion der Kurve
+            <m>\mathfrak{K}</m> für die betreffende Stelle zu verstehen ist. Die Klasse
+            <m>(\mathfrak{K})</m> nennen wir dann die <em>kanonische Kurvenklasse</em> des
+            Körpers <m>T</m>.
+        </p>
+
+        <p>
+            Es bleibt <m>\mathfrak{B}</m> zu bestimmen. Wir betrachten wieder die Stelle
+            <m>S_0</m>. Zu ihr führen die Transformationen
+            <xref ref="jung-1921-eq-10" text="custom">(10)</xref>,
+            <xref ref="jung-1921-eq-11" text="custom">(11)</xref>, aus denen folgt
+            <md>
+                <mrow>du\, dv \amp = (\alpha_1 c_1 - \gamma_1 a_1) u_1\, du_1\, dv_1,</mrow>
+                <mrow>du_1\, dv_1 \amp = (\alpha_2 c_2 - \gamma_2 a_2) u_2\, du_2\, dv_2,</mrow>
+                <mrow>\amp \cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+                <mrow>du_{r-1}\, dv_{r-1} \amp = (\alpha_r c_r - \gamma_r a_r) u_r\, d\lambda\, d\mu,</mrow>
+            </md>
+            also
+            <!-- Original: (25) -->
+            <md xml:id="jung-1921-eq-25" number="yes">
+                du\, dv = C u_1 u_2 \ldots u_r\, d\lambda\, d\mu,
+            </md>
+            wo <m>C</m> eine Konstante ist. Wie wir in Nr.
+            <xref ref="jung-1921-section-3" text="custom">3</xref> gesehen haben, können
+            <m>u_1, u_2, \ldots, u_r</m> als Faktoren, die für <m>\lambda = \mu = 0</m>
+            verschwinden, nur <m>\lambda</m> oder <m>\mu</m> haben. <m>\lambda</m> ist, wie wir
+            sahen, immer die zugeordnete Funktion einer
+            <!-- page 173 (PDF 179) -->
+            der Kurven <m>\mathfrak{B}_1, \ldots, \mathfrak{B}_\varrho</m>. Ferner ist
+            <m>u_r = \lambda</m>. Und wenn eine der Funktionen
+            <m>u_1, u_2, \ldots, u_{r-1}</m> den Faktor <m>\mu</m> hat, z. B. <m>u_3</m>, so
+            haben diesen Faktor auch <m>u_2, v_2</m>, dann <m>u_1, v_1</m> und also auch
+            <m>u, v</m>, wie aus <xref ref="jung-1921-eq-10" text="custom">(10)</xref> folgt,
+            d. h. es ist für <m>\mu = 0</m> sowohl <m>u</m> wie <m>v</m> Null und auch
+            <m>\mu</m> ist in diesem Fall die zugeordnete Funktion einer der Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_\varrho</m>. Daher ergibt
+            sich aus <xref ref="jung-1921-eq-25" text="custom">(25)</xref>, daß die Kurve
+            <m>\mathfrak{B}</m> die Form hat
+            <!-- Original: (26) -->
+            <md xml:id="jung-1921-eq-26" number="yes">
+                \mathfrak{B} = \mathfrak{B}_1^{\beta_1} \mathfrak{B}_2^{\beta_2} \ldots \mathfrak{B}_\varrho^{\beta_\varrho}.
+            </md>
+        </p>
+
+        <p>
+            Wir bestimmen den Exponenten <m>\beta_1</m>. Nach
+            <xref ref="jung-1921-eq-19" text="custom">(19)</xref>,
+            <xref ref="jung-1921-eq-20" text="custom">(20)</xref>,
+            <xref ref="jung-1921-eq-22" text="custom">(22)</xref> und
+            <xref ref="jung-1921-eq-23" text="custom">(23)</xref> ist
+            <md>
+                <mrow>u = g_0 \lambda^{\beta_1''} + g_1 \lambda^{\beta_1'' + 1} + \cdots, \qquad v = a_1 u^{\alpha_1} + \cdots + a_\nu u^{\alpha_\nu} + \cdots</mrow>
+                <mrow>\alpha_\nu = \frac{\beta_1'}{\beta_1''},</mrow>
+            </md>
+            also
+            <md>
+                du\, dv = \frac{\partial(u, v)}{\partial(u, \mu)} \cdot \frac{\partial(u, \mu)}{\partial(\lambda, \mu)}\, d\lambda\, d\mu = \left\{\beta_1'' g_0 \lambda^{\beta_1'' - 1} + \cdots\right\} \left\{\alpha_\nu \frac{d a_\nu}{d\mu} u^{\alpha_\nu} + \cdots\right\} d\lambda\, d\mu,
+            </md>
+            da <m>a_\nu</m> der erste Koeffizient <m>a_i</m> ist, der von <m>\mu</m> wirklich
+            abhängt. Der Faktor von <m>d\lambda\, d\mu</m> ist also genau teilbar durch
+            <md>
+                \lambda^{\beta_1'' - 1} u^{\alpha_\nu}
+            </md>
+            oder durch
+            <md>
+                \lambda^{\beta_1'' - 1 + \beta_1'},
+            </md>
+            so daß <m>\beta_1 = \beta_1' + \beta_1'' - 1</m>. Wir haben also
+            <!-- Original: (27) -->
+            <md xml:id="jung-1921-eq-27" number="yes">
+                \beta_i = \beta_i' + \beta_i'' - 1, \qquad (i = 1, 2, \ldots, \varrho).
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="jung-1921-section-6">
+        <title>Zahl der Schnittpunkte zweier Divisoren oder zweier Kurven</title>
+
+        <p>
+            Es sei <m>P</m> ein Primteiler erster Art und <m>P(u, v)</m> seine zugeordnete
+            Funktion für eine Stelle <m>S'</m>. Es gehe <m>P</m> durch <m>S'</m>, so daß
+            <m>P(0, 0) = 0</m>. Wir können annehmen, daß in <m>P(u, v)</m> das Glied
+            <m>v^m</m> vorkommt, wenn <m>m</m> die Dimension der Glieder niedrigster Ordnung
+            ist. Wir würden sonst statt <m>u, v</m> neue Hilfsgrößen durch eine passende
+            homogene lineare Substitution einführen. Die Gleichung
+            <md>
+                P(u, v) = 0
+            </md>
+            ergibt für <m>v</m> eine oder mehrere Potenzreihen von <m>u</m>, die für
+            <m>u = 0</m> verschwinden. Eine sei
+            <!-- Original: (28) -->
+            <md xml:id="jung-1921-eq-28" number="yes">
+                v_1 = e_1 u^{r_1} + e_2 u^{r_2} + \cdots.<!-- The exponents are small and worn; they are read as r_1, r_2 (see notes). -->
+            </md>
+            Sie schreite nach steigenden ganzen Potenzen von <m>u^{\frac{1}{\gamma_1}}</m> fort.
+            Diese Entwicklung definiert eine Stelle des Körpers <m>P</m> mit dem zugehörigen
+            Primteiler. Die Stelle und der Primteiler heiße <m>\mathfrak{p}</m>. Zum
+            Unterschied von den Primteilern des Körpers <m>T</m> heißen diese <em>Primteiler
+            zweiter Stufe</em>. Ist
+            <!-- page 174 (PDF 180) -->
+            <m>Q(u, v)</m> die zugeordnete Funktion irgendeines Divisors <m>Q</m>, der den
+            Primteiler <m>P</m> nicht enthält, und ist <m>Q(u, v_1)</m> genau durch die
+            <m>q</m>-te Potenz von <m>u^{\frac{1}{\gamma_1}}</m> teilbar, so sagen wir,
+            <m>Q</m> wird an der Stelle <m>\mathfrak{p}</m> von der <m>q</m>-ten Ordnung Null
+            oder <m>Q</m> ist durch <m>\mathfrak{p}^q</m> teilbar. Ist <m>\mathfrak{q}</m>
+            derjenige Divisor des Körpers <m>P</m>, der jeden Primteiler von <m>P</m> so oft
+            enthält, wie er in <m>Q</m> enthalten ist, so sagen wir, <m>Q</m> geht für
+            <m>P = 0</m> in <m>\mathfrak{q}</m> über. Ist <m>Q' \sim Q</m>, also
+            <m>R = Q/Q'</m> eine Funktion aus <m>T</m>, und geht <m>Q'</m> für <m>P = 0</m>
+            über in <m>\mathfrak{q}'</m>, so geht <m>R</m> für <m>P = 0</m> über in
+            <m>\mathfrak{q}/\mathfrak{q}'</m>, so daß <m>\mathfrak{q} \sim \mathfrak{q}'</m>.
+            Daraus ergibt sich, daß die Divisoren einer Klasse von <m>T</m> in die Divisoren
+            einer Klasse von <m>P</m> übergehen. Die Ordnung der Klasse <m>(\mathfrak{q})</m>,
+            in die die Klasse <m>(Q)</m> für <m>P = 0</m> übergeht, bezeichnen wir mit
+            <md>
+                (P, Q)
+            </md>
+            und nennen sie die <em>Zahl der Schnittpunkte von <m>P</m> und <m>Q</m></em>.
+            Danach ist
+            <!-- Original: (29) -->
+            <md xml:id="jung-1921-eq-29" number="yes">
+                (P, Q) = (P, Q'), \quad \text{wenn} \quad Q \sim Q'.
+            </md>
+            Hiernach ist <m>(P, Q)</m> auch definiert, wenn <m>P</m> in <m>Q</m> enthalten ist.
+            Denn die Klasse <m>(Q)</m> enthält immer Divisoren <m>Q'</m>, die zu <m>P</m>
+            teilerfremd sind. Ist <m>P</m> kein Primteiler, sondern etwa
+            <md>
+                P = P_1^{p_1} P_2^{p_2} \ldots,
+            </md>
+            so definieren wir <m>(P, Q)</m> durch
+            <md>
+                (P, Q) = p_1 (P_1, Q) + p_2 (P_2, Q) + \cdots.
+            </md>
+            Ist
+            <md>
+                Q = Q_1^{q_1} Q_2^{q_2} \ldots,
+            </md>
+            so wird hiernach und nach der Definition von <m>(P_i, Q)</m>
+            <!-- Original: (30) -->
+            <md xml:id="jung-1921-eq-30" number="yes">
+                (P, Q) = \sum p_k q_l (P_k, Q_l).
+            </md>
+            Schließlich ist noch
+            <!-- Original: (31) -->
+            <md xml:id="jung-1921-eq-31" number="yes">
+                (P, Q) = (Q, P).
+            </md>
+            Um das zu beweisen, genügt es wegen
+            <xref ref="jung-1921-eq-30" text="custom">(30)</xref> die Gleichung
+            <xref ref="jung-1921-eq-31" text="custom">(31)</xref> für den Fall zu beweisen, wo
+            <m>P</m> und <m>Q</m> (voneinander verschiedene) Primteiler sind. Es sei <m>S'</m>
+            eine Stelle, durch die <m>P</m> und <m>Q</m> gehen. Wir bezeichnen den Beitrag
+            dieser Stelle zu <m>(P, Q)</m> mit <m>(P, Q)_0</m>. Dann genügt es zu beweisen, daß
+            <md>
+                (P, Q)_0 = (Q, P)_0.
+            </md>
+            Es ergibt sich aber, daß das Produkt
+            <md>
+                \prod (v_k - v^{(l)}),
+            </md>
+            wo <m>v_k</m> alle Lösungen von <m>P(u, v) = 0</m> und <m>v^{(l)}</m> alle von
+            <m>Q(u, v) = 0</m> durchläuft, die für <m>u = 0</m> verschwinden, genau durch die
+            <m>(P, Q)_0</m>-te Potenz
+            <!-- page 175 (PDF 181) -->
+            von <m>u</m> teilbar ist, womit eine symmetrische Definition von <m>(P, Q)_0</m>
+            gewonnen ist. Außerdem sieht man ein, daß die Bezeichnung von <m>(P, Q)</m> als Zahl
+            der Schnittpunkte von <m>P</m> und <m>Q</m> berechtigt ist.
+        </p>
+
+        <p>
+            Wir definieren noch einen Divisor des Primteilers oder Körpers <m>P</m>, der
+            besonders wichtig ist. Es sei wieder <m>S'</m> eine Stelle von <m>T</m>, durch die
+            <m>P</m> geht, und es sei wieder die Entwicklung <m>v_1</m>, die durch
+            <xref ref="jung-1921-eq-28" text="custom">(28)</xref> gegeben ist, eine Lösung von
+            <m>P(u, v) = 0</m>. Wir bilden einen Divisor <m>\mathfrak{d}_P</m> des Körpers
+            <m>P</m>, in den wir den durch <m>v_1</m> definierten Primteiler <m>\mathfrak{p}</m>
+            so oft auf<!-- As printed: "auf-" at the line end and "aufnehmen" on the next line, so the word reads "aufaufnehmen". -->aufnehmen, wie er in
+            <!-- Original: (32) -->
+            <md xml:id="jung-1921-eq-32" number="yes">
+                \frac{1}{du} \frac{\partial P}{\partial v}
+            </md>
+            enthalten ist. In derselben Weise soll für jeden Primteiler von <m>P</m>
+            entschieden werden, ob und wie oft er in <m>\mathfrak{d}_P</m> aufzunehmen ist. Da
+            für <m>P(u, v) = 0</m> auch
+            <m>\frac{\partial P}{\partial u} du + \frac{\partial P}{\partial v} dv = 0</m>, so
+            kann man statt <xref ref="jung-1921-eq-32" text="custom">(32)</xref> auch
+            <m>\frac{1}{dv} \frac{\partial P}{\partial u}</m> benutzen. Wir nennen
+            <m>\mathfrak{d}_P</m> den <em>Divisor der mehrfachen Stellen von <m>P</m></em> und
+            bezeichnen seine Ordnung mit <m>2 \sigma_P</m>. Sie ist immer eine grade Zahl. Das
+            ergibt sich in folgender Weise. Es sei <m>2 \sigma_0</m> der Beitrag der Stelle
+            <m>S'</m> zu <m>2 \sigma_P</m>. Es genügt zu zeigen, daß <m>2 \sigma_0</m> grade
+            ist. Es seien ferner <m>\mathfrak{p}_1, \mathfrak{p}_2, \ldots \mathfrak{p}_r</m>
+            die Primteiler von <m>P</m>, die an der Stelle <m>S'</m> von <m>T</m> liegen. Die
+            <m>\mathfrak{p}_i</m> definierende Reihe sei <m>v_{i1}</m>. Sie schreite nach
+            ganzen Potenzen von <m>u^{\frac{1}{\gamma_i}}</m> fort. Wenn <m>u</m> den Punkt 0
+            in der Gaußschen <m>u</m>-Ebene einmal umläuft, gehe <m>v_{i1}</m> über in
+            <m>v_{i2}</m>, <m>v_{i2}</m> in <m>v_{i3}, \ldots, v_{i\gamma_i}</m> in
+            <m>v_{i1}</m>.
+        </p>
+
+        <p>
+            Zunächst ist <m>du</m> teilbar durch
+            <md>
+                \mathfrak{p}_1^{\gamma_1 - 1} \mathfrak{p}_2^{\gamma_2 - 1} \ldots \mathfrak{p}_r^{\gamma_r - 1}.
+            </md>
+            Es sei ferner <m>\frac{\partial P}{\partial v}</m> teilbar durch die
+            <m>\tau_i</m>-te Potenz von <m>\mathfrak{p}_i</m>, so daß
+            <!-- Original: (33) -->
+            <md xml:id="jung-1921-eq-33" number="yes">
+                2 \sigma_0 = \tau_1 + \tau_2 + \cdots + \tau_r - \{(\gamma_1 - 1) + (\gamma_2 - 1) + \cdots + (\gamma_r - 1)\}.
+            </md>
+            Dann ist
+            <md>
+                \frac{\partial P}{\partial v}(u, v_{i1}) = u^{\frac{\tau_i}{\gamma_i}} e_{i1}(u),
+            </md>
+            wo <m>e_{i1}(0) \neq 0</m>. Lassen wir <m>u</m> den Nullpunkt einmal umlaufen, so
+            gehe <m>e_{i1}</m> über in <m>e_{i2}</m>, <m>e_{i2}</m> in
+            <m>e_{i3}, \ldots, e_{i\gamma_i}</m> in <m>e_{i1}</m>. Es ist dann auch
+            <m>e_{i2}(0) \neq 0</m>, <m>e_{i3}(0) \neq 0, \ldots, e_{i\gamma_i}(0) \neq 0</m>,
+            so daß
+            <md>
+                \frac{\partial P}{\partial v}(u, v_{ik}) = \omega_k u^{\frac{\tau_i}{\gamma_i}} e_{ik}(u),
+            </md>
+            wo <m>\omega_k</m> eine <m>\gamma_i</m>-te Einheitswurzel ist, auch genau den
+            Faktor <m>u^{\frac{\tau_i}{\gamma_i}}</m> hat. Danach wird das Differenzenprodukt
+            <md>
+                D = \prod_{ik \neq lm} (v_{ik} - v_{lm}) = \sqrt{\prod \frac{\partial P}{\partial v}(u, v_{ik})} = u^{\frac{1}{2}(\tau_1 + \tau_2 + \cdots + \tau_r)} e(u),
+            </md>
+            <!-- page 176 (PDF 182) -->
+            wo <m>e(0) \neq 0</m>. Wir bezeichnen das Differenzenprodukt von
+            <m>v_{k1}, v_{k2}, \ldots, v_{k\gamma_k}</m> mit <m>D_k</m> und es sei
+            <md>
+                D_k = \prod_{l \lt m} (v_{kl} - v_{km}).
+            </md>
+            Ferner sei
+            <md>
+                D_0 = \prod_{i \neq l} (v_{ik} - v_{lm});
+            </md>
+            dann ist
+            <!-- Original: (34) -->
+            <md xml:id="jung-1921-eq-34" number="yes">
+                D = D_0 D_1 D_2 \ldots D_r.
+            </md>
+            Wenn <m>u</m> einen Umlauf um den Punkt <m>u = 0</m> macht, so geht <m>v_{ik}</m>
+            in <m>v_{ik+1}</m>, <m>v_{i\gamma_i}</m> in <m>v_{i1}</m> über, es bleibt also der
+            erste Index ungeändert. Daher bleibt <m>D_0</m> ungeändert, indem sich die Faktoren
+            von <m>D_0</m> nur vertauschen. In <m>D_i</m> <m>(i \gt 0)</m> geht bei dem Umlauf
+            von <m>u</m> auch i. a. jeder Faktor ohne Vorzeichenänderung in einen andern über,
+            nur die <m>\gamma_i - 1</m> Faktoren
+            <md>
+                v_{i1} - v_{i\gamma_i}, \quad v_{i2} - v_{i\gamma_i}, \ldots, v_{i\gamma_i - 1} - v_{i\gamma_i}
+            </md>
+            gehen mit Vorzeichenänderung in andere Faktoren von <m>D_i</m> über. Es nimmt daher
+            <m>D_i</m> den Faktor <m>(-1)^{\gamma_i - 1}</m> auf. Wegen
+            <xref ref="jung-1921-eq-34" text="custom">(34)</xref> nimmt daher <m>D</m> bei dem
+            Umlauf von <m>u</m> den Faktor
+            <md>
+                (-1)^{(\gamma_1 - 1) + (\gamma_2 - 1) + \cdots + (\gamma_r - 1)}
+            </md>
+            auf. Andrerseits nimmt aber <m>D</m> wegen
+            <xref ref="jung-1921-eq-33" text="custom">(33)</xref> den Faktor
+            <md>
+                (-1)^{(\tau_1 + \tau_2 + \cdots + \tau_r)}
+            </md>
+            auf, so daß
+            <md>
+                \tau_1 + \tau_2 + \cdots + \tau_r - \{(\gamma_1 - 1) + (\gamma_2 - 1) + \cdots + (\gamma_r - 1)\},
+            </md>
+            was nach <xref ref="jung-1921-eq-33" text="custom">(33)</xref> gleich
+            <m>2 \sigma_0</m> ist, wie behauptet, eine grade Zahl ist.
+        </p>
+
+        <p>
+            Es sei übrigens bemerkt, daß <m>\mathfrak{d}_P</m> sich geradeso definieren läßt,
+            wenn <m>P</m> nicht Primteiler, sondern ein ganzer Divisor ist, der keinen
+            Primteiler in höherer als der ersten Potenz enthält.
+        </p>
+
+        <p>
+            Unter den Klassen des Körpers <m>P</m> ist die kanonische Klasse besonders
+            wichtig. Sie sei mit <m>(k)</m> bezeichnet. Es entsteht die Frage, welche Klasse von
+            <m>T</m> für <m>P = 0</m> in <m>(k)</m> übergeht. Es sei <m>\xi</m> eine Funktion
+            aus <m>T</m>, die für <m>P = 0</m> nicht konstant wird. Ist dann <m>k</m> der
+            Divisor von <m>P</m>, der jeden Primteiler von <m>P</m> so oft enthält, wie er in
+            <m>d\xi</m> vorkommt, so gehört nach Definition <m>k</m> der kanonischen Klasse von
+            <m>P</m> an. Nun wird, etwa an der Stelle <m>S'</m> für <m>P(u, v) = 0</m>
+            <!-- Original: (35) -->
+            <md xml:id="jung-1921-eq-35" number="yes">
+                d\xi = \frac{\partial \xi}{\partial u} du + \frac{\partial \xi}{\partial v} dv = \frac{D(\xi, P)}{D(u, v)} \frac{du}{\frac{\partial P}{\partial v}}.
+            </md>
+            Es sei <m>P_1</m> irgendein zu <m>P</m> äquivalenter Divisor und es werde
+            <md>
+                \frac{P}{P_1} = \eta
+            </md>
+            <!-- page 177 (PDF 183) -->
+            gesetzt. Es wird
+            <md>
+                \frac{D(\xi \eta)}{D(u, v)} = \begin{vmatrix} \frac{\partial \xi}{\partial u}, \amp -\frac{P}{P_1^2} \frac{\partial P_1}{\partial u} + \frac{1}{P_1} \frac{\partial P}{\partial u} \\ \frac{\partial \xi}{\partial v}, \amp -\frac{P}{P_1^2} \frac{\partial P_1}{\partial v} + \frac{1}{P_1} \frac{\partial P}{\partial v} \end{vmatrix},
+            </md>
+            also für <m>P = 0</m>
+            <md>
+                \frac{D(\xi \eta)}{D(u v)} = \frac{1}{P_1} \frac{D(\xi P)}{D(u v)}.
+            </md>
+            Daher folgt aus <xref ref="jung-1921-eq-35" text="custom">(35)</xref>
+            <md>
+                d\xi = P_1 \frac{D(\xi \eta)}{D(x y)} \frac{D(x y)}{D(u v)} \frac{du}{\frac{\partial P}{\partial v}}.
+            </md>
+            Es ist aber <m>\frac{D(\xi \eta)}{D(x y)}</m> eine Funktion <m>R</m> des Körpers
+            <m>T</m>, da <m>\xi, \eta, x, y</m> solche Funktionen sind. Es ist ferner nach Nr.
+            <xref ref="jung-1921-section-1" text="custom">1</xref>
+            <m>\frac{D(x y)}{D(u v)}</m> die zugeordnete Funktion <m>K(u, v)</m> eines Divisors
+            <m>K</m> der kanonischen Klasse von <m>T</m>. Daher wird für <m>P = 0</m>
+            <md>
+                d\xi = \left\{ P_1 R K \frac{du}{\frac{\partial P}{\partial v}} \right\}_{P = 0},
+            </md>
+            wenn wir unter <m>P_1, R, K</m> die zugeordneten Funktionen der Divisoren
+            <m>P_1, R, K</m> verstehen. Da <m>R</m> als Funktion aus <m>T</m> für <m>P = 0</m>
+            in die Hauptklasse (1) übergeht, so folgt, daß
+            <!-- Original: (36) -->
+            <md xml:id="jung-1921-eq-36" number="yes">
+                k = \mathfrak{d}_P^{-1} (P_1 K)_{P = 0}.
+            </md>
+            Da <m>P_1 \sim P</m>, so haben wir:
+        </p>
+
+        <!-- Original: unlabelled statement set in italics (PDF 183) -->
+        <theorem xml:id="jung-1921-theorem-kanonische-klasse">
+            <statement>
+                <p>
+                    Ist <m>P</m> ein Primteiler, <m>\mathfrak{d}_P</m> der Divisor seiner
+                    mehrfachen Stellen und <m>(K)</m> die kanonische Klasse von <m>T</m>, so geht
+                    die Klasse <m>(P K)</m> für <m>P = 0</m> über in die Klasse
+                    <m>(k \mathfrak{d}_P)</m>, wo <m>(k)</m> die kanonische Klasse von <m>P</m>
+                    ist.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Da die kanonische Klasse von <m>P</m> die Ordnung <m>2 \pi_P - 2</m> hat, wo
+            <m>\pi_P</m> das Geschlecht von <m>P</m> ist, so folgt
+            <!-- Original: (37) -->
+            <md xml:id="jung-1921-eq-37" number="yes">
+                2 \pi_P - 2 = (P, P K) - 2 \sigma_P.
+            </md>
+            Ist das irreduzible Polynom <m>G(x, y)</m>, dessen Zähler <m>P</m> ist, in
+            <m>x, y</m> vom Grade <m>(l, m)</m>, so ist <m>P \sim L^l M^m</m>. Da nach
+            <xref ref="jung-1921-eq-3" text="custom">(3)</xref> Nr.
+            <xref ref="jung-1921-section-1" text="custom">1</xref>
+            <m>K \sim L^{-2} M^{-2}</m>, so ergibt sich wegen
+            <m>(L, L) = (M, M) = 0</m>, <m>(L, M) = 1</m> aus
+            <xref ref="jung-1921-eq-37" text="custom">(37)</xref> die bekannte Formel
+            <md>
+                \pi_P = (l - 1)(m - 1) - \sigma_P.
+            </md>
+        </p>
+
+        <p>
+            Die in dieser Nr. angestellten Betrachtungen gelten genau ebenso für die Kurven.
+            Ich hebe nur hervor: Ist <m>\mathfrak{P}</m> eine Primkurve,
+            <m>(\mathfrak{K})</m> die kanonische Kurvenklasse, <m>\pi_{\mathfrak{P}}</m> das
+            Geschlecht und <m>2 \sigma_{\mathfrak{P}}</m> die Ordnung des Divisors der
+            mehrfachen Stellen von <m>\mathfrak{P}</m>, so ist
+            <!-- Original: (38) -->
+            <md xml:id="jung-1921-eq-38" number="yes">
+                2 \pi_{\mathfrak{P}} - 2 = (\mathfrak{P}, \mathfrak{P} \mathfrak{K}) - 2 \sigma_{\mathfrak{P}}.
+            </md>
+            <!-- page 178 (PDF 184) -->
+            Da die Kurven <m>\mathfrak{B}_i</m> als zugeordnete Funktionen entweder 1,
+            <m>\lambda</m> oder <m>\mu</m> haben, so haben sie keine mehrfachen Stellen. Daher
+            ist
+            <md>
+                2 \pi(\mathfrak{B}_i) - 2 = (\mathfrak{B}_i, \mathfrak{B}_i \mathfrak{K})
+            </md>
+            oder, da <m>\pi(\mathfrak{B}_i) = 0</m><!-- The page shows a stray mark before \mathfrak{B}_i, like an opening parenthesis. -->,
+            <!-- Original: (39) -->
+            <md xml:id="jung-1921-eq-39" number="yes">
+                (\mathfrak{B}_i, \mathfrak{B}_i \mathfrak{K}) = -2.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="jung-1921-section-7">
+        <title>Zusammenhang zwischen der Schnittpunktzahl zweier Divisoren und der zweier Kurven</title>
+
+        <p>
+            Es sei <m>Q</m> ein Divisor und es bedeute <m>Q'</m> die Kurve, in die der Divisor
+            übergeht, wenn wir die ursprüngliche Definition der Stellen in der oben angegebenen
+            Weise abändern. Es gibt immer einen zu <m>Q</m> äquivalenten Divisor <m>Q_0</m>, der
+            nicht durch die Stelle <m>S</m> geht. Die Kurve <m>Q_0'</m>, die aus dem Divisor
+            <m>Q_0</m> hervorgeht, kann dann keine Primkurve enthalten, die durch eine der aus
+            <m>S</m> hervorgehenden Stellen ginge. Andrerseits gehen die Kurven
+            <m>\mathfrak{B}_i</m> nur durch solche Stellen. Daher ist
+            <m>(\mathfrak{B}_i, Q_0') = 0</m>, also auch
+            <!-- Original: (40) -->
+            <md xml:id="jung-1921-eq-40" number="yes">
+                (\mathfrak{B}_i, Q') = 0 \qquad (i = 1, 2, \ldots, \varrho).
+            </md>
+        </p>
+
+        <p>
+            Es sei <m>P</m> ein Primteiler und <m>\mathfrak{P}</m> die ihm entsprechende
+            Primkurve. Da der algebraische Körper, der aus <m>T</m> für <m>P = 0</m>
+            hervorgeht, identisch ist mit dem, der für <m>\mathfrak{P} = 0</m> entsteht, so geht
+            die Klasse <m>(Q)</m> für <m>P = 0</m> in dieselbe Klasse des Körpers <m>P</m> oder
+            <m>\mathfrak{P}</m> über, wie für <m>\mathfrak{P} = 0</m>, d. h. es ist
+            <!-- Original: (41) -->
+            <md xml:id="jung-1921-eq-41" number="yes">
+                (P, Q) = (\mathfrak{P}, Q').
+            </md>
+        </p>
+
+        <p>
+            Ist <m>P</m> kein Primteiler, sondern ist etwa
+            <md>
+                P = P_1^{p_1} P_2^{p_2} \ldots P_r^{p_r},
+            </md>
+            wo die <m>P_i</m> Primteiler sind, und ist <m>\mathfrak{P}_i</m> die <m>P_i</m>
+            entsprechende Primkurve, so ist nach dem eben bewiesenen
+            <md>
+                (P_i, Q) = (\mathfrak{P}_i, Q).
+            </md>
+            Da aber nach <xref ref="jung-1921-eq-30" text="custom">(30)</xref> der vorigen Nr.
+            <md>
+                (P, Q) = \sum p_k (P_k, Q), \qquad (\mathfrak{P}, Q) = \sum p_k (\mathfrak{P}_k, Q),
+            </md>
+            so folgt, daß <xref ref="jung-1921-eq-41" text="custom">(41)</xref> auch gilt, wenn
+            <m>P</m> ein Divisor ist.
+        </p>
+
+        <p>
+            Ist <m>P'</m> die Kurve, die aus dem Divisor <m>P</m> hervorgeht, so besteht nach
+            <xref ref="jung-1921-eq-17" text="custom">(17)</xref> Nr.
+            <xref ref="jung-1921-section-4" text="custom">4</xref> die Gleichung
+            <!-- Original: (42) -->
+            <md xml:id="jung-1921-eq-42" number="yes">
+                P' = \mathfrak{P} s P.
+            </md>
+            Da <m>s P</m> nur Kurven <m>\mathfrak{B}_i</m> enthält, so ist wegen
+            <xref ref="jung-1921-eq-40" text="custom">(40)</xref>
+            <!-- Original: (43) -->
+            <md xml:id="jung-1921-eq-43" number="yes">
+                (s P, Q') = 0.
+            </md>
+            <!-- page 179 (PDF 185) -->
+            Aus <xref ref="jung-1921-eq-41" text="custom">(41)</xref> und
+            <xref ref="jung-1921-eq-43" text="custom">(43)</xref> folgt wegen
+            <xref ref="jung-1921-eq-42" text="custom">(42)</xref> durch Addition
+            <md>
+                (P, Q) = (P', Q').
+            </md>
+            <em>Es ist also die Zahl der Schnittpunkte zweier Divisoren gleich der Zahl der
+            Schnittpunkte der aus ihnen hervorgehenden Kurven.</em> Daher ist die Unterscheidung
+            zwischen <m>P</m> und <m>P'</m> und zwischen <m>Q</m> und <m>Q'</m> gar nicht
+            notwendig.
+        </p>
+
+        <p>
+            Sind <m>P</m> und <m>Q</m> zwei Divisoren und ist
+            <!-- Original: (44) -->
+            <md xml:id="jung-1921-eq-44" number="yes">
+                P = \mathfrak{P} s P, \qquad Q = \mathfrak{Q} s Q,
+            </md>
+            so wird
+            <md>
+                <mrow>(P, Q) = (\mathfrak{P}, Q) = (\mathfrak{P}, \mathfrak{Q}) + (\mathfrak{P}, s Q),</mrow>
+                <mrow>(P, s Q) = 0 = (\mathfrak{P}, s Q) + (s P, s Q),</mrow>
+            </md>
+            woraus durch Subtraktion folgt
+            <!-- Original: (45) -->
+            <md xml:id="jung-1921-eq-45" number="yes">
+                (P, Q) = (\mathfrak{P}, \mathfrak{Q}) - (s P, s Q)
+            </md>
+            oder auch
+            <!-- Original: (46) -->
+            <md xml:id="jung-1921-eq-46" number="yes">
+                \left(\frac{P}{s P}, \frac{Q}{s Q}\right) = (\mathfrak{P}, \mathfrak{Q}).
+            </md>
+        </p>
+
+        <p>
+            Es sei <m>P</m> ein Primteiler und <m>\mathfrak{P}</m> die entsprechende Primkurve.
+            Da die Körper <m>P</m> und <m>\mathfrak{P}</m> identisch sind, so haben sie dasselbe
+            Geschlecht. Also ist nach <xref ref="jung-1921-eq-37" text="custom">(37)</xref>,
+            <xref ref="jung-1921-eq-38" text="custom">(38)</xref>, Nr.
+            <xref ref="jung-1921-section-6" text="custom">6</xref>
+            <md>
+                (P, P K) - 2 \sigma_P = (\mathfrak{P}, \mathfrak{P} \mathfrak{K}) - 2 \sigma_{\mathfrak{P}}
+            </md>
+            oder wegen <xref ref="jung-1921-eq-24" text="custom">(24)</xref> Nr.
+            <xref ref="jung-1921-section-5" text="custom">5</xref> und
+            <xref ref="jung-1921-eq-44" text="custom">(44)</xref>
+            <md>
+                (P, P K) - 2 \sigma_P = \left(\frac{P}{s P}, \frac{P}{s P} K \mathfrak{B}\right) - 2 \sigma_{\mathfrak{P}}
+            </md>
+            oder wegen <xref ref="jung-1921-eq-40" text="custom">(40)</xref>
+            <md>
+                (P, P K) - 2 \sigma_P = (P, P K) + (s P, s P) - (s P, \mathfrak{B}) - 2 \sigma_{\mathfrak{P}},
+            </md>
+            also
+            <!-- Original: (47) -->
+            <md xml:id="jung-1921-eq-47" number="yes">
+                2 \sigma_P = 2 \sigma_{\mathfrak{P}} - (s P, s P) + (s P, \mathfrak{B}).
+            </md>
+        </p>
+
+        <p>
+            Schließlich folgt noch aus <xref ref="jung-1921-eq-39" text="custom">(39)</xref> und
+            <xref ref="jung-1921-eq-24" text="custom">(24)</xref> wegen
+            <xref ref="jung-1921-eq-40" text="custom">(40)</xref>
+            <md>
+                -2 = (\mathfrak{B}_i, \mathfrak{B}_i \mathfrak{K}) = (\mathfrak{B}_i, \mathfrak{B}_i \mathfrak{B} K) = (\mathfrak{B}_i, \mathfrak{B}_i \mathfrak{B}),
+            </md>
+            so daß
+            <!-- Original: (48) -->
+            <md xml:id="jung-1921-eq-48" number="yes">
+                (\mathfrak{B}_i, \mathfrak{B}_i \mathfrak{B}) = -2.
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 8. -->
+    <section xml:id="jung-1921-section-8">
+        <title>Über die Zahlen <m>(\mathfrak{B}_k, \mathfrak{B}_l)</m></title>
+
+        <p>
+            Wir setzen
+            <!-- Original: (49) -->
+            <md xml:id="jung-1921-eq-49" number="yes">
+                (\mathfrak{B}_k, \mathfrak{B}_l) = -b_{kl}.
+            </md>
+            Das System der <m>b_{kl}</m> bezeichnen wir kurz mit <m>b</m>, setzen also
+            <!-- Original: (50) -->
+            <md xml:id="jung-1921-eq-50" number="yes">
+                b = (b_{kl}).
+            </md>
+            <!-- page 180 (PDF 186) -->
+            Es ist <m>b</m> symmetrisch und ganzzahlig. Ferner ist
+            <!-- Original: (51) -->
+            <md xml:id="jung-1921-eq-51" number="yes">
+                b_{kl} \leqq 0 \quad \text{für} \quad k \neq l,
+            </md>
+            was aus der Definition von <m>(\mathfrak{B}_k, \mathfrak{B}_l)</m> ja ohne weiteres
+            erhellt. Die Eichfunktion von <m>\mathfrak{B}_k</m> sei
+            <m>\mathsf{B}_k(u, v; \tau_k)</m>. Es sei
+            <!-- Original: (52) -->
+            <md xml:id="jung-1921-eq-52" number="yes">
+                s \mathsf{B}_k = \mathfrak{B}_1^{a_{k1}} \mathfrak{B}_2^{a_{k2}} \ldots \mathfrak{B}_\varrho^{a_{k\varrho}}.
+            </md>
+            Die Zahl <m>a_{kl}</m> erhalten wir, indem wir die Lösung <m>v_l</m> von
+            <m>\mathsf{B}_l(u, v; \tau_l') = 0</m> in <m>\mathsf{B}_k(u, v; \tau_k'')</m>
+            einsetzen. Es wird dann <m>\mathsf{B}_k</m> durch die <m>a_{kl}</m>-te Potenz von
+            <m>u^{\frac{1}{\beta_l''}}</m> teilbar. Es ist daher <m>a_{kl}</m> auch die Zahl der
+            Schnittpunkte, die die Kurven (im üblichen Sinne)
+            <m>\mathsf{B}_k(u, v; \tau_k'') = 0</m> und <m>\mathsf{B}_l(u, v; \tau_l') = 0</m> im
+            Punkte <m>u = v = 0</m> haben. Bezeichnen wir den Zähler der Funktion
+            <m>\mathsf{B}_i(u, v; \tau_i)</m>, die ja als rationale Funktion von <m>u, v</m> dem
+            Körper <m>T</m> angehört, mit <m>P_i(\tau_i)</m>, so ist <m>a_{kl}</m> auch die Zahl
+            der Schnittpunkte der Primteiler <m>P_l(\tau_l')</m> und <m>P_k(\tau_k'')</m> an der
+            Stelle <m>S</m>. Das gilt auch für <m>k = l</m>, wenn nur
+            <m>\tau_k' \neq \tau_k''</m>. Es ist daher, wenn wir durch den Index 0 andeuten, daß
+            nur der Beitrag der Stelle <m>S</m> zu einer Größe gemeint ist:
+            <!-- Original: (53) -->
+            <md xml:id="jung-1921-eq-53" number="yes">
+                a_{kl} = (P_k(\tau_k''), P_l(\tau_l'))_0.
+            </md>
+            Daraus ergibt sich
+            <!-- Original: (54) -->
+            <md xml:id="jung-1921-eq-54" number="yes">
+                a_{kl} = a_{lk}, \qquad a_{kl} \gt 0.
+            </md>
+            Wir bezeichnen das quadratische System der <m>a_{kl}</m> mit <m>a</m>, setzen also
+            <!-- Original: (55) -->
+            <md xml:id="jung-1921-eq-55" number="yes">
+                (a_{kl}) = a.
+            </md>
+        </p>
+
+        <p>
+            Wir zeigen jetzt, daß die Systeme <m>a</m> und <m>b</m> zueinander reziprok sind,
+            daß also
+            <!-- Original: (56) -->
+            <md xml:id="jung-1921-eq-56" number="yes">
+                a b = 1,
+            </md>
+            wenn wir das Einheitssystem kurz mit 1 bezeichnen. Ist
+            <m>\mathfrak{P}_k(\tau_k)</m> der Primteiler, der der Primkurve <m>P_k(\tau_k)</m>
+            entspricht, so haben wir wegen <xref ref="jung-1921-eq-52" text="custom">(52)</xref>
+            <!-- Original: (57) -->
+            <md xml:id="jung-1921-eq-57" number="yes">
+                P_k(\tau_k) = \mathfrak{B}_1^{a_{k1}} \mathfrak{B}_2^{a_{k2}} \ldots \mathfrak{B}_\varrho^{a_{k\varrho}} \mathfrak{P}_k(\tau_k).
+            </md>
+            Wir bezeichnen den Quotienten von <m>\mathsf{B}_k(\tau_k')</m> und
+            <m>\mathsf{B}_k(\tau_k'')</m> mit <m>R</m>. Wegen
+            <xref ref="jung-1921-eq-57" text="custom">(57)</xref> wird
+            <!-- Original: (58) -->
+            <md xml:id="jung-1921-eq-58" number="yes">
+                R = \frac{\mathsf{B}_k(\tau_k')}{\mathsf{B}_k(\tau_k'')} = \frac{P_k(\tau_k')}{P_k(\tau_k'')} = \frac{\mathfrak{P}_k(\tau_k')}{\mathfrak{P}_k(\tau_k'')}.
+            </md>
+            Es wird für <m>\mathfrak{B}_k = 0</m>, wie wir schon in Nr.
+            <xref ref="jung-1921-section-2" text="custom">2</xref> bemerkt haben,
+            <md>
+                \{R\}_{\mathfrak{B}_k = 0} = \frac{\tau_k - \tau_k'}{\tau_k - \tau_k''}.
+            </md>
+            <!-- page 181 (PDF 187) -->
+            Wegen <xref ref="jung-1921-eq-58" text="custom">(58)</xref> kann die Nullstelle
+            <m>\tau_k'</m> dieser Funktion nur von einem Schnittpunkte von
+            <m>\mathfrak{P}_k(\tau_k')</m> mit <m>\mathfrak{B}_k</m> herrühren, so daß
+            <!-- Original: (59) -->
+            <md xml:id="jung-1921-eq-59" number="yes">
+                (\mathfrak{B}_k, \mathfrak{P}_k) \geqq 1.
+            </md>
+            Aus <xref ref="jung-1921-eq-53" text="custom">(53)</xref> und
+            <xref ref="jung-1921-eq-57" text="custom">(57)</xref> folgt nach den Ergebnissen der
+            vorigen Nummer
+            <!-- Original: (60) -->
+            <md xml:id="jung-1921-eq-60" number="yes">
+                \begin{aligned}
+                a_{kl} \amp = (\mathfrak{P}_k(\tau_k'), P_l(\tau_l''))_0 \\
+                \amp = a_{l1} (\mathfrak{B}_1, \mathfrak{P}_k) + \cdots + a_{l\varrho} (\mathfrak{B}_\varrho, \mathfrak{P}_k) + (\mathfrak{P}_k, \mathfrak{P}_l)_0.
+                \end{aligned}
+            </md>
+            Denn bei den Größen <m>(\mathfrak{B}_i, \mathfrak{P}_k)</m> können wir den Index 0
+            fortlassen, da die <m>\mathfrak{B}_i</m> nur durch Stellen gehen, die aus <m>S</m>
+            hervorgehen. Da alle <m>a_{\alpha\beta} \gt 0</m> und nach
+            <xref ref="jung-1921-eq-59" text="custom">(59)</xref>
+            <m>(\mathfrak{B}_k, \mathfrak{P}_k) \gt 0</m>, alle anderen Größen in
+            <xref ref="jung-1921-eq-60" text="custom">(60)</xref> aber nicht negativ sind, so
+            ergibt sich
+            <!-- Original: (61) -->
+            <md xml:id="jung-1921-eq-61" number="yes">
+                \left\{
+                \begin{aligned}
+                (\mathfrak{B}_l, \mathfrak{P}_k) \amp = 0 \text{ für } k \neq l \\
+                \amp = 1 \text{ für } k = l,
+                \end{aligned}
+                \right.
+            </md>
+            <!-- Original: (62) -->
+            <md xml:id="jung-1921-eq-62" number="yes">
+                (\mathfrak{P}_k(\tau_k'), \mathfrak{P}_l(\tau_l''))_0 = 0.
+            </md>
+        </p>
+
+        <p>
+            Aus <xref ref="jung-1921-eq-57" text="custom">(57)</xref> folgt jetzt, da nach
+            <xref ref="jung-1921-eq-40" text="custom">(40)</xref> der vorigen Nummer
+            <m>(\mathfrak{B}_l, P_k) = 0</m>, in Verbindung mit
+            <xref ref="jung-1921-eq-61" text="custom">(61)</xref>
+            <!-- Original: (63) -->
+            <md xml:id="jung-1921-eq-63" number="yes">
+                \begin{aligned}
+                a_{k1} b_{1l} + a_{k2} b_{2l} + \cdots + a_{k\varrho} b_{\varrho l} \amp = 0 \text{ für } k \neq l \\
+                \amp = 1 \text{ für } k = l
+                \end{aligned}
+            </md>
+            oder es ist, wie behauptet, <m>a b = 1</m>. Da <m>a</m> und <m>b</m> ganzzahlig
+            sind, so sind die Determinanten <m>|a|</m> und <m>|b|</m> beide 1 oder beide
+            <m>-1</m>. Wie wir weiter unten sehen werden, ist <m>|a| = |b| = 1</m>.
+        </p>
+
+        <p>
+            Da in <xref ref="jung-1921-eq-63" text="custom">(63)</xref> die <m>a_{kl}</m>
+            positiv, die <m>b_{kl}</m> für <m>k \neq l</m> negativ oder Null sind, so ergibt
+            sich
+            <!-- Original: (64), printed "64)" without the opening parenthesis -->
+            <md xml:id="jung-1921-eq-64" number="yes">
+                -b_{kk} = (\mathfrak{B}_k, \mathfrak{B}_k) \lt 0.
+            </md>
+        </p>
+
+        <p>
+            Wir betrachten die Funktion
+            <md>
+                H_k(\xi) = \frac{\mathsf{B}_k(u, v; \tau_k')}{\mathsf{B}_k(u, v; \tau_k'')} - \xi,
+            </md>
+            wo <m>\xi</m> ein Parameter sein soll. Wir bezeichnen den Zähler von
+            <m>H_k(\xi)</m>, also den von
+            <m>\mathsf{B}_k(u, v; \tau_k') - \xi \mathsf{B}_k(u, v; \tau_k'')</m>, mit
+            <m>Q_k(\xi)</m>. Es ist <m>Q_k</m> mindestens durch dieselbe Potenz von
+            <m>\mathfrak{B}_i</m> teilbar wie <m>\mathsf{B}_k</m> oder <m>P_k</m>. Wir setzen
+            <!-- Original: (65) -->
+            <md xml:id="jung-1921-eq-65" number="yes">
+                Q_k(\xi) = \mathfrak{B}_1^{a_{k1}} \mathfrak{B}_2^{a_{k2}} \ldots \mathfrak{B}_\varrho^{a_{k\varrho}} \mathfrak{Q}_k(\xi).
+            </md>
+            Es ist dann <m>\mathfrak{Q}_k</m> eine ganze Kurve. Es wird
+            <!-- Original: (66) -->
+            <md xml:id="jung-1921-eq-66" number="yes">
+                H_k(\xi) = \frac{\mathsf{B}_k(\tau_k')}{\mathsf{B}_k(\tau_k'')} - \xi = \frac{P_k(\tau_k')}{P_k(\tau_k'')} - \xi = \frac{\mathfrak{Q}_k(\xi)}{\mathfrak{P}_k(\tau_k'')}.
+            </md>
+            <!-- page 182 (PDF 188) -->
+            Für <m>\mathfrak{B}_k = 0</m> wird
+            <!-- Original: (67) -->
+            <md xml:id="jung-1921-eq-67" number="yes">
+                \{H_k(\xi)\}_{\mathfrak{B}_k = 0} = \frac{\tau_k - \tau_k'}{\tau_k - \tau_k''} - \xi
+            </md>
+            und für <m>\mathfrak{B}_l = 0</m> wird
+            <!-- Original: (68) -->
+            <md xml:id="jung-1921-eq-68" number="yes">
+                \{H_k(\xi)\}_{\mathfrak{B}_l = 0} = \xi_{kl} - \xi \qquad (k \neq l),
+            </md>
+            wo <m>\xi_{kl}</m> eine Konstante ist. Dies ergibt sich so: Wenn <m>\xi_{kl}</m>
+            nicht konstant wäre, so würde es eine rationale Funktion von <m>\tau_l</m> sein. Eine
+            Nullstelle dieser Funktion müßte eine Schnittstelle von <m>\mathfrak{B}_l</m> und
+            <m>\mathfrak{P}_k(\tau_k')</m> sein. Aber nach
+            <xref ref="jung-1921-eq-61" text="custom">(61)</xref> ist
+            <m>(\mathfrak{B}_l, \mathfrak{P}_k) = 0</m> für <m>k \neq l</m>.
+        </p>
+
+        <p>
+            Aus <xref ref="jung-1921-eq-67" text="custom">(67)</xref> geht hervor, daß
+            <m>\mathfrak{Q}_k(\xi)</m> für keinen Wert von <m>\xi</m> identisch Null werden
+            kann, wenn <m>\mathfrak{B}_k = 0</m> gesetzt wird, d. h. es kann
+            <m>\mathfrak{Q}_k(\xi)</m> nicht durch <m>\mathfrak{B}_k</m> teilbar sein. Dagegen
+            ist nach <xref ref="jung-1921-eq-68" text="custom">(68)</xref> sicher
+            <m>\mathfrak{Q}_k(\xi_{kl})</m> durch <m>\mathfrak{B}_l</m> teilbar. Wir setzen
+            <!-- Original: (69) -->
+            <md xml:id="jung-1921-eq-69" number="yes">
+                \mathfrak{Q}_k(\xi_{kl}) = \mathfrak{B}_1^{\alpha_1} \mathfrak{B}_2^{\alpha_2} \ldots \mathfrak{B}_\varrho^{\alpha_\varrho} \mathfrak{Q}_{kl}.
+            </md>
+            Hier ist nach dem eben Gesagten
+            <!-- Original: (70) -->
+            <md xml:id="jung-1921-eq-70" number="yes">
+                \alpha_k = 0, \qquad \alpha_l \gt 0, \qquad \alpha_i \geqq 0 \qquad (\text{für } i \neq k, l).
+            </md>
+            Nach <xref ref="jung-1921-eq-66" text="custom">(66)</xref> und
+            <xref ref="jung-1921-eq-69" text="custom">(69)</xref> ist
+            <!-- Original: (71) -->
+            <md xml:id="jung-1921-eq-71" number="yes">
+                \mathfrak{B}_1^{\alpha_1} \mathfrak{B}_2^{\alpha_2} \ldots \mathfrak{B}_\varrho^{\alpha_\varrho} \mathfrak{Q}_{kl} \sim \mathfrak{P}_k.
+            </md>
+            Hieraus folgt wegen <xref ref="jung-1921-eq-61" text="custom">(61)</xref>
+            <md>
+                (\mathfrak{B}_k, \mathfrak{B}_1^{\alpha_1} \mathfrak{B}_2^{\alpha_2} \ldots \mathfrak{B}_\varrho^{\alpha_\varrho} \mathfrak{Q}_{kl}) = (\mathfrak{B}_k, \mathfrak{P}_k) = 1
+            </md>
+            oder
+            <!-- Original: (72) -->
+            <md xml:id="jung-1921-eq-72" number="yes">
+                \alpha_1 b_{k1} + \alpha_2 b_{k2} + \cdots + \alpha_\varrho b_{k\varrho} - (\mathfrak{B}_k, \mathfrak{Q}_{kl}) = -1.
+            </md>
+            Auf der linken Seite fehlt wegen <m>\alpha_k = 0</m> die Größe <m>b_{kk}</m>. Die
+            anderen <m>b_{ki}</m> sind kleiner oder gleich Null. Sie können nicht alle Null
+            sein. Denn dann würde aus <xref ref="jung-1921-eq-63" text="custom">(63)</xref>
+            folgen
+            <md>
+                a_{kl} b_{kk} = 0 \qquad (k \neq l),
+            </md>
+            was nicht geht, da nach <xref ref="jung-1921-eq-54" text="custom">(54)</xref>,
+            <xref ref="jung-1921-eq-64" text="custom">(64)</xref> <m>a_{kl} \gt 0</m>,
+            <m>b_{kk} \gt 0</m>. Es sei die Bezeichnung so gewählt, daß <m>b_{kl} \neq 0</m>,
+            also <m>b_{kl} \lt 0</m> ist. Dann folgt aus
+            <xref ref="jung-1921-eq-72" text="custom">(72)</xref> wegen
+            <xref ref="jung-1921-eq-70" text="custom">(70)</xref> und da
+            <m>(\mathfrak{B}_k, \mathfrak{Q}_{kl}) \geqq 0</m>
+            <!-- Original: (73) -->
+            <md xml:id="jung-1921-eq-73" number="yes">
+                \left\{
+                \begin{aligned}
+                \amp \text{1. } \alpha_l = 1, \quad b_{kl} = -1;\\
+                \amp \text{2. wenn } i \text{ von } k \text{ und } l \text{ verschieden ist, so ist } \alpha_i = 0, \text{ wenn } b_{ki} \neq 0,\\
+                \amp \phantom{\text{2. }} \text{und } b_{ki} = 0, \text{ wenn } \alpha_i \neq 0.
+                \end{aligned}
+                \right.
+            </md>
+        </p>
+
+        <p>
+            Wir haben also das Ergebnis, daß
+            <!-- Original: (74) -->
+            <md xml:id="jung-1921-eq-74" number="yes">
+                (\mathfrak{B}_k, \mathfrak{B}_l) = 0 \text{ oder } 1 \quad \text{für } k \neq l.
+            </md>
+        </p>
+
+        <p>
+            <!-- page 183 (PDF 189) -->
+            Es sei jetzt die Bezeichnung so gewählt, daß
+            <!-- Original: (75) -->
+            <md xml:id="jung-1921-eq-75" number="yes">
+                b_{12} = b_{13} = \ldots = b_{1\lambda} = -1, \qquad b_{1\lambda+1} = \ldots = b_{1\varrho} = 0.
+            </md>
+            Wir wählen <m>k = 1</m>, <m>l = 2</m> und haben wegen
+            <xref ref="jung-1921-eq-71" text="custom">(71)</xref>,
+            <xref ref="jung-1921-eq-73" text="custom">(73)</xref>
+            <md>
+                \mathfrak{Q}_1(\xi_{12}) = \mathfrak{B}_2 \mathfrak{B}_{\lambda+1}^{\varepsilon_{\lambda+1}} \mathfrak{B}_{\lambda+2}^{\varepsilon_{\lambda+2}} \ldots \mathfrak{B}_\varrho^{\varepsilon_\varrho} \mathfrak{Q}_{12} \sim \mathfrak{P}_1,
+            </md>
+            also unter Beachtung von <xref ref="jung-1921-eq-61" text="custom">(61)</xref>
+            <md>
+                (\mathfrak{B}_3, \mathfrak{B}_2 \mathfrak{B}_{\lambda+1}^{\varepsilon_{\lambda+1}} \mathfrak{B}_{\lambda+2}^{\varepsilon_{\lambda+2}} \ldots \mathfrak{B}_\varrho^{\varepsilon_\varrho} \mathfrak{Q}_{12}) = (\mathfrak{B}_3, \mathfrak{P}_1) = 0
+            </md>
+            oder
+            <md>
+                b_{23} + \varepsilon_{\lambda+1} b_{3\lambda+1} + \varepsilon_{\lambda+2} b_{3\lambda+2} + \cdots + \varepsilon_\varrho b_{3\varrho} - (\mathfrak{B}_3, \mathfrak{Q}_{12}) = 0.
+            </md>
+            Auf der linken Seite kann kein Summand positiv sein. Daher ist unter anderem
+            <m>b_{23} = 0</m>. Machen wir uns von der speziellen Bezeichnung frei, so haben wir:
+        </p>
+
+        <!-- Original: unlabelled statement set in italics (PDF 189) -->
+        <theorem xml:id="jung-1921-theorem-dritte-kurve">
+            <statement>
+                <p>
+                    Treffen zwei der Kurven <m>\mathfrak{B}_i</m> dieselbe dritte, so treffen sie
+                    einander nicht.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Wir können daher die <m>\mathfrak{B}_i</m> in folgender Weise anordnen. Wir wählen
+            <m>\mathfrak{B}_1</m> beliebig und bezeichnen in irgendeiner Reihenfolge diejenigen
+            Kurven <m>\mathfrak{B}_i</m>, die <m>\mathfrak{B}_1</m> schneiden, mit
+            <m>\mathfrak{B}_2, \mathfrak{B}_3, \ldots, \mathfrak{B}_\lambda</m>. Dann lassen wir
+            irgendein <m>\mathfrak{B}_i</m> folgen als <m>\mathfrak{B}_{\lambda+1}</m> und darauf
+            die Kurven <m>\mathfrak{B}_i</m>, die <m>\mathfrak{B}_{\lambda+1}</m> treffen. Fahren
+            wir in dieser Weise fort, so finden wir:
+        </p>
+
+        <!-- Original: unlabelled statement set in italics (PDF 189) -->
+        <theorem xml:id="jung-1921-theorem-anordnung">
+            <statement>
+                <p>
+                    Die Größen <m>b_{kl}</m> lassen sich so ordnen, daß in jeder Vertikalreihe
+                    oberhalb der Diagonale einmal <m>-1</m> steht und sonst Nullen.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            <em>Über die positiven Größen <m>b_{kk}</m> können wir aussagen, daß mindestens eine
+            von ihnen gleich 1 ist.</em> Nach <xref ref="jung-1921-eq-48" text="custom">(48)</xref>
+            Nr. <xref ref="jung-1921-section-7" text="custom">7</xref> ist nämlich
+            <!-- Original: (76) -->
+            <md xml:id="jung-1921-eq-76" number="yes">
+                \beta_1 b_{1k} + \beta_2 b_{2k} + \cdots + \beta_\varrho b_{\varrho k} = 2 - b_{kk}.
+            </md>
+            Wir setzen
+            <!-- Original: (77) -->
+            <md xml:id="jung-1921-eq-77" number="yes">
+                2 - b_{kk} = c_k.
+            </md>
+            Ferner bezeichnen wir mit <m>\beta</m> und <m>c</m> diejenigen Systeme, die aus der
+            einen Horizontalreihe <m>\beta_1, \beta_2, \ldots, \beta_\varrho</m> und
+            <m>c_1, c_2, \ldots, c_\varrho</m> bestehen. Dann können wir
+            <xref ref="jung-1921-eq-76" text="custom">(76)</xref> in der Form schreiben:
+            <!-- Original: (78) -->
+            <md xml:id="jung-1921-eq-78" number="yes">
+                \beta b = c,
+            </md>
+            woraus folgt, da <m>a b = b a = 1</m>,
+            <!-- Original: (79) -->
+            <md xml:id="jung-1921-eq-79" number="yes">
+                \beta = c a.
+            </md>
+            Da die <m>a_{kl}</m> alle positiv sind und die <m>\beta_i</m> auch, so können
+            hiernach nicht alle <m>c</m> negativ oder Null sein. Also ist für mindestens ein
+            <m>k</m>
+            <md>
+                c_k = 2 - b_{kk} \gt 0,
+            </md>
+            <!-- page 184 (PDF 190) -->
+            also <m>b_{kk} \lt 2</m>. Aber es ist andererseits <m>b_{kk} \gt 0</m>, so daß, wie
+            behauptet, mindestens ein <m>b_{kk}</m> gleich 1 ist.
+        </p>
+    </section>
+
+    <!-- Original: 9. -->
+    <section xml:id="jung-1921-section-9">
+        <title>Über die Kurven <m>\mathfrak{B}_i</m></title>
+
+        <p>
+            Die Substitution oder genauer die Substitutionen, durch die wir die Stelle <m>S</m>
+            aufgelöst haben, wird, wie wir in Nr.
+            <xref ref="jung-1921-section-3" text="custom">3</xref> gesehen haben, schrittweise
+            aus einfachen quadratischen Transformationen aufgebaut. Wir wollen annehmen, daß wir
+            diesen Aufbau erst zum Teil vollzogen haben, und sehen, welche Änderung eintritt, wenn
+            wir einen Schritt weitergehen und eine der neuen Stellen, etwa eine Stelle
+            <m>(r - 1)</m>-ter Ordnung, durch eine quadratische Transformation in unendlich viele
+            Stellen <m>r</m>-ter Ordnung verwandeln. Durch die schon ausgeführten
+            Transformationen seien die <m>(k - 1)</m> Primteiler zweiter Art
+            <md>
+                \mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_{k-1}
+            </md>
+            in Kurven verwandelt.
+        </p>
+
+        <p>
+            Es sei <m>S'</m> die Stelle <m>(r - 1)</m>-ter Ordnung, die wir in unendlich viele
+            Stellen <m>r</m>-ter Ordnung verwandeln wollen. Sie sei definiert durch die
+            <m>(r - 1)</m> ersten Gleichungspaare
+            <xref ref="jung-1921-eq-10" text="custom">(10)</xref> Nr.
+            <xref ref="jung-1921-section-3" text="custom">3</xref>. Wir setzen
+            <m>u_{r-1} = \lambda'</m>, <m>v_{r-1} = \mu'</m>, und es werde
+            <!-- Original: (80) -->
+            <md xml:id="jung-1921-eq-80" number="yes">
+                u = \lambda'^{\gamma_1} \mu'^{\delta_1} f_1(\lambda', \mu'), \qquad v = \lambda'^{\gamma_2} \mu'^{\delta_2} f_2(\lambda', \mu').
+            </md>
+        </p>
+
+        <p>
+            Es sind also <m>\lambda', \mu'</m> die Hilfsgrößen, durch die wir die Funktionen aus
+            <m>T</m> in der Umgebung von <m>S'</m> darstellen. Nach den Ergebnissen von Nr.
+            <xref ref="jung-1921-section-3" text="custom">3</xref> ist <m>\gamma_1 \gt 0</m>,
+            <m>\gamma_2 \gt 0</m>, <m>f_1(0, 0) \neq 0</m>, <m>f_2(0, 0) \neq 0</m>. Wir
+            unterscheiden zwei Fälle:
+        </p>
+
+        <p>
+            Fall 1. Es sei <m>\delta_1 \delta_2 = 0</m>, etwa <m>\delta_1 \geqq 0</m>,
+            <m>\delta_2 = 0</m>.
+        </p>
+
+        <p>
+            Fall 2. Es sei <m>\delta_1 \gt 0</m>, <m>\delta_2 \gt 0</m>.
+        </p>
+
+        <p>
+            Im Falle 1 geht durch <m>S'</m> eine Kurve <m>\mathfrak{B}_i</m>, nämlich die, deren
+            zugeordnete Funktion <m>\lambda'</m> ist. Sie sei bezeichnet mit
+            <m>\mathfrak{B}_{k-1}</m>.
+        </p>
+
+        <p>
+            Im Falle 2 gehen durch <m>S'</m> zwei der Kurven <m>\mathfrak{B}_i</m>, die durch
+            <m>\lambda' = 0</m> und durch <m>\mu' = 0</m> definiert sind. Sie mögen
+            <m>\mathfrak{B}_{k-1}</m> und <m>\mathfrak{B}_{k-2}</m> genannt werden.
+        </p>
+
+        <p>
+            Da sie sich in <m>S'</m> treffen, so ist
+            <m>(\mathfrak{B}_{k-1}, \mathfrak{B}_{k-2}) = 1</m>.
+        </p>
+
+        <p>
+            Wir wollen jetzt die Stelle <m>S'</m> in unendlich viele Stellen <m>r</m>-ter
+            Ordnung verwandeln durch die Transformationen
+            <md>
+                <mrow>\text{I. } \lambda' \amp = (a_r v_r + b_r) u_r, \amp \mu' \amp = (c_r v_r + d_r) u_r,</mrow>
+                <mrow>\text{II. } \lambda' \amp = (a_r + b_r v^{(r)}) u^{(r)}, \amp \mu' \amp = (c_r + d_r v^{(r)}) u^{(r)}.</mrow>
+            </md>
+            Die Substitution I soll gelten für <m>|v_r| \lt R</m>, und II für
+            <m>|v^{(r)}| \leqq \frac{1}{R}</m>, wo <m>R</m> eine positive Größe ist. Nach den
+            Betrachtungen im Anfang von Nr.
+            <xref ref="jung-1921-section-3" text="custom">3</xref>
+            <!-- page 185 (PDF 191) -->
+            erhalten wir auf die Art die ganze Umgebung von <m>S'</m>. Die Stellen <m>r</m>-ter
+            Ordnung, die aus <m>S'</m> auf diese Art hervorgehen, sind charakterisiert durch den
+            Wert, den <m>v_r</m> oder <m>v^{(r)}</m> dort annimmt. Wir wollen II nur verwenden
+            für die Umgebung von <m>v^{(r)} = 0</m>. Das können wir immer, da wir ja <m>R</m>
+            beliebig groß wählen dürfen. Wir setzen also in II einfach
+            <m>u^{(r)} = \lambda</m>, <m>v^{(r)} = \mu</m> und haben
+            <!-- Original: (81) -->
+            <md xml:id="jung-1921-eq-81" number="yes">
+                \lambda' = (a_r + b_r \mu) \lambda, \qquad \mu' = (c_r + d_r \mu) \lambda.
+            </md>
+            Es sei jetzt <m>S_0</m> irgendeine Stelle, die von der hierdurch definierten Stelle
+            <m>r</m>-ter Ordnung verschieden ist, und es habe dort <m>v_r</m> den Wert
+            <m>l_0</m>. Dann setzen wir <m>u_r = \lambda</m>, <m>v_r = l_0 + \mu</m> und haben
+            <!-- Original: (82) -->
+            <md xml:id="jung-1921-eq-82" number="yes">
+                \lambda' = \{(a_r l_0 + b_r) + a_r \mu\} \lambda, \qquad \mu' = \{(c_r l_0 + d_r) + c_r \mu\} \lambda.
+            </md>
+        </p>
+
+        <p>
+            Uns interessiert besonders die Stelle <m>r</m>-ter Ordnung, wo
+            <m>a_r l_0 + b_r = 0</m>, und die, wo <m>c_r l_0 + d_r = 0</m>. Diese seien
+            bezeichnet mit <m>S_1</m> und <m>S_2</m>. Sie sind voneinander verschieden, da die
+            Substitutionsdeterminante <m>a_r d_r - b_r c_r</m> nicht Null sein darf. Zu
+            <m>S_1</m> führt in leicht ersichtlicher Wahl der Bezeichnung die Substitution
+            <!-- Original: (83) -->
+            <md xml:id="jung-1921-eq-83" number="yes">
+                \lambda' = \lambda \mu, \qquad \mu' = (m_1 + k_1 \mu) \lambda \qquad (m_1 \neq 0)
+            </md>
+            und zu <m>S_2</m> die Substitution
+            <!-- Original: (84) -->
+            <md xml:id="jung-1921-eq-84" number="yes">
+                \lambda' = (m_2 + k_2 \mu) \lambda, \qquad \mu' = \lambda \mu \qquad (m_2 \neq 0).
+            </md>
+            Aus <xref ref="jung-1921-eq-80" text="custom">(80)</xref>,
+            <xref ref="jung-1921-eq-83" text="custom">(83)</xref>,
+            <xref ref="jung-1921-eq-84" text="custom">(84)</xref> folgt für die Umgebung von
+            <m>S_1</m>
+            <!-- Original: (85) -->
+            <md xml:id="jung-1921-eq-85" number="yes">
+                u = \lambda^{\gamma_1 + \delta_1} \mu^{\gamma_1} (m_1 + k_1 \mu)^{\delta_1} f_1, \qquad v = \lambda^{\gamma_2 + \delta_2} \mu^{\gamma_2} (m_1 + k_1 \mu)^{\delta_2} f_2
+            </md>
+            und für die Umgebung von <m>S_2</m>
+            <!-- Original: (86) -->
+            <md xml:id="jung-1921-eq-86" number="yes">
+                u = \lambda^{\gamma_1 + \delta_1} \mu^{\delta_1} (m_2 + k_2 \mu)^{\gamma_1} f_1, \qquad v = \lambda^{\gamma_2 + \delta_2} \mu^{\delta_2} (m_2 + k_2 \mu)^{\gamma_2} f_2.
+            </md>
+        </p>
+
+        <p>
+            Zunächst wird durch <m>\lambda = 0</m> eine Primkurve definiert. Diese geht durch alle
+            Stellen <m>r</m>-ter Ordnung, da ja <m>u</m> und <m>v</m> immer durch
+            <m>\lambda</m> teilbar sind und immer für <m>\lambda = 0</m> der Quotient
+            <m>\lambda'/\mu'</m> veränderlich bleibt. Aus dem letzten Umstande folgt, daß die für
+            die verschiedenen Stellen durch <m>\lambda = 0</m> definierte Primkurve immer dieselbe
+            ist. Diese Primkurve ist neu, da <m>\lambda'</m> und <m>\mu'</m> beide durch sie
+            teilbar sind, sie also in bezug auf <m>\lambda', \mu'</m> von der zweiten Art ist.
+            Wir bezeichnen sie mit <m>\mathfrak{B}_k</m>. Wir sagen von ihr, sie gehört zu der
+            Stelle <m>(r - 1)</m>-ter Ordnung <m>S'</m>, durch deren Auflösen sie entsteht. Für
+            das Weitere müssen wir die oben angegebenen beiden Fälle unterscheiden.
+        </p>
+
+        <p>
+            1. Fall. Es sei <m>\delta_2 = 0</m>, <m>\delta_1 \geqq 0</m>. Da immer
+            <m>\gamma_1 \gt 0</m>, <m>\gamma_2 \gt 0</m>, so wird für die Umgebung von
+            <m>S_1</m> durch <m>\mu = 0</m> eine Primkurve definiert. Da aber nach
+            <xref ref="jung-1921-eq-83" text="custom">(83)</xref> für <m>\mu = 0</m>
+            <m>\lambda'</m> verschwindet, nicht dagegen <m>\mu'</m>, so ist diese
+            Prim<!-- page 186 (PDF 192) -->kurve nichts anderes als <m>\mathfrak{B}_{k-1}</m>.
+            Man sieht, daß diese Kurve von den Stellen <m>r</m>-ter Ordnung nur die Stelle
+            <m>S_1</m> trifft. Das folgt aber auch schon daraus, daß <m>\mathfrak{B}_k</m> durch
+            alle hier definierten Stellen <m>r</m>-ter Ordnung geht. Ginge also
+            <m>\mathfrak{B}_{k-1}</m> außer durch <m>S_1</m> noch durch eine andere dieser
+            Stellen, so wäre <m>(\mathfrak{B}_{k-1}, \mathfrak{B}_k) \gt 1</m>, was ja unmöglich
+            ist. Durch die Stelle <m>S_2</m> geht im Falle 1 außer <m>\mathfrak{B}_k</m> keine
+            Primkurve <m>\mathfrak{B}_i</m>. Es geht überhaupt durch alle hier betrachteten
+            Stellen <m>r</m>-ter Ordnung außer durch <m>S_1</m> nur <m>\mathfrak{B}_k</m>. Das
+            kommt daher, daß der Faktor von <m>\lambda</m> in dem Ausdruck für <m>\lambda'</m> in
+            <xref ref="jung-1921-eq-82" text="custom">(82)</xref> nur für die Stelle <m>S_1</m>
+            verschwindet. Da andererseits <m>\mathfrak{B}_k</m> durch keine anderen Stellen geht
+            als durch die aus <m>S'</m> hervorgegangenen, so ist
+            <m>(\mathfrak{B}_k, \mathfrak{B}_i) = 0</m>, wenn <m>i \neq k - 1</m>.
+        </p>
+
+        <p>
+            Für die zu den vorhandenen Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_{k-1}</m> neu hinzukommende
+            Kurve <m>\mathfrak{B}_k</m> gilt also bei passender Wahl der Bezeichnung im Falle 1
+            <!-- Original: (87) -->
+            <md xml:id="jung-1921-eq-87" number="yes">
+                (\mathfrak{B}_k, \mathfrak{B}_{k-1}) = 1, \qquad (\mathfrak{B}_k, \mathfrak{B}_i) = 0 \quad \text{für} \quad i \neq k - 1.
+            </md>
+        </p>
+
+        <p>
+            2. Fall. In diesem Falle geht durch <m>S_1</m> außer <m>\mathfrak{B}_k</m> die Kurve
+            <m>\mathfrak{B}_{k-2}</m>. Ihre zugeordnete Funktion ist <m>\mu</m>. Denn für
+            <m>\mu = 0</m> wird nach <xref ref="jung-1921-eq-83" text="custom">(83)</xref>
+            <m>\lambda' = 0</m>, während <m>\mu'</m> veränderlich bleibt. Durch <m>S_2</m> geht
+            außer <m>\mathfrak{B}_k</m> die Kurve <m>\mathfrak{B}_{k-1}</m>, deren zugeordnete
+            Funktion <m>\mu</m> ist. Es wird nämlich, jetzt nach
+            <xref ref="jung-1921-eq-84" text="custom">(84)</xref>, <m>\mu' = 0</m> für
+            <m>\mu = 0</m>, während <m>\lambda'</m> veränderlich bleibt. Da wieder
+            <m>\mathfrak{B}_k</m> durch alle hier betrachteten Stellen <m>r</m>-ter Ordnung geht,
+            so können <m>\mathfrak{B}_{k-1}</m> und <m>\mathfrak{B}_{k-2}</m> durch keine dieser
+            Stellen gehen außer <m>\mathfrak{B}_{k-1}</m> durch <m>S_2</m> und
+            <m>\mathfrak{B}_{k-2}</m> durch <m>S_1</m>. Es wird also im Falle 2
+            <!-- Original: (88) -->
+            <md xml:id="jung-1921-eq-88" number="yes">
+                \begin{gathered}
+                (\mathfrak{B}_k, \mathfrak{B}_{k-1}) = 1, \qquad (\mathfrak{B}_k, \mathfrak{B}_{k-2}) = 1, \qquad (\mathfrak{B}_k, \mathfrak{B}_i) = 0,\\
+                \text{wenn } i \neq k - 1,\ k - 2.
+                \end{gathered}
+            </md>
+            Das letzte folgt genau wie im Falle 1. Außerdem ergibt sich, daß jetzt
+            <m>(\mathfrak{B}_{k-1}, \mathfrak{B}_{k-2}) = 0</m> in Bestätigung des
+            <xref ref="jung-1921-theorem-dritte-kurve" text="custom">Satzes</xref>, daß zwei der
+            Kurven <m>\mathfrak{B}_i</m>, die beide dieselbe dritte schneiden, sich nicht
+            treffen. <em>Es bleiben also durch die Transformation die Schnittpunktzahlen
+            <m>(\mathfrak{B}_i, \mathfrak{B}_l)</m> nicht ungeändert.</em>
+        </p>
+
+        <p>
+            Wenn wir erst einen Teil der quadratischen Transformationen ausgeführt haben, mit
+            denen wir die Stelle <m>S</m> auflösen wollen, und etwa <m>l</m> Primteiler zweiter
+            Art, <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_l</m>, in Kurven
+            verwandelt sind, so wollen wir setzen
+            <!-- Original: (89) -->
+            <md xml:id="jung-1921-eq-89" number="yes">
+                (\mathfrak{B}_m, \mathfrak{B}_i) = -b_{mi}^{(\varrho - l)},
+            </md>
+            so daß <m>b_{mi}^{(0)}</m> mit dem oben definierten <m>b_{mi}</m> identisch ist. Das
+            quadratische System der <m>b_{mi}^{(\varrho - l)}</m> das mit
+            <m>b^{(\varrho - l)}</m> bezeichnet sei, besteht nur aus <m>l^2</m> Größen. Da für
+            die <m>l</m> Kurven <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_l</m>
+            genau dasselbe gelten muß wie für die
+            <!-- page 187 (PDF 193) -->
+            <m>\varrho</m> Kurven <m>\mathfrak{B}_i</m>, so ist die Determinante von
+            <m>b^{(\varrho - l)}</m> gleich 1. Das reziproke System von <m>b^{(\varrho - l)}</m>
+            sei mit <m>a^{(\varrho - l)}</m> bezeichnet. Es ist dann nach dem in der vorigen
+            Nummer Bewiesenen <m>a_{mi}^{(\varrho - l)}</m> gleich der Potenz von
+            <m>\mathfrak{B}_m</m>, die in <m>\mathsf{B}_i(u, v; \tau_i')</m> enthalten ist. Diese
+            Zahl ist aber allein abhängig von den Eichfunktionen <m>\mathsf{B}_m</m> und
+            <m>\mathsf{B}_i</m>. Man erhält daher das System <m>a^{(\varrho - l)}</m> aus dem
+            System <m>a</m>, indem man die letzten <m>\varrho - l</m> Zeilen und Spalten
+            fortstreicht. Mit anderen Worten, es ist
+            <!-- Original: (90) -->
+            <md xml:id="jung-1921-eq-90" number="yes">
+                a_{mi}^{(\varrho - l)} = a_{mi} \qquad (m, i = 1, 2, \ldots l).
+            </md>
+            Die Determinanten der Systeme <m>a^{(\varrho - l)}</m> sind auch alle gleich 1.
+        </p>
+
+        <p>
+            Da die Systeme <m>a^{(\varrho - l)}</m> und <m>b^{(\varrho - l)}</m> reziprok
+            zueinander sind und ihre Determinanten gleich 1, so ist
+            <m>b_{ll}^{(\varrho - l)}</m> gleich der Unterdeterminante des Elementes
+            <m>a_{ll}^{(\varrho - l)}</m> im Systeme <m>a^{(\varrho - l)}</m>, also gleich der
+            Determinante von <m>a^{(\varrho - l + 1)}</m>, d. h. gleich 1. Wir haben also:
+        </p>
+
+        <!-- Original: unlabelled statement set in italics (PDF 193) -->
+        <theorem xml:id="jung-1921-theorem-reihenfolge">
+            <statement>
+                <p>
+                    Sind die Kurven <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_\varrho</m>
+                    in der Reihenfolge geordnet, wie sie entstehen, so ist
+                    <!-- Original: (91) -->
+                    <md xml:id="jung-1921-eq-91" number="yes">
+                        b_{ll}^{(\varrho - l)} = 1.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Es sei jetzt <m>A</m> ein ganzer Divisor erster Art, der durch <m>S</m> geht, und es
+            sei
+            <!-- Original: (92) -->
+            <md xml:id="jung-1921-eq-92" number="yes">
+                s A = \mathfrak{B}_1^{q_1} \mathfrak{B}_2^{q_2} \ldots \mathfrak{B}_\varrho^{q_\varrho}.
+            </md>
+            Wir betrachten <m>A</m> in der Umgebung der Stelle <m>S'</m>, zu der wir durch die
+            Substitution <xref ref="jung-1921-eq-80" text="custom">(80)</xref> kommen. Es wird
+            für die Umgebung von <m>S'</m>
+            <!-- Original: (93) -->
+            <md xml:id="jung-1921-eq-93" number="yes">
+                A = \mathfrak{B}_1^{q_1} \mathfrak{B}_2^{q_2} \ldots \mathfrak{B}_{k-1}^{q_{k-1}} \mathfrak{A}^{(\varrho - k)},
+            </md>
+            wo <m>\mathfrak{B}_i</m> die zugeordnete Funktion der Kurve <m>\mathfrak{B}_i</m> sein
+            soll und wo <m>\mathfrak{A}^{(\varrho - k)}</m> die zugeordnete Funktion einer ganzen
+            Kurve <m>\mathfrak{A}^{(\varrho - k)}</m> ist, die keine der Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_{k-1}</m> als Faktor
+            enthält. Die Kurven <m>\mathfrak{B}_k, \ldots, \mathfrak{B}_\varrho</m> fehlen
+            natürlich in <xref ref="jung-1921-eq-93" text="custom">(93)</xref>, da sie ja noch
+            Primteiler zweiter Art sind und erst bei weiterer Auflösung der Stelle <m>S</m> zu
+            Kurven werden. Es seien in <m>\mathfrak{A}^{(\varrho - k)}</m>, das eine ganze
+            rationale Funktion von <m>\lambda', \mu'</m> ist, die Glieder niedrigster Dimension
+            von der <m>s^{(k)}</m>-ten Dimension. Die Kurve <m>\mathfrak{A}^{(\varrho - k)} = 0</m>
+            habe also im Punkte <m>\lambda' = \mu' = 0</m> einen <m>s^{(k)}</m>-fachen Punkt. Wir
+            unterscheiden die beiden Fälle wie oben:
+        </p>
+
+        <p>
+            Fall 1. Es ist <m>\mathfrak{B}_{k-1} = \lambda'</m>, <m>\mathfrak{B}_i = 1</m> für
+            <m>i = 1, 2, \ldots, k - 2</m>. Führen wir daher die Substitution
+            <xref ref="jung-1921-eq-82" text="custom">(82)</xref> in
+            <xref ref="jung-1921-eq-93" text="custom">(93)</xref> aus, so wird <m>A</m> durch die
+            <m>(q_{k-1} + s^{(k)})</m>-te Potenz von <m>\lambda</m> teilbar. Da aber
+            <m>\lambda</m> nach der Transformation die zugeordnete Funktion von
+            <m>\mathfrak{B}_k</m> ist, so enthält <m>A</m> die Kurve <m>\mathfrak{B}_k</m> in der
+            Potenz <m>(q_{k-1} + s^{(k)})</m>, d. h. es ist <m>q_k = q_{k-1} + s^{(k)}</m> oder
+            <!-- Original: (94) -->
+            <md xml:id="jung-1921-eq-94" number="yes">
+                s^{(k)} = q_k - q_{k-1}.
+            </md>
+            <!-- page 188 (PDF 194) -->
+            Wegen der im Falle 1 geltenden Gleichungen
+            <xref ref="jung-1921-eq-87" text="custom">(87)</xref> und wegen
+            <xref ref="jung-1921-eq-91" text="custom">(91)</xref> können wir diese Gleichung
+            unter Benutzung der Bezeichnung <xref ref="jung-1921-eq-89" text="custom">(89)</xref>
+            auch schreiben
+            <!-- Original: (95) -->
+            <md xml:id="jung-1921-eq-95" number="yes">
+                s^{(k)} = b_{k1}^{(\varrho - k)} q_1 + b_{k2}^{(\varrho - k)} q_2 + \cdots + b_{k,k-1}^{(\varrho - k)} q_{k-1} + b_{kk}^{(\varrho - k)} q_k.
+            </md>
+        </p>
+
+        <p>
+            Fall 2. Es ist jetzt <m>\mathfrak{B}_{k-1} = \lambda'</m>,
+            <m>\mathfrak{B}_{k-2} = \mu'</m>. Statt
+            <xref ref="jung-1921-eq-94" text="custom">(94)</xref> erhalten wir daher
+            <md>
+                s^{(k)} = q_k - q_{k-1} - q_{k-2}.
+            </md>
+            Da jetzt die Gleichungen <xref ref="jung-1921-eq-88" text="custom">(88)</xref>
+            gelten, so folgt wiederum die Gleichung
+            <xref ref="jung-1921-eq-95" text="custom">(95)</xref>.
+        </p>
+
+        <p>
+            Wir geben noch an, wie man die Stellen der Kurve <m>\mathfrak{B}_l</m> bestimmen
+            kann, wo sie die anderen Kurven <m>\mathfrak{B}_i</m> trifft oder irgendeine
+            Primkurve <m>\mathfrak{P}</m>.
+        </p>
+
+        <p>
+            Wir setzen
+            <!-- Original: (96) -->
+            <md xml:id="jung-1921-eq-96" number="yes">
+                B_i = \mathsf{B}_1^{b_{i1}}(\tau_1') \mathsf{B}_2^{b_{i2}}(\tau_2') \ldots \mathsf{B}_\varrho^{b_{i\varrho}}(\tau_\varrho');
+            </md>
+            es ist <m>B_i</m> genau durch die erste Potenz von <m>\mathfrak{B}_i</m> teilbar und
+            enthält keine der anderen <m>\mathfrak{B}_k</m>. Es ist
+            <!-- Original: (97) -->
+            <md xml:id="jung-1921-eq-97" number="yes">
+                \left\{
+                \begin{aligned}
+                \{B_i\}_{\mathfrak{B}_l = 0} \amp = \text{konst}, \text{ wenn } (\mathfrak{B}_i, \mathfrak{B}_l) = 0,\\
+                \amp = \frac{g_{il}(\tau_l)}{\tau_l - \tau_l'}, \text{ wenn } (\mathfrak{B}_i, \mathfrak{B}_l) = 1.
+                \end{aligned}
+                \right.
+            </md>
+            Hier ist <m>g_{il}</m> eine lineare Funktion von <m>\tau_l</m>, die auch konstant sein
+            kann. Die Nullstelle von <m>g_{il}/(\tau_l - \tau_l')</m> gibt die Stelle von
+            <m>\mathfrak{B}_l</m>, wo <m>\mathfrak{B}_i</m> und <m>\mathfrak{B}_l</m> einander
+            treffen.
+        </p>
+
+        <p>
+            Es sei jetzt <m>P</m> ein Primteiler und <m>\mathfrak{P}</m> die ihm entsprechende
+            Kurve. Es sei
+            <md>
+                s P = \mathfrak{B}_1^{p_1} \mathfrak{B}_2^{p_2} \ldots \mathfrak{B}_\varrho^{p_\varrho}
+            </md>
+            und
+            <md>
+                (r_1, r_2, \ldots, r_\varrho) = (p_1, p_2, \ldots, p_\varrho) b.
+            </md>
+            Dann setzen wir
+            <!-- Original: (98) -->
+            <md xml:id="jung-1921-eq-98" number="yes">
+                B_P = \mathsf{B}_1^{r_1}(\tau_1') \mathsf{B}_2^{r_2}(\tau_2') \ldots \mathsf{B}_\varrho^{r_\varrho}(\tau_\varrho'),
+            </md>
+            so daß <m>B_P</m> die Kurven <m>\mathfrak{B}_i</m> in derselben Potenz enthält wie
+            <m>P</m>. Es wird
+            <!-- Original: (99) -->
+            <md xml:id="jung-1921-eq-99" number="yes">
+                \left\{\frac{P}{B_P}\right\}_{\mathfrak{B}_l = 0} = \frac{g_l(\tau_l)}{(\tau_l - \tau_l')^{r_l}},
+            </md>
+            wo <m>g_l</m> eine ganze rationale Funktion von <m>\tau_l</m> höchstens vom Grade
+            <m>r_l</m> ist. Die <m>r_l</m> Nullstellen der in
+            <xref ref="jung-1921-eq-99" text="custom">(99)</xref> rechts stehenden Funktion geben
+            die Stellen von <m>\mathfrak{B}_l</m>, wo <m>\mathfrak{B}_l</m> die Kurve
+            <m>\mathfrak{P}</m> trifft.
+        </p>
+    </section>
+
+    <!-- Original: 10. -->
+    <section xml:id="jung-1921-section-10">
+        <title>Die Transformation von <m>a</m> und <m>b</m> in Einheitssysteme</title>
+
+        <!-- page 189 (PDF 195) -->
+        <p>
+            Die <m>\varrho</m> Kurven <m>\mathfrak{B}_i</m> denken wir uns so geordnet, daß
+            <m>b_{\varrho\varrho} = 1</m> ist. Es sei dann <m>g_1</m> das System von
+            <m>\varrho^2</m> Elementen, das aus dem Einheitssystem dadurch hervorgeht, daß in der
+            letzten Kolonne an denjenigen Stellen die Nullen durch eine 1 ersetzt werden, wo in
+            <m>b</m> die Zahl <m>-1</m> steht. <m>h_1</m> sei das zu <m>g_1</m> reziproke System.
+            Es entsteht aus <m>g_1</m>, indem man die Einsen außerhalb der Diagonale durch
+            <m>-1</m> ersetzt. Es stimmt also die <m>\varrho</m>-te Spalte von <m>h_1</m> mit der
+            von <m>b</m> überein, während im übrigen <m>h_1</m> das Einheitssystem ist.
+        </p>
+
+        <p>
+            Wir setzen
+            <!-- Original: (100) -->
+            <md xml:id="jung-1921-eq-100" number="yes">
+                g_1 b \bar{g}_1 = b^{(1)}, \qquad \bar{h}_1 a h_1 = a^{(1)},
+            </md>
+            wo durch Überstreichen eines Systems wie üblich ausgedrückt wird, daß
+            Horizontalreihen und Vertikalreihen zu vertauschen sind. Es ist <m>h_1</m> reziprok
+            zu <m>g_1</m>, also auch <m>\bar{h}_1</m> zu <m>\bar{g}_1</m> und daher
+            <!-- Original: (101) -->
+            <md xml:id="jung-1921-eq-101" number="yes">
+                a^{(1)} b^{(1)} = 1.
+            </md>
+            Zufolge der Wahl von <m>g_1</m> enthält <m>b^{(1)}</m> in der letzten Zeile und
+            letzten Kolonne nur Nullen bis auf das Diagonalglied, das 1 ist. Dasselbe gilt von
+            <m>a^{(1)}</m>, da <m>a^{(1)}</m> reziprok zu <m>b^{(1)}</m> ist. Infolge der Wahl von
+            <m>h_1</m> unterscheidet sich <m>a^{(1)}</m> von <m>a</m> nur in den Elementen der
+            letzten Zeile und letzten Kolonne. Lassen wir also in <m>a^{(1)}</m> die letzte Zeile
+            und Kolonne fort, so bedeuten in dem entstehenden System von <m>(\varrho - 1)^2</m>
+            Elementen die Elemente nach wie vor die Zahlen der Schnittpunkte der Kurven
+            <m>\mathsf{B}_k(u, v; \tau_k') = 0</m> und <m>\mathsf{B}_l(u, v; \tau_l'') = 0</m> im
+            Punkte <m>u = v = 0</m>. Nur fehlt jetzt <m>\mathsf{B}_\varrho</m>. Es steht also das
+            System <m>a^{(1)}</m> zu den <m>\varrho - 1</m> Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_{\varrho-1}</m> in derselben
+            Beziehung wie das ursprüngliche System <m>a</m> zu den <m>\varrho</m> Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots \mathfrak{B}_\varrho</m>. Das entsprechende
+            gilt dann auch von <m>b^{(1)}</m>, das als reziprokes System von <m>a^{(1)}</m>
+            eindeutig bestimmt ist. Nach den Ergebnissen von Nr.
+            <xref ref="jung-1921-section-9" text="custom">9</xref> kommt also der Übergang von
+            <m>a</m> und <m>b</m> zu <m>a^{(1)}</m> und <m>b^{(1)}</m> darauf hinaus, daß wir von
+            den quadratischen Transformationen, die die Stelle <m>S</m> auflösen, diejenigen
+            fortlassen, die den Primteiler <m>\mathfrak{B}_\varrho</m> zweiter Art in eine Kurve
+            verwandeln. Die übrigbleibenden Transformationen liefern dann nur noch die Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_{\varrho-1}</m>. Dies
+            Verfahren können wir fortsetzen. Es besteht also darin, daß wir die angewandten
+            Transformationen, die aus quadratischen zusammengesetzt sind, wieder rückwärts
+            abbauen. Dies geschieht in folgender Weise.
+        </p>
+
+        <p>
+            Da <m>b^{(1)}</m>, nach Fortlassung der letzten Zeile und Spalte, zu den
+            <m>\varrho - 1</m> Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_{\varrho-1}</m> in derselben
+            Beziehung steht wie <m>b</m> zu den <m>\varrho</m> Kurven <m>\mathfrak{B}_i</m>, so
+            hat auch <m>b^{(1)}</m> die wesentlichen Eigenschaften von <m>b</m>. Es
+            <!-- page 190 (PDF 196) -->
+            stehen also in <m>b^{(1)}</m> außerhalb der Diagonale nur Nullen oder <m>-1</m> und
+            in der Diagonale positive ganze Zahlen, und zwar ist von den <m>(\varrho - 1)</m>
+            ersten Elementen der Diagonale mindestens eins gleich 1. Die Bezeichnung sei so
+            gewählt, daß
+            <md>
+                b_{\varrho-1, \varrho-1}^{(1)} = 1
+            </md>
+            ist. Unter <m>g_2</m> verstehen wir das System von <m>\varrho^2</m> Elementen, das aus
+            dem Einheitssystem dadurch hervorgeht, daß in der vorletzten Vertikalreihe dort die
+            Nullen durch 1 ersetzt werden, wo in <m>b^{(1)}</m> die Zahl <m>-1</m> steht. Es sei
+            <m>h_2</m> das zu <m>g_2</m> reziproke System. Es entsteht aus <m>g_2</m>, indem man
+            überall <m>+1</m> statt <m>-1</m> schreibt. Wir setzen
+            <!-- Original: (102) -->
+            <md xml:id="jung-1921-eq-102" number="yes">
+                g_2 b^{(1)} \bar{g}_2 = b^{(2)}, \qquad \bar{h}_2 a^{(1)} h_2 = a^{(2)},
+            </md>
+            so daß
+            <!-- Original: (103) -->
+            <md xml:id="jung-1921-eq-103" number="yes">
+                a^{(2)} b^{(2)} = 1.
+            </md>
+            Infolge der Wahl des Systems <m>g_2</m> sind in <m>b^{(2)}</m> die Elemente der
+            beiden letzten Spalten und Zeilen die des Einheitssystems. Da <m>a^{(2)}</m> das
+            reziproke zu <m>b^{(2)}</m> ist, so gilt für <m>a^{(2)}</m> dasselbe. Die übrigen
+            <m>(\varrho - 2)^2</m> Elemente von <m>a^{(2)}</m> stimmen wieder mit denen von
+            <m>a</m> überein. Es stehen die Systeme von <m>(\varrho - 2)^2</m> Elementen, die aus
+            <m>a^{(2)}</m> und <m>b^{(2)}</m> hervorgehen, zu den Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_{\varrho-2}</m> in derselben
+            Beziehung, wie die Systeme <m>a, b</m> zu den <m>\varrho</m> Kurven
+            <m>\mathfrak{B}_i</m>. Und die Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_{\varrho-2}</m> entstehen
+            wieder dadurch, daß die Stelle <m>S</m> durch eine Reihe von quadratischen
+            Funktionen aufgelöst wird. Es steht also auch in <m>b^{(2)}</m> außerhalb der
+            Diagonale nur Null und <m>-1</m> und von den <m>\varrho - 2</m> ersten
+            Diagonalgliedern ist mindestens eins gleich 1.
+        </p>
+
+        <p>
+            In der angegebenen Weise können wir fortfahren und nach <m>(\varrho - 1)</m>
+            Schritten sind die Systeme <m>a</m> und <m>b</m> in das Einheitssystem verwandelt. Die
+            benutzten Transformationssysteme seien
+            <!-- Original: (104) -->
+            <md xml:id="jung-1921-eq-104" number="yes">
+                g_1, g_2, \ldots, g_{\varrho-1}; \qquad h_1, h_2, \ldots, h_{\varrho-1},
+            </md>
+            wo <m>h_i</m> das reziproke zu <m>g_i</m> sein soll. Es wird
+            <!-- Original: (105) -->
+            <md xml:id="jung-1921-eq-105" number="yes">
+                \left\{
+                \begin{aligned}
+                \amp g_1 b \bar{g}_1 = b^{(1)}, \quad g_2 b^{(1)} \bar{g}_2 = b^{(2)}, \quad \ldots, \quad g_{\varrho-1} b^{(\varrho-2)} \bar{g}_{\varrho-1} = b^{(\varrho-1)} = 1,\\
+                \amp \bar{h}_1 a h_1 = a^{(1)}, \quad \bar{h}_2 a^{(1)} h_2 = a^{(2)}, \quad \ldots, \quad \bar{h}_{\varrho-1} a^{(\varrho-2)} h_{\varrho-1} = a^{(\varrho-1)} = 1.
+                \end{aligned}
+                \right.
+            </md>
+            Setzen wir also
+            <!-- Original: (106) -->
+            <md xml:id="jung-1921-eq-106" number="yes">
+                g = g_{\varrho-1} g_{\varrho-2} \cdots g_1, \qquad h = h_1 h_2 \ldots h_{\varrho-1},
+            </md>
+            so schließen wir aus <xref ref="jung-1921-eq-105" text="custom">(105)</xref>
+            <!-- Original: (107) -->
+            <md xml:id="jung-1921-eq-107" number="yes">
+                g b \bar{g} = 1, \qquad \bar{h} a h = 1,
+            </md>
+            oder, da <m>g h = 1</m>,
+            <!-- Original: (108) -->
+            <md xml:id="jung-1921-eq-108" number="yes">
+                b = h \bar{h}, \qquad a = \bar{g} g.
+            </md>
+            <!-- page 191 (PDF 197) -->
+            Da die Systeme <m>g_i, h_i</m> alle die Determinante 1 haben, so gilt dasselbe von
+            <m>g</m> und <m>h</m>, also ist auch
+            <!-- Original: (109) -->
+            <md xml:id="jung-1921-eq-109" number="yes">
+                |a| = |b| = 1,
+            </md>
+            wie schon oben angegeben.
+        </p>
+
+        <p>
+            Wir hatten gesetzt (<xref ref="jung-1921-eq-77" text="custom">(77)</xref>, Nr.
+            <xref ref="jung-1921-section-8" text="custom">8</xref>)
+            <!-- Original: (110) -->
+            <md xml:id="jung-1921-eq-110" number="yes">
+                2 - b_{kk} = c_k, \qquad (\beta_1, \beta_2, \ldots, \beta_\varrho) = \beta, \qquad (c_1, c_2, \ldots, c_\varrho) = c<!-- The first subscript of b_{kk} is damaged in the print. -->
+            </md>
+            und es bestand die Gleichung <xref ref="jung-1921-eq-78" text="custom">(78)</xref>,
+            Nr. <xref ref="jung-1921-section-8" text="custom">8</xref>, nämlich
+            <!-- Original: (111) -->
+            <md xml:id="jung-1921-eq-111" number="yes">
+                \beta b = c.
+            </md>
+            Wegen <xref ref="jung-1921-eq-108" text="custom">(108)</xref> folgt hieraus
+            <!-- Original: (112) -->
+            <md xml:id="jung-1921-eq-112" number="yes">
+                \beta h = c \bar{g}.
+            </md>
+            Für <m>c \bar{g}</m> ergibt sich ein sehr einfacher Wert. Wir setzen zunächst
+            <!-- Original: (113) -->
+            <md xml:id="jung-1921-eq-113" number="yes">
+                c^{(1)} = c \bar{g}_1, \qquad c^{(2)} = c^{(1)} \bar{g}_2, \qquad \ldots, \qquad c^{(\varrho-1)} = c^{(\varrho-2)} \bar{g}_{\varrho-1}.
+            </md>
+        </p>
+
+        <p>
+            Nun lautet die <m>i</m>-te Zeile in <m>g_1</m>
+            <!-- Original: (114) -->
+            <md xml:id="jung-1921-eq-114" number="yes">
+                0, 0, \ldots, 0, 1, 0, \ldots, -b_{i\varrho},
+            </md>
+            wo die 1 an <m>i</m>-ter Stelle steht. Daher ist die <m>i</m>-te Zeile in
+            <m>g_1 b</m>
+            <!-- Original: (115) -->
+            <md xml:id="jung-1921-eq-115" number="yes">
+                b_{i1} - b_{i\varrho} b_{\varrho 1}, \quad b_{i2} - b_{i\varrho} b_{\varrho 2}, \quad \ldots, \quad b_{ii} - b_{i\varrho} b_{\varrho i}, \quad \ldots, \quad b_{i\varrho} - b_{i\varrho} b_{\varrho\varrho}.
+            </md>
+            Ferner ist <xref ref="jung-1921-eq-113" text="custom">(113)</xref> auch die
+            <m>i</m>-te Kolonne von <m>\bar{g}_1</m>. Wir erhalten also das <m>i</m>-te Element
+            der <m>i</m>-ten Zeile von <m>g_1 b \bar{g}_1 = b^{(1)}</m>, also das Element
+            <m>b_{ii}^{(1)}</m> durch Multiplikation der beiden Reihen
+            <xref ref="jung-1921-eq-114" text="custom">(114)</xref> und
+            <xref ref="jung-1921-eq-115" text="custom">(115)</xref>. Daher ist
+            <md>
+                b_{ii}^{(1)} = b_{ii} - b_{i\varrho} b_{\varrho i} - b_{i\varrho} (b_{i\varrho} - b_{i\varrho} b_{\varrho\varrho}).
+            </md>
+            Da <m>b_{i\varrho} = b_{\varrho i}</m> und <m>b_{\varrho\varrho} = 1</m>, so folgt
+            <md>
+                b_{ii}^{(1)} = b_{ii} - b_{i\varrho}^2,
+            </md>
+            also
+            <!-- Original: (116) -->
+            <md xml:id="jung-1921-eq-116" number="yes">
+                2 - b_{ii}^{(1)} = 2 - b_{ii} + b_{i\varrho}^2.
+            </md>
+            Andererseits folgt aus der ersten der Gleichungen
+            <xref ref="jung-1921-eq-113" text="custom">(113)</xref> wegen
+            <xref ref="jung-1921-eq-114" text="custom">(114)</xref>
+            <md>
+                c_i^{(1)} = c_i - b_{i\varrho} c_\varrho,
+            </md>
+            oder, da <m>c_i = 2 - b_{ii}</m>, <m>c_\varrho = 2 - b_{\varrho\varrho} = 1</m>,
+            <!-- Original: (117) -->
+            <md xml:id="jung-1921-eq-117" number="yes">
+                c_i^{(1)} = 2 - b_{ii} - b_{i\varrho}.
+            </md>
+            Aber es ist <m>b_{i\varrho}</m> entweder 0 oder <m>-1</m> und so folgt aus
+            <xref ref="jung-1921-eq-116" text="custom">(116)</xref> und
+            <xref ref="jung-1921-eq-117" text="custom">(117)</xref>
+            <md>
+                c_i^{(1)} = 2 - b_{ii}^{(1)}.
+            </md>
+            Ebenso läßt sich beweisen, daß allgemein
+            <!-- Original: (118) -->
+            <md xml:id="jung-1921-eq-118" number="yes">
+                c_i^{(k)} = 2 - b_{ii}^{(k)},
+            </md>
+            <!-- page 192 (PDF 198) -->
+            so daß
+            <md>
+                c_i^{(\varrho-1)} = 2 - b_{ii}^{(\varrho-1)}.
+            </md>
+            Da aber das System <m>b^{(\varrho-1)} = 1</m> ist, so folgt
+            <md>
+                c_i^{(\varrho-1)} = 1.
+            </md>
+            Aus <xref ref="jung-1921-eq-113" text="custom">(113)</xref> folgt aber
+            <md>
+                c^{(\varrho-1)} = c \bar{g}.
+            </md>
+            Daher und wegen <xref ref="jung-1921-eq-112" text="custom">(112)</xref> ist
+            <!-- Original: (119) -->
+            <md xml:id="jung-1921-eq-119" number="yes">
+                \beta h = c \bar{g} = (1, 1, 1, \ldots, 1).
+            </md>
+        </p>
+
+        <p>
+            Das System <m>h</m> ist aus seinen Faktoren besonders einfach zu bilden. Es ist
+            nämlich die <m>k</m>-te Kolonne von <m>h</m> gleich der <m>k</m>-ten Kolonne von
+            <m>h_{\varrho-k+1}</m>. Bezeichnen wir das System, das aus <m>h_k</m> hervorgeht, wenn
+            wir die Einsen in der Diagonale durch Nullen ersetzen, mit <m>h_k'</m>, so lautet die
+            Behauptung
+            <!-- Original: (120) -->
+            <md xml:id="jung-1921-eq-120" number="yes">
+                h = 1 + h_1' + h_2' + \cdots + h_{\varrho-1}'.
+            </md>
+            Wir können dies durch den Schluß von <m>i</m> auf <m>i + 1</m> beweisen. Es ist nach
+            Definition von <m>h_k'</m>
+            <md>
+                h_k = 1 + h_k',
+            </md>
+            also im besonderen
+            <!-- Original: (121) -->
+            <md xml:id="jung-1921-eq-121" number="yes">
+                h_1 = 1 + h_1'.
+            </md>
+            Nun sei
+            <!-- Original: (122) -->
+            <md xml:id="jung-1921-eq-122" number="yes">
+                h_1 h_2 \ldots h_i = 1 + h_1' + h_2' + \cdots + h_i'.
+            </md>
+            Durch Multiplikation mit <m>h_{i+1} = 1 + h_{i+1}'</m> folgt
+            <md>
+                h_1 h_2 \ldots h_{i+1} = (1 + h_1' + h_2' + \cdots + h_i')(1 + h_{i+1}').
+            </md>
+            Da aber, wie man leicht sieht, <m>h_k' h_l' = 0</m> für <m>k \lt l</m>, so folgt
+            <md>
+                h_1 h_2 \ldots h_{i+1} = 1 + h_1' + \cdots + h_{i+1}'.
+            </md>
+            Wenn also die Gleichung <xref ref="jung-1921-eq-122" text="custom">(122)</xref> für
+            <m>i</m> gilt, gilt sie auch für <m>i + 1</m>. Da sie für <m>i = 1</m> richtig ist,
+            wie aus <xref ref="jung-1921-eq-121" text="custom">(121)</xref> folgt, so gilt sie
+            auch für <m>i = \varrho - 1</m>. Das gibt aber die Behauptung.
+        </p>
+
+        <p>
+            Es ist aber nach Definition die <m>k</m>-te Spalte von <m>h_{\varrho-k+1}</m> gleich
+            der <m>k</m>-ten Spalte von <m>b^{(\varrho-k)}</m>. Es ist daher die
+            <m>k</m>-Spalte<!-- As printed: "k-Spalte", where "k-te Spalte" is meant. --> von
+            <m>h_{\varrho-k+1}</m> und nach dem eben Bewiesenen auch die von <m>h</m> gleich
+            <md>
+                b_{1k}^{(\varrho-k)}, \quad b_{2k}^{(\varrho-k)}, \quad \ldots, \quad b_{k-1,k}^{(\varrho-k)}, \quad b_{k,k}^{(\varrho-k)}, \quad 0, \quad 0, \quad \ldots, \quad 0.
+            </md>
+            Ist daher das System <m>q</m> definiert durch
+            <md>
+                q = (q_1, q_2, \ldots, q_\varrho),
+            </md>
+            und setzen wir
+            <!-- Original: (123) -->
+            <md xml:id="jung-1921-eq-123" number="yes">
+                q h = s,
+            </md>
+            <!-- page 193 (PDF 199) -->
+            so wird
+            <!-- Original: (124) -->
+            <md xml:id="jung-1921-eq-124" number="yes">
+                s_k = q_1 b_{1k}^{(\varrho-k)} + q_2 b_{2k}^{(\varrho-k)} + \cdots + q_{k-1} b_{k-1,k}^{(\varrho-k)} + b_{kk}^{(\varrho-k)} q_k,<!-- The page shows a speck like a prime after the superscript of b_{k-1,k}, and a broken plus sign after it. -->
+            </md>
+            eine Gleichung, die wir weiter unten gebrauchen.
+        </p>
+
+        <p>
+            Die in dieser Nr. definierten Systeme <m>a^{(i)}</m>, <m>b^{(i)}</m> gehen aus den
+            gleichbezeichneten Systemen der vorigen Nr. dadurch hervor, daß man sie mit Reihen
+            des Einheitssystems zu Systemen von <m>\varrho^2</m> Elementen auffüllt.
+        </p>
+    </section>
+
+    <!-- Original: 11. -->
+    <section xml:id="jung-1921-section-11">
+        <title>Kurvenscharen</title>
+
+        <p>
+            Es seien <m>G_1, G_2, \ldots, G_\sigma</m> <m>(\sigma \geqq 2)</m> irgendwelche
+            Polynome in <m>x, y</m> ohne einen allen gemeinsamen Teiler. Wir setzen
+            <!-- Original: (125) -->
+            <md xml:id="jung-1921-eq-125" number="yes">
+                G = l_1 G_1 + l_2 G_2 + \cdots + l_\sigma G_\sigma,
+            </md>
+            wo die <m>l_i</m> von <m>x, y</m> unabhängige Parameter sein sollen. Die Gleichung
+            <m>G = 0</m> definiert dann eine lineare Kurvenschar in der <m>x y</m>-Ebene. Es sei
+            <m>G</m> in <m>x, y</m> vom Grade <m>(\alpha, \beta)</m>. Dann setzen wir
+            <!-- Original: (126) -->
+            <md xml:id="jung-1921-eq-126" number="yes">
+                G = A L^{-\alpha} M^{-\beta}, \qquad G_i = A_i L^{-\alpha} M^{-\beta},
+            </md>
+            wo <m>L</m> und <m>M</m> wie früher die Nenner von <m>x</m> und <m>y</m> bedeuten
+            sollen. Dann sind die Divisoren <m>A_i</m> alle untereinander und zu <m>A</m>
+            äquivalent, da sie zu <m>L^\alpha M^\beta</m> äquivalent sind. Wir setzen
+            <!-- Original: (127) -->
+            <md xml:id="jung-1921-eq-127" number="yes">
+                A = l_1 A_1 + l_2 A_2 + \cdots + l_\sigma A_\sigma.
+            </md>
+            Diese Gleichung ist nicht nur eine symbolische, sondern sie gilt für jede Stelle des
+            Körpers <m>T</m>, wenn wir unter den <m>A</m>, <m>A_i</m> die zugeordneten Funktionen
+            verstehen. Die Gesamtheit der durch
+            <xref ref="jung-1921-eq-127" text="custom">(127)</xref> definierten Divisoren
+            <m>A</m> heißt eine lineare Divisorenschar. Sie sei mit <m>\langle A \rangle</m>
+            bezeichnet.
+        </p>
+
+        <p>
+            Es sei <m>S</m> eine Stelle von <m>T</m>, durch die alle Primteiler <m>A_i</m> gehen.
+            Es heißt <m>S</m> ein Basis- oder Grundpunkt von <m>\langle A \rangle</m>. Wir
+            transformieren die Stelle <m>S</m> durch die im vorhergehenden besprochene
+            Substitution. Es sei
+            <!-- Original: (128) -->
+            <md xml:id="jung-1921-eq-128" number="yes">
+                s A = \mathfrak{B}_1^{q_1} \mathfrak{B}_2^{q_2} \ldots \mathfrak{B}_\varrho^{q_\varrho}
+            </md>
+            und
+            <!-- Original: (129) -->
+            <md xml:id="jung-1921-eq-129" number="yes">
+                A = \mathfrak{A} s A, \qquad A_i = \mathfrak{A}_i s A,
+            </md>
+            so daß
+            <!-- Original: (130) -->
+            <md xml:id="jung-1921-eq-130" number="yes">
+                \mathfrak{A} = l_1 \mathfrak{A}_1 + l_2 \mathfrak{A}_2 + \cdots + l_\sigma \mathfrak{A}_\sigma.
+            </md>
+            Ferner sei
+            <!-- Original: (131) -->
+            <md xml:id="jung-1921-eq-131" number="yes">
+                A' = l_1' A_1' + l_2' A_2' + \cdots + l_\sigma' A_\sigma', \qquad A' = \mathfrak{A}' s A.<!-- The A_i on the right of the first equation look primed on the page (see notes). -->
+            </md>
+            Wie Herr M. Noether gezeigt hat, kann man die Substitution immer so wählen, daß ein
+            mehrfacher Punkt, den ein Primteiler oder ein ganzer
+            <!-- page 194 (PDF 200) -->
+            Divisor ohne mehrfache Faktoren in <m>S</m> hat, vollkommen aufgelöst wird. Wir
+            können und wollen daher die Substitution so annehmen, daß die dem Divisor
+            <m>A A'</m> entsprechende Kurve <m>\mathfrak{A} \mathfrak{A}'</m> an keiner der aus
+            <m>S</m> hervorgehenden Stellen höherer Ordnung eine mehrfache Stelle hat. Dann
+            können sich die Kurven <m>\mathfrak{A}, \mathfrak{A}'</m>, d. h. zwei beliebige
+            Kurven der Schar <m>\langle \mathfrak{A} \rangle</m> an keiner der aus <m>S</m>
+            hervorgegangenen Stellen schneiden. Und es kann auch keine Kurve der Schar
+            <m>\langle \mathfrak{A} \rangle</m>, solange nicht die Parameter <m>l_i</m> speziell
+            gewählt sind, an einer der Stellen, die aus <m>S</m> hervorgehen, eine mehrfache
+            Stelle haben. Deuten wir durch den Index 0 an eine Größe an, daß nur der Beitrag der
+            Stelle <m>S</m> oder der aus <m>S</m> hervorgegangenen Stellen gemeint ist, so ist
+            also
+            <!-- Original: (132) -->
+            <md xml:id="jung-1921-eq-132" number="yes">
+                (\mathfrak{A}, \mathfrak{A}')_0 = 0, \qquad 2 \sigma_0(\mathfrak{A}) = 0.
+            </md>
+        </p>
+
+        <p>
+            Wir bestimmen die Zahl
+            <md>
+                n_0 = (A, A')_0
+            </md>
+            der Schnittpunkte zweier beliebigen Kurven der Schar <m>\langle A \rangle</m> in
+            <m>S</m>. Nach <xref ref="jung-1921-eq-45" text="custom">(45)</xref>, Nr.
+            <xref ref="jung-1921-section-7" text="custom">7</xref> wird
+            <!-- Original: (133) -->
+            <md xml:id="jung-1921-eq-133" number="yes">
+                n_0 = (\mathfrak{A}, \mathfrak{A}')_0 - (s A, s A),
+            </md>
+            also wegen <xref ref="jung-1921-eq-132" text="custom">(132)</xref> und
+            <xref ref="jung-1921-eq-128" text="custom">(128)</xref>
+            <!-- Original: (134) -->
+            <md xml:id="jung-1921-eq-134" number="yes">
+                n_0 = \sum q_k q_l b_{kl} = q b \bar{q},
+            </md>
+            wenn wir wieder unter <m>q</m> das aus der einen Zeile
+            <m>q_1, q_2, \ldots, q_\varrho</m> bestehende System verstehen und unter
+            <m>\bar{q}</m> das zu <m>q</m> adjungierte, also das aus der einen Spalte
+            <m>q_1, q_2, \ldots, q_\varrho</m> bestehende System. Nach
+            <xref ref="jung-1921-eq-108" text="custom">(108)</xref>, Nr.
+            <xref ref="jung-1921-section-10" text="custom">10</xref> wird
+            <md>
+                n_0 = q h \bar{h} \bar{q} = q h (\overline{q h}).
+            </md>
+            Setzen wir also
+            <!-- Original: (135) -->
+            <md xml:id="jung-1921-eq-135" number="yes">
+                q h = s,
+            </md>
+            so wird
+            <!-- Original: (136) -->
+            <md xml:id="jung-1921-eq-136" number="yes">
+                n_0 = s \bar{s} = s_1^2 + s_2^2 + \cdots + s_\varrho^2.
+            </md>
+        </p>
+
+        <p>
+            Wir bestimmen zweitens den Beitrag, den <m>S</m> zur Ordnung <m>2 \sigma_A</m> des
+            Divisors der mehrfachen Punkte einer allgemeinen Kurve <m>A</m> liefert. Der Beitrag
+            sei bezeichnet mit <m>2 d_0</m>. Nach
+            <xref ref="jung-1921-eq-47" text="custom">(47)</xref>, Nr.
+            <xref ref="jung-1921-section-7" text="custom">7</xref> ist
+            <!-- Original: (137) -->
+            <md xml:id="jung-1921-eq-137" number="yes">
+                2 d_0 = 2 \sigma_0(\mathfrak{A}) - (s A, s A) + (s A, \mathfrak{B})
+            </md>
+            oder wegen <xref ref="jung-1921-eq-26" text="custom">(26)</xref>, Nr.
+            <xref ref="jung-1921-section-5" text="custom">5</xref>,
+            <xref ref="jung-1921-eq-128" text="custom">(128)</xref>,
+            <xref ref="jung-1921-eq-132" text="custom">(132)</xref>,
+            <xref ref="jung-1921-eq-133" text="custom">(133)</xref>
+            <!-- Original: (138) -->
+            <md xml:id="jung-1921-eq-138" number="yes">
+                2 d_0 = n_0 - \sum q_k \beta_l b_{kl}.
+            </md>
+            Es ist
+            <md>
+                \sum q_k \beta_l b_{kl} = \beta b \bar{q} = \beta h \bar{h} \bar{q} = \beta h (\overline{q h}) = \beta h \bar{s}.
+            </md>
+            <!-- page 195 (PDF 201) -->
+            Wegen <xref ref="jung-1921-eq-119" text="custom">(119)</xref>, Nr.
+            <xref ref="jung-1921-section-10" text="custom">10</xref> wird also
+            <!-- Original: (139) -->
+            <md xml:id="jung-1921-eq-139" number="yes">
+                \sum q_k \beta_l b_{kl} = s_1 + s_2 + \cdots + s_\varrho.
+            </md>
+            Nach <xref ref="jung-1921-eq-136" text="custom">(136)</xref>,
+            <xref ref="jung-1921-eq-138" text="custom">(138)</xref>,
+            <xref ref="jung-1921-eq-139" text="custom">(139)</xref> wird
+            <!-- Original: (140) -->
+            <md xml:id="jung-1921-eq-140" number="yes">
+                2 d_0 = s_1(s_1 - 1) + s_2(s_2 - 1) + \cdots + s_\varrho(s_\varrho - 1).
+            </md>
+        </p>
+
+        <p>
+            Aus <xref ref="jung-1921-eq-136" text="custom">(136)</xref>,
+            <xref ref="jung-1921-eq-140" text="custom">(140)</xref> folgt: <em>Es ist die Zahl der
+            Schnittpunkte zweier allgemeiner Kurven der Schar <m>\langle A \rangle</m> in
+            <m>S</m> und der Beitrag von <m>S</m> zu der Ordnung des Divisors der mehrfachen
+            Punkte einer allgemeinen Kurve <m>A</m> gerade so groß, als ob die Kurven der Schar
+            <m>\langle A \rangle</m> statt der festen Stelle <m>S</m> <m>\varrho</m> getrennt
+            liegende gewöhnliche mehrfache Punkte mit beweglichen Tangenten hätten, und als ob
+            die Vielfachheit dieser Punkte <m>s_1, s_2, \ldots, s_\varrho</m> wäre.</em>
+        </p>
+
+        <p>
+            Die Zahlen <m>s_i</m> sind definiert durch
+            <xref ref="jung-1921-eq-135" text="custom">(135)</xref>, so daß <m>s_k</m> gegeben
+            ist durch <xref ref="jung-1921-eq-124" text="custom">(124)</xref>, Nr.
+            <xref ref="jung-1921-section-10" text="custom">10</xref>. Vergleichen wir dies mit
+            <xref ref="jung-1921-eq-95" text="custom">(95)</xref>, Nr.
+            <xref ref="jung-1921-section-9" text="custom">9</xref>, so folgt
+            <!-- Original: (141) -->
+            <md xml:id="jung-1921-eq-141" number="yes">
+                s_k = s^{(k)}.
+            </md>
+            Damit haben wir für die Zahlen <m>s_k</m> eine geometrische Bedeutung gewonnen. Denn
+            nach der Definition der <m>s^{(k)}</m> in Nr.
+            <xref ref="jung-1921-section-9" text="custom">9</xref> gilt folgendes. Es entstehe
+            die Kurve <m>\mathfrak{B}_k</m> durch Auflösen der Stelle <m>S'</m> und es sei
+            <md>
+                u = g(\lambda', \mu'), \qquad v = h(\lambda', \mu')
+            </md>
+            die Substitution, die zur Stelle <m>S'</m> führt. Wird durch diese Substitution
+            <md>
+                A = \lambda'^a \mu'^b \mathfrak{A}^{(\varrho-k)} = \lambda'^a \mu'^b \{l_1 \mathfrak{A}_1^{(\varrho-k)} + l_2 \mathfrak{A}_2^{(\varrho-k)} + \cdots + l_\sigma \mathfrak{A}_\sigma^{(\varrho-k)}\},<!-- The closing parenthesis of the last superscript is not visible on the page. -->
+            </md>
+            so haben die Kurven <m>\mathfrak{A}^{(\varrho-k)}</m> an der Stelle <m>S'</m> einen
+            <m>s_k</m>-fachen Punkt. Damit ist gezeigt, daß die <m>s_i</m> die Noetherschen
+            Zahlen sind, die die Art des Punktes <m>S</m> beschreiben. Der Punkt <m>S</m> selbst
+            ist danach ein <m>s_1</m>-facher Punkt der Kurven <m>A</m>.
+        </p>
+
+        <p>
+            Wir wollen noch sehen, in welcher Beziehung die Primteiler <m>\mathfrak{B}_1</m>,
+            <m>\mathfrak{B}_2, \ldots, \mathfrak{B}_\varrho</m> zu dem Verhalten der Kurven
+            <m>A</m> in <m>S</m> stehen.
+        </p>
+
+        <p>
+            Zunächst zeigen wir: Ist <m>\mathfrak{B}_0</m> ein Primteiler zweiter Art und werden
+            für <m>\mathfrak{B}_0 = 0</m> die Verhältnisse der <m>A_i</m> nicht konstant, so ist
+            <m>\mathfrak{B}_0</m> einer der Primteiler
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots \mathfrak{B}_\varrho</m>.
+        </p>
+
+        <p>
+            Nehmen wir an, diese Behauptung sei falsch, so bleibt <m>\mathfrak{B}_0</m> auch nach
+            Auflösung der Stelle <m>S</m> ein Primteiler zweiter Art, gehört also zu einer der
+            neuen aus <m>S</m> entstandenen Stellen. Sie heiße <m>S_1</m>. Sind
+            <m>\lambda, \mu</m> die Hilfsgrößen für die Umgebung von <m>S_1</m>, so werden
+            <m>\lambda</m> und <m>\mu</m> beide Null für <m>\mathfrak{B}_0 = 0</m>. Da aber die
+            Kurven <m>\mathfrak{A}_i</m>, die den Divisoren <m>A_i</m> entsprechen, durch keine
+            der neuen Stellen gleichzeitig gehen, so werden für <m>\lambda = \mu = 0</m> die
+            zugeordneten Funktionen <m>\mathfrak{A}_i(\lambda, \mu)</m> für die Stelle
+            <m>S_1</m> nicht sämtlich
+            <!-- page 196 (PDF 202) -->
+            Null. Es werden also die Verhältnisse der <m>\mathfrak{A}_i(\lambda, \mu)</m>, d. h.
+            die der <m>A_i(u, v)</m> für <m>\lambda = \mu = 0</m>, also für
+            <m>\mathfrak{B}_0 = 0</m>, doch konstant.
+        </p>
+
+        <p>
+            Wir beweisen zweitens einen Hilfssatz. Es seien
+            <m>\xi_1(\tau), \xi_2(\tau), \ldots, \xi_\sigma(\tau)</m> ganze rationale Funktionen
+            von <m>\tau</m> ohne gemeinsamen Teiler. Dann hat die Funktion
+            <md>
+                l_1 \xi_1(\tau) + l_2 \xi_2(\tau) + \cdots + l_\sigma \xi_\sigma(\tau),
+            </md>
+            wo die <m>l_i</m> von <m>\tau</m> unabhängige Parameter sein sollen, bei nicht
+            speziell gewählten <m>l_i</m> keine mehrfache Nullstelle. Denn eine solche Nullstelle
+            müßte den Gleichungen
+            <md>
+                <mrow>l_1 \xi_1(\tau) + l_2 \xi_2(\tau) + \cdots + l_\sigma \xi_\sigma(\tau) = 0,</mrow>
+                <mrow>l_1 \xi_1'(\tau) + l_2 \xi_2'(\tau) + \cdots + l_\sigma \xi_\sigma'(\tau) = 0</mrow>
+            </md>
+            genügen, wo durch den Akzent die Ableitung nach <m>\tau</m> angedeutet ist. Aus
+            diesen beiden Gleichungen können wir aber Gleichungen herleiten, die von <m>l_1</m>
+            oder von <m>l_2</m> oder von <m>l_3</m> usw. unabhängig sind. Die betreffende
+            Nullstelle müßte daher unabhängig von den <m>l_i</m> sein, so daß sie gemeinsame
+            Nullstelle der Funktionen <m>\xi_i</m> würde; das aber ist unmöglich, da die
+            <m>\xi_i</m> keinen gemeinsamen Faktor haben.
+        </p>
+
+        <p>
+            Nun können wir drittens zeigen, wie sich die Divisoren <m>A</m> in <m>S</m>
+            verhalten. Die Divisoren <m>A</m> haben in <m>S</m>, wie wir sahen, einen
+            <m>s_1</m>-fachen Punkt. Wir können annehmen, daß wenigstens in einem
+            <m>A_i(u, v)</m> das Glied mit <m>v^{s_1}</m> vorkommt. Sonst würden wir statt
+            <m>u, v</m> durch eine lineare homogene Transformation neue Hilfsgrößen einführen.
+            Der Koeffizient von <m>v^{s_1}</m> in <m>A_i</m> sei <m>k_i</m>. Dann können wir
+            setzen
+            <md>
+                A = (l_1 k_1 + l_2 k_2 + \cdots + l_\sigma k_\sigma)(v - v^{(1)})(v - v^{(2)}) \ldots (v - v^{(s_1)}) E_1(u, v),
+            </md>
+            wo die <m>v^{(i)}</m> nach steigenden Potenzen von <m>u</m> fortschreitende
+            Potenzreihen von <m>u</m> sind, die für <m>u = 0</m> verschwinden, und wo
+            <m>E_1</m> eine Einheit für die Stelle <m>u = v = 0</m> ist. Da die <m>k_i</m> nicht
+            alle Null sind, so ist bei nicht speziell gewählten <m>l_i</m> der erste Faktor von
+            <m>A</m> nicht Null und wir vereinigen ihn mit <m>E_1</m> zu <m>E</m>, so daß
+            <!-- Original: (142) -->
+            <md xml:id="jung-1921-eq-142" number="yes">
+                A = (v - v^{(1)})(v - v^{(2)}) \ldots (v - v^{(s_1)}) E(u, v).
+            </md>
+            Es sei etwa
+            <!-- Original: (143) -->
+            <md xml:id="jung-1921-eq-143" number="yes">
+                v^{(1)} = a_1 u^{\alpha_1} + a_2 u^{\alpha_2} + \cdots + a_\nu u^{\alpha_\nu} + \cdots.
+            </md>
+            Da die <m>A_i</m> keinen gemeinsamen Faktor haben, so können die Koeffizienten
+            <m>a_k</m> nicht sämtlich von den Parametern <m>l_i</m> unabhängig sein. Es sei
+            <m>a_\nu</m> der erste von den <m>l_i</m> wirklich abhängige Koeffizient. Wir setzen
+            dann
+            <!-- Original: (144) -->
+            <md xml:id="jung-1921-eq-144" number="yes">
+                v_1 = a_1 u^{\alpha_1} + a_2 u^{\alpha_2} + \cdots + a_{\nu-1} u^{\alpha_{\nu-1}} + t_1 u^{\alpha_\nu}.
+            </md>
+            Hierdurch wird ein zur Stelle <m>S</m> gehörender Primteiler zweiter Art
+            defi<!-- page 197 (PDF 203) -->niert. Er sei <m>\mathfrak{B}^{(1)}</m> genannt. Ich
+            behaupte, es ist <m>\mathfrak{B}^{(1)}</m> einer der Primteiler
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_\varrho</m>. Um das zu
+            beweisen, zeigen wir, daß für <m>\mathfrak{B}^{(1)} = 0</m> die Verhältnisse der
+            <m>A_i</m> nicht konstant werden. Es sei, nach steigenden Potenzen von <m>u</m>
+            geordnet,
+            <!-- Original: (145) -->
+            <md xml:id="jung-1921-eq-145" number="yes">
+                A(u, v_1) = \xi(t_1) u^\alpha + \cdots.
+            </md>
+            Ferner sei <m>A'</m> derjenige Divisor <m>A</m>, wo die <m>l_i</m> durch
+            <m>l_i'</m> ersetzt sind, und es sei
+            <md>
+                A'(u, v_1) = \xi'(t_1) u^\alpha + \cdots.
+            </md>
+            Dann ist
+            <md>
+                \left\{\frac{A}{A'}\right\}_{\mathfrak{B}^{(1)} = 0} = \frac{\xi(t_1)}{\xi'(t_1)}.
+            </md>
+            Aber aus <xref ref="jung-1921-eq-142" text="custom">(142)</xref>,
+            <xref ref="jung-1921-eq-143" text="custom">(143)</xref>,
+            <xref ref="jung-1921-eq-144" text="custom">(144)</xref> folgt, daß <m>\xi(t_1)</m>
+            und <m>\xi'(t_1)</m> die Faktoren
+            <md>
+                t_1 - a_\nu(l_1, l_2, \ldots, l_\sigma), \qquad t_1 - a_\nu(l_1', l_2', \ldots, l_\sigma')
+            </md>
+            haben, und da <m>a_\nu</m> von den <m>l_i</m> wirklich abhängt, so können sich diese
+            Faktoren nicht fortheben. Es wird also <m>A/A'</m> für <m>\mathfrak{B}^{(1)} = 0</m>
+            nicht konstant, also auch nicht die Verhältnisse der <m>A_i</m>.
+        </p>
+
+        <p>
+            Es sei etwa <m>\mathfrak{B}^{(1)}</m> mit <m>\mathfrak{B}_1</m> identisch. Der
+            Hauptnenner der Exponenten <m>\alpha_1, \ldots \alpha_\nu</m> sei wie früher
+            <m>\beta_1''</m> und er sei <m>\delta</m>-mal so groß wie der Hauptnenner der ersten
+            <m>\nu - 1</m> Exponenten <m>\alpha_i</m>. Wir setzen dann wie früher
+            <m>t_1^\delta = \tau_1</m>.
+        </p>
+
+        <p>
+            Unter den Reihen <m>v^{(2)}, v^{(3)}, \ldots</m> in
+            <xref ref="jung-1921-eq-142" text="custom">(142)</xref> kann keine vorkommen, die mit
+            <m>v^{(1)}</m> in den ersten <m>\nu</m> Gliedern übereinstimmt. Wäre das nämlich der
+            Fall, so würde <m>\xi(t_1)</m> in
+            <xref ref="jung-1921-eq-145" text="custom">(145)</xref> den Faktor
+            <m>t_1 - a_\nu</m> doppelt haben. Ist aber <m>A_i = u^\alpha \xi_i(t_1) + \cdots</m>,
+            so ist
+            <md>
+                \xi(t_1) = l_1 \xi_1(t_1) + \cdots + l_\sigma \xi_\sigma(t_1)
+            </md>
+            und nach dem Hilfssatze hat <m>\xi(t_1)</m> keinen mehrfachen Faktor, der von den
+            <m>l_i</m> abhängt. Daraus folgt auch, daß der Hauptnenner aller Exponenten
+            <m>\alpha_k</m> in <xref ref="jung-1921-eq-143" text="custom">(143)</xref> gleich
+            <m>\beta_1''</m> sein muß. In der Entwicklung
+            <xref ref="jung-1921-eq-143" text="custom">(143)</xref> gibt es also
+            <m>\beta_1'' - 1</m> konjugierte. Wir setzen
+            <md>
+                V_1 = (v - v^{(1)})(v - v^{(2)}) \ldots (v - v^{(\beta_1'')}) = \operatorname{Norm}(v - v^{(1)}),
+            </md>
+            wo <m>v^{(1)}, v^{(2)}, \ldots, v^{(\beta_1'')}</m> zueinander konjugiert sein
+            sollen. Wir nennen die Funktion <m>V_1</m> wegen ihrer Beziehung zu
+            <m>\mathfrak{B}_1</m> eine <em>Quelle von <m>\mathfrak{B}_1</m></em>. Sie steht zu der
+            Eichfunktion <m>\mathsf{B}_1</m> von <m>\mathfrak{B}_1</m> in folgender Beziehung:
+        </p>
+
+        <p>
+            Ist <m>v_0</m> irgendeine Potenzreihe von <m>u</m>, deren Koeffizienten von
+            <m>\tau_1</m> und von den <m>l_i</m> unabhängig sind, so ist
+            <m>\mathsf{B}_1(u, v_0)</m> genau durch dieselbe Potenz von <m>u</m> teilbar wie
+            <m>V_1(u, v_0)</m>. Im besondern folgt hieraus, daß
+            <!-- Original: (146) -->
+            <md xml:id="jung-1921-eq-146" number="yes">
+                s V_1 = s \mathsf{B}_1.
+            </md>
+        </p>
+
+        <p>
+            Unter den Entwicklungen <m>v^{(i)}</m> <m>(i \gt 1)</m> kann zwar keine vorkommen, die
+            mit <m>v^{(1)}</m> in den ersten <m>\nu</m> Gliedern übereinstimmt, wohl aber eine
+            oder
+            <!-- page 198 (PDF 204) -->
+            mehrere, die in den ersten <m>\nu - 1</m> Gliedern mit <m>v^{(1)}</m> übereinstimmen
+            und wo der Exponent der <m>\nu</m>-ten Glieder auch <m>\alpha_\nu</m> ist.
+        </p>
+
+        <!-- Original: unlabelled statement set in italics (PDF 204) -->
+        <theorem xml:id="jung-1921-theorem-darstellung">
+            <statement>
+                <p>
+                    Hiernach erhalten wir für <m>A</m> folgende Darstellung:
+                    <!-- Original: (147) -->
+                    <md xml:id="jung-1921-eq-147" number="yes">
+                        \left\{
+                        \begin{aligned}
+                        A = E\, \amp V_{11} V_{12} \ldots V_{1 r_1}\\
+                        \amp V_{21} V_{22} \ldots V_{2 r_2}\\
+                        \amp \cdots\cdots\cdots\cdots\\
+                        \amp V_{\varrho 1} V_{\varrho 2} \ldots V_{\varrho r_\varrho},
+                        \end{aligned}
+                        \right.
+                    </md>
+                    wo <m>E</m> eine Einheit ist und wo die <m>V_{ki}</m> Quellen von
+                    <m>\mathfrak{B}_k</m> sind.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die Zahlen <m>r_i</m> können zum Teil auch Null sein. Sie haben eine einfache
+            geometrische Deutung. Da nämlich wegen
+            <xref ref="jung-1921-eq-146" text="custom">(146)</xref>
+            <m>s V_{ki} = s \mathsf{B}_k</m>, und <m>A</m> nach
+            <xref ref="jung-1921-eq-128" text="custom">(128)</xref> durch
+            <m>\mathfrak{B}_l^{q_l}</m> teilbar ist, so folgt
+            <!-- Original: (148) -->
+            <md xml:id="jung-1921-eq-148" number="yes">
+                q = r a, \qquad r = q b.
+            </md>
+            Es ist also
+            <!-- Original: (149) -->
+            <md xml:id="jung-1921-eq-149" number="yes">
+                (\mathfrak{B}_l, \mathfrak{A}) = \left(\mathfrak{B}_l \frac{A}{s A}\right) = -(\mathfrak{B}_l, s A) = q_1 b_{l1} + q_2 b_{l2} + \cdots + q_\varrho b_{l\varrho} = r_l.<!-- As printed: no comma between \mathfrak{B}_l and the fraction in the second term. -->
+            </md>
+        </p>
+
+        <p>
+            Es gilt auch folgende Umkehrung:
+        </p>
+
+        <!-- Original: unlabelled statement set in italics (PDF 204) -->
+        <theorem xml:id="jung-1921-theorem-umkehrung">
+            <statement>
+                <p>
+                    Es lasse sich <m>A = \Sigma l_i A_i</m> in der Umgebung von <m>S</m> in der
+                    Form <xref ref="jung-1921-eq-147" text="custom">(147)</xref> darstellen. Es
+                    werde die Stelle <m>S</m> durch eine Folge von quadratischen Transformationen
+                    so aufgelöst, daß die Primteiler zweiter Art
+                    <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_\varrho</m> in Kurven
+                    übergehen. Setzen wir dann
+                    <md>
+                        A = \mathfrak{A} s A,
+                    </md>
+                    so haben die Kurven der Schar <m>\langle \mathfrak{A} \rangle</m> an keiner der
+                    aus <m>S</m> hervorgegangenen Stellen feste Schnittpunkte.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Setzen wir nämlich
+            <md>
+                s A = \mathfrak{B}_1^{q_1} \mathfrak{B}_2^{q_2} \ldots \mathfrak{B}_\varrho^{q_\varrho},
+            </md>
+            so folgt aus <xref ref="jung-1921-eq-147" text="custom">(147)</xref> die Gleichung
+            <xref ref="jung-1921-eq-148" text="custom">(148)</xref>. Nach
+            <xref ref="jung-1921-eq-133" text="custom">(133)</xref> wird
+            <!-- Original: (150) -->
+            <md xml:id="jung-1921-eq-150" number="yes">
+                (\mathfrak{A}, \mathfrak{A}')_0 = n_0 + (s A, s A) = n_0 - q b \bar{q}.
+            </md>
+            Ferner folgt aus <xref ref="jung-1921-eq-147" text="custom">(147)</xref> wegen der
+            Beziehung der Quellen zu den Eichfunktionen
+            <md>
+                n_0 = (A, A')_0 = \sum r_k r_l a_{kl} = r a \bar{r}
+            </md>
+            oder wegen <xref ref="jung-1921-eq-148" text="custom">(148)</xref> und da
+            <m>\bar{b} = b</m>, <m>a b = a \bar{b} = 1</m>,
+            <md>
+                n_0 = q b a \bar{b} \bar{q} = q b \bar{q},
+            </md>
+            so daß aus <xref ref="jung-1921-eq-150" text="custom">(150)</xref> folgt
+            <md>
+                (\mathfrak{A}, \mathfrak{A}')_0 = 0,
+            </md>
+            was zu beweisen war.
+        </p>
+
+        <p>
+            Die Darstellung <xref ref="jung-1921-eq-147" text="custom">(147)</xref> kann man
+            finden, wenn die Divisorenschar <m>\langle A \rangle</m> gegeben ist. <em>Es ergeben
+            sich daraus aber nicht immer alle <m>\mathfrak{B}_i</m>, da einige der Zahlen
+            <m>r_i</m> Null sein können.</em>
+        </p>
+
+        <p>
+            <!-- page 199 (PDF 205) -->
+            Es ergibt sich hieraus auch [für <m>\sigma = 2</m>], wie man diejenigen Primteiler
+            zweiter Art bestimmt, die, gleich Null gesetzt, eine gegebene Funktion
+            <m>A_1/A_2</m> nicht zu einer Konstanten machen.
+        </p>
+    </section>
+
+    <!-- Original: 12. -->
+    <section xml:id="jung-1921-section-12">
+        <title>Singuläre Punkte</title>
+
+        <p>
+            Es sei <m>P</m> ein ganzer Divisor erster Art ohne mehrfache Faktoren. Er habe in
+            <m>S</m> einen singulären Punkt. Die Transformation, die die Stelle <m>S</m> auflöst,
+            sei so gewählt, daß die Singularität von <m>P</m> ganz aufgelöst wird, was nach dem
+            Noetherschen Verfahren immer geht. Setzen wir
+            <!-- Original: (151) -->
+            <md xml:id="jung-1921-eq-151" number="yes">
+                P = \mathfrak{P} s P,
+            </md>
+            so ist dann
+            <!-- Original: (152) -->
+            <md xml:id="jung-1921-eq-152" number="yes">
+                2 \sigma_0(\mathfrak{P}) = 0,
+            </md>
+            wo der Index 0 wieder andeuten soll, daß nur der Teil zu nehmen ist, der von der
+            Stelle <m>S</m> oder den aus ihr hervorgegangenen Stellen herrührt. Es sei
+            <!-- Original: (153) -->
+            <md xml:id="jung-1921-eq-153" number="yes">
+                s P = \mathfrak{B}_1^{p_1} \mathfrak{B}_2^{p_2} \ldots \mathfrak{B}_\varrho^{p_\varrho}.
+            </md>
+            Der Beitrag von <m>S</m> zu der Ordnung des Divisors der mehrfachen Stellen von
+            <m>P</m> sei <m>2 d_0</m>. Nach <xref ref="jung-1921-eq-47" text="custom">(47)</xref>,
+            Nr. <xref ref="jung-1921-section-7" text="custom">7</xref> wird
+            <!-- Original: (154) -->
+            <md xml:id="jung-1921-eq-154" number="yes">
+                2 d_0 = 2 \sigma_0(\mathfrak{P}) - (s P, s P) + (s P, \mathfrak{B})
+            </md>
+            oder wegen <xref ref="jung-1921-eq-152" text="custom">(152)</xref>,
+            <xref ref="jung-1921-eq-153" text="custom">(153)</xref>
+            <md>
+                2 d_0 = p b \bar{p} - \beta b \bar{p}
+            </md>
+            und wegen <xref ref="jung-1921-eq-108" text="custom">(108)</xref>, Nr.
+            <xref ref="jung-1921-section-10" text="custom">10</xref>
+            <md>
+                2 d_0 = p h (\overline{p h}) - \beta h (\overline{p h}).
+            </md>
+            Setzen wir
+            <!-- Original: (155) -->
+            <md xml:id="jung-1921-eq-155" number="yes">
+                p h = t,
+            </md>
+            so ergibt sich wegen <xref ref="jung-1921-eq-119" text="custom">(119)</xref>, Nr.
+            <xref ref="jung-1921-section-10" text="custom">10</xref>
+            <!-- Original: (156) -->
+            <md xml:id="jung-1921-eq-156" number="yes">
+                2 d_0 = t_1(t_1 - 1) + t_2(t_2 - 1) + \cdots + t_\varrho(t_\varrho - 1).
+            </md>
+        </p>
+
+        <p>
+            Es sei <m>Q</m> ein zweiter ganzer Divisor erster Art ohne mehrfache Faktoren und es
+            sei <m>Q</m> zu <m>P</m> teilerfremd. Auch <m>Q</m> habe in <m>S</m> einen
+            singulären Punkt. Die Transformation der Stelle <m>S</m> sei jetzt so beschaffen, daß
+            die Singularität des Divisors <m>P Q</m> vollkommen aufgelöst wird. Setzen wir
+            <!-- Original: (157) -->
+            <md xml:id="jung-1921-eq-157" number="yes">
+                Q = \mathfrak{Q} s Q = \mathfrak{Q} \mathfrak{B}_1^{q_1} \mathfrak{B}_2^{q_2} \ldots \mathfrak{B}_\varrho^{q_\varrho},
+            </md>
+            so ist dann
+            <!-- Original: (158) -->
+            <md xml:id="jung-1921-eq-158" number="yes">
+                2 \sigma_0(\mathfrak{Q}) = 0, \qquad (\mathfrak{P}, \mathfrak{Q})_0 = 0.
+            </md>
+            Nach <xref ref="jung-1921-eq-47" text="custom">(47)</xref>, Nr.
+            <xref ref="jung-1921-section-7" text="custom">7</xref><!-- As printed: "(47)"; the computation that follows is (45), Nr. 7. --> wird unter Benutzung von
+            <xref ref="jung-1921-eq-157" text="custom">(157)</xref>,
+            <xref ref="jung-1921-eq-158" text="custom">(158)</xref> und von
+            <xref ref="jung-1921-eq-108" text="custom">(108)</xref>, Nr.
+            <xref ref="jung-1921-section-10" text="custom">10</xref>
+            <md>
+                (P, Q)_0 = (\mathfrak{P}, \mathfrak{Q})_0 - (s P, s Q) = p b \bar{q} = p h (\overline{q h}).
+            </md>
+            <!-- page 200 (PDF 206) -->
+            Setzen wir also
+            <!-- Original: (159) -->
+            <md xml:id="jung-1921-eq-159" number="yes">
+                q h = s,
+            </md>
+            so ergibt sich
+            <!-- Original: (160) -->
+            <md xml:id="jung-1921-eq-160" number="yes">
+                (P, Q)_0 = s_1 t_1 + s_2 t_2 + \cdots + s_\varrho t_\varrho.
+            </md>
+        </p>
+
+        <p>
+            <em>Wir können also bei der Berechnung von <m>2 d_0</m> und <m>(P, Q)_0</m> so
+            verfahren, als ob <m>P</m> und <m>Q</m> statt des singulären Punktes <m>S</m>
+            <m>\varrho</m> getrennt liegende gemeinsame gewöhnliche mehrfache Punkte mit getrennt
+            liegenden Tangenten hätten von den Vielfachheiten <m>t_1, t_2, \ldots, t_\varrho</m>
+            und <m>s_1, s_2, \ldots, s_\varrho</m>.</em>
+        </p>
+
+        <p>
+            Die Transformation, die die Singularität von <m>P Q</m> auflöst, löst natürlich auch
+            die von <m>P</m> auf, aber i. a. genügt schon eine einfachere Transformation zur
+            Auflösung der Singularität von <m>P</m>. Es ist also die Zahl <m>\varrho</m> in
+            <xref ref="jung-1921-eq-157" text="custom">(157)</xref> i. a. größer als in
+            <xref ref="jung-1921-eq-153" text="custom">(153)</xref>. Die Zahlen <m>t_i</m> in
+            <xref ref="jung-1921-eq-160" text="custom">(160)</xref> sind aber doch dieselben wie
+            in <xref ref="jung-1921-eq-156" text="custom">(156)</xref>, nur daß Nullen
+            hinzugekommen sind, da durch einige der mehrfachen Stellen, in die die Singularität
+            von <m>Q</m> aufgelöst wird, <m>P</m> nicht hindurchgeht.
+        </p>
+
+        <p>
+            Wir bestimmen noch den Zusammenhang der Singularität von <m>P</m> mit den Kurven
+            <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots, \mathfrak{B}_\varrho</m>. Es hat <m>P</m> in
+            <m>S</m> einen <m>t_1</m>-fachen Punkt. Wir können annehmen, daß in <m>P(u, v)</m>
+            das Glied <m>v^{t_1}</m> wirklich vorkommt. Es sei
+            <!-- Original: (161) -->
+            <md xml:id="jung-1921-eq-161" number="yes">
+                P(u, v) = (v - v^{(1)})(v - v^{(2)}) \ldots (v - v^{(t_1)}) \cdot E.
+            </md>
+        </p>
+
+        <!-- Original: unlabelled statement set in italics (PDF 206) -->
+        <theorem xml:id="jung-1921-theorem-wurzeln">
+            <statement>
+                <p>
+                    Es seien
+                    <!-- Original: (162) -->
+                    <md xml:id="jung-1921-eq-162" number="yes">
+                        \left\{
+                        \begin{aligned}
+                        v^{(1)} \amp = a_1 u^{\alpha_1} + a_2 u^{\alpha_2} + \cdots + a_{\nu-1} u^{\alpha_{\nu-1}} + a_\nu u^{\alpha_\nu} + \cdots,\\
+                        v^{(2)} \amp = a_1 u^{\alpha_1} + a_2 u^{\alpha_2} + \cdots + a_{\nu-1} u^{\alpha_{\nu-1}} + b_\nu u^{\alpha_\nu} + \cdots
+                        \end{aligned}
+                        \right.
+                    </md>
+                    zwei der Wurzeln von <m>P = 0</m>, die in den ersten <m>\nu - 1</m> Gliedern
+                    übereinstimmen; im <m>\nu</m>-ten aber nicht, so daß <m>a_\nu \neq b_\nu</m>.
+                    Ich behaupte: der durch
+                    <!-- Original: (163) -->
+                    <md xml:id="jung-1921-eq-163" number="yes">
+                        v_1 = a_1 u^{\alpha_1} + a_2 u^{\alpha_2} + \cdots + a_{\nu-1} u^{\alpha_{\nu-1}} + t_1 u^{\alpha_\nu}
+                    </md>
+                    definierte Primteiler zweiter Stufe <m>\mathfrak{B}^{(1)}</m> ist unter den
+                    <m>\mathfrak{B}_i</m> <m>(i = 1, 2, \ldots, \varrho)</m> enthalten. Es steht
+                    aber nicht immer umgekehrt jede Kurve <m>\mathfrak{B}_i</m> zu zwei Wurzeln von
+                    <m>P(u, v) = 0</m> in der angegebenen Beziehung.
+                </p>
+            </statement>
+        </theorem>
+        <!-- As printed: "Primteiler zweiter Stufe" in this statement, though the Primteiler defined by (163) is one of the second kind ("zweiter Art"), as in the proof that follows. -->
+
+        <p>
+            Zum Beweise nehmen wir an, es bleibe <m>\mathfrak{B}^{(1)}</m> Primteiler zweiter Art
+            und gehöre zu einer der aus <m>S</m> hervorgehenden Stellen, etwa zu <m>S'</m>. Es
+            seien <m>\lambda, \mu</m> die Hilfsgrößen für diese Stelle. <m>\mathfrak{B}^{(1)}</m>
+            werde für die Umgebung dieser Stelle definiert durch
+            <!-- Original: (164) -->
+            <md xml:id="jung-1921-eq-164" number="yes">
+                \mu = \mu_1 = e_1 \lambda^{\varepsilon_1} + e_2 \lambda^{\varepsilon_2} + \cdots + e_{\gamma-1} \lambda^{\varepsilon_{\gamma-1}} + t \lambda^{\varepsilon_\gamma}.
+            </md>
+            Es sei für die Umgebung von <m>S'</m>
+            <!-- Original: (165) -->
+            <md xml:id="jung-1921-eq-165" number="yes">
+                P(u, v) = \lambda^p \mu^q \mathfrak{P}(\lambda, \mu).
+            </md>
+        </p>
+
+        <p>
+            <!-- page 201 (PDF 207) -->
+            In <xref ref="jung-1921-eq-163" text="custom">(163)</xref> sei der Hauptnenner der
+            Exponenten <m>\alpha_1, \alpha_2, \ldots, \alpha_\nu</m> <m>\delta</m>-mal so groß wie
+            der der ersten <m>\nu - 1</m> Exponenten <m>\alpha_i</m> und in
+            <xref ref="jung-1921-eq-164" text="custom">(164)</xref> sei der Hauptnenner der
+            Exponenten <m>\varepsilon_1, \varepsilon_2, \ldots, \varepsilon_\gamma</m>
+            <m>\varepsilon</m>-mal so groß wie der der ersten <m>\gamma - 1</m> Exponenten
+            <m>\varepsilon_i</m>. Setzen wir dann <m>t_1^\delta = \tau_1</m>,
+            <m>t^\varepsilon = \tau</m>, so gehört zu jeder Stelle des Körpers
+            <m>\mathfrak{B}^{(1)}</m> ein und nur ein Wert von <m>\tau_1</m> und ein und nur ein
+            Wert von <m>\tau</m> (vgl. Nr. <xref ref="jung-1921-section-2" text="custom">2</xref>).
+            Zwischen <m>\tau</m> und <m>\tau_1</m> besteht also eine bilineare Gleichung, so daß
+            zu jedem Wert von <m>\tau_1</m> ein Wert <m>\tau</m> gehört und umgekehrt.
+        </p>
+
+        <p>
+            Es sei nach steigenden Potenzen von <m>u</m> geordnet
+            <!-- Original: (166) -->
+            <md xml:id="jung-1921-eq-166" number="yes">
+                P(u, v_1) = g_0(\tau_1) u^\alpha + \cdots.
+            </md>
+            Dann ist wegen <xref ref="jung-1921-eq-161" text="custom">(161)</xref>,
+            <xref ref="jung-1921-eq-162" text="custom">(162)</xref> <m>g_0(\tau_1)</m> durch
+            <m>(\tau_1 - a_\nu^\delta)(\tau_1 - b_\nu^\delta)</m> teilbar. Ferner sei
+            <!-- Original: (167) -->
+            <md xml:id="jung-1921-eq-167" number="yes">
+                \mathfrak{P}(\lambda, \mu_1) = \mathfrak{g}_0(\tau) \lambda^\beta + \cdots.
+            </md>
+            Da die Auflösung der Stelle <m>S</m> so beschaffen sein soll, daß die Kurve
+            <m>\mathfrak{P}</m> an keiner der aus <m>S</m> hervorgehenden Stellen einen
+            mehrfachen Punkt hat, so ist <m>\mathfrak{g}_0(\tau)</m> höchstens vom ersten Grade
+            in <m>\tau</m>. Nun hat <m>u</m> als Funktion von <m>\lambda, \mu</m> die Form (vgl.
+            Nr. <xref ref="jung-1921-section-3" text="custom">3</xref>)
+            <!-- Original: (168) -->
+            <md xml:id="jung-1921-eq-168" number="yes">
+                u = \lambda^r \mu^s E(\lambda, \mu),
+            </md>
+            wo <m>E(0, 0) \neq 0</m>.
+        </p>
+
+        <p>
+            Es wird
+            <md>
+                \left\{\frac{P(u, v)}{u^\alpha}\right\}_{\mathfrak{B}^{(1)} = 0} = g_0(\tau_1).
+            </md>
+            Andererseits ist wegen <xref ref="jung-1921-eq-165" text="custom">(165)</xref>,
+            <xref ref="jung-1921-eq-167" text="custom">(167)</xref>,
+            <xref ref="jung-1921-eq-168" text="custom">(168)</xref>
+            <md>
+                \left\{\frac{P(u, v)}{u^\alpha}\right\}_{\mathfrak{B}^{(1)} = 0} = \frac{\mathfrak{g}_0(\tau)}{E^\alpha(0, 0)}.
+            </md>
+            Die Faktoren <m>\lambda, \mu</m> müssen sich fortheben, da sie beide für
+            <m>\mathfrak{B}^{(1)} = 0</m> zu Null werden. Da aber <m>g_0(\tau_1)</m> die Faktoren
+            <m>\tau_1 - a_\nu^\delta</m> und <m>\tau_1 - b_\nu^\delta</m> enthält,
+            <m>\mathfrak{g}_0(\tau)</m> höchstens vom ersten Grade ist, so ergibt sich ein
+            Widerspruch, da zwischen <m>\tau_1</m> und <m>\tau</m> eine bilineare Gleichung
+            besteht.
+        </p>
+
+        <!-- Place and date as printed at the foot of the article: "Halle a. d. S., Mai 1921." -->
+        <p>
+            Halle a. d. S., Mai 1921.
+        </p>
+
+        <!-- Date line as printed, centred at the foot of the article: "(Eingegangen am 15. 5. 1921.)" -->
+        <p>
+            (Eingegangen am 15. 5. 1921.)
+        </p>
+    </section>
 </chapter>
