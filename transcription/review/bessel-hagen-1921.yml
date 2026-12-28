@@ -1,0 +1,87 @@
+entry: bessel-hagen-1921
+decisions:
+  - pdf_page: 264
+    where: "Introduction, display x^2 + y^2 + z^2 - c^4 t^2 = 0"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'x^2 + y^2 + z^2 - c^4 t^2 = 0'
+    corrected: 'x^2 + y^2 + z^2 - c^2 t^2 = 0'
+    prints: '$c^4 t^2$'
+    means: '$c^2 t^2$'
+    reason: 'The quadric at infinity of the Lorentz metric is $x^2 + y^2 + z^2 - c^2 t^2 = 0$, as the equation $dx^2 + dy^2 + dz^2 - c^2 dt^2 = 0$ on the next page shows.'
+    note: "zoom shows a 4 in the exponent of c, unlike the 2s beside it; the light cone needs c^2, and nothing later uses this display. The old 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 266
+    where: "§ 1, after display (2): 'und ihre Erweitungen'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'Erweitungen'
+    corrected: 'Erweiterungen'
+    prints: '"Erweitungen"'
+    means: '"Erweiterungen"'
+    note: "OCR and page agree on 'Erweitungen'; the word is Lie's 'Erweiterung' (prolongation). The old 'As printed' comment is removed."
+  - pdf_page: 269
+    where: "§ 1, display (10), sign factor of the last term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '(-1)^r \frac{\partial^\sigma}{\partial x^\sigma}'
+    corrected: '(-1)^\sigma \frac{\partial^\sigma}{\partial x^\sigma}'
+    prints: '$(-1)^r$'
+    means: '$(-1)^\sigma$'
+    reason: 'The last term comes from the $\sigma$-th derivative $\partial^\sigma p^{(\lambda)}/\partial x^\sigma$ in [[bessel-hagen-1921-eq-9]] by $\sigma$ integrations by parts, so its sign is $(-1)^\sigma$; $r$ occurs nowhere else here.'
+    note: "zoom shows an italic r in the exponent, clearly unlike the sigma of the derivative beside it. The old 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 278
+    where: "§ 5, display (23) a), first fraction"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints only the partial sign over the bar and the subscript i under it; the transcription had silently supplied \\partial x. Now set as printed (\\frac{\\partial}{{}_i}), with the restoration carried by correction 4 below; the UNREADABLE comment is replaced by a plain one saying what the page shows."
+  - pdf_page: 278
+    where: "§ 5, display (23) a), first fraction"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '\frac{\partial}{{}_i} S_{\lambda i}'
+    corrected: '\frac{\partial}{\partial x_i} S_{\lambda i}'
+    prints: '$\partial$ over the fraction bar and only the subscript $i$ under it'
+    means: '$\frac{\partial}{\partial x_i}$'
+    reason: 'With $\Delta x_\lambda$ constant, [[bessel-hagen-1921-eq-22]] gives exactly this relation with $\partial/\partial x_i$, the operator that parts b) to d) of [[bessel-hagen-1921-eq-23]] also print.'
+    note: "broken or uninked type; only one restoration is possible"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 282
+    where: "§ 7, second display (27) d_z), integrand"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: '\iiint\limits_B \mathfrak{r} \frac{W_e}{c^2}'
+    corrected: '\iiint\limits_B \mathfrak{r}^2 \frac{W_e}{c^2}'
+    prints: '$\mathfrak{r} \frac{W_e}{c^2}$'
+    means: '$\mathfrak{r}^2 \frac{W_e}{c^2}$'
+    reason: 'Integrating row d_z) of [[bessel-hagen-1921-eq-25]] over $B$ and using (27 c) gives $\iiint \mathfrak{r}^2 \frac{W_e}{c^2}\,d\tau = C_2 + 2C_1 t + E_e t^2$, a scalar, which the text calls half the sum of the principal moments of inertia.'
+    note: "zoom shows no exponent on the Fraktur r; the vector r would make the left side a vector against a scalar right side. The old 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 273
+    pdf_pages: [273, 274, 280]
+    where: "Tabelle der Bezeichnungen (stress tensor matrix, p_e, p = p_e + [[g_m, q]]), § 7 display (25), footnote 23"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\mathfrak{p}", "\\boldsymbol{p}"]
+    note: "the stress-tensor letter is slanted, heavy, with a serif foot: a bold italic p. Fraktur on these pages (g, q, r, S) is upright and light; in (25) on PDF 280, outside the bold table, p is clearly heavier than the italic W beside it and slanted unlike the Fraktur g. All eleven occurrences changed to \\boldsymbol{p}."
+summary: "Five slips of the original (c^4 for c^2 on PDF 264, 'Erweitungen', (-1)^r for (-1)^sigma in (10), the missing \\partial x in (23 a), the missing square on r in (27 d_z)) are now left as printed and marked CORRECTED 1-5; (23 a), which had been silently mended, is set as printed. The stress tensor, read as Fraktur p, is a bold italic p on the scan and is now \\boldsymbol{p} throughout."

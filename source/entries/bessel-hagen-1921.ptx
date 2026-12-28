@@ -26,10 +26,9 @@
             gegenüber einer endlichen zehngliedrigen Gruppe, der sogenannten Lorentzgruppe,
             die aus den reellen <q>Bewegungen</q> des vierdimensionalen
             <m>x, y, z, t</m>-Raumes besteht, wobei der Maßbestimmung der im Unendlichen
-            gelegene Teil des Gebildes
-            <!-- As printed: the exponent of c is a 4 (zoomed at 600 dpi, PDF 264); c^2 is meant, as in c^2 dt^2 on the next page. -->
+            gelegene Teil des Gebildes<fn xml:id="bessel-hagen-1921-corrected-1">The original prints <m>c^4 t^2</m>, an apparent misprint. The quadric at infinity of the Lorentz metric is <m>x^2 + y^2 + z^2 - c^2 t^2 = 0</m>, as the equation <m>dx^2 + dy^2 + dz^2 - c^2 dt^2 = 0</m> on the next page shows.</fn>
             <md>
-                x^2 + y^2 + z^2 - c^4 t^2 = 0
+                x^2 + y^2 + z^2 - c^2 t^2 = 0
             </md>
             zugrunde gelegt ist. Im Jahre 1909 entdeckte aber
             H. Bateman<!-- Original: footnote 2 --><fn xml:id="bessel-hagen-1921-fn-2"><pubtitle>Proc. London Math. Soc.</pubtitle> (2), 8, S. 228 ff. Im gleichen und im vorhergehenden Bande dieser Zeitschr. finden sich weitere Untersuchungen von Bateman und Cunningham über die Bedeutung unserer <m>\mathfrak{G}_{15}</m> für die Physik. Siehe auch F. Klein, <pubtitle>Ges. math. Abhandl.</pubtitle> 1, S. 552.</fn>,
@@ -108,8 +107,7 @@
                 v_\varrho(y) = B_\varrho\left(x, u, \frac{\partial u}{\partial x}, \ldots\right) \amp [\varrho = 1, 2, \ldots, \mu]
                 \end{array}\right.
             </md>
-            <!-- As printed: "Erweitungen" (for "Erweiterungen"), PDF 266. -->
-            und ihre Erweitungen für die Transformation der Ableitungen
+            und ihre Erweiterungen<fn xml:id="bessel-hagen-1921-corrected-2">The original prints <q>Erweitungen</q>, an apparent typo.</fn> für die Transformation der Ableitungen
             <m>\frac{\partial v}{\partial y}, \frac{\partial^2 v}{\partial y^2}, \ldots</m>
             geht <xref ref="bessel-hagen-1921-eq-1" text="custom">(1)</xref> über in
             <md>
@@ -288,11 +286,10 @@
                 <mrow xml:id="bessel-hagen-1921-eq-9" number="yes">\delta u_i = \sum_{\lambda=1}^{\varrho} \left\{ a_i^{(\lambda)}(x, u, \ldots)\, p^{(\lambda)}(x) + b_i^{(\lambda)}(x, u, \ldots) \frac{\partial p^{(\lambda)}}{\partial x} + \ldots \right.</mrow>
                 <mrow>\qquad\qquad \left. + c_i^{(\lambda)}(x, u, \ldots) \frac{\partial^\sigma p^{(\lambda)}}{\partial x^\sigma} \right\}.</mrow>
             </md>
-            Dann lauten die Abhängigkeiten einfach:
+            Dann lauten die Abhängigkeiten einfach:<fn xml:id="bessel-hagen-1921-corrected-3">The original prints <m>(-1)^r</m>, an apparent misprint. The last term comes from the <m>\sigma</m>-th derivative <m>\partial^\sigma p^{(\lambda)}/\partial x^\sigma</m> in <xref ref="bessel-hagen-1921-eq-9"/> by <m>\sigma</m> integrations by parts, so its sign is <m>(-1)^\sigma</m>; <m>r</m> occurs nowhere else here.</fn>
             <!-- Original: (10) -->
-            <!-- As printed: the exponent of (-1) is r (zoomed at 600 dpi, PDF 269), where the order of the last term is sigma. -->
             <md>
-                <mrow xml:id="bessel-hagen-1921-eq-10" number="yes">\sum_i \left\{ \left(a_i^{(\lambda)} \psi_i\right) - \frac{\partial}{\partial x}\left(b_i^{(\lambda)} \psi_i\right) + \ldots + (-1)^r \frac{\partial^\sigma}{\partial x^\sigma}\left(c_i^{(\lambda)} \psi_i\right) \right\} = 0</mrow>
+                <mrow xml:id="bessel-hagen-1921-eq-10" number="yes">\sum_i \left\{ \left(a_i^{(\lambda)} \psi_i\right) - \frac{\partial}{\partial x}\left(b_i^{(\lambda)} \psi_i\right) + \ldots + (-1)^\sigma \frac{\partial^\sigma}{\partial x^\sigma}\left(c_i^{(\lambda)} \psi_i\right) \right\} = 0</mrow>
                 <mrow>\qquad\qquad\qquad [\lambda = 1, 2, \ldots, \varrho]</mrow>
             </md>
             <!-- The footnote mark 15 is printed at the end of the display, after the bracket. -->
@@ -484,8 +481,8 @@
                         <line><m>\delta_{ik} = \begin{cases} 0, \text{ wenn } i \neq k \\ 1, \text{ wenn } i = k \end{cases}</m></line>
                     </cell>
                     <cell>
-                        <line><m>\begin{pmatrix} \mathfrak{p}_{exx} \amp \mathfrak{p}_{exy} \amp \mathfrak{p}_{exz} \amp \frac{i}{c} \mathfrak{S}_{ex} \\ \mathfrak{p}_{eyx} \amp \mathfrak{p}_{eyy} \amp \mathfrak{p}_{eyz} \amp \frac{i}{c} \mathfrak{S}_{ey} \\ \mathfrak{p}_{ezx} \amp \mathfrak{p}_{ezy} \amp \mathfrak{p}_{ezz} \amp \frac{i}{c} \mathfrak{S}_{ez} \\ \frac{i}{c} \mathfrak{S}_{ex} \amp \frac{i}{c} \mathfrak{S}_{ey} \amp \frac{i}{c} \mathfrak{S}_{ez} \amp -W_e \end{pmatrix}</m></line>
-                        <line><m>\mathfrak{p}_e =</m> Dichte der Maxwellschen Spannungen</line>
+                        <line><m>\begin{pmatrix} \boldsymbol{p}_{exx} \amp \boldsymbol{p}_{exy} \amp \boldsymbol{p}_{exz} \amp \frac{i}{c} \mathfrak{S}_{ex} \\ \boldsymbol{p}_{eyx} \amp \boldsymbol{p}_{eyy} \amp \boldsymbol{p}_{eyz} \amp \frac{i}{c} \mathfrak{S}_{ey} \\ \boldsymbol{p}_{ezx} \amp \boldsymbol{p}_{ezy} \amp \boldsymbol{p}_{ezz} \amp \frac{i}{c} \mathfrak{S}_{ez} \\ \frac{i}{c} \mathfrak{S}_{ex} \amp \frac{i}{c} \mathfrak{S}_{ey} \amp \frac{i}{c} \mathfrak{S}_{ez} \amp -W_e \end{pmatrix}</m></line>
+                        <line><m>\boldsymbol{p}_e =</m> Dichte der Maxwellschen Spannungen</line>
                         <line><m>\mathfrak{S}_e = c[\mathfrak{E}, \mathfrak{H}] =</m> Poyntingscher Vektor der elektromagnetischen Energieströmung</line>
                         <line><m>W_e = \frac{1}{2}\left(\mathfrak{E}^2 + \mathfrak{H}^2\right) =</m> Dichte der elektromagnetischen Feldenergie.</line>
                         <line><m>\mathfrak{g}_e = \frac{\mathfrak{S}_e}{c^2} =</m> Dichte des elektromagnetischen Impulses des Feldes</line>
@@ -537,8 +534,8 @@
                         <line><m>T_{ik} = T_{ki} = R_{ik} + S_{ik}</m></line>
                     </cell>
                     <cell>
-                        <line><m>\left(\begin{array}{c|c} \mathfrak{p} \amp ic\mathfrak{g} \\ \hline \frac{i}{c} \mathfrak{S} \amp -W \end{array}\right)</m></line>
-                        <line><m>\mathfrak{p} = \mathfrak{p}_e + [[\mathfrak{g}_m, \mathfrak{q}]] =</m> gesamter Spannungstensor</line>
+                        <line><m>\left(\begin{array}{c|c} \boldsymbol{p} \amp ic\mathfrak{g} \\ \hline \frac{i}{c} \mathfrak{S} \amp -W \end{array}\right)</m></line>
+                        <line><m>\boldsymbol{p} = \boldsymbol{p}_e + [[\mathfrak{g}_m, \mathfrak{q}]] =</m> gesamter Spannungstensor</line>
                         <line><m>\mathfrak{g} = \mathfrak{g}_e + \mathfrak{g}_m =</m> gesamte Impulsdichte</line>
                         <line><m>\mathfrak{S} = \mathfrak{S}_e + \mathfrak{S}_m =</m> gesamte Energieströmung</line>
                         <line><m>W = W_e + W_m =</m> gesamte Energiedichte.</line>
@@ -750,10 +747,8 @@
                 \sum_i \sum_\lambda \psi_i f_{i\lambda} \Delta x_\lambda = \sum_i \frac{\partial}{\partial x_i}\left(\sum_\lambda S_{\lambda i} \Delta x_\lambda\right).
             </md>
             Setzen wir jetzt die Ausdrücke
-            <xref ref="bessel-hagen-1921-eq-17" text="custom">(17)</xref> ein, so erhalten wir
-            <!-- Original: (23) -->
-            <!-- In a) the denominator of the first fraction is broken in the print: only the subscript i is printed under the bar (PDF 278, zoomed at 600 dpi). "∂x" is supplied, as in b) to d). -->
-            <!-- UNREADABLE: PDF page 278, (23 a), the "\partial x" of the denominator is not printed; supplied from b) to d) -->
+            <xref ref="bessel-hagen-1921-eq-17" text="custom">(17)</xref> ein, so erhalten wir<fn xml:id="bessel-hagen-1921-corrected-4">The original prints <m>\partial</m> over the fraction bar and only the subscript <m>i</m> under it, an apparent misprint. With <m>\Delta x_\lambda</m> constant, <xref ref="bessel-hagen-1921-eq-22"/> gives exactly this relation with <m>\partial/\partial x_i</m>, the operator that parts b) to d) of <xref ref="bessel-hagen-1921-eq-23"/> also print.</fn>
+            <!-- Original: (23). In a) the denominator of the first fraction prints only the subscript i under the bar (PDF 278); the "\partial x" of b) to d) is missing. -->
             <md>
                 <mrow xml:id="bessel-hagen-1921-eq-23" number="yes">\text{a)} \amp \quad \sum_i \frac{\partial}{\partial x_i} S_{\lambda i} = \sum_i \psi_i f_{i\lambda} \qquad [\lambda = 1, 2, 3, 4],</mrow>
                 <mrow>\text{b)} \amp \quad \sum_i \frac{\partial}{\partial x_i}(x_\mu S_{\nu i} - x_\nu S_{\mu i}) = \sum_i \psi_i (x_\mu f_{i\nu} - x_\nu f_{i\mu})</mrow>
@@ -836,19 +831,19 @@
             <m>K</m> zur Abkürzung für die Summe <m>\Sigma R_{ii}</m> geschrieben wird,
             <!-- Original: (25). "div" in Fraktur is v. Laue's divergence of a tensor; "div" in roman that of a vector. Rows d_r and d_z are printed in two lines each. -->
             <md>
-                <mrow xml:id="bessel-hagen-1921-eq-25" number="yes">\mathrm{a}_r) \amp \quad \frac{\partial}{\partial t} \mathfrak{g} + \mathop{\mathfrak{div}} \mathfrak{p} = 0,</mrow>
+                <mrow xml:id="bessel-hagen-1921-eq-25" number="yes">\mathrm{a}_r) \amp \quad \frac{\partial}{\partial t} \mathfrak{g} + \mathop{\mathfrak{div}} \boldsymbol{p} = 0,</mrow>
                 <mrow>\mathrm{a}_z) \amp \quad \frac{\partial}{\partial t} W + \operatorname{div} \mathfrak{S} = 0,</mrow>
-                <mrow>\mathrm{b}_r) \amp \quad \frac{\partial}{\partial t} [\mathfrak{r}, \mathfrak{g}] + \mathop{\mathfrak{div}} [\mathfrak{r} \times \mathfrak{p}] = 0,</mrow>
-                <mrow>\mathrm{b}_z) \amp \quad \frac{\partial}{\partial t} \left\{\mathfrak{r} \frac{W}{c^2} - t \mathfrak{g}\right\} + \mathop{\mathfrak{div}} \left\{\left[\left[\mathfrak{r}, \frac{\mathfrak{S}}{c^2}\right]\right] - t \mathfrak{p}\right\} = 0,</mrow>
-                <mrow>\mathrm{c}) \amp \quad \frac{\partial}{\partial t} \{(\mathfrak{r}\mathfrak{g}) - W t\} + \operatorname{div} \{[\mathfrak{r}, \mathfrak{p}] - \mathfrak{S} t\} = K,</mrow>
+                <mrow>\mathrm{b}_r) \amp \quad \frac{\partial}{\partial t} [\mathfrak{r}, \mathfrak{g}] + \mathop{\mathfrak{div}} [\mathfrak{r} \times \boldsymbol{p}] = 0,</mrow>
+                <mrow>\mathrm{b}_z) \amp \quad \frac{\partial}{\partial t} \left\{\mathfrak{r} \frac{W}{c^2} - t \mathfrak{g}\right\} + \mathop{\mathfrak{div}} \left\{\left[\left[\mathfrak{r}, \frac{\mathfrak{S}}{c^2}\right]\right] - t \boldsymbol{p}\right\} = 0,</mrow>
+                <mrow>\mathrm{c}) \amp \quad \frac{\partial}{\partial t} \{(\mathfrak{r}\mathfrak{g}) - W t\} + \operatorname{div} \{[\mathfrak{r}, \boldsymbol{p}] - \mathfrak{S} t\} = K,</mrow>
                 <mrow>\mathrm{d}_r) \amp \quad \frac{\partial}{\partial t} \{\mathfrak{r}(\mathfrak{r}\mathfrak{g}) + [\mathfrak{r}, [\mathfrak{r}, \mathfrak{g}]] - 2 \mathfrak{r} t W + c^2 t^2 \mathfrak{g}\}</mrow>
-                <mrow>\amp \qquad + \mathop{\mathfrak{div}} \{[[\mathfrak{r}, [\mathfrak{r}, \mathfrak{p}]]] + [\mathfrak{r} \times [\mathfrak{r} \times \mathfrak{p}]] - 2t [[\mathfrak{r}, \mathfrak{S}]] + c^2 t^2 \mathfrak{p}\} = 2 \mathfrak{r} K</mrow>
+                <mrow>\amp \qquad + \mathop{\mathfrak{div}} \{[[\mathfrak{r}, [\mathfrak{r}, \boldsymbol{p}]]] + [\mathfrak{r} \times [\mathfrak{r} \times \boldsymbol{p}]] - 2t [[\mathfrak{r}, \mathfrak{S}]] + c^2 t^2 \boldsymbol{p}\} = 2 \mathfrak{r} K</mrow>
                 <mrow>\mathrm{d}_z) \amp \quad \frac{\partial}{\partial t} \left\{2t (\mathfrak{r}\mathfrak{g}) - \frac{W}{c^2} (\mathfrak{r}^2 + c^2 t^2)\right\}</mrow>
-                <mrow>\amp \qquad + \operatorname{div} \{2t [\mathfrak{r}, \mathfrak{p}] - \mathfrak{g} (\mathfrak{r}^2 + c^2 t^2)\} = 2t K.</mrow>
+                <mrow>\amp \qquad + \operatorname{div} \{2t [\mathfrak{r}, \boldsymbol{p}] - \mathfrak{g} (\mathfrak{r}^2 + c^2 t^2)\} = 2t K.</mrow>
             </md>
             <!-- The footnote mark 22 is printed in the display after the label "a_r)", and the mark 23 at the end of row b_r), before the comma. -->
             <!-- Original: footnote 22 --><fn xml:id="bessel-hagen-1921-fn-22">Der Index <m>r</m> entspricht den räumlichen, der Index <m>z</m> den zeitlichen Komponenten.</fn>
-            <!-- Original: footnote 23 --><fn xml:id="bessel-hagen-1921-fn-23">Da v. Laue das Zeichen <m>[\mathfrak{r}, \mathfrak{p}]</m> schon für den Vektor mit der <m>x</m>-Komponente <m>x \mathfrak{p}_{xx} + y \mathfrak{p}_{xy} + z \mathfrak{p}_{xz}</m> verbraucht hat, habe ich mir erlaubt, hier das Zeichen <m>[\mathfrak{r} \times \mathfrak{p}]</m> für den Tensor <m>\begin{pmatrix} y \mathfrak{p}_{zx} - z \mathfrak{p}_{yx} \amp y \mathfrak{p}_{zy} - z \mathfrak{p}_{yy} \amp y \mathfrak{p}_{zz} - z \mathfrak{p}_{yz} \\ z \mathfrak{p}_{xx} - x \mathfrak{p}_{zx} \amp z \mathfrak{p}_{xy} - x \mathfrak{p}_{zy} \amp z \mathfrak{p}_{xz} - x \mathfrak{p}_{zz} \\ x \mathfrak{p}_{yx} - y \mathfrak{p}_{xx} \amp x \mathfrak{p}_{yy} - y \mathfrak{p}_{xy} \amp x \mathfrak{p}_{yz} - y \mathfrak{p}_{xz} \end{pmatrix}</m> zu benutzen. Übrigens gilt <m>[\mathfrak{r}, \mathop{\mathfrak{div}} \mathfrak{p}] = \mathop{\mathfrak{div}} [\mathfrak{r} \times \mathfrak{p}]</m>.<!-- The matrix is set on lines of its own in the footnote; a footnote holds no display in PreTeXt. --></fn>
+            <!-- Original: footnote 23 --><fn xml:id="bessel-hagen-1921-fn-23">Da v. Laue das Zeichen <m>[\mathfrak{r}, \boldsymbol{p}]</m> schon für den Vektor mit der <m>x</m>-Komponente <m>x \boldsymbol{p}_{xx} + y \boldsymbol{p}_{xy} + z \boldsymbol{p}_{xz}</m> verbraucht hat, habe ich mir erlaubt, hier das Zeichen <m>[\mathfrak{r} \times \boldsymbol{p}]</m> für den Tensor <m>\begin{pmatrix} y \boldsymbol{p}_{zx} - z \boldsymbol{p}_{yx} \amp y \boldsymbol{p}_{zy} - z \boldsymbol{p}_{yy} \amp y \boldsymbol{p}_{zz} - z \boldsymbol{p}_{yz} \\ z \boldsymbol{p}_{xx} - x \boldsymbol{p}_{zx} \amp z \boldsymbol{p}_{xy} - x \boldsymbol{p}_{zy} \amp z \boldsymbol{p}_{xz} - x \boldsymbol{p}_{zz} \\ x \boldsymbol{p}_{yx} - y \boldsymbol{p}_{xx} \amp x \boldsymbol{p}_{yy} - y \boldsymbol{p}_{xy} \amp x \boldsymbol{p}_{yz} - y \boldsymbol{p}_{xz} \end{pmatrix}</m> zu benutzen. Übrigens gilt <m>[\mathfrak{r}, \mathop{\mathfrak{div}} \boldsymbol{p}] = \mathop{\mathfrak{div}} [\mathfrak{r} \times \boldsymbol{p}]</m>.<!-- The matrix is set on lines of its own in the footnote; a footnote holds no display in PreTeXt. --></fn>
             Zu diesen Gleichungen tritt noch die aus
             <xref ref="bessel-hagen-1921-eq-19" text="custom">(19)</xref> folgende
             sogenannte Kontinuitätsgleichung der Elektrizität hinzu
@@ -937,13 +932,12 @@
             erleichtern, wollen wir uns auf den Fall beschränken, daß wir es nur mit den
             Erscheinungen im freien Äther zu tun haben, und daß keine ponderablen Massen
             durch das Feld bewegt werden. Dann wird <m>K = 0</m> und wir haben wieder reine
-            Erhaltungssätze, die wir in der Form schreiben können
+            Erhaltungssätze, die wir in der Form schreiben können<fn xml:id="bessel-hagen-1921-corrected-5">The original prints <m>\mathfrak{r} \frac{W_e}{c^2}</m>, an apparent misprint. Integrating row d_z) of <xref ref="bessel-hagen-1921-eq-25"/> over <m>B</m> and using (27 c) gives <m>\iiint \mathfrak{r}^2 \frac{W_e}{c^2}\,d\tau = C_2 + 2C_1 t + E_e t^2</m>, a scalar, which the text calls half the sum of the principal moments of inertia.</fn>
             <!-- Original: (27) c), d_r), d_z), the label (27) printed a second time -->
-            <!-- As printed in d_z): the integrand is r W_e/c^2, with no square on the Fraktur r (zoomed at 600 dpi, PDF 282); compare r^2 in (25 d_z). -->
             <md>
                 <mrow xml:id="bessel-hagen-1921-eq-27cd">\mathrm{c}) \amp \quad \iiint\limits_B (\mathfrak{r}\mathfrak{g}_e)\, d\tau = C_1 + E_e t, \tag{27}</mrow>
                 <mrow>\mathrm{d}_r) \amp \quad \iiint\limits_B \{\mathfrak{r}(\mathfrak{r}\mathfrak{g}_e) + [\mathfrak{r}, [\mathfrak{r}, \mathfrak{g}_e]]\}\, d\tau = \mathfrak{C}_2 + 2c^2 \mathfrak{C}_1 t + c^2 \mathfrak{G}_e t^2,</mrow>
-                <mrow>\mathrm{d}_z) \amp \quad \iiint\limits_B \mathfrak{r} \frac{W_e}{c^2}\, d\tau = C_2 + 2 C_1 t + E_e t^2</mrow>
+                <mrow>\mathrm{d}_z) \amp \quad \iiint\limits_B \mathfrak{r}^2 \frac{W_e}{c^2}\, d\tau = C_2 + 2 C_1 t + E_e t^2</mrow>
                 <mrow>\amp \qquad C_1, C_2 = \text{Konstanten}, \qquad \mathfrak{C}_2 = \text{konstanter Vektor}.</mrow>
             </md>
             Am leichtesten verständlich von diesen Gleichungen ist <m>\mathrm{d}_z</m>). Nach
