@@ -1,0 +1,174 @@
+entry: baule-1921
+decisions:
+  - pdf_page: 212
+    where: "§ 4, first display, Γ^i_{rs} = Σ g_{ik} Γ_{rs,k}"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: |-
+      \Gamma^i_{rs} = \sum g_{ik}\, \Gamma_{rs, k}.
+    corrected: |-
+      \Gamma^i_{rs} = \sum g^{ik}\, \Gamma_{rs, k}.
+    prints: '$g_{ik}$'
+    means: '$g^{ik}$'
+    reason: 'Raising the index of $\Gamma_{rs,k}$ needs the contravariant $g^{ik}$, and the same formula on the next page prints $\Sigma g^{ik} \Gamma_{rs,k}$.'
+    note: "the page image shows g with lower indices ik; the formula repeated on PDF 213 prints g^{ik}, and only g^{ik} raises the index"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 213
+    where: "§ 4, display (10), Γ^3_{33}"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the full-size photograph (zoom q213-cal) clearly prints Γ^3_{33} = ϱ^3(H + …): two upright stems joined by a bar, the same shape as the H of Γ_{33,2} = ϱ(H + …) (q213-row-g33b) and of −H in (11) (q213-H-eq11), and unlike the J of Γ_{33,3} = ϱ^5(J + …), which has a hooked descender and no bar. So the entry matches the page. It is not a correctable slip either: g^{32}Γ_{33,2} is also of order ϱ^3, so the leading coefficient of Γ^3_{33} mixes J and H, and no single letter is certainly meant. The coefficient is never used later. Left as printed, with no note."
+  - pdf_page: 213
+    where: "§ 4, display (11), H line, square bracket"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: |-
+      \alpha_{31, 12} s]
+    corrected: |-
+      \alpha_{23, 12} s]
+    prints: '$\alpha_{31,12}\, s$'
+    means: '$\alpha_{23,12}\, s$'
+    reason: 'The term comes from $\mathfrak{A}_{33}$, which holds $\alpha_{23,31} c + \alpha_{23,12} s$, and it reappears as $\frac{\alpha}{2}[\alpha_{23,31} c + \alpha_{23,12} s]$ in [[baule-1921-equation-13]] and [[baule-1921-equation-17]].'
+    note: "the page shows α_{31,12} s in the bracket; (13) and (17), into which this term of H passes through ξ^2_(2), print α_{23,12} s, as does 𝔄_33 in § 2"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 215
+    where: "display (16), entry (1,3)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: |-
+      \alpha' \alpha'' + \ldots; \\
+    corrected: |-
+      \alpha' \alpha''' + \ldots; \\
+    prints: |-
+      $\alpha' \alpha''$
+    means: |-
+      $\alpha' \alpha'''$
+    reason: |-
+      The determinant is built from the products of [[baule-1921-equation-15]], which gives $(1,3) = \alpha' \alpha''' + \cdots$, and [[baule-1921-equation-17]] uses $(\alpha' \alpha''')^2$.
+    note: "the page shows α′α″ in entry (1,3); (15) gives α′α‴ and (17) squares α′α‴"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 215
+    where: "display (16), entry (3,1)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: |-
+      \alpha' \alpha'' + \ldots; &amp;
+    corrected: |-
+      \alpha' \alpha''' + \ldots; &amp;
+    prints: |-
+      $\alpha' \alpha''$
+    means: |-
+      $\alpha' \alpha'''$
+    reason: |-
+      The matrix is symmetric, and [[baule-1921-equation-15]] gives $(1,3) = (3,1) = \alpha' \alpha''' + \cdots$.
+    note: "the same slip as in entry (1,3); the Gram matrix is symmetric"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 215
+    where: "display (16), entry (3,3)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: |-
+      (\beta''' + G' + D + \ldots) + \ldots \}
+    corrected: |-
+      (\beta''' + G' + D + \ldots) \varrho + \ldots \}
+    prints: |-
+      $\{\alpha''' + (\beta''' + G' + D + \ldots) + \ldots\}$
+    means: |-
+      $\{\alpha''' + (\beta''' + G' + D + \ldots)\varrho + \ldots\}$
+    reason: |-
+      The entry copies $(3,3)$ from [[baule-1921-equation-15]], which has the factor $\varrho$, as does $\xi^1_{(3)}$ in [[baule-1921-equation-14]].
+    note: "the page shows ')+…}' with no ϱ; (14) and (15) both have the factor ϱ, and (18) uses the term with ϱ"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 216
+    where: "§ 5, rotation formulas, sixth line (second β′_{31,31} line)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "what is printed is settled: the full-size photograph (zooms q216-beta-lhs, q216-sup-close) clearly shows β′^{(1)}_{31,31} on the left of the sixth line, the same digit 1 as in the line before, and plainly different from the (2) of β^{(2)}_{31,31} just to its right. The doubt rests only on the mathematics, not on the print: the right side has only β^{(2)} and β^{(3)} terms, so the rotation would give β′^{(2)}_{31,31}. But PDF 217 then sets only β′^{(1)} and β′^{(3)} to zero and still draws β^{(2)}_{31,31} = 0 etc. in (22), which needs this line to vanish too. So the argument relies on the line as printed, and changing the superscript would leave a gap in it. A mathematician must decide whether this is a misprint (2) or a slip in the author's argument. The text keeps (1)."
+    reading: 1
+    reader_note: 'The left-hand side of the sixth rotation formula is clearly printed $\beta''^{(1)}_{31,31}$, the same as the line before, although its right side contains only $\beta^{(2)}$ and $\beta^{(3)}$ terms, so $\beta''^{(2)}_{31,31}$ would be expected. The conclusion (22) on the next page treats this line as vanishing, so we keep the superscript as printed.'
+  - pdf_page: 219
+    where: "§ 5, display (29), second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: |-
+      R_{ik}\, \xi^i \xi^k &amp;= 0.
+    corrected: |-
+      R_{ik}\, \xi^i \xi^k &amp;= 1.
+    prints: '$R_{ik} \xi^i \xi^k = 0$'
+    means: '$R_{ik} \xi^i \xi^k = 1$'
+    reason: 'The axis points lie on the ellipsoid [[baule-1921-equation-ellipsoid]], $R_{ik} \xi^i \xi^k = 1$, and the normalisation $\xi^1 = 1/\sqrt{\alpha_{11}}$ in [[baule-1921-equation-35]] satisfies it; with $= 0$ the first line would give $g_{ik} \xi^i \xi^k = 0$.'
+    note: "the page clearly prints '= 0'; the constraint is the ellipsoid R_ik ξ^i ξ^k = 1 (PDF 218), (35) is normalised to it, and '= 0' would contradict the positive definite g_ik"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 219
+    where: "§ 5, display (32), first line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: |-
+      g_{ik} &amp;= 1 + (y^2)
+    corrected: |-
+      g_{ii} &amp;= 1 + (y^2)
+    prints: '$g_{ik} = 1 + (y^2) + \cdots$'
+    means: '$g_{ii} = 1 + (y^2) + \cdots$'
+    reason: 'In Riemannian normal coordinates the diagonal elements are $1 + \cdots$ and the others $0 + \cdots$, as the second line says, matching $R_{ii}$ and $R_{ik}$ in [[baule-1921-equation-31]].'
+    note: "the page prints g_ik in both lines; the first line must be the diagonal g_ii, as R_ii in (31)"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 219
+    where: "§ 5, determinant for λ, entry (2,2)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: '1 + \lambda \alpha_{22}'
+    corrected: '1 - \lambda \alpha_{22}'
+    prints: '$1 + \lambda \alpha_{22}$'
+    means: '$1 - \lambda \alpha_{22}$'
+    reason: 'The determinant is $|g_{ik} - \lambda R_{ik}|$, as in the first row, and only the minus sign gives $\lambda_2 = 1/\alpha_{22}$ in [[baule-1921-equation-33]].'
+    note: "the page shows + here and − in entry (1,1); |g − λR| and (33) require −"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 219
+    where: "§ 5, determinant for λ, entry (3,3)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 9
+    source: page
+    printed: '1 + \lambda \alpha_{33}'
+    corrected: '1 - \lambda \alpha_{33}'
+    prints: '$1 + \lambda \alpha_{33}$'
+    means: '$1 - \lambda \alpha_{33}$'
+    reason: 'The determinant is $|g_{ik} - \lambda R_{ik}|$, and only the minus sign gives $\lambda_3 = 1/\alpha_{33}$ in [[baule-1921-equation-33]].'
+    note: "the same slip as in entry (2,2)"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 220
+    where: "§ 5, display (38), bracket"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: already-right
+    note: "the full-size photograph (zooms q220-eq38b, q220-subs-close) shows both Γ in the bracket with the same subscripts, ik: a short dotted letter and then a tall k with an ascender. That matches the short i of Γ^r_{is} in (37) (q220-eq37) and the tall k of ∂ξ_k on the left of (38) (q220-eq38-left). A ki would put the tall letter first. So the entry, Γ^r_{ik} − Γ^r_{ik}, matches the page. READING 2 and its reader note are taken out, and the comment at (38) now records what the photograph shows. Mathematically, the second Γ should be Γ^r_{ki} (differentiating (37)), so this is an apparent slip of the original. I was told to decide these questions only as fixed or rejected, so it has no misprint decision; a person may want to add one."
+summary: "All ten findings concern slips of the original; the transcription itself matched the page. Seven are marked as misprints for correction (CORRECTED 1–9). The full-size photographs settled two former questions as rejected (the entry matches the page): Γ^3_{33} clearly prints H, and (38) clearly prints Γ^r_{ik} − Γ^r_{ik}, an apparent slip for ki that has no misprint decision. One question remains: on PDF 216 the photograph clearly prints β′^{(1)}, and the doubt rests only on the mathematics (the right side would call for (2), but (22) relies on the line as printed)."

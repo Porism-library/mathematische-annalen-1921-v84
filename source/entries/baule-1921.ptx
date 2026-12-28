@@ -1,8 +1,911 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="baule-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über Kreise und Kugeln im Riemannschen Raum. II</title>
+    <!-- Byline as printed: "Von B. Baule in Graz." -->
     <author>B. Baule</author>
-    <p>
-        Not yet transcribed (printed pages 202-215).
-    </p>
+
+    <introduction>
+        <!-- page 202 (PDF 208) -->
+        <!-- The article's own table of contents, printed under the byline. -->
+        <p>
+            <ul marker="">
+                <li>Problemstellung.</li>
+                <li><xref ref="baule-1921-section-kruemmung-windung" text="custom">§ 1.</xref> Die Krümmung und Windung einer Raumkurve.</li>
+                <li><xref ref="baule-1921-section-koordinaten" text="custom">§ 2.</xref> Koordinaten: Riemannsche Normalkoordinaten und Zylinderkoordinaten.</li>
+                <li><xref ref="baule-1921-section-gang-loesung" text="custom">§ 3.</xref> Der Gang der Lösung.</li>
+                <li><xref ref="baule-1921-section-differentialgleichungen" text="custom">§ 4.</xref> Die Differentialgleichungen: <m>\frac{1}{\varrho} = \text{konst.}</m> und <m>\frac{1}{\tau} = 0</m>.</li>
+                <li><xref ref="baule-1921-section-ergebnis" text="custom">§ 5.</xref> Das Ergebnis.</li>
+            </ul>
+        </p>
+
+        <p>
+            Die vorliegenden Untersuchungen schließen sich eng an eine unter dem gleichen Titel in
+            dieser Zeitschrift erschienene Arbeit an<!-- Original: footnote 1 --><fn xml:id="baule-1921-fn-1">B. Baule,
+            Über Kreise und Kugeln im Riemannschen Raum. I. <pubtitle>Math. Ann.</pubtitle> 83,
+            S. 286.</fn>. Es wurden dort zwei verschiedene Definitionen für den Kreis und die Kugel
+            auf die Riemannsche Geometrie, deren Maßbestimmung durch eine beliebige positiv definite
+            quadratische Differentialform mit veränderlichen Koeffizienten gegeben war, übertragen.
+            Dabei zeigte sich, daß nur auf den Flächen mit konstantem Gaußschem Krümmungsmaß die
+            <q>Entfernungskreise</q> (geometrischer Ort der Punkte gleichen geodätischen Abstandes)
+            zugleich <q>Krümmungskreise</q> (Kurve konstanter geodätischer Krümmung), daß nur im
+            Raum konstanter Riemannscher Krümmung (euklidischer und nicht-euklidischer Geometrie)
+            die <q>Entfernungskugeln</q> (geometrischer Ort der Punkte gleichen geodätischen
+            Abstandes) zugleich <q>Krümmungskugeln</q> (geschlossene Fläche konstanter mittlerer
+            Krümmung) sind. Und es ergab sich, daß es nur auf Flächen mit konstanter Gaußscher
+            Krümmung und nur in Räumen mit konstanter Gaußscher (skalarer) Krümmung
+            <em>geschlossene</em> Krümmungskreise bzw. Krümmungskugeln geben kann, die sich bei
+            Wahrung ihrer Eigenschaft auf jeden Punkt zusammenziehen lassen.
+        </p>
+
+        <!-- page 203 (PDF 209) -->
+        <p>
+            In den vorliegenden Ausführungen soll die entsprechende Frage, die für die
+            Krümmungskreise <em>auf Flächen</em> beantwortet wurde, für die <q>Krümmungskreise</q>
+            <em>im Raum</em> mit Riemannscher Maßbestimmung (Kurven konstanter Krümmung und
+            verschwindender Windung) erledigt werden.
+        </p>
+
+        <p>
+            Es ergibt sich als notwendige Bedingung für die Geschlossenheit aller Kreise zunächst
+            das identische Verschwinden der <q>kovarianten Ableitung</q> des Riemannschen
+            Krümmungstensors. Daraus wiederum folgt, daß der Raum entweder euklidisch oder
+            nichteuklidisch sein oder endlich ein Bogenelement haben muß von der Form
+            <md>
+                ds^2 = dz^2 + dr^2 + \frac{1}{K} \sin^2 (\sqrt{K}\, r)\, d\varphi^2, \qquad K = \text{konst.}
+            </md>
+        </p>
+
+        <p>
+            Das Problem stammt von W. Blaschke, dem ich auch für manchen guten Rat bei der Lösung zu
+            danken habe.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="baule-1921-section-kruemmung-windung">
+        <title>Die Krümmung und Windung einer Raumkurve</title>
+
+        <p>
+            Es sei die Metrik des Raumes durch eine positiv definite quadratische Differentialform
+            mit veränderlichen Koeffizienten festgelegt,
+            <md>
+                ds^2 = \sum g_{ik}\, dx_i\, dx_k.
+            </md>
+            Was man in diesem Falle unter der Krümmung und Windung einer Raumkurve
+            <m>x_i = x_i(s)</m> zu verstehen hat, hat W. Blaschke in einer <q>Frenets Formeln für
+            den Raum von Riemann</q><!-- Original: footnote 2 --><fn xml:id="baule-1921-fn-2">W. Blaschke,
+            Frenets Formeln für den Raum von Riemann. <pubtitle>Math. Zeitschr.</pubtitle> 6,
+            S. 94.</fn> überschriebenen Arbeit dargelegt.
+        </p>
+
+        <p>
+            Es ist die <em>Krümmung</em>
+            <!-- Original: (1).  The brace in print spans both lines; "Es ist die Krümmung" stands just above it. -->
+            <md xml:id="baule-1921-equation-1" number="yes">
+                \left\{ \begin{aligned}
+                &amp; \frac{1}{\varrho} = \frac{\sqrt{D_2}}{D_1} \\
+                \text{und die } \textit{Windung} \qquad &amp; \frac{1}{\tau} = \frac{\sqrt{D_1 D_3}}{D_2}.
+                \end{aligned} \right.
+            </md>
+            Darin bedeuten <m>D_1</m>, <m>D_2</m>, <m>D_3</m> die ein-, zwei- und dreireihige
+            Determinante links oben in der Matrix
+            <!-- Original: (2) -->
+            <md xml:id="baule-1921-equation-2" number="yes">
+                D \equiv \begin{vmatrix}
+                (1, 1) &amp; (1, 2) &amp; (1, 3) \\
+                (2, 1) &amp; (2, 2) &amp; (2, 3) \\
+                (3, 1) &amp; (3, 2) &amp; (3, 3)
+                \end{vmatrix},
+            </md>
+            und <m>(r, s)</m> bezeichnet das skalare Produkt der Vektoren <m>\xi_{(r)}</m> und
+            <m>\xi_{(s)}</m>, die ihrerseits durch <m>(r - 1)</m>- bzw. <m>(s - 1)</m>-malige
+            <q>kovariante Ableitung</q> aus dem Tangentenvektor
+            <!-- page 204 (PDF 210) -->
+            <!-- Original: (3).  "entstehen:" stands inside the brace, between the first and second lines. -->
+            <md xml:id="baule-1921-equation-3" number="yes">
+                \left\{ \begin{aligned}
+                \xi^i_{(1)} &amp;= \frac{dx_i}{ds} \\
+                \text{entstehen:} \qquad \xi^i_{(2)} &amp;= \frac{d\xi^i_{(1)}}{ds} + \sum_{r, s} \Gamma^i_{rs}\, \xi^r_{(1)} \xi^s_{(1)}, \\
+                \xi^i_{(3)} &amp;= \frac{d\xi^i_{(2)}}{ds} + \sum_{r, s} \Gamma^i_{rs}\, \xi^r_{(2)} \xi^s_{(2)},
+                \end{aligned} \right.
+            </md>
+            <!-- Original: (4) -->
+            <md xml:id="baule-1921-equation-4" number="yes">
+                (r, s) = \sum g_{ik}\, \xi^i_{(r)} \xi^k_{(s)}.
+            </md>
+        </p>
+
+        <p>
+            Durch <m>\Gamma^i_{rs}</m> sind nach dem Vorbild von H. Weyl die <q>Christoffelschen
+            Dreiindizessymbole</q> <m>\genfrac{\{}{\}}{0pt}{}{rs}{i}</m> bezeichnet.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="baule-1921-section-koordinaten">
+        <title>Koordinaten</title>
+
+        <p>
+            Als Koordinaten sollen Riemannsche Normalkoordinaten und Zylinderkoordinaten
+            nebeneinander verwandt werden.
+        </p>
+
+        <p>
+            Bei Zugrundelegung Riemannscher Normalkoordinaten hat das Quadrat des Bogenelementes die
+            Gestalt:
+            <md>
+                ds^2 = \sum dy_i^2 + \sum \mathfrak{P}_{ik, rs}\, p_{ik} p_{rs},
+            </md>
+            worin
+            <md>
+                p_{ik} \equiv y_i\, dy_k - y_k\, dy_i
+            </md>
+            und die <m>\mathfrak{P}_{ik, rs}</m> durch die Metrik des Raumes bestimmte
+            konvergierende Potenzreihen in den <m>y_i</m> sind:
+            <md>
+                \mathfrak{P}_{ik, rs} = \alpha_{ik, rs} + \sum \beta^{(t)}_{ik, rs}\, y_t + \cdots.
+            </md>
+        </p>
+
+        <p>
+            Bei geeigneter Normierung werden die <m>\mathfrak{P}_{ik, rs}</m> durch die Metrik des
+            Raumes eindeutig bestimmt. Es sind dann<!-- The "d" of "dann" is blotted on the page. --> die
+            <m>\alpha_{ik, rs}</m> die Komponenten des Riemannschen Krümmungstensors im Nullpunkt,
+            die <m>\beta^{(t)}_{ik, rs}</m> deren Ableitungen nach <m>y_t</m>, und die späteren
+            Koeffizienten setzen sich ebenfalls aus den Komponenten des Krümmungstensors und deren
+            Ableitungen im Nullpunkt in bestimmter einfacher Weise zusammen (vgl. I §
+            8<!-- XREF: B. Baule, Über Kreise und Kugeln im Riemannschen Raum. I, Math. Ann. 83, § 8; not in this book -->).
+            Will man eine strenge Unterscheidung zwischen <q>kovarianten</q> und
+            <q>kontravarianten</q> Vektorkomponenten in der Schreibweise haben, so hat man bei den
+            <m>p_{ik}</m> wie bei den <m>y_i</m> die Indizes nach oben, bei den
+            <m>\beta^{(t)}_{ik, rs}</m> aber auch das <m>(t)</m> nach unten zu setzen. Aus
+            Bequemlichkeitsgründen ist das hier wie in I nicht geschehen.
+        </p>
+
+        <!-- page 205 (PDF 211) -->
+        <p>
+            Führen wir Zylinderkoordinaten ein vermittels
+            <md>
+                \begin{aligned}
+                y_1 &amp;= z, \\
+                y_2 &amp;= r \cos \varphi, \\
+                y_3 &amp;= r \sin \varphi,
+                \end{aligned}
+            </md>
+            so bekommt das Bogenelement die Form:
+            <!-- Original: (5) -->
+            <md xml:id="baule-1921-equation-5" number="yes">
+                \begin{aligned}
+                ds^2 = {} &amp; (1 + \mathfrak{A}_{11} + \mathfrak{B}_{11} + \cdots)\, dz^2 + (1 + \mathfrak{A}_{22} + \mathfrak{B}_{22} + \cdots)\, dr^2 \\
+                &amp; + (1 + \mathfrak{A}_{33} + \mathfrak{B}_{33} + \cdots)\, r^2\, d\varphi^2 \\
+                &amp; + 2 (\mathfrak{A}_{12} + \mathfrak{B}_{12} + \cdots)\, dz\, dr + 2 (\mathfrak{A}_{13} + \mathfrak{B}_{13} + \cdots)\, r\, dz\, d\varphi \\
+                &amp; + 2 (\mathfrak{A}_{23} + \mathfrak{B}_{23} + \cdots)\, r\, dr\, d\varphi,
+                \end{aligned}
+            </md>
+            <md>
+                <mrow>\mathfrak{A}_{11} &amp;= (\alpha_{31, 31} s^2 + \alpha_{12, 12} c^2 - \alpha_{31, 12} sc)\, r^2,</mrow>
+                <mrow>\mathfrak{A}_{22} &amp;= (\alpha_{31, 31} s^2 + \alpha_{12, 12} c^2 - \alpha_{31, 12} sc)\, z^2,</mrow>
+                <mrow>\mathfrak{A}_{33} &amp;= \alpha_{23, 23} r^2 + (\alpha_{31, 31} c^2 + \alpha_{12, 12} s^2 + \alpha_{31, 12} sc)\, z^2 - (\alpha_{23, 31} c + \alpha_{23, 12} s)\, rz,</mrow>
+                <mrow>\mathfrak{A}_{12} &amp;= (- \alpha_{31, 31} s^2 - \alpha_{12, 12} c^2 + \alpha_{31, 12} sc)\, zr,</mrow>
+                <mrow>\mathfrak{A}_{13} &amp;= (- \alpha_{31, 31} sc + \alpha_{12, 12} sc + \alpha_{31, 12} (c^2 - s^2))\, zr + (\alpha_{23, 31} s - \alpha_{23, 12} c)\, r^2,</mrow>
+                <mrow>\mathfrak{A}_{23} &amp;= (\alpha_{31, 31} sc - \alpha_{12, 12} sc - \alpha_{31, 12} (c^2 - s^2))\, z^2 - (\alpha_{23, 31} s - \alpha_{23, 12} c)\, rz.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Die <m>\mathfrak{B}_{ik}</m> gehen aus den <m>\mathfrak{A}_{ik}</m> dadurch hervor, daß
+            man die in den <m>\mathfrak{A}_{ik}</m> auftretenden <m>\alpha_{ik, rs}</m> ersetzt durch
+            <md>
+                \beta^{(1)}_{ik, rs}\, z + \beta^{(2)}_{ik, rs}\, r \cos \varphi + \beta^{(3)}_{ik, rs}\, r \sin \varphi.
+            </md>
+        </p>
+
+        <p>
+            Es ist zur Abkürzung gesetzt:
+            <md>
+                c \equiv \cos \varphi; \qquad s \equiv \sin \varphi.
+            </md>
+        </p>
+
+        <p>
+            Wir hatten früher das Quadrat des Bogenelementes geschrieben:
+            <md>
+                ds^2 = \sum g_{ik}\, dx_i\, dx_k.
+            </md>
+        </p>
+
+        <p>
+            In unserem Falle ist also:
+            <md>
+                x_1 = z; \qquad x_2 = r; \qquad x_3 = \varphi
+            </md>
+            und
+            <!-- Original: (6) -->
+            <md xml:id="baule-1921-equation-6" number="yes">
+                \| g_{ik} \| = \begin{Vmatrix}
+                1 + \mathfrak{A}_{11} + \cdots; &amp; \mathfrak{A}_{12} + \cdots; &amp; r \mathfrak{A}_{13} + \cdots \\
+                \mathfrak{A}_{12} + \cdots; &amp; 1 + \mathfrak{A}_{22} + \cdots; &amp; r \mathfrak{A}_{23} + \cdots \\
+                r \mathfrak{A}_{13} + \cdots; &amp; r \mathfrak{A}_{23} + \cdots; &amp; r^2 (1 + \mathfrak{A}_{33} + \cdots)
+                \end{Vmatrix}.
+            </md>
+        </p>
+
+        <p>
+            Es sei hier auch gleich die Matrix der <m>g^{ik}</m> angefügt:
+            <!-- Original: (7).  The middle entry's subscript is worn (it looks like "21" or "91"); read as 22, as in (6). -->
+            <md xml:id="baule-1921-equation-7" number="yes">
+                \| g^{ik} \| = \begin{Vmatrix}
+                1 - \mathfrak{A}_{11} - \cdots; &amp; - \mathfrak{A}_{12} - \cdots; &amp; - \frac{1}{r} \mathfrak{A}_{13} - \cdots \\
+                - \mathfrak{A}_{12} - \cdots; &amp; 1 - \mathfrak{A}_{22} - \cdots; &amp; - \frac{1}{r} \mathfrak{A}_{23} - \cdots \\
+                - \frac{1}{r} \mathfrak{A}_{13} - \cdots; &amp; - \frac{1}{r} \mathfrak{A}_{23} - \cdots; &amp; \frac{1}{r^2} (1 - \mathfrak{A}_{33} - \cdots)
+                \end{Vmatrix}.
+            </md>
+        </p>
+    </section>
+
+    <!-- page 206 (PDF 212) -->
+    <!-- Original: § 3 -->
+    <section xml:id="baule-1921-section-gang-loesung">
+        <title>Der Gang der Lösung</title>
+
+        <p>
+            Die Raumkurve, deren Krümmung <m>1 : \varrho = \text{konst.}</m> und deren Windung
+            <m>1 : \tau = 0</m> vorausgesetzt wird, werde dargestellt durch
+            <md>
+                \begin{aligned}
+                r &amp;= r(\varphi), \\
+                z &amp;= z(\varphi).
+                \end{aligned}
+            </md>
+            Diese beiden Funktionen von <m>\varphi</m> haben den beiden Differentialgleichungen
+            <md>
+                \frac{1}{\varrho} = \text{konst.} \qquad \text{und} \qquad \frac{1}{\tau} = 0
+            </md>
+            zu genügen, nachdem wir dort statt des Parameters <m>s</m> den Parameter
+            <m>\varphi</m> eingeführt haben.
+        </p>
+
+        <p>
+            Aus der Schar sämtlicher Lösungen der Differentialgleichungen greifen wir die Schar
+            heraus, die die unendlich kleinen konzentrischen Kreise um den Nullpunkt der
+            geodätischen Fläche <m>z = 0</m> in sich enthält. Berücksichtigen wir noch die
+            Tatsache, daß die Geometrie des Raumes im Unendlichkleinen nicht nur in erster, sondern
+            auch noch in zweiter Näherung (d. h. solange die zweiten Potenzen der Entfernungen vom
+            Nullpunkt als gegen die Einheit verschwindend angesehen werden) euklidisch ist, was man
+            sofort aus dem Bogenelement erkennen kann, so kann man die Gleichungen dieser
+            Kurvenschar in der Form ansetzen:
+            <!-- Original: (8) -->
+            <md xml:id="baule-1921-equation-8" number="yes">
+                \begin{aligned}
+                r &amp;= \varrho (1 + a(\varphi) \varrho^2 + b(\varphi) \varrho^3 + \cdots), \\
+                z &amp;= \varrho^2 (\alpha(\varphi) + \beta(\varphi) \varrho + \cdots).
+                \end{aligned}
+            </md>
+        </p>
+
+        <p>
+            Mit diesem Ansatz werden wir in die Differentialgleichungen hineingehen. Sie werden dann
+            zu Identitäten, die eine Koeffizientenvergleichung gestatten. Wir bekommen auf diese
+            Weise für die <m>a(\varphi)</m>, <m>b(\varphi)</m>, <m>\ldots</m>,
+            <m>\alpha(\varphi)</m>, <m>\beta(\varphi)</m>, <m>\ldots</m> eine Reihe von
+            Differentialgleichungen, die sämtlich periodische Funktionen zu Lösungen haben müssen,
+            wenn es eine Schar von geschlossenen Kurven der gekennzeichneten Art geben soll.
+        </p>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="baule-1921-section-differentialgleichungen">
+        <title>Die Differentialgleichungen <m>\frac{1}{\varrho} = \text{konst.}</m>, <m>\frac{1}{\tau} = 0</m></title>
+
+        <p>
+            Wir schreiten nunmehr dazu, die Differentialgleichungen für die Raumkurven
+            <m>1 : \varrho = \text{konst.}</m>, <m>1 : \tau = 0</m> aufzustellen. Nach
+            <xref ref="baule-1921-section-kruemmung-windung" text="custom">§ 1</xref> haben wir dazu
+            die Christoffelschen Symbole <m>\Gamma^i_{rs}</m> nötig.<fn xml:id="baule-1921-corrected-1">The original prints <m>g_{ik}</m>, an apparent misprint. Raising the index of <m>\Gamma_{rs,k}</m> needs the contravariant <m>g^{ik}</m>, and the same formula on the next page prints <m>\Sigma g^{ik} \Gamma_{rs,k}</m>.</fn>
+            <!-- A speck stands over the second Gamma. -->
+            <md>
+                \Gamma^i_{rs} = \sum g^{ik}\, \Gamma_{rs, k}.
+            </md>
+            <!-- page 207 (PDF 213) -->
+            <!-- Original: (9) -->
+            <md xml:id="baule-1921-equation-9" number="yes">
+                \Gamma_{rs, k} \equiv \genfrac{[}{]}{0pt}{}{rs}{k} = \frac{1}{2} \left( \frac{\partial g_{rk}}{\partial x_s} + \frac{\partial g_{sk}}{\partial x_r} - \frac{\partial g_{rs}}{\partial x_k} \right).
+            </md>
+        </p>
+
+        <p>
+            Um jede unnötige Rechenarbeit zu ersparen, soll vorerst nur die Größenordnung der 18
+            verschiedenen <m>\Gamma^i_{rs}</m> festgestellt und dann mit allgemeinen Koeffizienten
+            soweit gerechnet werden, wie es ohne Erschwerung der Übersicht möglich ist. Wir werden
+            dann erfahren, daß wir nur wenige der <m>\Gamma^i_{rs}</m> für die Lösung der Aufgabe
+            wirklich ausrechnen müssen.
+        </p>
+
+        <p>
+            Es soll von vornherein die in
+            <xref ref="baule-1921-section-gang-loesung" text="custom">§ 3</xref>,
+            <xref ref="baule-1921-equation-8" text="custom">(8)</xref> getroffene Auswahl der Kurven
+            beachtet werden. Man findet so:
+            <!-- The exponent of rho in Gamma_{23,1} is blurred: read as 2, as in (10); it may be 3. -->
+            <md>
+                \begin{array}{lll}
+                \Gamma_{11, 1} = \varrho^2 (A + \cdots); &amp; \Gamma_{11, 2} = \varrho (B + \cdots); &amp; \Gamma_{11, 3} = \varrho^2 (C + \cdots); \\
+                \Gamma_{22, 1} = \varrho^2 (D + \cdots); &amp; \Gamma_{22, 2} = \varrho^4 (E + \cdots); &amp; \Gamma_{22, 3} = \varrho^3 (F + \cdots); \\
+                \Gamma_{33, 1} = \varrho^3 (G + \cdots); &amp; \Gamma_{33, 2} = \varrho (H + \cdots); &amp; \Gamma_{33, 3} = \varrho^5 (J + \cdots); \\
+                \Gamma_{12, 1} = \varrho (K + \cdots); &amp; \Gamma_{12, 2} = \varrho^2 (L + \cdots); &amp; \Gamma_{12, 3} = \varrho^2 (M + \cdots); \\
+                \Gamma_{13, 1} = \varrho^2 (N + \cdots); &amp; \Gamma_{13, 2} = \varrho^2 (O + \cdots); &amp; \Gamma_{13, 3} = \varrho^3 (P + \cdots); \\
+                \Gamma_{23, 1} = \varrho^2 (Q + \cdots); &amp; \Gamma_{23, 2} = \varrho^4 (R + \cdots); &amp; \Gamma_{23, 3} = \varrho (S + \cdots).
+                \end{array}
+            </md>
+        </p>
+
+        <p>
+            Berechnet man daraus die <m>\Gamma^i_{rs}</m> gemäß
+            <md>
+                \Gamma^i_{rs} = \sum g^{ik}\, \Gamma_{rs, k},
+            </md>
+            so wird
+            <!-- Original: (10).  As printed: Gamma^3_{33} = rho^3 (H + ...); the table above has J in Gamma_{33,3}, and the text says the leading coefficients agree, so J is expected. -->
+            <md xml:id="baule-1921-equation-10" number="yes">
+                \left\{ \begin{array}{lll}
+                \Gamma^1_{11} = \varrho^2 (A + \cdots); &amp; \Gamma^2_{11} = \varrho (B + \cdots); &amp; \Gamma^3_{11} = C + \cdots; \\
+                \Gamma^1_{22} = \varrho^2 (D + \cdots); &amp; \Gamma^2_{22} = \varrho^4 (E + \cdots); &amp; \Gamma^3_{22} = \varrho (F + \cdots); \\
+                \Gamma^1_{33} = \varrho^3 (G + \cdots); &amp; \Gamma^2_{33} = \varrho (H + \cdots); &amp; \Gamma^3_{33} = \varrho^3 (H + \cdots); \\
+                \Gamma^1_{12} = \varrho (K + \cdots); &amp; \Gamma^2_{12} = \varrho^2 (L + \cdots); &amp; \Gamma^3_{12} = M + \cdots; \\
+                \Gamma^1_{13} = \varrho^2 (N + \cdots); &amp; \Gamma^2_{13} = \varrho^2 (O + \cdots); &amp; \Gamma^3_{13} = \varrho (P + \cdots); \\
+                \Gamma^1_{23} = \varrho^2 (Q + \cdots); &amp; \Gamma^2_{23} = \varrho^4 (R + \cdots); &amp; \Gamma^3_{23} = \frac{1}{\varrho} (S + \cdots).
+                \end{array} \right.
+            </md>
+        </p>
+
+        <p>
+            Im Koeffizienten der niedrigsten Potenz stimmen die <m>\Gamma^i_{rs}</m> mit den
+            <m>\Gamma_{rs, i}</m> überein. Die Potenz selbst ist<!-- "ist" is damaged on the page (only "i" and "t" are clear). --> bei den
+            <m>\Gamma^3_{rs}</m> um 2 niedriger, im übrigen ebenfalls gleich.
+        </p>
+
+        <p>
+            Die Rechnung wird zeigen, daß wir von den <m>A, B, \ldots, S</m> zur Lösung der Aufgabe
+            nur <m>D, G, H</m> und <m>O</m> zu kennen brauchen. Diese sind:<fn xml:id="baule-1921-corrected-2">The original prints <m>\alpha_{31,12}\, s</m>, an apparent misprint. The term comes from <m>\mathfrak{A}_{33}</m>, which holds <m>\alpha_{23,31} c + \alpha_{23,12} s</m>, and it reappears as <m>\frac{\alpha}{2}[\alpha_{23,31} c + \alpha_{23,12} s]</m> in <xref ref="baule-1921-equation-13"/> and <xref ref="baule-1921-equation-17"/>.</fn>
+            <!-- Original: (11) -->
+            <md xml:id="baule-1921-equation-11" number="yes">
+                \left\{ \begin{aligned}
+                D + \cdots &amp;= \alpha (\alpha_{31, 31} s^2 + \alpha_{12, 12} c^2 - \alpha_{31, 12} sc) + \cdots, \\
+                G + \cdots &amp;= \tfrac{3}{2} (\alpha_{23, 31} c + \alpha_{23, 12} s) + \cdots, \\
+                - H + \cdots &amp;= 1 + (a + 2 \alpha_{23, 23}) \varrho^2 \\
+                &amp; \quad + \Bigl( b + 2 \beta^{(2)}_{23, 23} c + 2 \beta^{(3)}_{23, 23} s - \frac{\alpha}{2} [\alpha_{23, 31} c + \alpha_{23, 12} s] \Bigr) \varrho^3 + \cdots, \\
+                O + \cdots &amp;= 2 (\alpha_{23, 31} s - \alpha_{23, 12} c) + \cdots
+                \end{aligned} \right.
+            </md>
+        </p>
+
+        <!-- page 208 (PDF 214) -->
+        <p>
+            Bestimmen wir nunmehr für die Kurven
+            <md>
+                \begin{aligned}
+                r &amp;= \varrho (1 + a(\varphi) \varrho^2 + b(\varphi) \varrho^3 + \cdots), \\
+                z &amp;= \varrho^2 (\alpha(\varphi) + \beta(\varphi) \varrho + \cdots)
+                \end{aligned}
+            </md>
+            die Vektoren <m>\xi_{(r)}</m> <m>(r = 1, 2, 3)</m>! Aus
+            <xref ref="baule-1921-equation-5" text="custom">(5)</xref> folgt:
+            <md>
+                \frac{d\varphi}{ds} = \frac{1}{\varrho} \Bigl\{ 1 - \Bigl( a + \frac{1}{2} \alpha_{23, 23} \Bigr) \varrho^2 - \Bigl( b + \frac{1}{2} \beta^{(2)}_{23, 23} c + \frac{1}{2} \beta^{(3)}_{23, 23} s \Bigr) \varrho^3 + \cdots \Bigr\}.
+            </md>
+            Es wird somit nach <xref ref="baule-1921-equation-3" text="custom">(3)</xref> und
+            <xref ref="baule-1921-equation-6" text="custom">(6)</xref>
+            <!-- Original: (12).  The superscript of the first beta in the third line is blurred; read as (2), as in the formula for dphi/ds above. -->
+            <md xml:id="baule-1921-equation-12" number="yes">
+                \left\{ \begin{aligned}
+                \xi^1_{(1)} &amp;= \varrho (\alpha' + \beta' \varrho + \cdots), \\
+                \xi^2_{(1)} &amp;= \varrho^2 (a' + b' \varrho + \cdots), \\
+                \xi^3_{(1)} &amp;= \frac{1}{\varrho} \Bigl\{ 1 - \Bigl( a + \frac{1}{2} \alpha_{23, 23} \Bigr) \varrho^2 - \Bigl( b + \frac{1}{2} \beta^{(2)}_{23, 23} c + \frac{1}{2} \beta^{(3)}_{23, 23} s \Bigr) \varrho^3 + \cdots \Bigr\};
+                \end{aligned} \right.
+            </md>
+            <!-- Original: (13) -->
+            <md xml:id="baule-1921-equation-13" number="yes">
+                \left\{ \begin{aligned}
+                \xi^1_{(2)} &amp;= \alpha'' + (\beta'' + G) \varrho + \cdots, \\
+                \xi^2_{(2)} &amp;= - \frac{1}{\varrho} \Bigl\{ 1 - (a + a'' - \alpha_{23, 23}) \varrho^2 - \Bigl( b + b'' - \beta^{(2)}_{23, 23} c - \beta^{(3)}_{23, 23} s \\
+                &amp; \qquad + \frac{\alpha}{2} [\alpha_{23, 31} c + \alpha_{23, 12} s] + 2 \alpha' [\alpha_{23, 31} s - \alpha_{23, 12} c] \Bigr) \varrho^3 + \cdots \Bigr\}, \\
+                &amp; \equiv - \frac{1}{\varrho} \{ 1 - \Phi \varrho^2 - \Psi \varrho^3 + \cdots \};
+                \end{aligned} \right.
+            </md>
+            <!-- Original: (14) -->
+            <md xml:id="baule-1921-equation-14" number="yes">
+                \left\{ \begin{aligned}
+                \xi^1_{(3)} &amp;= \frac{1}{\varrho} \{ \alpha''' + (\beta''' + G' + D) \varrho + \cdots \}, \\
+                \xi^2_{(3)} &amp;= \Phi + \ldots., \\
+                \xi^3_{(3)} &amp;= a'' + b'' \varrho + \ldots.
+                \end{aligned} \right.
+            </md>
+        </p>
+
+        <p>
+            Bedenkt man, daß
+            <!-- The exponents of rho in the entries (1,2) and (2,1) are blurred: read as 3 (the shape is nearer the 3s than the 2s of this matrix); they may be 2. -->
+            <md>
+                \| g_{ik} \| = \begin{Vmatrix}
+                1 + \varrho^2 (\ldots); &amp; \varrho^3 (\ldots); &amp; \varrho^3 (\ldots); \\
+                \varrho^3 (\ldots); &amp; 1 + \varrho^2 (\ldots); &amp; \varrho^4 (\ldots); \\
+                \varrho^3 (\ldots); &amp; \varrho^4 (\ldots); &amp; \varrho^2 (1 + \varrho^2 (\ldots))
+                \end{Vmatrix}
+            </md>
+            ist so erhält man für die skalaren Produkte
+            <m>(r, s) = \Sigma g_{ik}\, \xi^i_{(r)} \xi^k_{(s)}</m>
+            <!-- Original: (15) -->
+            <md xml:id="baule-1921-equation-15" number="yes">
+                \left\{ \begin{aligned}
+                (1, 1) &amp;= 1, \\
+                (1, 2) &amp;= \varrho (\ldots), \\
+                (1, 3) &amp;= \alpha' \alpha''' + \cdots, \\
+                (2, 2) &amp;= \frac{1}{\varrho^2} \{ 1 - 2 \Phi \varrho^2 - 2 \Psi \varrho^3 + \cdots \}, \\
+                (2, 3) &amp;= \frac{1}{\varrho} \{ (\alpha'' \alpha''' - \Phi') + \cdots \}, \\
+                (3, 3) &amp;= \frac{1}{\varrho^2} \{ \alpha''' + (\beta''' + G' + D + \cdots) \varrho + \cdots \}
+                \end{aligned} \right.
+            </md>
+            <!-- page 209 (PDF 215) -->
+            und damit<fn xml:id="baule-1921-corrected-3">The original prints <m>\alpha' \alpha''</m>, an apparent misprint. The determinant is built from the products of <xref ref="baule-1921-equation-15"/>, which gives <m>(1,3) = \alpha' \alpha''' + \cdots</m>, and <xref ref="baule-1921-equation-17"/> uses <m>(\alpha' \alpha''')^2</m>.</fn><fn xml:id="baule-1921-corrected-4">The original prints <m>\alpha' \alpha''</m>, an apparent misprint. The matrix is symmetric, and <xref ref="baule-1921-equation-15"/> gives <m>(1,3) = (3,1) = \alpha' \alpha''' + \cdots</m>.</fn><fn xml:id="baule-1921-corrected-5">The original prints <m>\{\alpha''' + (\beta''' + G' + D + \ldots) + \ldots\}</m>, an apparent misprint. The entry copies <m>(3,3)</m> from <xref ref="baule-1921-equation-15"/>, which has the factor <m>\varrho</m>, as does <m>\xi^1_{(3)}</m> in <xref ref="baule-1921-equation-14"/>.</fn>
+            <!-- Original: (16).  Only the closing parenthesis of the label is on the scan (the left margin is cut); the run fixes it as (16).  No right-hand bar of the determinant is visible. -->
+            <md xml:id="baule-1921-equation-16" number="yes">
+                D = \left| \begin{matrix}
+                1; &amp; \varrho (\ldots); &amp; \alpha' \alpha''' + \ldots; \\
+                \varrho (\ldots); &amp; \frac{1}{\varrho^2} \{ 1 - 2 \Phi \varrho^2 - 2 \Psi \varrho^3 + \ldots \}; &amp; \frac{1}{\varrho} \{ (\alpha'' \alpha''' - \Phi') + \ldots \}; \\
+                \alpha' \alpha''' + \ldots; &amp; \frac{1}{\varrho} \{ (\alpha'' \alpha''' - \Phi') + \ldots \}; &amp; \frac{1}{\varrho^2} \{ \alpha''' + (\beta''' + G' + D + \ldots) \varrho + \ldots \}
+                \end{matrix} \right.
+            </md>
+            und nach <xref ref="baule-1921-equation-1" text="custom">(1)</xref>
+            <!-- Original: (17) -->
+            <md xml:id="baule-1921-equation-17" number="yes">
+                \left\{ \begin{aligned}
+                \frac{1}{\varrho} &amp;\equiv \frac{1}{\varrho} \{ 1 - \Phi \varrho^2 - [\Psi + \tfrac{1}{2} (\alpha' \alpha''')^2] \varrho^3 + \cdots \}, \\
+                \frac{1}{\varrho} &amp;\equiv \frac{1}{\varrho} \Bigl\{ 1 - (a + a'' - \alpha_{23, 23}) \varrho^2 - \Bigl( b + b'' - \beta^{(2)}_{23, 23} c - \beta^{(3)}_{23, 23} s \\
+                &amp; \qquad + \frac{\alpha}{2} [\alpha_{23, 31} c + \alpha_{23, 12} s] + 2 \alpha' [\alpha_{23, 31} s - \alpha_{23, 12} c] \Bigr) \varrho^3 + \cdots \Bigr\};
+                \end{aligned} \right.
+            </md>
+            <!-- Original: (18) -->
+            <md xml:id="baule-1921-equation-18" number="yes">
+                \left\{ \begin{aligned}
+                \frac{1}{\tau} \equiv 0 &amp;\equiv \{ 1 + \Phi \varrho^2 + \Psi \varrho^3 + \cdots \} [\alpha''' + (\beta''' + G' + D) \varrho + \cdots]^{\frac{1}{2}}, \\
+                0 &amp;\equiv \{ 1 + \Phi \varrho^2 + \Psi \varrho^3 + \cdots \} \Bigl[ \alpha''' + \Bigl( \beta''' + \tfrac{3}{2} [\alpha_{23, 12} c - \alpha_{23, 31} s] \\
+                &amp; \qquad + \alpha [\alpha_{31, 31} s^2 + \alpha_{12, 12} c^2 - \alpha_{31, 12} sc] \Bigr) \varrho + \cdots \Bigr]^{\frac{1}{2}}.
+                \end{aligned} \right.
+            </md>
+        </p>
+
+        <p>
+            Diese Identitäten liefern uns die gesuchten Differentialgleichungen für
+            <m>a(\varphi)</m>, <m>b(\varphi)</m>, <m>\alpha(\varphi)</m> und <m>\beta(\varphi)</m>
+            <!-- Original: (19) -->
+            <md xml:id="baule-1921-equation-19" number="yes">
+                \text{I} \ \left\{ \begin{aligned}
+                a + a'' &amp;= \alpha_{23, 23}, \\
+                \alpha''' &amp;= 0;
+                \end{aligned} \right.
+            </md>
+            <!-- Original: (20) -->
+            <md xml:id="baule-1921-equation-20" number="yes">
+                \text{II} \ \left\{ \begin{aligned}
+                b + b'' &amp;= \beta^{(2)}_{23, 23} c + \beta^{(3)}_{23, 23} s + \frac{\alpha}{2} [\ldots] + 2 \alpha' [\ldots], \\
+                \beta''' &amp;= - \tfrac{3}{2} (\alpha_{23, 12} c - \alpha_{23, 31} s) + \alpha [\ldots].
+                \end{aligned} \right.
+            </md>
+        </p>
+
+        <p>
+            Die Gleichungen I haben periodische Lösungen in <m>a</m> und <m>\alpha</m>, z. B.
+            <md>
+                a = \alpha_{23, 23}; \qquad \alpha = 0.
+            </md>
+        </p>
+
+        <p>
+            Führt man <m>\alpha = 0</m> jetzt in II ein, so erkennt man, daß die erste der
+            Gleichungen keine periodische Lösung mehr besitzt, wenn nicht
+            <!-- Original: (21) -->
+            <md xml:id="baule-1921-equation-21" number="yes">
+                \beta^{(2)}_{23, 23} = 0 \qquad \text{und} \qquad \beta^{(3)}_{23, 23} = 0
+            </md>
+            ist. Denn II a ist die Differentialgleichung der erzwungenen Schwingung bei Resonanz.
+        </p>
+
+        <p>
+            Wir haben damit, da die <m>z</m>-Richtung keine ausgezeichnete Richtung des Raumes war,
+            das Resultat gefunden:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, without a heading, PDF 215 -->
+        <theorem xml:id="baule-1921-theorem-resultat">
+            <statement>
+                <p>
+                    Wenn sämtliche Kurven mit konstanter Krümmung und verschwindender Windung
+                    geschlossen sein sollen, so müssen notwendig alle
+                    <md>
+                        \beta^{(i)}_{ik, ik} = 0 \quad \text{und} \quad \beta^{(k)}_{ik, ik} = 0 \qquad (ik = 23, 31, 12)
+                    </md>
+                    sein.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- page 210 (PDF 216) -->
+    <!-- Original: § 5 -->
+    <section xml:id="baule-1921-section-ergebnis">
+        <title>Das Ergebnis</title>
+
+        <p>
+            Es soll jetzt gezeigt werden, daß aus der Bedingung
+            <md>
+                \left. \begin{aligned}
+                \beta^{(i)}_{ik, ik} &amp;= 0 \\
+                \beta^{(k)}_{ik, ik} &amp;= 0
+                \end{aligned} \right\} \ \begin{array}{l} \text{bei beliebiger Orientierung} \\ \text{der Koordinatenachsen,} \end{array}
+            </md>
+            die für die Geschlossenheit der vorgelegten Kurven als notwendig erkannt wurde, das
+            Verschwinden sämtlicher <m>\beta^{(t)}_{ik, rs}</m> folgt. Später wird gezeigt, daß das
+            Verschwinden der <m>\beta^{(t)}_{ik, rs}</m> das Verschwinden der kovarianten Ableitung
+            des Riemannschen Krümmungstensors nach sich zieht.
+        </p>
+
+        <p>
+            Es wird jetzt vorausgesetzt:
+            <md>
+                \left. \begin{aligned}
+                \beta^{(i)}_{ik, ik} &amp;= 0 \\
+                \beta^{(k)}_{ik, ik} &amp;= 0
+                \end{aligned} \right\} \ \text{bei beliebiger Achsenorientierung.}
+            </md>
+        </p>
+
+        <p>
+            Dreht man das Achsenkreuz um die <m>y_1</m>-Achse, so daß
+            <md>
+                \begin{array}{l}
+                y_1 = y_1', \\
+                \left. \begin{array}{l} y_2 = m y_2' - n y_3' \\ y_3 = n y_2' + m y_3' \end{array} \right\} \ m^2 + n^2 = 1, \\
+                p_{23} = p_{23}', \\
+                p_{31} = m p_{31}' - n p_{12}', \\
+                p_{12} = n p_{31}' + m p_{12}',
+                \end{array}
+            </md>
+            so wird, wenn man diese Substitution in das Riemannsche Bogenelement einführt:<fn xml:id="baule-1921-reading-1">The left-hand side of the sixth rotation formula is clearly printed <m>\beta'^{(1)}_{31,31}</m>, the same as the line before, although its right side contains only <m>\beta^{(2)}</m> and <m>\beta^{(3)}</m> terms, so <m>\beta'^{(2)}_{31,31}</m> would be expected. The conclusion (22) on the next page treats this line as vanishing, so we keep the superscript as printed. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/12" visual="the question on GitHub">See the question on GitHub</url></fn>
+            <md>
+                \begin{aligned}
+                ds^2 &amp;= \sum dy_i^2 + \sum \mathfrak{P}_{ik, rs}\, p_{ik} p_{rs} \\
+                &amp;= \sum dy_i'^2 + \sum \mathfrak{P}'_{ik, rs}\, p'_{ik} p'_{rs};
+                \end{aligned}
+            </md>
+            <!-- The superscript on the left of the sixth line (the second beta'_{31,31}) reads (1) on the scan, like the line before it; the terms on its right have beta^{(2)} and beta^{(3)}.  Exponents of m and n in the last two formulas are small and partly worn; read as shown. -->
+            <md>
+                <mrow>&amp; \alpha'_{23, 23} = \alpha_{23, 23}; \ \ \alpha'_{31, 31} = m^2 \cdot \alpha_{31, 31} + mn \alpha_{31, 12}; \ \ \alpha'_{12, 12} = n^2 \alpha_{12, 12} - mn \alpha_{31, 12};</mrow>
+                <mrow>&amp; \alpha'_{23, 31} = m \alpha_{23, 31} + n \alpha_{23, 12}; \quad \alpha'_{23, 12} = m \alpha_{23, 12} - n \alpha_{23, 31};</mrow>
+                <mrow>&amp; \alpha'_{31, 12} = (m^2 - n^2) \alpha_{31, 12} + 2 mn (\alpha_{12, 12} - \alpha_{31, 31});</mrow>
+                <mrow>&amp; \beta'^{(t)}_{23, 23} = \beta^{(t)}_{23, 23};</mrow>
+                <mrow>&amp; \beta'^{(1)}_{31, 31} = m^2 \beta^{(1)}_{31, 31} + n^2 \beta^{(1)}_{12, 12} + mn \beta^{(1)}_{31, 12};</mrow>
+                <mrow>&amp; \beta'^{(1)}_{31, 31} = m^3 \beta^{(2)}_{31, 31} + m^2 n \beta^{(3)}_{31, 31} + n^2 m \beta^{(2)}_{12, 12} + n^3 \beta^{(3)}_{12, 12} + m^2 n \beta^{(2)}_{31, 12}</mrow>
+                <mrow>&amp; \qquad + m^2 n \beta^{(3)}_{31, 12};</mrow>
+                <mrow>&amp; \beta'^{(3)}_{31, 31} = - m^2 n \beta^{(2)}_{31, 31} + m^3 \beta^{(3)}_{31, 31} - n^3 \beta^{(2)}_{12, 12} + mn^2 \beta^{(3)}_{12, 12} - mn^2 \beta^{(2)}_{31, 12}</mrow>
+                <mrow>&amp; \qquad + m^2 n \beta^{(3)}_{31, 12}.</mrow>
+            </md>
+        </p>
+
+        <!-- page 211 (PDF 217) -->
+        <p>
+            Da nun nach Voraussetzung
+            <md>
+                \left. \begin{aligned}
+                \beta'^{(1)}_{31, 31} &amp;\equiv 0 \\
+                \beta'^{(3)}_{31, 31} &amp;\equiv 0
+                \end{aligned} \right\} \ \text{für jedes } m, n,
+            </md>
+            so folgt aus den obigen Gleichungen
+            <!-- Original: (22) -->
+            <md xml:id="baule-1921-equation-22" number="yes">
+                \beta^{(2)}_{31, 31} = 0; \ \ \beta^{(3)}_{12, 12} = 0; \ \ \beta^{(1)}_{31, 12} = 0; \ \ \beta^{(2)}_{31, 12} = 0; \ \ \beta^{(3)}_{31, 12} = 0.
+            </md>
+        </p>
+
+        <p>
+            In der gleichen Weise folgt aus Drehungen um die <m>y_2</m>- und <m>y_3</m>-Achse, daß
+            auch die übrigen <m>\beta^{(t)}_{ik, rs} = 0</m> sein müssen.
+        </p>
+
+        <p>
+            Die <m>\beta^{(t)}_{ik, rs}</m> waren die Ableitungen der Komponenten des
+            Krümmungstensors nach den <m>y_t</m> im Nullpunkt bei Zugrundelegung Riemannscher
+            Normalkoordinaten. Wir wollen jetzt den Krümmungstensor von dieser Spezialisierung
+            befreien. Die Koordinaten seien <m>x_i</m>, das Bogenelement
+            <m>ds^2 = \Sigma g_{ik}\, dx_i\, dx_k</m> und der Krümmungstensor <m>R_{ik, rs}</m>. Wir
+            wollen jetzt den Tensor 5. Ordnung herleiten, der die <q>kovariante Ableitung</q>
+            (<q>Erweiterung</q>) von <m>R_{ik, rs}</m> darstellt. Zu dem Zwecke nehmen wir vier
+            beliebige kontravariante Vektoren <m>\xi</m>, <m>\eta</m>, <m>\zeta</m>,
+            <m>\vartheta</m> und bilden die Invariante
+            <m>\Sigma R_{ik, rs}\, \xi^i \eta^k \zeta^r \vartheta^s</m>. Es sollen im folgenden die
+            Summenzeichen in der bekannten Weise fortgelassen werden. Die Summierung erfolgt stets
+            nach den doppelt auftretenden Indizes.
+        </p>
+
+        <p>
+            Die Variation, die die Invariante <m>R_{ikrs}\, \xi^i \eta^k \zeta^r \vartheta^s</m> bei
+            einer infinitesimalen Verschiebung längs der Kurve <m>x_i = x_i(s)</m> erfährt, ist
+            <md>
+                \begin{aligned}
+                \delta R_{ikrs}\, \xi^i \eta^k \zeta^r \vartheta^s = \frac{\partial R_{ikrs}}{\partial x_p}\, \delta x_p\, \xi^i \eta^k \zeta^r \vartheta^s + R_{ikrs} [ &amp; \delta \xi^i \cdot \eta^k \zeta^r \vartheta^s \\
+                &amp; + \xi^i \delta \eta^k \zeta^r \vartheta^s + \xi^i \eta^k \delta \zeta^r \vartheta^s + \xi^i \eta^k \zeta^r \delta \vartheta^s ].
+                \end{aligned}
+            </md>
+        </p>
+
+        <p>
+            Setzt man noch voraus, daß während der Verschiebung die <m>\xi</m>, <m>\eta</m>,
+            <m>\zeta</m>, <m>\vartheta</m> längs der Kurve parallel zu sich mitgenommen werden,
+            d. h. der Bedingung genügen<!-- Original: footnote 3 --><fn xml:id="baule-1921-fn-3">Siehe
+            H. Weyl, <pubtitle>Raum, Zeit, Materie</pubtitle>, 4. Aufl., § 14, Berlin 1921.</fn>
+            <!-- Original: (23) -->
+            <md xml:id="baule-1921-equation-23" number="yes">
+                \delta \xi^i = - \Gamma^i_{rs}\, \xi^r \delta x_s,
+            </md>
+            so wird, wenn man noch eine geeignete Umnennung der Indizes vornimmt,
+            <md>
+                \begin{gathered}
+                \delta R_{ik, rs}\, \xi^i \eta^k \zeta^r \vartheta^s \\
+                = \Bigl[ \frac{\partial R_{ik, rs}}{\partial x_p} - \Gamma^q_{ip} R_{qk, rs} - \Gamma^q_{kp} R_{iq, rs} - \Gamma^q_{rp} R_{ik, qs} - \Gamma^q_{sp} R_{ik, rq} \Bigr] \xi^i \eta^k \zeta^r \vartheta^s \delta x_p.
+                \end{gathered}
+            </md>
+        </p>
+
+        <p>
+            Der Tensor 5. Ordnung, der jetzt auf der rechten Seite in der Klammer steht, stellt die
+            <q>kovariante Ableitung</q> des Krümmungstensors dar:
+            <!-- Original: (24) -->
+            <md xml:id="baule-1921-equation-24" number="yes">
+                R_{ik, rs; p} = \frac{\partial R_{ik, rs}}{\partial x_p} - \Gamma^q_{ip} R_{qk, rs} - \Gamma^q_{kp} R_{iq, rs} - \Gamma^q_{rp} R_{ik, qs} - \Gamma^q_{sp} R_{ik, rq}.
+            </md>
+        </p>
+
+        <!-- page 212 (PDF 218) -->
+        <p>
+            Wählt man als Koordinaten <m>x_i</m> die Riemannschen Normalkoordinaten <m>y_i</m>, so
+            sind im Koordinatenanfang die <m>\Gamma^q_{lm}</m> sämtlich Null.
+        </p>
+
+        <p>
+            Die <m>\frac{\partial R_{ik, rs}}{\partial x_p}</m> sind die
+            <m>\beta^{(p)}_{ik, rs}</m>, die nach
+            <xref ref="baule-1921-equation-22" text="custom">(22)</xref> ebenfalls ausnahmslos
+            verschwinden. Es ist somit die kovariante Ableitung des Krümmungstensors im Nullpunkt,
+            und da dieser ein beliebiger Punkt des Raumes war, an jeder Stelle Null:
+            <!-- Original: (25), underlined in print -->
+            <md xml:id="baule-1921-equation-25" number="yes">
+                \underline{R_{ik, rs; p} \equiv 0}.
+            </md>
+            Das ist also jetzt die notwendige Bedingung für die Geschlossenheit unserer
+            <q>Kreise</q>.
+        </p>
+
+        <p>
+            Für den einmal verjüngten Riemannschen Krümmungstensor <m>R_{ik}</m> kann man in der
+            gleichen Weise, wie oben für <m>R_{ik, rs}</m> geschehen ist, die kovariante Ableitung
+            bilden. Man findet
+            <!-- Original: (26) -->
+            <md xml:id="baule-1921-equation-26" number="yes">
+                R_{ik, p} = \frac{\partial R_{ik}}{\partial x_p} - \Gamma^q_{ip} R_{qk} - \Gamma^q_{kp} R_{iq}.
+            </md>
+            Aus denselben Gründen wie <m>R_{ik, rs, p}</m> ist bei unseren Voraussetzungen
+            <!-- Original: (27), underlined in print -->
+            <md xml:id="baule-1921-equation-27" number="yes">
+                \underline{R_{ik, p} \equiv 0.}
+            </md>
+        </p>
+
+        <p>
+            Der symmetrische Tensor <m>R_{ik}</m>, dessen Hauptelemente <m>R_{ii}</m> die Werte der
+            Richtungsinvariante der Krümmung in den Achsenrichtungen angeben, wird durch das
+            <q>Krümmungsellipsoid</q>
+            <!-- Printed without a label; the text cites it below as "(28)". -->
+            <md xml:id="baule-1921-equation-ellipsoid">
+                R_{ik}\, \xi^i \xi^k = 1
+            </md>
+            dargestellt. (Vgl. I, §
+            8.<!-- XREF: B. Baule, Über Kreise und Kugeln im Riemannschen Raum. I, Math. Ann. 83, § 8; not in this book -->)
+            In jedem Punkte des Raumes sind dann durch dieses Ellipsoid im allgemeinen drei
+            Richtungen, die Richtungen der Hauptachsen, ausgezeichnet. Ist das
+            Krümmungsellipsoid<!-- The "K" is damaged on the page. --> ein Rotationsellipsoid, so
+            liefert es für jeden Raumpunkt nur <em>eine</em>, ist es eine Kugel, so <em>gar
+            keine</em> ausgezeichnete Richtung. Im letzteren Falle liegt ein <q>Raum konstanter
+            Krümmung</q> vor. (Vgl. I, §
+            8.<!-- XREF: B. Baule, Über Kreise und Kugeln im Riemannschen Raum. I, Math. Ann. 83, § 8; not in this book -->)
+        </p>
+
+        <p>
+            Wir wollen nun die Annahme machen, das Krümmungsellipsoid habe drei Achsen, es gebe also
+            in jedem Raumpunkt drei ausgezeichnete Richtungen. Wir werden sehen, daß wir dann bei
+            gleichzeitiger Voraussetzung von
+            <xref ref="baule-1921-equation-27" text="custom">(27)</xref> auf einen Widerspruch
+            geraten. Man findet nämlich: wenn drei Achsen existieren und gleichzeitig
+            <xref ref="baule-1921-equation-27" text="custom">(27)</xref> gilt, so muß notwendig die
+            Geometrie des Raumes euklidisch sein, was der Voraussetzung widerspricht. Es muß das
+            Ellipsoid also mindestens Rotationssymmetrie haben.
+        </p>
+
+        <p>
+            Die Achsen des Krümmungsellipsoides
+            <!-- The page prints no label (28) anywhere; the citation evidently means the unlabelled ellipsoid display above. -->
+            <xref ref="baule-1921-equation-ellipsoid" text="custom">(28)</xref> findet man aus der
+            Extremaleigenschaft der Achsenpunkte
+            <md>
+                g_{ik}\, \xi^i \xi^k = \text{Extr.}
+            </md>
+            <!-- page 213 (PDF 219) -->
+            d. h. aus den Gleichungen<fn xml:id="baule-1921-corrected-6">The original prints <m>R_{ik} \xi^i \xi^k = 0</m>, an apparent misprint. The axis points lie on the ellipsoid <xref ref="baule-1921-equation-ellipsoid" text="custom">this formula</xref>, <m>R_{ik} \xi^i \xi^k = 1</m>, and the normalisation <m>\xi^1 = 1/\sqrt{\alpha_{11}}</m> in <xref ref="baule-1921-equation-35" text="custom">(35)</xref> satisfies it; with <m>= 0</m> the first line would give <m>g_{ik} \xi^i \xi^k = 0</m>.</fn>
+            <!-- Original: (29) -->
+            <md xml:id="baule-1921-equation-29">
+                \begin{aligned}
+                (g_{ik} - \lambda R_{ik})\, \xi^k &amp;= 0, \\
+                R_{ik}\, \xi^i \xi^k &amp;= 1.
+                \end{aligned} \tag{29}
+            </md>
+            Aus den ersten drei Gleichungen folgt für <m>\lambda</m>
+            <!-- Printed without a label; the text cites it below as "(30)". -->
+            <md xml:id="baule-1921-equation-lambda">
+                | g_{ik} - \lambda R_{ik} | = 0.
+            </md>
+        </p>
+
+        <p>
+            Wir wollen nun als Koordinaten wieder Riemannsche Normal-Koordinaten wählen, und die
+            Achsen so legen, daß sie im Nullpunkt mit den Achsen des Krümmungsellipsoides
+            zusammenfallen. Es ist dann, wenn die Glieder zweiter Ordnung in den <m>y_i</m> mit
+            <m>(y^2)</m> bezeichnet werden, im Nullpunkt wegen
+            <xref ref="baule-1921-equation-22" text="custom">(22)</xref><fn xml:id="baule-1921-corrected-7">The original prints <m>g_{ik} = 1 + (y^2) + \cdots</m>, an apparent misprint. In Riemannian normal coordinates the diagonal elements are <m>1 + \cdots</m> and the others <m>0 + \cdots</m>, as the second line says, matching <m>R_{ii}</m> and <m>R_{ik}</m> in <xref ref="baule-1921-equation-31" text="custom">(31)</xref>.</fn>
+            <!-- Original: (31) -->
+            <md xml:id="baule-1921-equation-31">
+                \begin{aligned}
+                R_{ii} &amp;= \alpha_{ii} + (y^2) + \cdots \\
+                R_{ik} &amp;= 0 + (y^2) + \cdots
+                \end{aligned} \qquad \Bigl( \alpha_{ii} = \sum_r \alpha_{ir, ir} \Bigr) \tag{31}
+            </md>
+            <!-- Original: (32) -->
+            <md xml:id="baule-1921-equation-32">
+                \begin{aligned}
+                g_{ii} &amp;= 1 + (y^2) + \cdots \\
+                g_{ik} &amp;= 0 + (y^2) + \cdots,
+                \end{aligned} \tag{32}
+            </md>
+            und es wird die Gleichung
+            <!-- The page prints no label (30); the citation evidently means the unlabelled display |g_ik - lambda R_ik| = 0 above. -->
+            <xref ref="baule-1921-equation-lambda" text="custom">(30)</xref> für <m>\lambda</m><fn xml:id="baule-1921-corrected-8">The original prints <m>1 + \lambda \alpha_{22}</m>, an apparent misprint. The determinant is <m>|g_{ik} - \lambda R_{ik}|</m>, as in the first row, and only the minus sign gives <m>\lambda_2 = 1/\alpha_{22}</m> in <xref ref="baule-1921-equation-33" text="custom">(33)</xref>.</fn><fn xml:id="baule-1921-corrected-9">The original prints <m>1 + \lambda \alpha_{33}</m>, an apparent misprint. The determinant is <m>|g_{ik} - \lambda R_{ik}|</m>, and only the minus sign gives <m>\lambda_3 = 1/\alpha_{33}</m> in <xref ref="baule-1921-equation-33" text="custom">(33)</xref>.</fn>
+            <!-- A comma (not a semicolon) after the second entry of the first row, as on the page. -->
+            <md>
+                \begin{vmatrix}
+                1 - \lambda \alpha_{11} + (y^2) + \cdots; &amp; (y^2) + \cdots, &amp; (y^2) + \cdots \\
+                (y^2) + \cdots; &amp; 1 - \lambda \alpha_{22} + (y^2) + \cdots; &amp; (y^2) + \cdots \\
+                (y^2) + \cdots; &amp; (y^2) + \cdots; &amp; 1 - \lambda \alpha_{33} + (y^2) + \cdots
+                \end{vmatrix} = 0.
+            </md>
+            <!-- Original: (33) -->
+            <md xml:id="baule-1921-equation-33">
+                \lambda_1 = \frac{1}{\alpha_{11}} + (y^2) + \cdots; \ \ \lambda_2 = \frac{1}{\alpha_{22}} + (y^2) + \cdots; \ \ \lambda_3 = \frac{1}{\alpha_{33}} + (y^2) + \cdots \tag{33}
+            </md>
+            Setzt man <m>\lambda_1</m> in
+            <xref ref="baule-1921-equation-29" text="custom">(29)</xref> ein, so folgt für die erste
+            der drei Achsen des Krümmungsellipsoides
+            <md>
+                \xi^1 : \xi^2 : \xi^3 = \frac{(\alpha_{11} - \alpha_{22}) (\alpha_{11} - \alpha_{33})}{\alpha_{11}} + (y^2) + \cdots : 0 + (y^2) + \cdots : 0 + (y^2) + \cdots
+            </md>
+            und <em>unter der Voraussetzung</em>
+            <!-- Original: (34).  The old not-equal sign (an equals sign crossed by a vertical stroke) is written \neq. -->
+            <md xml:id="baule-1921-equation-34">
+                \begin{gathered}
+                \alpha_{11} \neq \alpha_{22} \\
+                \alpha_{11} \neq \alpha_{33}
+                \end{gathered} \tag{34}
+            </md>
+            <!-- Original: (35) -->
+            <md xml:id="baule-1921-equation-35">
+                \xi^1 = \frac{1}{\sqrt{\alpha_{11}}} + (y^2) + \cdots; \ \ \xi^2 = 0 + (y^2) + \cdots; \ \ \xi^3 = 0 + (y^2) + \cdots \tag{35}
+            </md>
+        </p>
+
+        <p>
+            Hieraus folgt, daß die Bedingung
+            <xref ref="baule-1921-equation-23" text="custom">(23)</xref> für <q>Parallelität</q>
+            <md>
+                \delta \xi^i = \frac{\partial \xi^i}{\partial x_s}\, \delta x_s = - \Gamma^i_{rs}\, \xi^r \delta x_s
+            </md>
+            im Nullpunkt für jedes <m>\delta x</m> erfüllt ist
+            <!-- Original: (36) -->
+            <md xml:id="baule-1921-equation-36">
+                \frac{\partial \xi^i}{\partial x_s} = - \Gamma^i_{rs}\, \xi^r, \tag{36}
+            </md>
+            denn im Nullpunkt verschwinden wegen
+            <xref ref="baule-1921-equation-32" text="custom">(32)</xref> sämtliche
+            <m>\Gamma^i_{rs}</m> und gemäß
+            <!-- page 214 (PDF 220) -->
+            <xref ref="baule-1921-equation-35" text="custom">(35)</xref> auch die
+            <m>\frac{\partial \xi^i}{\partial x_s}</m>. Es ist also in der Tat die ins Auge gefaßte
+            Achse des Krümmungsellipsoides in einem unendlich benachbarten Punkt <q>parallel</q> zu
+            der entsprechenden Achse im Nullpunkt, in welcher Richtung man auch fortschreitet. Und
+            das gilt, da der Nullpunkt beliebig war, allgemein. Das durch das Ellipsoid gegebene
+            Richtungsfeld, bzw. die drei Richtungsfelder, sind im ganzen Raum stationär. Daraus
+            folgt nun, daß sie <q>integrabel</q> sind. Das soll heißen, es gibt zu jedem der
+            Richtungsfelder eine Flächenschar, die von dem Feld überall orthogonal durchsetzt wird.
+            Oder physikalisch ausgedrückt: Das dem Richtungsfeld <m>\xi^i</m> kontragredient
+            zugehörige Kraftfeld <m>\xi_i</m> besitzt ein Potential. Daß das zutrifft, sieht man
+            sofort, wenn man <xref ref="baule-1921-equation-36" text="custom">(36)</xref> in den
+            kovarianten Komponenten schreibt:
+            <!-- Original: (37) -->
+            <md xml:id="baule-1921-equation-37">
+                \frac{\partial \xi_i}{\partial x_s} = \Gamma^r_{is}\, \xi_r. \tag{37}
+            </md>
+            Daraus folgt unmittelbar das identische Verschwinden von
+            <m>\operatorname{rot} \xi</m>,
+            <!-- Original: (38).  As printed: the full-size photograph clearly shows both Gammas in the bracket as Gamma^r_{ik} (short i, then tall k, in both); a difference Gamma^r_{ik} - Gamma^r_{ki} would be expected. -->
+            <md xml:id="baule-1921-equation-38">
+                \frac{\partial \xi_i}{\partial x_k} - \frac{\partial \xi_k}{\partial x_i} = [\Gamma^r_{ik} - \Gamma^r_{ik}]\, \xi_r \equiv 0, \tag{38}
+            </md>
+            also das Vorhandensein eines Potentials.
+        </p>
+
+        <p>
+            <em>Setzt man voraus</em>, daß die drei Achsen des Krümmungsellipsoides alle
+            voneinander verschieden sind
+            <!-- Original: (39).  The old not-equal sign is written \neq. -->
+            <md xml:id="baule-1921-equation-39">
+                \alpha_{11} \neq \alpha_{22} \neq \alpha_{33}, \tag{39}
+            </md>
+            so findet man auf diese Weise drei zueinander orthogonale Flächenscharen, die man
+            zweckmäßig als Koordinatenflächen wählt. Diese Flächen sind voll geodätisch, d. h. sie
+            enthalten <m>\infty^2</m> geodätische Linien. Das folgt aus der Tatsache, daß bei einer
+            Parallelverschiebung zweier Vektoren längs einer Kurve der Winkel erhalten bleibt.
+            Verschiebt man demnach einen beliebigen Vektor, der senkrecht zur <m>x_1</m>-Richtung
+            (<m>\alpha_{11}</m>-Achse) steht, parallel zu sich in der eigenen Richtung, so bleibt er
+            stets senkrecht zur <m>x_1</m>-Richtung. Die geodätische Linie, die er durchfährt, liegt
+            also ganz in der Fläche <m>x_1 = \text{konst.}</m> Die Existenz dreier orthogonaler
+            geodätischer Flächenscharen ist aber kennzeichnend für den euklidischen Raum. Das heißt
+            für das Krümmungsellipsoid: es ist
+            <md>
+                \alpha_{11} = \alpha_{22} = \alpha_{33} = 0;
+            </md>
+            und das steht mit unserer Voraussetzung
+            <xref ref="baule-1921-equation-39" text="custom">(39)</xref>
+            <m>\alpha_{11} \neq \alpha_{22} \neq \alpha_{33}</m> im Widerspruch. Sie ist also
+            falsch.
+        </p>
+
+        <p>
+            Es bleiben somit nur zwei Möglichkeiten. Entweder es sind zwei Achsen des
+            Krümmungsellipsoides einander gleich, während die dritte von diesen beiden verschieden
+            ist, oder die Achsen sind alle drei einander gleich, d. h. das Krümmungsellipsoid ist
+            eine Kugel.
+        </p>
+
+        <!-- page 215 (PDF 221) -->
+        <p>
+            Im ersteren Falle muß das Krümmungsellipsoid in einen Kreiszylinder ausarten. Denn
+            ebenso wie früher folgt in diesem Falle, daß die eine ausgezeichnete Richtung
+            integrabel ist und ein Vektor dieser Richtung eindeutig in jeden Raumpunkt parallel
+            verpflanzt werden kann. Es ist <m>R_{1k} = 0</m> für <m>k = 1, 2, 3</m>, wenn die
+            ausgezeichnete Richtung als <m>x_1</m>-Richtung gewählt wird. Wir haben einen Raum, der
+            in einer Richtung eben, senkrecht dazu aber konstant gekrümmt ist, was aus dem als
+            notwendig erkannten Verschwinden der kovarianten Ableitung des Krümmungstensors folgt;
+            der Raum hat zylindrische Struktur.
+        </p>
+
+        <p>
+            Im zweiten Falle haben wir einen Raum konstanter Krümmung. Seine Geometrie ist
+            euklidisch oder nichteuklidisch.
+        </p>
+
+        <!-- Address and date line as printed at the foot of the article. -->
+        <p>
+            Mathematisches Seminar der Hamburgischen Universität, März 1921.
+        </p>
+
+        <p>
+            (Eingegangen am 3. 4. 1921.)
+        </p>
+    </section>
 </chapter>
