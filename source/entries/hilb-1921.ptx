@@ -1,8 +1,994 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hilb-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Lineare Differentialgleichungen unendlich hoher Ordnung mit ganzen rationalen Koeffizienten (2. Mitteilung)</title>
+    <!-- Title as printed: "Lineare Differentialgleichungen unendlich hoher Ordnung mit ganzen rationalen Koeffizienten. (2. Mitteilung.)" -->
+    <!-- Byline as printed: "Von Emil Hilb in Würzburg." -->
     <author>Emil Hilb</author>
-    <p>
-        Not yet transcribed (printed pages 16-30).
-    </p>
+
+    <!-- References "I ..." throughout point to the first Mitteilung, Math. Ann. 82, S. 1-39 (footnote 1), which is not in this book. -->
+
+    <introduction>
+        <!-- page 16 (PDF 22) -->
+        <p>
+            Wir beschäftigen uns im folgenden<fn xml:id="hilb-1921-fn-1">Die erste Mitteilung,
+            <pubtitle>Math. Ann.</pubtitle> 82. S. 1<ndash/>39, werden wir stets als I
+            zitieren.</fn> mit der linearen Differentialgleichung unendlich hoher Ordnung
+            <!-- Original: (1) -->
+            <md xml:id="hilb-1921-eq-1" number="yes">
+                \sum_{k=1}^{\infty} g_k(x)\, \frac{d^{k-1}y}{dx^{k-1}} = f(x),
+            </md>
+            in welcher die <m>g_k(x)</m> Polynome <m>p</m>-ten Grades sind, und zwar sei
+            <!-- Original: (2) -->
+            <md xml:id="hilb-1921-eq-2" number="yes">
+                g_k(x) = \sum_{\nu=1}^{p+1} \alpha_{k\nu}\, x^{\nu-1}.
+            </md>
+        </p>
+
+        <p>
+            Wir setzen
+            <!-- Original: (3) -->
+            <md xml:id="hilb-1921-eq-3" number="yes">
+                \frac{d^0 y}{dx^0} = y = \xi_1, \qquad \frac{d^{k-1}y}{dx^{k-1}} = y^{(k-1)} = \xi_k,
+            </md>
+            dann erhält man durch fortgesetzte Differentiation von
+            <xref ref="hilb-1921-eq-1" text="custom">(1)</xref> nach <m>x</m> das
+            Gleichungssystem
+            <!-- Original: (4) -->
+            <md xml:id="hilb-1921-eq-4" number="yes">
+                \sum_{k=1}^{\infty} \sum_{\mu=0}^{i-1} \binom{i-1}{\mu} g^{(\mu)}_{k+\mu-i+1}(x)\, \xi_k = f^{(i-1)}(x) \qquad (i = 1, 2, \ldots).
+            </md>
+        </p>
+
+        <p>
+            Dabei sind alle <m>g</m>, deren unterer Index <m>\lt 1</m> ist, Null zu setzen, und
+            dasselbe gilt für alle Ableitungen der <m>g</m> von höherer als der <m>p</m>-ten
+            Ordnung, also für <m>\mu \gt p</m>. In der zur linken Seite von
+            <xref ref="hilb-1921-eq-4" text="custom">(4)</xref> gehörigen Koeffizientenmatrix
+            sind also in der ersten Kolonne höchstens die <m>p + 1</m> ersten Zeilen, in der
+            <m>k</m>-ten Kolonne höchstens die <m>p + k</m> ersten Zeilen nicht identisch Null.
+        </p>
+
+        <!-- page 17 (PDF 23) -->
+        <p>
+            Man wird jetzt das Gleichungssystem
+            <xref ref="hilb-1921-eq-4" text="custom">(4)</xref> der entsprechenden Diskussion
+            unterwerfen wie I (3)<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, (3), not in this book -->.
+            An die Stelle der Gleichung I (6)<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, (6), not in this book -->
+            tritt jetzt, wenn wir
+            <!-- Original: (5) -->
+            <md xml:id="hilb-1921-eq-5" number="yes">
+                \sum_{k=1}^{\infty} g_k(x)\, z^{k-1} = g(x, z) = \sum_{\nu=1}^{p+1} h_\nu(z)\, x^{\nu-1}
+            </md>
+            setzen, die Gleichung
+            <!-- Original: (6) -->
+            <md xml:id="hilb-1921-eq-6" number="yes">
+                h_{p+1}(z) = 0.
+            </md>
+        </p>
+
+        <p>
+            Der Einfachheit halber lassen wir alle Ausartungen weg und machen wir speziell die
+            Annahme
+        </p>
+
+        <!-- Original: Annahme a), an italic statement with a run-in label -->
+        <p xml:id="hilb-1921-annahme-a">
+            a) <em>Gleichung</em> <xref ref="hilb-1921-eq-6" text="custom">(6)</xref>
+            <em>habe nur einfache Wurzeln</em> <m>z_\sigma</m>.
+        </p>
+
+        <p>
+            Dazu werden noch zwei weitere Annahmen
+            <xref ref="hilb-1921-annahme-b" text="custom">b)</xref> und
+            <xref ref="hilb-1921-annahme-c" text="custom">c)</xref> bzw.
+            <xref ref="hilb-1921-annahme-c-prime" text="custom">c<m>'</m>)</xref> treten.
+            Ich hoffe aber, in einer späteren Arbeit darauf zurückkommen oder die dabei
+            entstehenden Fragen durch einen jüngeren Mathematiker bearbeiten lassen zu
+            können<fn xml:id="hilb-1921-fn-2">Diese Ausnahmefälle lassen sich, wenn man auf die
+            explizite Darstellung der Integrale verzichtet, nach Perron <mdash/> vgl. die
+            unmittelbar folgende <xref ref="perron-1921-2" text="custom">Arbeit Perrons</xref>
+            sowie meine <xref ref="hilb-1921-2" text="custom">dritte Mitteilung</xref>
+            <mdash/> in umfassender Weise erledigen durch direkte Diskussion des
+            Gleichungssystems, das man aus <xref ref="hilb-1921-eq-4" text="custom">(4)</xref>
+            erhält, indem man <m>x = 0</m> setzt.</fn>. In einer weiteren Mitteilung werde ich
+            die hier entwickelten Methoden zu einem neuen Aufbau der Theorie der linearen
+            Differenzengleichungen benutzen sowie in Anschluß an
+            Pincherle<fn xml:id="hilb-1921-fn-3">S. Pincherle, Sull inversione degl' integrali
+            definiti. <pubtitle>Mem. Soc. it. delle Sc.</pubtitle> (3) 15 (1907).</fn> eine
+            ganz andere Methode entwickeln, welche gestattet, Integrale von
+            <xref ref="hilb-1921-eq-1" text="custom">(1)</xref> durch ihr Verhalten in der
+            Umgebung von <m>x = \infty</m> zu charakterisieren. Es erscheint dieses um so
+            angebrachter, als bei dieser anderen Methode gerade der Fall, daß
+            <xref ref="hilb-1921-eq-6" text="custom">(6)</xref> keine Wurzeln hat, bei dem
+            also die jetzige Methode überhaupt keine Integrale liefert, besonders einfach wird.
+        </p>
+    </introduction>
+
+    <!-- Original: Kapitel I. (Roman numeral; PreTeXt numbers this section 1) -->
+    <section xml:id="hilb-1921-kapitel-1">
+        <title>Behandlung des Falles, daß die Differentialgleichung (1) ein eindeutig bestimmtes Integral hat</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="hilb-1921-kapitel-1-paragraph-1">
+            <title>Zurückführung auf die Bestimmung einer beschränkten vorderen Reziproken</title>
+
+            <p>
+                Es sei <m>q</m> eine reelle positive Größe, die kleiner ist als der
+                Konvergenzradius der Potenzreihe <m>g(x, z)</m> in bezug auf <m>z</m>. Wir
+                dividieren die <m>i</m>-te Zeile des Gleichungssystems
+                <xref ref="hilb-1921-eq-4" text="custom">(4)</xref> durch
+                <m>\hilbbr{i-1}{p} q^{i-1}</m>, wobei
+                <!-- Original: (7) -->
+                <md xml:id="hilb-1921-eq-7" number="yes">
+                    \hilbbr{i}{p} = \binom{i}{p} \text{ für } i \geqq p, \qquad \hilbbr{i}{p} = 1 \text{ für } i \leqq p
+                </md>
+                <!-- page 18 (PDF 24) -->
+                ist, und setzen
+                <!-- Original: (8) -->
+                <md xml:id="hilb-1921-eq-8" number="yes">
+                    \frac{d^{k-1}y}{dx^{k-1}} = \xi_k = q^{k-1} \zeta_k, \qquad \frac{f^{(i-1)}(x)}{\hilbbr{i-1}{p} q^{i-1}} = y_i,
+                </md>
+                so daß <m>\sum_{i=1}^{\infty} |y_i|^2</m> konvergiert, sofern
+                <!-- Original: (9) -->
+                <md xml:id="hilb-1921-eq-9" number="yes">
+                    \varlimsup_{i \to \infty} \sqrt[i]{|f^{(i)}(x)|} \leqq q.
+                </md>
+            </p>
+
+            <p>
+                Multipliziert man die <m>i</m>-te Zeile von
+                <xref ref="hilb-1921-eq-4" text="custom">(4)</xref> mit <m>x_i</m>, so erhält
+                man durch Addition dieser Gleichungen
+                <!-- Original: (10) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-10" number="yes">A(x, \zeta) \amp \equiv \sum_{i=1}^{\infty} \sum_{k=1}^{\infty} \frac{a_{ik}\, q^{k-1}}{\hilbbr{i-1}{p} q^{i-1}}\, x_i \zeta_k</mrow>
+                    <mrow>\amp \equiv \sum_{i=1}^{\infty} \sum_{k=1}^{\infty} \sum_{\mu=0}^{i-1} g^{(\mu)}_{k+\mu-i+1}(x)\, \frac{\binom{i-1}{\mu} q^{k-1}}{\hilbbr{i-1}{p} q^{i-1}}\, x_i \zeta_k = \sum_{i=1}^{\infty} x_i y_i.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Nun ist <m>g^{(\mu)}(x) \equiv 0</m> bei beliebigem unteren Index, wenn
+                <m>\mu \gt p</m>, ferner ist <m>\binom{i-1}{\mu} = 0</m>, sobald
+                <m>\mu \gt i - 1</m>; wir dürfen daher in
+                <xref ref="hilb-1921-eq-10" text="custom">(10)</xref> den Summationsindex
+                <m>\mu</m> stets zwischen 0 und <m>p</m> nehmen. Ersetzt man in dem Ausdruck für
+                <m>A(x, \zeta)</m> <m>k - i + 1</m> durch <m>\sigma</m>, so erhält
+                man<fn xml:id="hilb-1921-fn-4"><m>\sigma</m> würde zunächst zwischen
+                <m>-\infty</m> und <m>+\infty</m> zu nehmen sein, da aber nur <m>g</m> mit
+                positivem unteren Index in Betracht kommen, muß <m>\sigma + \mu \geqq 1</m>, also
+                <m>\sigma \geqq 1 - p</m> sein.</fn>
+                <!-- Original: (11) -->
+                <md xml:id="hilb-1921-eq-11" number="yes">
+                    A(x, \zeta) = \sum_{i=1}^{\infty} \sum_{\sigma=-p+1}^{\infty} \sum_{\mu=0}^{p} g^{(\mu)}_{\sigma+\mu}(x)\, \frac{\binom{i-1}{\mu}}{\hilbbr{i-1}{p}}\, q^{\sigma-1} x_i \zeta_{\sigma+i-1},
+                </md>
+                woraus genau wie in I S. 6<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, page 6, not in this book -->
+                folgt, daß <m>A(x, \zeta)</m> eine beschränkte Bilinearform ist, wenn
+                <!-- Original: (12) -->
+                <md xml:id="hilb-1921-eq-12" number="yes">
+                    \sum_{i=1}^{\infty} |x_i|^2 \quad \text{und} \quad \sum_{k=1}^{\infty} |\zeta_k|^2 = \sum_{k=1}^{\infty} \left| \frac{\xi_k}{q^{k-1}} \right|^2
+                </md>
+                konvergieren. Existiert bei beliebigen <m>x_i</m> mit absolut konvergenter
+                Quadratsumme ein ebensolches Lösungssystem <m>\zeta_k</m> von
+                <xref ref="hilb-1921-eq-10" text="custom">(10)</xref>, so ist
+                <!-- Original: (13) -->
+                <md xml:id="hilb-1921-eq-13" number="yes">
+                    \varlimsup \sqrt[k]{|\xi_k|} \leqq q.
+                </md>
+            </p>
+
+            <p>
+                Man hat also die Aufgabe, zu <m>A(x, \zeta)</m> eine beschränkte hintere
+                Reziproke
+                <!-- Original: (14) -->
+                <md xml:id="hilb-1921-eq-14" number="yes">
+                    \Psi(\zeta, y) = \sum_{i=1}^{\infty} \sum_{k=1}^{\infty} \frac{\psi_{ik}\, q^{k-1}}{q^{i-1}} \hilbbr{k-1}{p} \zeta_i y_k
+                </md>
+                <!-- page 19 (PDF 25) -->
+                so zu bestimmen, daß
+                <!-- Original: (15) -->
+                <md xml:id="hilb-1921-eq-15" number="yes">
+                    A(x, \zeta) \Psi(\zeta, y) = \sum_{i=1}^{\infty} \sum_{l=1}^{\infty} \sum_{k=1}^{\infty} \frac{a_{ik}\, q^{k-1}}{\hilbbr{i-1}{p} q^{i-1}}\, \frac{\psi_{kl}\, q^{l-1} \hilbbr{l-1}{p}}{q^{k-1}}\, x_i y_l = \sum_{i=1}^{\infty} x_i y_i
+                </md>
+                wird, woraus man dann für die gesuchten Unbekannten
+                <!-- Original: (16) -->
+                <md xml:id="hilb-1921-eq-16" number="yes">
+                    \zeta_k = \sum_{l=1}^{\infty} \frac{\psi_{kl}\, q^{l-1} \hilbbr{l-1}{p}}{q^{k-1}}\, y_l
+                </md>
+                erhält. Eine beschränkte hintere Reziproke existiert aber nach I Kap. I, § 1<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, Kap. I, § 1, not in this book -->
+                immer, wenn eine und nur eine vordere Reziproke
+                <!-- Original: (17) -->
+                <md xml:id="hilb-1921-eq-17" number="yes">
+                    \Phi(x, \zeta) = \sum_{i=1}^{\infty} \sum_{k=1}^{\infty} \frac{\varphi_{ik}\, q^{k-1} \hilbbr{k-1}{p}}{q^{i-1}}\, x_i \zeta_k
+                </md>
+                existiert, so daß
+                <!-- Original: (18) -->
+                <md xml:id="hilb-1921-eq-18" number="yes">
+                    \Phi(x, \zeta) A(\zeta, y) = \sum_{i=1}^{\infty} \sum_{l=1}^{\infty} \sum_{k=1}^{\infty} \frac{\varphi_{ik}\, q^{k-1} \hilbbr{k-1}{p}}{q^{i-1}}\, \frac{a_{kl}\, q^{l-1}}{\hilbbr{k-1}{p} q^{k-1}}\, x_i y_l = \sum_{i=1}^{\infty} x_i y_i
+                </md>
+                wird. Dann ist
+                <!-- Original: (19) -->
+                <md xml:id="hilb-1921-eq-19" number="yes">
+                    \Phi(x, y) = \Psi(x, y)
+                </md>
+                und daher
+                <!-- Original: (20) -->
+                <md xml:id="hilb-1921-eq-20" number="yes">
+                    \xi_k = q^{k-1} \zeta_k = \sum_{l=1}^{\infty} \varphi_{kl}\, q^{l-1} \hilbbr{l-1}{p} y_l = \sum_{l=1}^{\infty} \varphi_{kl}\, f^{(l-1)}(x).
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="hilb-1921-kapitel-1-paragraph-2">
+            <title>Bestimmung der vorderen Reziproken</title>
+
+            <p>
+                Durch Gleichsetzen der Koeffizienten der Bilinearformen in
+                <xref ref="hilb-1921-eq-18" text="custom">(18)</xref> erhält man wegen
+                <xref ref="hilb-1921-eq-10" text="custom">(10)</xref> für
+                <m>\begin{array}{l} i = 1, 2, \ldots \\ l = 1, 2, \ldots \end{array}</m>
+                <!-- Original: (21) -->
+                <!-- The sign in "l ≠ i" is printed as an equals sign crossed by a vertical stroke (PDF 25). -->
+                <md xml:id="hilb-1921-eq-21" number="yes">
+                    \sum_{k=1}^{\infty} \sum_{\mu=0}^{p} g^{(\mu)}_{l+\mu-k+1}(x) \binom{k-1}{\mu} \varphi_{ik} = \delta_{li} \quad (\delta_{ii} = 1,\ \delta_{li} = 0 \text{ für } l \neq i).
+                </md>
+            </p>
+
+            <p>
+                Setzt man bei festgehaltenem <m>i</m>
+                <!-- Original: (22) -->
+                <md xml:id="hilb-1921-eq-22" number="yes">
+                    \varphi_i(z) = \sum_{k=1}^{\infty} \varphi_{ik}\, z^{k-1},
+                </md>
+                so genügt <m>\varphi_i(z)</m> der Differentialgleichung
+                <!-- Original: (23) -->
+                <md xml:id="hilb-1921-eq-23" number="yes">
+                    L(\varphi_i(z)) \equiv \sum_{\mu=0}^{p} \frac{1}{\mu!}\, \frac{d^\mu g(x, z)}{dx^\mu}\, \frac{d^\mu \varphi_i(z)}{dz^\mu} = z^{i-1}.
+                </md>
+            </p>
+
+            <!-- page 20 (PDF 26) -->
+            <p>
+                In der Tat erhält man durch Einsetzen von
+                <xref ref="hilb-1921-eq-22" text="custom">(22)</xref> in
+                <xref ref="hilb-1921-eq-23" text="custom">(23)</xref> nach
+                <xref ref="hilb-1921-eq-5" text="custom">(5)</xref>
+                <!-- Original: (24) -->
+                <md xml:id="hilb-1921-eq-24" number="yes">
+                    \sum_{\mu=0}^{p} \sum_{l=1}^{\infty} g_l^{(\mu)}(x)\, z^{l-1} \sum_{k=1}^{\infty} \varphi_{ik}\, z^{k-\mu-1} \binom{k-1}{\mu} = z^{i-1}
+                </md>
+                oder
+                <!-- Original: (25) -->
+                <md xml:id="hilb-1921-eq-25" number="yes">
+                    \sum_{l=1}^{\infty} \sum_{k=1}^{\infty} \sum_{\mu=0}^{p} g^{(\mu)}_{l-k+\mu+1}\, \varphi_{ik} \binom{k-1}{\mu} z^{l-1} = z^{i-1}.
+                </md>
+            </p>
+
+            <p>
+                Indem man in <xref ref="hilb-1921-eq-25" text="custom">(25)</xref> die
+                Koeffizienten der Potenzen von <m>z</m> auf beiden Seiten gleichsetzt, erhält
+                man das Gleichungssystem <xref ref="hilb-1921-eq-21" text="custom">(21)</xref>
+                für die Koeffizienten der <m>p</m> Integrale von
+                <xref ref="hilb-1921-eq-23" text="custom">(23)</xref>, die sich in der Form
+                <xref ref="hilb-1921-eq-22" text="custom">(22)</xref> darstellen lassen.
+            </p>
+
+            <p>
+                Um <xref ref="hilb-1921-eq-23" text="custom">(23)</xref> bequem integrieren zu
+                können, machen wir folgende Umformung: Es ist nach
+                <xref ref="hilb-1921-eq-5" text="custom">(5)</xref>
+                <!-- Original: (26) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-26" number="yes">L(\varphi(z)) \amp = \sum_{\mu=0}^{p} \sum_{\nu=1}^{p+1} h_\nu(z)\, x^{\nu-\mu-1} \binom{\nu-1}{\mu} \frac{d^\mu \varphi(z)}{dz^\mu}</mrow>
+                    <mrow>\amp = e^{-xz} \sum_{\nu=1}^{p+1} h_\nu(z)\, \frac{d^{\nu-1}(e^{xz} \varphi(z))}{dz^{\nu-1}}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Setzt man vorübergehend
+                <!-- Original: (27) -->
+                <md xml:id="hilb-1921-eq-27" number="yes">
+                    e^{xz} \varphi_i(z) = X_i(z),
+                </md>
+                so geht <xref ref="hilb-1921-eq-23" text="custom">(23)</xref> über in
+                <!-- Original: (28) -->
+                <md xml:id="hilb-1921-eq-28" number="yes">
+                    \sum_{\nu=1}^{p+1} \frac{h_\nu(z)}{h_{p+1}(z)}\, \frac{d^{\nu-1} X_i(z)}{dz^{\nu-1}} = \frac{e^{xz} z^{i-1}}{h_{p+1}(z)}.
+                </md>
+            </p>
+
+            <p>
+                Es seien nun
+                <!-- Original: (29) -->
+                <md xml:id="hilb-1921-eq-29" number="yes">
+                    \Phi_1(z),\ \Phi_2(z),\ \ldots,\ \Phi_p(z)
+                </md>
+                <m>p</m> linear unabhängige Integrale der
+                <xref ref="hilb-1921-eq-28" text="custom">(28)</xref> entsprechenden homogenen
+                Differentialgleichung
+                <!-- Original: (30) -->
+                <md xml:id="hilb-1921-eq-30" number="yes">
+                    \sum_{\nu=1}^{p+1} \frac{h_\nu(z)}{h_{p+1}(z)}\, \frac{d^{\nu-1} \Phi(z)}{dz^{\nu-1}} = 0.
+                </md>
+            </p>
+
+            <p>
+                Wir bestimmen dann <m>p</m> Funktionen
+                <!-- Original: (31) -->
+                <md xml:id="hilb-1921-eq-31" number="yes">
+                    \Psi_1(z),\ \Psi_2(z),\ \ldots,\ \Psi_p(z)
+                </md>
+                durch die <m>p</m> Gleichungen
+                <!-- Original: (32) -->
+                <!-- The sign in "l ≠ p" is printed as an equals sign crossed by a vertical stroke (PDF 26). -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-32" number="yes">\sum_{k=1}^{p} \frac{d^{l-1} \Phi_k(z)}{dz^{l-1}}\, \Psi_k(z) = \delta_{lp}</mrow>
+                    <mrow>(l = 1, 2, \ldots,\ \delta_{pp} = 1,\ \delta_{lp} = 0, \text{ wenn } l \neq p).</mrow>
+                </md>
+            </p>
+
+            <!-- page 21 (PDF 27) -->
+            <p>
+                Die Funktionen <m>\Psi_k(z)</m> genügen<fn xml:id="hilb-1921-fn-5">L. Schlesinger,
+                Handbuch der linearen Differentialgleichungen 1, § 62, 69 u. 78.</fn> der zu
+                <xref ref="hilb-1921-eq-30" text="custom">(30)</xref> adjungierten
+                Differentialgleichung
+                <!-- Original: (33) -->
+                <md xml:id="hilb-1921-eq-33" number="yes">
+                    \sum_{k=1}^{p+1} (-1)^{k-1} \frac{d^{k-1} \left( \frac{h_k(z)}{h_{p+1}(z)}\, \Psi(z) \right)}{dz^{k-1}} = 0.
+                </md>
+                Dann ist das allgemeine Integral<!-- Footnote mark 5) printed here a second time; the one footnote 5 is attached at "genügen" above (PDF 27). -->
+                von <xref ref="hilb-1921-eq-23" text="custom">(23)</xref>
+                <!-- Original: (34) -->
+                <md xml:id="hilb-1921-eq-34" number="yes">
+                    \varphi_i(z) = e^{-xz} \sum_{\nu=1}^{p} \Phi_\nu(z) \int\limits_0^z \frac{z^{i-1} e^{xz}}{h_{p+1}(z)}\, \Psi_\nu(z)\, dz + \sum_{\mu=1}^{p} \gamma_\mu \Phi_\mu(z)\, e^{-xz},
+                </md>
+                wobei <m>\gamma_\mu</m> Integrationskonstanten in bezug auf <m>z</m> sind, die so
+                zu bestimmen sind, daß die Potenzreihe
+                <xref ref="hilb-1921-eq-22" text="custom">(22)</xref> für <m>\varphi_i(z)</m>
+                einen möglichst großen Konvergenzradius hat.
+            </p>
+
+            <p>
+                Wir machen nun neben der in der Einleitung erwähnten Annahme
+                <xref ref="hilb-1921-annahme-a" text="custom">a)</xref>, daß die Gleichung
+                <xref ref="hilb-1921-eq-6" text="custom">(6)</xref> nur einfache Wurzeln
+                <m>z_\sigma</m> habe, die Annahme
+            </p>
+
+            <!-- Original: Annahme b), an italic statement with a run-in label -->
+            <p xml:id="hilb-1921-annahme-b">
+                b) <em>In dem zur singulären Stelle</em> <m>z_\sigma</m> <em>der
+                Differentialgleichung</em> <xref ref="hilb-1921-eq-30" text="custom">(30)</xref>
+                <em>gehörigen Integrale</em>
+                <!-- Original: (35) -->
+                <md xml:id="hilb-1921-eq-35" number="yes">
+                    \Phi_1(z_\sigma, z) = (z - z_\sigma)^{-\varrho_\sigma}\, \mathfrak{P}(z - z_\sigma)
+                </md>
+                <em>sei</em> <m>\varrho_\sigma</m> <em>keine ganze Zahl.</em>
+            </p>
+
+            <p>
+                Man kann nun ein Fundamentalsystem
+                <!-- Original: (36) -->
+                <md xml:id="hilb-1921-eq-36" number="yes">
+                    \Phi_1(z_\sigma, z),\ \Phi_2(z_\sigma, z),\ \ldots,\ \Phi_p(z_\sigma, z)
+                </md>
+                von <xref ref="hilb-1921-eq-30" text="custom">(30)</xref> derart angeben, daß
+                alle diese Integrale mit Ausnahme von <m>\Phi_1(z_\sigma, z)</m> in
+                <m>z_\sigma</m> regulär sind. Es ist dann
+                <!-- Original: (37) -->
+                <md xml:id="hilb-1921-eq-37" number="yes">
+                    \Phi_\nu(z) = \sum_{\mu=1}^{p} c^{(\sigma)}_{\nu\mu} \Phi_\mu(z_\sigma, z),
+                </md>
+                wobei die <m>c^{(\sigma)}_{\nu\mu}</m> Konstanten sind.
+            </p>
+
+            <p>
+                Bildet man entsprechend <xref ref="hilb-1921-eq-32" text="custom">(32)</xref>
+                das zu den Funktionen <xref ref="hilb-1921-eq-36" text="custom">(36)</xref>
+                adjungierte Fundamentalsystem
+                <!-- Original: (38) -->
+                <md xml:id="hilb-1921-eq-38" number="yes">
+                    \Psi_1(z_\sigma, z),\ \Psi_2(z_\sigma, z),\ \ldots,\ \Psi_p(z_\sigma, z),
+                </md>
+                so folgt aus <xref ref="hilb-1921-eq-32" text="custom">(32)</xref><fn xml:id="hilb-1921-fn-6">Die
+                <m>\Phi_\nu</m> und <m>\Psi_\nu</m> erleiden nach ihrer Definition kontragrediente
+                Substitutionen. Schlesinger, l. c., S. 66.</fn>
+                <!-- Original: (39) -->
+                <md xml:id="hilb-1921-eq-39" number="yes">
+                    \Psi_\mu(z_\sigma, z) = \sum_{\nu=1}^{p} c^{(\sigma)}_{\nu\mu} \Psi_\nu(z).
+                </md>
+                Normiert man daher die Funktionen <m>\Psi_\nu(z)</m> von Anfang an so, daß
+                <!-- page 22 (PDF 28) -->
+                <!-- Original: (40) -->
+                <!-- The sign in "μ ≠ ν" is printed as an equals sign crossed by a vertical stroke (PDF 28). -->
+                <md xml:id="hilb-1921-eq-40" number="yes">
+                    \left( \frac{d^{\mu-1} \Psi_\nu(z)}{dz^{\mu-1}} \right)_{z=0} = \delta_{\mu\nu} \left( \begin{array}{l} \mu = 1, 2, \ldots, p, \\ \nu = 1, 2, \ldots, p, \end{array} \ \delta_{\mu\mu} = 1,\ \delta_{\mu\nu} = 0 \text{ für } \mu \neq \nu \right)
+                </md>
+                ist, so wird
+                <!-- Original: (41) -->
+                <md xml:id="hilb-1921-eq-41" number="yes">
+                    \left( \frac{d^{\nu-1} \Psi_\mu(z_\sigma, z)}{dz^{\nu-1}} \right)_{z=0} = c^{(\sigma)}_{\nu\mu}.
+                </md>
+            </p>
+
+            <p>
+                <!-- The exponent of e here and in (43), (44), (76), (77), (95): the factor ϱ_σ is set lower than 2π√-1 and could be read as standing beside the power; it is taken as part of the exponent, as in the displays (PDF 28). -->
+                <m>\Psi_1(z_\sigma, z)</m> hat in <m>z_\sigma</m> eine singuläre Stelle und wird
+                bei einem Umlaufe von <m>z</m> um <m>z_\sigma</m> mit
+                <m>e^{2\pi\sqrt{-1}\,\varrho_\sigma}</m> multipliziert; dagegen verhalten sich die
+                Funktionen <m>\frac{\Psi_\mu(z_\sigma, z)}{h_{p+1}(z)}</m> für
+                <m>\mu = 2, \ldots, p</m> in <m>z_\sigma</m> regulär, da die Differentialgleichung
+                <xref ref="hilb-1921-eq-33" text="custom">(33)</xref> als Differentialgleichung
+                für die Funktionen <m>\frac{\Psi(z)}{h_{p+1}(z)}</m> aufgefaßt werden kann und
+                in <m>z_\sigma</m> nur eine einfache singuläre Stelle hat. Aus den
+                <xref ref="hilb-1921-eq-32" text="custom">(32)</xref> entsprechenden
+                Gleichungen folgt nämlich sofort, daß nur für <m>\mu = 1</m>
+                <m>\frac{\Psi_\mu(z_\sigma, z)}{h_{p+1}(z)}</m> in <m>z_\sigma</m> verzweigt
+                ist. Nach <xref ref="hilb-1921-eq-37" text="custom">(37)</xref> und
+                <xref ref="hilb-1921-eq-39" text="custom">(39)</xref> ist nun
+                <!-- Original: (42) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-42" number="yes">\varphi_i(z) \amp = e^{-xz} \sum_{\nu=1}^{p} \Phi_\nu(z_\sigma, z) \int\limits_0^z \frac{z^{i-1} e^{xz}}{h_{p+1}(z)}\, \Psi_\nu(z_\sigma, z)\, dz</mrow>
+                    <mrow>\amp \quad + \sum_{\mu=1}^{p} \sum_{\nu=1}^{p} \gamma_\mu c^{(\sigma)}_{\mu\nu} \Phi_\nu(z_\sigma, z)\, e^{-xz}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Durch Potenzreihenentwicklung nach <m>z - z_\sigma</m> zeigt man wie in
+                I S. 9<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, page 9, not in this book -->,
+                daß <m>\varphi_i(z)</m> in <m>z_\sigma</m> regulär ist, wenn es bei einem
+                Umlaufe um <m>z_\sigma</m> sich nicht ändert. Bezeichnet man <m>\varphi_i(z)</m>
+                nach einem Umlauf von <m>z</m> um <m>z_\sigma</m> entgegengesetzt dem
+                Uhrzeigersinn mit <m>\bar{\varphi}_i(z)</m>, so ist
+                <!-- Original: (43) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-43" number="yes">\bar{\varphi}_i(z) - \varphi_i(z) \amp = e^{-xz} \Phi_1(z_\sigma, z)\, e^{-2\pi\sqrt{-1}\,\varrho_\sigma} \int\limits_{C_\sigma} \frac{z^{i-1} e^{xz}}{h_{p+1}(z)}\, \Psi_1(z_\sigma, z)\, dz</mrow>
+                    <mrow>\amp \quad + (e^{-2\pi\sqrt{-1}\,\varrho_\sigma} - 1) \sum_{\mu=1}^{p} \gamma_\mu c^{(\sigma)}_{\mu 1} e^{-xz} \Phi_1(z_\sigma, z),</mrow>
+                </md>
+                wenn <m>C_\sigma</m> ein von Null ausgehender, <m>z_\sigma</m> entgegengesetzt dem
+                Uhrzeigersinn verlaufender, nach Null zurückgehender Schleifenweg ist.
+                <m>\varphi_i(z)</m> ist also für <m>z = z_\sigma</m> regulär, wenn
+                <!-- Original: (44) -->
+                <md xml:id="hilb-1921-eq-44" number="yes">
+                    \frac{1}{e^{2\pi\sqrt{-1}\,\varrho_\sigma} - 1} \int\limits_{C_\sigma} e^{xz} z^{i-1}\, \frac{\Psi_1(z_\sigma, z)}{h_{p+1}(z)}\, dz = \sum_{\mu=1}^{p} \gamma_\mu c^{(\sigma)}_{\mu 1}
+                </md>
+                ist. Setzen wir also voraus, daß die Determinante
+                <!-- Original: (45) -->
+                <!-- The sign ≠ is printed as an equals sign crossed by a vertical stroke (PDF 28). -->
+                <md xml:id="hilb-1921-eq-45" number="yes">
+                    |c^{(\sigma)}_{\mu 1}| \neq 0 \qquad \left( \begin{array}{l} \mu = 1, 2, \ldots, p \\ \sigma = 1, 2, \ldots, p \end{array} \right),
+                </md>
+                machen wir also nach <xref ref="hilb-1921-eq-41" text="custom">(41)</xref> die
+                Annahme<fn xml:id="hilb-1921-fn-7">Diese Bedingung ist eine notwendige, da sonst
+                <xref ref="hilb-1921-eq-30" text="custom">(30)</xref> ein für <m>|z| \lt q</m>
+                reguläres Integral hat, also sicher keine eindeutig bestimmte vordere Reziproke
+                existiert.</fn>:
+            </p>
+
+            <!-- page 23 (PDF 29) -->
+            <!-- Original: Annahme c), an italic statement with a run-in label -->
+            <p xml:id="hilb-1921-annahme-c">
+                c) <em>Es sei die Funktionaldeterminante der <m>p</m> Funktionen</em>
+                <m>\Psi_1(z_1, z)</m>, <m>\Psi_1(z_2, z), \ldots, \Psi_1(z_p, z)</m> <em>für</em>
+                <m>z = 0</m> <em>ungleich Null,</em>
+            </p>
+
+            <p>
+                so können wir die <m>p</m> Konstanten <m>\gamma_\mu</m> aus
+                <xref ref="hilb-1921-eq-44" text="custom">(44)</xref> für
+                <m>\sigma = 1, 2, \ldots, p</m> berechnen. Wählt man also <m>q</m> so groß, daß
+                <!-- Original: (46) -->
+                <md xml:id="hilb-1921-eq-46" number="yes">
+                    |z_\sigma| \lt q \text{ für } \sigma = 1, 2, \ldots, p, \quad |z_{p+1}| \gt q,
+                </md>
+                so folgt genau wie in I S. 12<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, page 12, not in this book -->
+                <!-- Original: (47) -->
+                <md xml:id="hilb-1921-eq-47" number="yes">
+                    \varphi_i(q e^{\sqrt{-1}\,\vartheta}) = O\left( \frac{q^i}{i} \right) \text{ für } 0 \leqq \vartheta \leqq 2\pi,
+                </md>
+                und dasselbe gilt wegen <xref ref="hilb-1921-eq-32" text="custom">(32)</xref> und
+                <xref ref="hilb-1921-eq-34" text="custom">(34)</xref> für die <m>p - 1</m>
+                ersten Ableitungen von <m>\varphi_i(z)</m>. Die <m>p</m>-te Ableitung kann man
+                nach <xref ref="hilb-1921-eq-23" text="custom">(23)</xref> durch Funktionen
+                ausdrücken, deren Größenordnung bekannt ist, da sich die an den Stellen
+                <m>z_\sigma</m> unendlich werdenden Größen wegheben. Es lassen sich daher die
+                Schlüsse von I S. 15, 16 bzw. 28<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, pages 15, 16 and 28, not in this book -->
+                übertragen, woraus wegen <xref ref="hilb-1921-eq-46" text="custom">(46)</xref> die
+                Existenz einer und nur einer beschränkten vorderen Reziproken<fn xml:id="hilb-1921-reading-1">The original speaks of the <q>vordere Reziproke</q> <m>\Psi(x, y)</m> and then of <m>\Phi(x, y)</m>. In the first section <m>\Phi</m> (17) is the vordere and <m>\Psi</m> (14) the hintere Reziproke, and the existence of the hintere follows from that of the vordere, so the two letters appear to be interchanged. The text is left as printed. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <m>\Psi(x, y)</m> und damit auch die von <m>\Phi(x, y)</m> folgt. Es folgt also
+                genau wie in I S. 13<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, page 13, not in this book -->:
+                Ist
+                <!-- Original: (48) -->
+                <md xml:id="hilb-1921-eq-48" number="yes">
+                    \varlimsup_{l \to \infty} \sqrt[l]{\left| \frac{d^l f(x)}{dx^l} \right|} \lt q,
+                </md>
+                so gibt es nur das Lösungssystem<fn xml:id="hilb-1921-corrected-1">The original prints <m>f^{(l-1)}(z)</m>, an apparent misprint. The solution is the one of <xref ref="hilb-1921-eq-20"/>, whose terms are <m>f^{(l-1)}(x)</m>, and <xref ref="hilb-1921-eq-52"/> differentiates it with respect to <m>x</m> with the argument <m>x</m>.</fn>
+                <!-- Original: (49) -->
+                <md xml:id="hilb-1921-eq-49" number="yes">
+                    \xi_k = \sum_{l=1}^{\infty} \varphi_{kl}\, f^{(l-1)}(x),
+                </md>
+                für das
+                <!-- Original: (50) -->
+                <md xml:id="hilb-1921-eq-50" number="yes">
+                    \varlimsup_{k \to \infty} \sqrt[k]{|\xi_k|} \leqq q.
+                </md>
+            </p>
+
+            <p>
+                Es bleibt also nur mehr zu zeigen, daß
+                <!-- Original: (51) -->
+                <md xml:id="hilb-1921-eq-51" number="yes">
+                    \frac{d\xi_k}{dx} = \xi_{k+1}
+                </md>
+                ist. Es ist aber
+                <!-- Original: (52) -->
+                <md xml:id="hilb-1921-eq-52" number="yes">
+                    \frac{d\xi_k}{dx} = \sum_{l=1}^{\infty} \left( \frac{d\varphi_{kl}}{dx} + \varphi_{k\,l-1} \right) f^{(l-1)}(x) = \sum_{l=1}^{\infty} \chi_{k+1\,l}\, f^{(l-1)}(x),
+                </md>
+                also <xref ref="hilb-1921-eq-51" text="custom">(51)</xref> sicher erfüllt, wenn<fn xml:id="hilb-1921-corrected-2">The original prints <m>z \varphi(z)</m>, an apparent misprint. The coefficient of <m>z^{l-1}</m> must be <m>\frac{d\varphi_{kl}}{dx} + \varphi_{k\,l-1}</m> as in <xref ref="hilb-1921-eq-52"/>, which needs <m>z\varphi_k(z)</m>.</fn>
+                <!-- Original: (53) -->
+                <md xml:id="hilb-1921-eq-53" number="yes">
+                    \frac{d\varphi_k(z)}{dx} + z \varphi_k(z) \equiv \sum_{l=1}^{\infty} \chi_{k+1\,l}\, z^{l-1} \equiv \chi_{k+1}(z) = \varphi_{k+1}(z)
+                </md>
+                ist. Nun ist aber nach <xref ref="hilb-1921-eq-26" text="custom">(26)</xref>
+                <!-- Original: (54) -->
+                <md xml:id="hilb-1921-eq-54" number="yes">
+                    \frac{d}{dx} \bigl[ L(\varphi(z)) \bigr] = -z L(\varphi(z)) + L\left[ \frac{d\varphi(z)}{dx} + z \varphi(z) \right],
+                </md>
+                <!-- page 24 (PDF 30) -->
+                so daß man genau entsprechend I (56)<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, (56), not in this book -->
+                erhält
+                <!-- Original: (55) -->
+                <md xml:id="hilb-1921-eq-55" number="yes">
+                    L\left[ \frac{d\varphi(z)}{dx} + z \varphi(z) \right] = \frac{d}{dx} [L(\varphi(z))] + z L(\varphi(z)).
+                </md>
+                Es ist daher<fn xml:id="hilb-1921-reading-2">Display (56) is printed with the exponents <m>k</m>, <m>k+1</m>, <m>k+1</m>. By (23), <m>L(\varphi_k(z)) = z^{k-1}</m>, so the computation gives <m>L(\chi_{k+1}(z)) = \frac{d}{dx} z^{k-1} + z^k = z^k</m>, which is what the identification with <m>\varphi_{k+1}(z)</m> requires. Every exponent appears to be one too high. The display is left as printed. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <!-- Original: (56) -->
+                <md xml:id="hilb-1921-eq-56" number="yes">
+                    L(\chi_{k+1}(z)) = \frac{d}{dx} z^k + z^{k+1} = z^{k+1},
+                </md>
+                und da <m>\chi_{k+1}(z)</m> für <m>|z| \lt q</m> regulär ist, muß es mit
+                <m>\varphi_{k+1}(z)</m> identisch sein. Man erhält also wie in
+                I S. 13<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, page 13, not in this book -->
+            </p>
+
+            <!-- Original: Satz 1 -->
+            <theorem xml:id="hilb-1921-satz-1">
+                <statement>
+                    <p>
+                        Gibt es genau <m>p</m> Wurzeln der Gleichung
+                        <xref ref="hilb-1921-eq-6" text="custom">(6)</xref>, deren absolute
+                        Beträge kleiner als <m>q</m> sind, sind ferner die Annahmen
+                        <xref ref="hilb-1921-annahme-a" text="custom">a)</xref>,
+                        <xref ref="hilb-1921-annahme-b" text="custom">b)</xref> und
+                        <xref ref="hilb-1921-annahme-c" text="custom">c)</xref> sowie
+                        <xref ref="hilb-1921-eq-48" text="custom">(48)</xref> erfüllt, so hat die
+                        Differentialgleichung <xref ref="hilb-1921-eq-1" text="custom">(1)</xref>
+                        ein und nur ein Integral <m>y</m>, für welches
+                        <!-- Original: (57) -->
+                        <md xml:id="hilb-1921-eq-57" number="yes">
+                            \varlimsup_{i \to \infty} \sqrt[i]{\left| \frac{d^i y(x)}{dx^i} \right|} \leqq q
+                        </md>
+                        ist.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+    </section>
+
+    <!-- Original: Kapitel II. (Roman numeral; PreTeXt numbers this section 2) -->
+    <section xml:id="hilb-1921-kapitel-2">
+        <!-- Title: the page prints a faint point, not a comma, after ξ_2 (PDF 30); read as the comma of the list. -->
+        <title>Abtrennung der Glieder <m>\xi_1, \xi_2, \ldots, \xi_n</m> in dem Gleichungssysteme (4)</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="hilb-1921-kapitel-2-paragraph-1">
+            <title>Aufstellung der vorderen Reziproken. Beweis des Hauptsatzes</title>
+
+            <p>
+                Wir nehmen an, <m>g(x, z)</m> sei regulär für
+                <m>|z| \leqq |z_{n+p+1}|</m>, wobei <m>z_\sigma</m> die dem absoluten Betrage
+                nach geordneten Wurzeln von <xref ref="hilb-1921-eq-6" text="custom">(6)</xref>
+                sind. Es sei ferner jetzt
+                <!-- Original: (58) -->
+                <md xml:id="hilb-1921-eq-58" number="yes">
+                    |z_{n+p}| \lt q \lt |z_{n+p+1}|,
+                </md>
+                <!-- Original: (59) -->
+                <md xml:id="hilb-1921-eq-59" number="yes">
+                    \varlimsup_{i \to \infty} \sqrt[i]{\left| \frac{d^i f(x)}{dx^i} \right|} \lt q,
+                </md>
+                und es seien schließlich die Annahmen
+                <xref ref="hilb-1921-annahme-a" text="custom">a)</xref> und
+                <xref ref="hilb-1921-annahme-b" text="custom">b)</xref> erfüllt.
+            </p>
+
+            <p>
+                Wir betrachten das aus <xref ref="hilb-1921-eq-4" text="custom">(4)</xref>
+                hervorgehende Gleichungssystem
+                <!-- Original: (60) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-60" number="yes">\amp \sum_{k=n+1}^{\infty} \sum_{\mu=0}^{i-1} \binom{i-1}{\mu} g^{(\mu)}_{k+\mu-i+1}(x)\, \xi_k</mrow>
+                    <mrow>\amp = f^{(i-1)}(x) - \sum_{k=1}^{n} \sum_{\mu=0}^{i-1} \binom{i-1}{\mu} g^{(\mu)}_{k+\mu-i+1}(x)\, \xi_k</mrow>
+                    <mrow>\amp (i = 1, 2, \ldots).</mrow>
+                </md>
+            </p>
+
+            <!-- page 25 (PDF 31) -->
+            <p>
+                Aus den Bemerkungen, die wir in Anschluß an
+                <xref ref="hilb-1921-eq-4" text="custom">(4)</xref> machten, folgt, daß die
+                Zusatzglieder auf der rechten Seite für <m>i \gt n + p</m> wegfallen.
+            </p>
+
+            <p>
+                Wir setzen
+                <!-- Original: (61) -->
+                <md xml:id="hilb-1921-eq-61" number="yes">
+                    \frac{d^{n+k-1}y}{dx^{n+k-1}} = \xi_{n+k} = q^{n+k-1} \zeta_k \qquad (k = 1, 2, \ldots),
+                </md>
+                <!-- Original: (62) -->
+                <md xml:id="hilb-1921-eq-62" number="yes">
+                    \frac{1}{\hilbbr{i-1}{p} q^{i-1}} \left\{ f^{(i-1)}(x) - \sum_{k=1}^{n} \sum_{\mu=0}^{p} \binom{i-1}{\mu} g^{(\mu)}_{k+\mu-i+1}(x)\, \frac{d^{k-1}y}{dx^{k-1}} \right\} = y_i.
+                </md>
+                Es ist dann zu der beschränkten Bilinearform
+                <!-- Original: (63) -->
+                <md xml:id="hilb-1921-eq-63" number="yes">
+                    A(x, \zeta) = \sum_{i=1}^{\infty} \sum_{k=1}^{\infty} \sum_{\mu=0}^{p} \frac{\binom{i-1}{\mu} g^{(\mu)}_{k+n+\mu-i+1}\, q^{n+k-1}}{\hilbbr{i-1}{p} q^{i-1}}\, x_i \zeta_k
+                </md>
+                die hintere Reziproke
+                <!-- Original: (64) -->
+                <md xml:id="hilb-1921-eq-64" number="yes">
+                    \Psi(\zeta, y) = \sum_{i=1}^{\infty} \sum_{k=1}^{\infty} \frac{\psi_{n+ik}\, q^{k-1} \hilbbr{k-1}{p}}{q^{n+i-1}}\, \zeta_i y_k
+                </md>
+                so zu bestimmen, daß
+                <!-- Original: (65) -->
+                <md xml:id="hilb-1921-eq-65" number="yes">
+                    A(x, \zeta) \Psi(\zeta, y) = \sum_{i=1}^{\infty} x_i y_i
+                </md>
+                wird. Existiert dann eine und nur eine beschränkte vordere Reziproke
+                <!-- Original: (66) -->
+                <md xml:id="hilb-1921-eq-66" number="yes">
+                    \Phi(x, \zeta) = \sum_{i=1}^{\infty} \sum_{k=1}^{\infty} \frac{\varphi_{n+ik}\, q^{k-1} \hilbbr{k-1}{p}}{q^{n+i-1}}\, x_i \zeta_k,
+                </md>
+                für die also
+                <!-- Original: (67) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-67" number="yes">\Phi(x, \zeta) A(\zeta, y) \amp = \sum_{i=1}^{\infty} \sum_{l=1}^{\infty} \sum_{k=1}^{\infty} \sum_{\mu=0}^{p} \frac{\varphi_{n+ik}\, q^{k-1} \hilbbr{k-1}{p}}{q^{n+i-1}}</mrow>
+                    <mrow>\amp \quad \times \frac{\binom{k-1}{\mu} g^{(\mu)}_{l+n+\mu-k+1}(x)\, q^{n+l-1}}{\hilbbr{k-1}{p} q^{k-1}}\, x_i y_l = \sum_{i=1}^{\infty} x_i y_i</mrow>
+                </md>
+                ist, so erhält man für die gesuchten <m>\zeta_k</m>
+                <!-- Original: (68) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-68" number="yes">\zeta_k \amp = \sum_{l=1}^{\infty} \frac{\varphi_{n+kl}\, q^{l-1} \hilbbr{l-1}{p}}{q^{n+k-1}}\, y_l</mrow>
+                    <mrow>\amp = \frac{1}{q^{n+k-1}} \left[ \sum_{l=1}^{\infty} \varphi_{n+kl}\, f^{(l-1)}(x) - \sum_{\nu=1}^{n} E_{n+k\nu}\, \frac{d^{\nu-1}y}{dx^{\nu-1}} \right],</mrow>
+                </md>
+                wobei
+                <!-- Original: (69) -->
+                <md xml:id="hilb-1921-eq-69" number="yes">
+                    E_{n+k\nu} = \sum_{l=1}^{n+p} \varphi_{n+kl} \sum_{\mu=0}^{p} \binom{l-1}{\mu} g^{(\mu)}_{\nu+\mu-l+1}(x) \qquad (\nu = 1, 2, \ldots, n)
+                </md>
+                <!-- page 26 (PDF 32) -->
+                ist. Es wird also
+                <!-- Original: (70) -->
+                <md xml:id="hilb-1921-eq-70" number="yes">
+                    \frac{d^n y}{dx^n} + E_{n+1\,n}\, \frac{d^{n-1}y}{dx^{n-1}} + \cdots + E_{n+1\,1}\, y = \sum_{l=1}^{\infty} \varphi_{n+1\,l}\, f^{(l-1)}(x),
+                </md>
+                <!-- Original: (71) -->
+                <md xml:id="hilb-1921-eq-71" number="yes">
+                    \xi_{n+k} + \sum_{\nu=1}^{n} E_{n+k\nu}\, \frac{d^{\nu-1}y}{dx^{\nu-1}} = \sum_{l=1} \varphi_{n+kl}\, f^{(l-1)}(x).
+                </md>
+                Es ist dann noch zu zeigen, daß in
+                <xref ref="hilb-1921-eq-71" text="custom">(71)</xref> <m>\xi_{n+k}</m> durch
+                <m>\frac{d^{n+k-1}y}{dx^{n+k-1}}</m> ersetzt werden kann.
+            </p>
+
+            <p>
+                Zur Bestimmung der <m>\varphi_{n+ik}</m> hat man nach
+                <xref ref="hilb-1921-eq-67" text="custom">(67)</xref> das Gleichungssystem
+                <!-- Original: (72) -->
+                <md xml:id="hilb-1921-eq-72" number="yes">
+                    \sum_{k=1}^{\infty} \sum_{\mu=0}^{p} g^{(\mu)}_{l+n+\mu-k+1}(x) \binom{k-1}{\mu} \varphi_{n+ik} = \delta_{li} \qquad (l = 1, 2, \ldots).
+                </md>
+                Dieses ist aber das Rekursionssystem für die Koeffizienten der
+                <xref ref="hilb-1921-eq-23" text="custom">(23)</xref> befriedigenden
+                Potenzreihen, wobei aber die <m>n</m> ersten Zeilen fehlen und <m>n + i</m> statt
+                <m>i</m> zu nehmen ist. Setzt man daher
+                <!-- Original: (73) -->
+                <md xml:id="hilb-1921-eq-73" number="yes">
+                    \sum_{k=1}^{\infty} \varphi_{n+ik}\, z^{k-1} = \varphi_{n+i}(z),
+                </md>
+                so genügt <m>\varphi_{n+i}(z)</m> wegen
+                <xref ref="hilb-1921-eq-69" text="custom">(69)</xref> der Differentialgleichung<fn xml:id="hilb-1921-corrected-3">The original prints <m>\sum_{\lambda=1}^{p}</m>, an apparent misprint. <xref ref="hilb-1921-eq-69"/> defines <m>E_{n+k\nu}</m> only for <m>\nu = 1, \ldots, n</m>, and <xref ref="hilb-1921-eq-75"/> and <xref ref="hilb-1921-eq-76"/>, which integrate this equation, sum to <m>n</m>.</fn>
+                <!-- Original: (74) -->
+                <md xml:id="hilb-1921-eq-74" number="yes">
+                    L(\varphi_{n+i}(z)) = z^{n+i-1} + \sum_{\lambda=1}^{n} E_{n+i\lambda}\, z^{\lambda-1} \qquad (i = 1, 2, \ldots),
+                </md>
+                und es entsteht die Aufgabe, die von <m>x</m> abhängigen Funktionen
+                <m>E_{n+i\lambda}</m> so zu bestimmen, daß
+                <xref ref="hilb-1921-eq-74" text="custom">(74)</xref> ein für
+                <m>|z| \lt |z_{n+p+1}|</m> reguläres Integral hat. Nun läßt sich aber das
+                allgemeine Integral von <xref ref="hilb-1921-eq-74" text="custom">(74)</xref>
+                entsprechend <xref ref="hilb-1921-eq-34" text="custom">(34)</xref> in der Form
+                <!-- Original: (75) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-75" number="yes">\varphi_{n+i}(z) \amp = e^{-xz} \sum_{\nu=1}^{p} \Phi_\nu(z) \int\limits_0^z e^{xz} \left( z^{n+i-1} + \sum_{\lambda=1}^{n} E_{n+i\lambda}\, z^{\lambda-1} \right) \frac{\Psi_\nu(z)}{h_{p+1}(z)}\, dz</mrow>
+                    <mrow>\amp \quad + \sum_{\mu=1}^{p} \gamma_\mu \Phi_\mu(z)\, e^{-xz}</mrow>
+                </md>
+                darstellen, wobei die <m>\gamma_\mu</m> Integrationskonstanten in bezug auf
+                <m>z</m> sind. Entsprechend <xref ref="hilb-1921-eq-44" text="custom">(44)</xref>
+                muß also sein
+                <!-- Original: (76) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-76" number="yes">\frac{1}{e^{2\pi\sqrt{-1}\,\varrho_\sigma} - 1} \int\limits_{C_\sigma} e^{xz} \left( z^{n+i-1} + \sum_{\lambda=1}^{n} E_{n+i\lambda}\, z^{\lambda-1} \right) \frac{\Psi_1(z_\sigma, z)}{h_{p+1}(z)}\, dz = \sum_{\mu=1}^{p} \gamma_\mu c^{(\sigma)}_{\mu 1}</mrow>
+                    <mrow>(\sigma = 1, 2, \ldots, p + n).</mrow>
+                </md>
+                Wir setzen nun
+                <!-- Original: (77) -->
+                <md xml:id="hilb-1921-eq-77" number="yes">
+                    \frac{1}{e^{2\pi\sqrt{-1}\,\varrho_\sigma} - 1} \int\limits_{C_\sigma} e^{xz}\, \frac{\Psi_1(z_\sigma, z)}{h_{p+1}(z)}\, dz = T_\sigma(x),
+                </md>
+                <!-- page 27 (PDF 33) -->
+                dann geht <xref ref="hilb-1921-eq-76" text="custom">(76)</xref> über in
+                <!-- Original: (78) -->
+                <md xml:id="hilb-1921-eq-78" number="yes">
+                    \frac{d^{n+i-1} T_\sigma}{dx^{n+i-1}} + \sum_{\lambda=1}^{n} E_{n+i\lambda}\, \frac{d^{\lambda-1} T_\sigma}{dx^{\lambda-1}} = \sum_{\mu=1}^{p} \gamma_\mu c^{(\sigma)}_{\mu 1}.
+                </md>
+            </p>
+
+            <p>
+                Aus dem bekannten Verhalten der Funktionen <m>T_\sigma(x)</m> für große
+                <m>|x|</m> folgt, daß kein <m>T_\sigma(x)</m> identisch verschwindet und daß
+                zwischen endlich vielen <m>T_\sigma</m> keine homogene lineare Beziehung mit
+                konstanten Koeffizienten besteht. Wir machen jetzt die
+                Annahme<!-- Footnote mark 7) printed here a second time, with no footnote on this page; footnote 7 is attached to the first mark, before Annahme c) (PDF 28, 33). -->
+            </p>
+
+            <!-- Original: Annahme c'), an italic statement with a run-in label -->
+            <p xml:id="hilb-1921-annahme-c-prime">
+                c<m>'</m>) <em>Es gibt <m>p</m> Werte <m>\sigma</m> zwischen</em> 1 <em>und</em>
+                <m>p + n</m>, <em>daß die Funktionaldeterminante der entsprechenden
+                Funktionen</em> <m>\Psi_1(z_\sigma, z)</m> <em>in</em> <m>z = 0</m> <em>nicht
+                verschwinde, daß also die Determinante</em> <m>|c^{(\sigma)}_{\mu 1}|</m>
+                <em>mit</em> <m>\mu = 1, 2, \ldots, p</m> <em>von Null verschieden sei.</em>
+            </p>
+
+            <p>
+                Indem wir, um eine komplizierte Bezeichnung zu vermeiden, allenfalls die
+                <m>z_\sigma</m> umordnen, dürfen wir annehmen, daß
+                <!-- Original: (79) -->
+                <!-- The sign ≠ is printed as an equals sign crossed by a vertical stroke (PDF 33). -->
+                <md xml:id="hilb-1921-eq-79" number="yes">
+                    |c^{(\sigma)}_{\mu 1}| \neq 0,
+                </md>
+                wo <m>|c^{(\sigma)}_{\mu 1}|</m> die Determinante für
+                <m>\begin{array}{l} \mu = 1, 2, \ldots, p \\ \sigma = 1, 2, \ldots, p \end{array}</m>
+                ist.
+            </p>
+
+            <p>
+                Eliminiert man unter dieser Annahme die <m>\gamma_\mu</m> zwischen den <m>p</m>
+                ersten Gleichungen <xref ref="hilb-1921-eq-78" text="custom">(78)</xref> und je
+                einer folgenden, und setzt man
+                <!-- Original: (80) -->
+                <!-- Row 2, column 3: the first digit of the subscript is broken in the print; read as c^{(2)}_{21}, as the other rows have it (PDF 33). -->
+                <md xml:id="hilb-1921-eq-80" number="yes">
+                    \begin{vmatrix}
+                        T_1 \amp c^{(1)}_{11} \amp c^{(1)}_{21} \amp \ldots\, c^{(1)}_{p1} \\
+                        T_2 \amp c^{(2)}_{11} \amp c^{(2)}_{21} \amp \ldots\, c^{(2)}_{p1} \\
+                        \vdots \amp \vdots \amp \amp \\
+                        T_p \amp c^{(p)}_{11} \amp c^{(p)}_{21} \amp \ldots\, c^{(p)}_{p1} \\
+                        T_{p+\kappa} \amp c^{(p+\kappa)}_{11} \amp c^{(p+\kappa)}_{21} \amp \ldots\, c^{(p+\kappa)}_{p1}
+                    \end{vmatrix} = Y_\kappa, \qquad (\kappa = 1, 2, \ldots, n),
+                </md>
+                so ist kein <m>Y_\kappa</m> wegen
+                <xref ref="hilb-1921-eq-79" text="custom">(79)</xref> identisch Null und man
+                erhält zur Bestimmung der <m>E_{n+i\lambda}</m> die <m>n</m> Gleichungen
+                <!-- Original: (81) -->
+                <md xml:id="hilb-1921-eq-81" number="yes">
+                    \frac{d^{n+i-1} Y_\kappa}{dx^{n+i-1}} + \sum_{\lambda=1}^{n} E_{n+i\lambda}\, \frac{d^{\lambda-1} Y_\kappa}{dx^{\lambda-1}} = 0 \qquad (\kappa = 1, 2, \ldots, n).
+                </md>
+            </p>
+
+            <p>
+                Die <m>Y_\kappa</m> sind ganze transzendente Funktionen von <m>x</m>, deren
+                Funktionaldeterminante nicht identisch verschwindet, und es folgt wie bei
+                I (62)<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, (62), not in this book -->
+                <!-- Original: (82) -->
+                <md xml:id="hilb-1921-eq-82" number="yes">
+                    \frac{d^{n+i-1} Y_\kappa}{dx^{n+i-1}} = O\left( \frac{q^i}{i} \right).
+                </md>
+            </p>
+
+            <p>
+                Die <m>E_{n+i\lambda}</m> werden aus
+                <xref ref="hilb-1921-eq-81" text="custom">(81)</xref> als meromorphe Funktionen
+                erhalten. Die Pole sind die Nullstellen der Funktionaldeterminante der
+                Funktionen <m>Y_\kappa</m> <m>(\kappa = 1, 2, \ldots, n)</m>. Nach Ausschließung
+                dieser Pole durch kleine Kreise
+                <!-- page 28 (PDF 34) -->
+                erhält man, sofern <m>|x|</m> nur unter einer beliebig großen, aber festen Zahl
+                liegt,
+                <!-- Original: (83) -->
+                <md xml:id="hilb-1921-eq-83" number="yes">
+                    E_{n+i\lambda} = O\left( \frac{q^i}{i} \right).
+                </md>
+            </p>
+
+            <p>
+                Ferner erhält man genau wie in I (205)<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, (205), not in this book -->
+                <!-- Original: (84) -->
+                <md xml:id="hilb-1921-eq-84" number="yes">
+                    E_{n+i+1\,\lambda} = E'_{n+i\lambda} + E_{n+i\,\lambda-1} - E_{n+in} E_{n+1\,\lambda}.
+                </md>
+            </p>
+
+            <p>
+                Durch nahezu wörtliche Übertragung von I Kap. III § 2<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, Kap. III, § 2, not in this book -->,
+                wobei <m>L</m> jetzt durch <xref ref="hilb-1921-eq-26" text="custom">(26)</xref>
+                definiert ist, statt <m>z_1</m> immer <m>z_1, z_2, \ldots, z_p</m> zu setzen ist,
+                zeigt man, daß das allgemeine Integral von
+                <xref ref="hilb-1921-eq-70" text="custom">(70)</xref> eine ganze transzendente
+                Funktion ist, die sich in der Form<fn xml:id="hilb-1921-corrected-4">The original prints <m>\sum_{l+1}^{\infty}</m>, an apparent misprint. A lower limit must assign the index a value; the corresponding sums in <xref ref="hilb-1921-eq-70"/> and <xref ref="hilb-1921-eq-20"/> start at <m>l = 1</m>.</fn>
+                <!-- Original: (85) -->
+                <md xml:id="hilb-1921-eq-85" number="yes">
+                    y = \sum_{l=1}^{\infty} \varphi^*_{1l}\, f^{(l-1)}(x) + \sum_{j=1}^{n} c_j Y_j(x)
+                </md>
+                darstellen läßt, wobei die <m>c_j</m> Integrationskonstanten sind. Dabei kann man
+                die explizite Berechnung von <m>\varphi^*_1(z)</m> ab
+                I (220)<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, (220), not in this book -->
+                durch den Schluß umgehen, daß in dem
+                I (212)<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, (212), not in this book -->
+                und (213)<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, (213), not in this book -->
+                entsprechenden Systeme von linearen Differentialgleichungen mit der unabhängigen
+                Veränderlichen <m>x</m> auch jetzt alle Koeffizienten in bezug auf <m>z</m> für
+                <m>|z| \lt |z_{n+p+1}|</m> regulär sind. Ebenso läßt sich der Schluß von
+                I Kap. III § 1<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, Kap. III, § 1, not in this book -->
+                und der ganze § 3<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, Kap. III, § 3, not in this book -->
+                jetzt fast wörtlich übertragen, so daß man erhält
+            </p>
+
+            <!-- Original: Satz 2 -->
+            <theorem xml:id="hilb-1921-satz-2">
+                <statement>
+                    <p>
+                        Gibt es genau <m>p + n</m> Wurzeln der Gleichung
+                        <xref ref="hilb-1921-eq-6" text="custom">(6)</xref>, deren absolute
+                        Beträge kleiner als <m>q</m> sind, sind ferner die Annahmen
+                        <xref ref="hilb-1921-annahme-a" text="custom">a)</xref>,
+                        <xref ref="hilb-1921-annahme-b" text="custom">b)</xref> und
+                        <xref ref="hilb-1921-annahme-c-prime" text="custom">c<m>'</m>)</xref>
+                        sowie <xref ref="hilb-1921-eq-59" text="custom">(59)</xref> erfüllt, so
+                        ist das allgemeinste Integral <m>y</m> von
+                        <xref ref="hilb-1921-eq-1" text="custom">(1)</xref>, für welches
+                        <!-- Original: (86) -->
+                        <md xml:id="hilb-1921-eq-86" number="yes">
+                            \varlimsup_{i \to \infty} \sqrt[i]{\left| \frac{d^i y}{dx^i} \right|} \leqq q
+                        </md>
+                        ist, durch <xref ref="hilb-1921-eq-85" text="custom">(85)</xref> gegeben.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Es bleibt uns nur übrig zu zeigen, wie man die <m>Y_\kappa(x)</m> andererseits
+                durch die Laplacesche Transformation als Integrale der zu
+                <xref ref="hilb-1921-eq-1" text="custom">(1)</xref> gehörigen homogenen
+                Differentialgleichung erhält.
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="hilb-1921-kapitel-2-paragraph-2">
+            <title>Die Laplacesche Transformation</title>
+
+            <p>
+                <!-- Footnote 8 is printed on the heading "Die Laplacesche Transformation"; PreTeXt allows no footnote in a title, so it hangs on the first words of the division (PDF 34). -->
+                Wir versuchen<fn xml:id="hilb-1921-fn-8">L. Schlesinger, Handbuch 1,
+                S. 414 f.</fn>, die zu <xref ref="hilb-1921-eq-1" text="custom">(1)</xref>
+                gehörige homogene Differentialgleichung
+                <!-- Original: (87) -->
+                <md xml:id="hilb-1921-eq-87" number="yes">
+                    \sum_{k=1}^{\infty} g_k(x)\, \frac{d^{k-1}y}{dx^{k-1}} = 0
+                </md>
+                <!-- page 29 (PDF 35) -->
+                durch eine Summe von Integralen der Form
+                <!-- Original: (88) -->
+                <md xml:id="hilb-1921-eq-88" number="yes">
+                    T = \int\limits_C e^{xz}\, \frac{\Psi(z)}{h_{p+1}(z)}\, dz
+                </md>
+                zu integrieren, wo <m>C</m> geschlossene Wege in der komplexen <m>z</m>-Ebene,
+                <m>\Psi</m> noch näher zu bestimmende Funktionen sind. Nun ist
+                <!-- Original: (89) -->
+                <md xml:id="hilb-1921-eq-89" number="yes">
+                    \frac{d^{k-1} T}{dx^{k-1}} = \int\limits_C z^{k-1} e^{xz}\, \frac{\Psi(z)}{h_{p+1}(z)}\, dz,
+                </md>
+                <!-- Original: (90) -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-90" number="yes">x^{\nu-1} \frac{d^{k-1} T}{dx^{k-1}} \amp = \int\limits_C x^{\nu-1} z^{k-1} e^{xz}\, \frac{\Psi(z)}{h_{p+1}(z)}\, dz = \int\limits_C \frac{d^{\nu-1} e^{xz}}{dz^{\nu-1}}\, \frac{z^{k-1} \Psi(z)}{h_{p+1}(z)}\, dz</mrow>
+                    <mrow>\amp = \left[ \sum_{s=1}^{\nu-1} (-1)^{s-1} \frac{d^{\nu-s-1} e^{xz}}{dz^{\nu-s-1}}\, \frac{d^{s-1}}{dz^{s-1}} \left( \frac{z^{k-1} \Psi(z)}{h_{p+1}(z)} \right) \right]</mrow>
+                    <mrow>\amp \quad + (-1)^{\nu-1} \int\limits_C e^{xz}\, \frac{d^{\nu-1}}{dz^{\nu-1}} \left( z^{k-1} \frac{\Psi(z)}{h_{p+1}(z)} \right) dz,</mrow>
+                </md>
+                wobei in <m>[\;]</m> die Differenz der Wert im Endpunkt und Anfangspunkt von
+                <m>C</m> zu nehmen ist. Setzt man <m>T</m> in
+                <xref ref="hilb-1921-eq-87" text="custom">(87)</xref> ein und sieht zunächst von
+                dem Beitrage der <m>[\;]</m> ab, so wird
+                <xref ref="hilb-1921-eq-87" text="custom">(87)</xref> erfüllt sein, wenn
+                <m>\Psi(z)</m> der Differentialgleichung
+                <!-- Original: (91) -->
+                <md xml:id="hilb-1921-eq-91" number="yes">
+                    \sum_{k=1}^{\infty} \sum_{\nu=1}^{p+1} \alpha_{k\nu} (-1)^{\nu-1} \frac{d^{\nu-1}}{dz^{\nu-1}} \left( z^{k-1} \frac{\Psi(z)}{h_{p+1}(z)} \right) = 0
+                </md>
+                genügt. Nun ist aber nach <xref ref="hilb-1921-eq-5" text="custom">(5)</xref><fn xml:id="hilb-1921-corrected-5">The original prints <m>\sum_{\nu=1}^{\infty}</m>, an apparent misprint. By (2) and (5), <m>h_\nu(z) = \sum_{k} \alpha_{k\nu} z^{k-1}</m>, so the sum runs over <m>k</m>, the index of the power <m>z^{k-1}</m>.</fn>
+                <!-- Original: (92) -->
+                <md xml:id="hilb-1921-eq-92" number="yes">
+                    \sum_{k=1}^{\infty} \alpha_{k\nu}\, z^{k-1} = h_\nu(z),
+                </md>
+                also geht <xref ref="hilb-1921-eq-91" text="custom">(91)</xref> über in<fn xml:id="hilb-1921-corrected-6">The original prints <m>\sum_{k=1}^{p+1}</m>, an apparent misprint. After summing (91) over <m>k</m> by (92), only the index <m>\nu</m> of (91) remains, and the summand of (93) depends on <m>\nu</m> alone.</fn>
+                <!-- Original: (93) -->
+                <md xml:id="hilb-1921-eq-93" number="yes">
+                    \sum_{\nu=1}^{p+1} (-1)^{\nu-1} \frac{d^{\nu-1}}{dz^{\nu-1}} \left( \frac{h_\nu(z)}{h_{p+1}(z)}\, \Psi(z) \right) = 0,
+                </md>
+                also genau in <xref ref="hilb-1921-eq-33" text="custom">(33)</xref>. Um den
+                Beitrag der <m>[\;]</m> beim Einsetzen in
+                <xref ref="hilb-1921-eq-87" text="custom">(87)</xref> zum Verschwinden zu bringen,
+                setzen wir nach <xref ref="hilb-1921-eq-77" text="custom">(77)</xref> unter
+                Zugrundelegung der Annahme
+                <xref ref="hilb-1921-annahme-c-prime" text="custom">c<m>'</m></xref> nach
+                entsprechender Umnumerierung der <m>z_\sigma</m>
+                <!-- Original: (94) -->
+                <md xml:id="hilb-1921-eq-94" number="yes">
+                    y_\kappa = \sum_{\sigma=1}^{p} \gamma_\sigma T_\sigma + \gamma_{p+\kappa} T_{p+\kappa}.
+                </md>
+                Der Beitrag der <m>[\;]</m> beim Einsetzen von <m>y_\kappa</m> in
+                <xref ref="hilb-1921-eq-87" text="custom">(87)</xref> fällt weg, wenn wir die
+                <m>\gamma_\sigma</m> so bestimmen, daß
+                <!-- Original: (95) -->
+                <!-- Printed on one line, running into the margin; set here on two lines. -->
+                <md>
+                    <mrow xml:id="hilb-1921-eq-95" number="yes">\amp \sum_{\sigma=1}^{p} \frac{\gamma_\sigma}{e^{2\pi\sqrt{-1}\,\varrho_\sigma} - 1} \left[ \frac{d^{s-1} \Psi_1(z_\sigma, z)}{dz^{s-1}} \right]_{z=0}^{z=0}</mrow>
+                    <mrow>\amp \quad + \frac{\gamma_{p+\kappa}}{e^{2\pi\sqrt{-1}\,\varrho_{p+\kappa}} - 1} \left[ \frac{d^{s-1} \Psi_1(z_{p+\kappa}, z)}{dz^{s-1}} \right]_{z=0}^{z=0} = 0</mrow>
+                    <mrow>\amp (s = 1, 2, \ldots, p)</mrow>
+                </md>
+                <!-- page 30 (PDF 36) -->
+                ist, wobei in <m>[\;]_{z=0}^{z=0}</m> jeweils die Differenz der Werte nach und
+                vor dem Umlauf um die betreffende singuläre Stelle zu nehmen ist. Nach
+                <xref ref="hilb-1921-eq-41" text="custom">(41)</xref> und der unmittelbar darauf
+                folgenden Bemerkung geht also
+                <xref ref="hilb-1921-eq-95" text="custom">(95)</xref> über in
+                <!-- Original: (96) -->
+                <md xml:id="hilb-1921-eq-96" number="yes">
+                    \sum_{\sigma=1}^{p} \gamma_\sigma c^{(\sigma)}_{s1} + \gamma_{p+\kappa} c^{(p+\kappa)}_{s1} = 0 \qquad (s = 1, 2, \ldots, p).
+                </md>
+                Setzt man <m>\gamma_{p+\kappa} = 1</m> und eliminiert man die
+                <m>\gamma_\varrho</m><fn xml:id="hilb-1921-reading-3">The original prints <m>\gamma_\varrho</m>, perhaps a misprint for <m>\gamma_\sigma</m>. The constants to be eliminated are the <m>\gamma_\sigma</m> of <xref ref="hilb-1921-eq-94"/> and <xref ref="hilb-1921-eq-96"/>; <m>\varrho</m> denotes the exponents <m>\varrho_\sigma</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn> aus <xref ref="hilb-1921-eq-94" text="custom">(94)</xref>
+                und <xref ref="hilb-1921-eq-96" text="custom">(96)</xref>, so erhält man
+                <!-- Original: (97) -->
+                <!-- The determinant is printed with an empty row between its second and last rows, with no dots in it (PDF 36). -->
+                <md xml:id="hilb-1921-eq-97" number="yes">
+                    y_\kappa |c^{(\sigma)}_{s1}| = (-1)^p \begin{vmatrix}
+                        T_1 \amp \ldots \amp T_p \amp T_{p+\kappa} \\
+                        c^{(1)}_{11} \amp \amp c^{(p)}_{11} \amp c^{(p+\kappa)}_{11} \\
+                        \amp \amp \amp \\
+                        c^{(1)}_{p1} \amp \amp c^{(p)}_{p1} \amp c^{(p+\kappa)}_{p1}
+                    \end{vmatrix},
+                </md>
+                wo <m>|c^{\sigma}_{s1}|</m> die Determinante für
+                <m>\left( \begin{array}{l} s = 1, 2, \ldots, p \\ \sigma = 1, 2, \ldots, p \end{array} \right)</m>
+                ist, die als von Null verschieden angenommen ist.
+            </p>
+
+            <p>
+                Die <m>y_\kappa</m> sind also bis auf einen konstanten Faktor mit den durch
+                <xref ref="hilb-1921-eq-80" text="custom">(80)</xref> definierten Funktionen
+                <m>Y_\kappa</m> identisch.
+            </p>
+
+            <p>
+                (Eingegangen am 19. 2. 1921.)
+            </p>
+        </subsection>
+    </section>
 </chapter>
