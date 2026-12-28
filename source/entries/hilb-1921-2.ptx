@@ -1,8 +1,628 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="hilb-1921-2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Lineare Differentialgleichungen unendlich hoher Ordnung mit ganzen rationalen Koeffizienten (3. Mitteilung)</title>
+    <!-- Title as printed: "Lineare Differentialgleichungen unendlich hoher Ordnung mit ganzen rationalen Koeffizienten. (3. Mitteilung.)" -->
+    <!-- Byline as printed: "Von Emil Hilb in Würzburg." -->
     <author>Emil Hilb</author>
-    <p>
-        Not yet transcribed (printed pages 43-52).
-    </p>
+
+    <!-- References "I ..." point to the first Mitteilung (Math. Ann. 82), which is not in this book; "II" is the second Mitteilung, hilb-1921. -->
+    <!-- The old not-equal sign (a plus-like sign with a vertical stroke, "a_1 + 0") is written \neq throughout. -->
+    <!-- The upright capital A (the reciprocal of A_{mu+n}, PDF 52-53), distinct from the italic A, is written \mathrm{A}. -->
+
+    <introduction>
+        <!-- page 43 (PDF 49) -->
+        <p>
+            Die Methoden, welche in der ersten und
+            <xref ref="hilb-1921" text="custom">zweiten Mitteilung</xref> entwickelt
+            wurden, führen ohne weiteres zur expliziten Aufstellung der gesuchten ganzen
+            transzendenten Integrale der Differentialgleichung
+            <!-- Original: (1) -->
+            <md xml:id="hilb-1921-2-eq-1" number="yes">
+                \sum_{k=1}^{\infty} g_k \frac{d^{k-1}y}{dx^{k-1}} = f(x),
+            </md>
+            in der die <m>g_k(x)</m> Polynome <m>p</m>-ten Grades sind, wenn die Laplacesche
+            Transformierte der Differentialgleichung
+            <!-- Original: (1a) -->
+            <md xml:id="hilb-1921-2-eq-1a">
+                \sum_{k=1}^{\infty} g_k \frac{d^{k-1}y}{dx^{k-1}} = 0 \tag{1a}
+            </md>
+            nur singuläre Stellen der Bestimmtheit hat. Herr Perron machte mir nun ein für
+            diese Annalen bestimmtes Manuskript zugänglich, in welchem er Existenzsätze für
+            <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref> ganz allgemein ableitet,
+            während er für <xref ref="hilb-1921-2-eq-1" text="custom">(1)</xref> auch noch
+            Einschränkungen machen muß. Diese Arbeit bringt, wenn man sich nur auf die
+            Existenzsätze beschränkt, dadurch eine Vereinfachung meiner Untersuchungen, daß
+            sie nicht die unendlich vielen linearen Gleichungen, auf welche das Problem
+            führt, explizite auflöst, sondern eben nur die Auflösungsmöglichkeit diskutiert.
+            Indem ich diesen Gedanken aufnehme, komme ich zu dem Beweise des folgenden
+            Satzes<fn xml:id="hilb-1921-2-fn-1">Diesen Satz hat Perron gleichzeitig mit mir
+            gefunden. Vgl. die unmittelbar vorhergehende
+            <xref ref="perron-1921-2" text="custom">Arbeit Perrons</xref>, die eine ganz
+            wesentliche Erweiterung des oben erwähnten Manuskripts ist. Perron führt statt
+            des Begriffs der Klasse den nahe verwandten der Stufe ein. In den Resultaten läßt
+            sich <q>Klasse <m>q</m></q> jedesmal durch <q>Stufe <m>\leqq q</m></q> ersetzen.
+            Ein Teil der Resultate findet sich auch in der während des Druckes erschienenen,
+            am 13. 4. 21 eingereichten Arbeit von H. v. Koch, Sur les équations
+            différentielles linéaires d'ordre infini. <pubtitle>Arkiv för Mat., Astr. och
+            Fys.</pubtitle> 15 (1921).</fn>:
+        </p>
+
+        <!-- Original: unlabelled theorem, set in italics (PDF 50); PreTeXt numbers it Theorem 1, so Satz 1 and Satz 2 below become 2 and 3. -->
+        <theorem xml:id="hilb-1921-2-satz-einleitung">
+            <statement>
+                <!-- page 44 (PDF 50) -->
+                <p>
+                    Ist
+                    <!-- Original: (2) -->
+                    <md xml:id="hilb-1921-2-eq-2" number="yes">
+                        g(x, z) = \sum_{k=1}^{\infty} g_k(x)\, z^{k-1} = \sum_{\nu=1}^{p+1} h_\nu(z)\, x^{\nu-1}
+                    </md>
+                    für alle <m>|z| \leqq q</m> regulär und hat die adjungierte
+                    Differentialgleichung der Laplaceschen Transformierten von
+                    <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref> <m>n</m> ihrer
+                    Vielfachheit entsprechend gezählte singuläre Stellen vom absoluten Betrage
+                    kleiner <m>q</m> und <m>t</m> Integrale, die für <m>|z| \leqq q</m> regulär
+                    sind, so hat <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref> genau
+                    <m>n + t - p</m> ganze transzendente linear unabhängige Integrale der
+                    Klasse <m>q</m>, wenn wir alle Funktionen <m>f(x)</m>, für welche
+                    <md>
+                        \varlimsup_{k \to \infty} \sqrt[k]{\left| \frac{d^k f}{dx^k} \right|} \lt q
+                    </md>
+                    ist, in eine Klasse zusammenfassen. Dann und nur dann, wenn
+                    <m>n \geqq p</m>, <m>t = 0</m> ist, hat auch
+                    <xref ref="hilb-1921-2-eq-1" text="custom">(1)</xref> für jedes
+                    <m>f(x)</m> der Klasse <m>q</m> ein Integral der Klasse <m>q</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Von meinen früheren Mitteilungen setze ich wesentlich nur Kap. I § 1<!-- XREF: Hilb, 1. Mitteilung (Math. Ann. 82), Kap. I § 1, not in this book -->
+            der ersten Mitteilung voraus.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="hilb-1921-2-paragraph-1">
+        <!-- The first e of "Spezielle" is damaged in the print (PDF 50). -->
+        <title>Spezielle Gleichungssysteme</title>
+
+        <p>
+            Wir betrachten das Gleichungssystem
+            <!-- Original: (3) -->
+            <md xml:id="hilb-1921-2-eq-3" number="yes">
+                \sum_{k=1}^{\infty} a_k\, \xi_{k+i-1} = \eta_i \qquad (i = 1, 2, \ldots).
+            </md>
+            Die Reihe <m>a(z) = \sum_{k=1}^{\infty} a_k z^{k-1}</m> stelle eine für
+            <m>|z| \leqq q</m> reguläre Funktion dar, <m>a_1</m> sei <m>\neq 0</m> und die
+            Gleichung
+            <!-- Original: (4) -->
+            <md xml:id="hilb-1921-2-eq-4" number="yes">
+                a(z) = 0
+            </md>
+            besitze <m>n</m> dem absoluten Betrage nach geordnete, ihrer Vielfachheit
+            entsprechend oft angeschriebene Wurzeln <m>z_1, z_2, \ldots, z_n</m>, so daß
+            <m>|z_n| \lt q</m> sei. Wir setzen
+            <!-- Original: (5) -->
+            <md xml:id="hilb-1921-2-eq-5" number="yes">
+                \xi_k = \zeta_k q^{k-1}, \qquad \frac{\eta_i}{q^{i-1}} = y_i
+            </md>
+            und suchen Lösungssystem <m>\zeta_i</m> der Gleichungen
+            <!-- Original: (6) -->
+            <md xml:id="hilb-1921-2-eq-6" number="yes">
+                \sum_{k=1}^{\infty} a_k \frac{q^{k+i-2}}{q^{i-1}}\, \zeta_{k+i-1} = y_i,
+            </md>
+            für welche <m>\Sigma |\zeta_i^2|</m> konvergiert, wenn <m>\Sigma |y_i|^2</m>
+            konvergiert. Systeme <m>\zeta_i</m> und <m>y_i</m>, welche dieser
+            Konvergenzbedingung genügen, sollen erlaubte<!-- A white spot covers the end of "erlaubte" and the S of "Systeme" (PDF 50); read from "erlaubte" on PDF 51. -->
+            Systeme heißen. Man erhält aus ihnen ein Lösungssystem von
+            <xref ref="hilb-1921-2-eq-3" text="custom">(3)</xref>, für welches
+            <!-- page 45 (PDF 51) -->
+            <!-- Original: (7) -->
+            <md xml:id="hilb-1921-2-eq-7" number="yes">
+                \varlimsup_{i \to \infty} \sqrt[i]{|\xi_i|} \leqq q, \quad \text{wenn} \quad \varlimsup_{i \to \infty} \sqrt[i]{|\eta_i|} \lt q,
+            </md>
+            und zwar braucht man, wie man sofort sieht, in der ersten Ungleichung nur
+            <m>\lt</m> zu schreiben.
+        </p>
+
+        <p>
+            Nun ist die Bilinearform
+            <!-- Original: (8) -->
+            <md xml:id="hilb-1921-2-eq-8" number="yes">
+                A(x, \zeta) = \sum_{i=1}^{\infty} \sum_{k=1}^{\infty} a_k \frac{q^{k+i-2}}{q^{i-1}}\, x_i \zeta_{k+i-1} = \sum_{k=1}^{\infty} a_k q^{k-1} \sum_{i=1}^{\infty} x_i \zeta_{k+i-1}
+            </md>
+            absolut beschränkt, da
+            <!-- Original: (9) -->
+            <md xml:id="hilb-1921-2-eq-9" number="yes">
+                \sum_{i=1}^{\infty} |x_i \zeta_{k+i-1}| \leqq \sqrt{\sum_{i=1}^{\infty} |x_i|^2 \sum_{k=1}^{\infty} |\zeta_k|^2}.
+            </md>
+        </p>
+
+        <p>
+            Wir setzen nun in <xref ref="hilb-1921-2-eq-6" text="custom">(6)</xref> die
+            <m>\zeta_1, \zeta_2, \ldots, \zeta_n</m> enthaltenden Glieder auf die rechte Seite
+            und zeigen, daß das so erhaltene Gleichungssystem für
+            <m>\zeta_{n+1}, \zeta_{n+2}, \ldots</m> eine und nur eine <q>erlaubte</q> Lösung
+            hat, was nach I § 1<!-- XREF: Hilb, 1. Mitteilung (Math. Ann. 82), Kap. I § 1, not in this book -->
+            bewiesen ist, wenn gezeigt ist, daß die beschränkte Bilinearform
+            <!-- Original: (10) -->
+            <md xml:id="hilb-1921-2-eq-10" number="yes">
+                A_n(x, \zeta) = \sum_{i=1}^{\infty} \sum_{k=n-i+2}^{\infty} a_k \frac{q^{k+i-2}}{q^{i-1}}\, x_i \zeta_{k+i-1} = \sum_{k=1}^{\infty} \sum_{l=n+1}^{\infty} a_{l-k+1} \frac{q^{l-1}}{q^{k-1}}\, x_k \zeta_l,
+            </md>
+            in der <m>a_k = 0</m> für <m>k \lt 1</m> zu setzen ist, eine beschränkte vordere
+            Reziproke
+            <!-- Original: (11) -->
+            <md xml:id="hilb-1921-2-eq-11" number="yes">
+                \Phi(x, \zeta) = \sum_{i=n+1}^{\infty} \sum_{k=1}^{\infty} \frac{\varphi_{ik}\, q^{k-1}}{q^{i-1}}\, x_i \zeta_k
+            </md>
+            besitzt, so daß
+            <!-- Original: (12) -->
+            <!-- As printed: x_i y_k in the middle term; the product of (11) and (10) gives x_i y_l. -->
+            <md xml:id="hilb-1921-2-eq-12" number="yes">
+                \Phi(x, \zeta) A_n(\zeta, y) = \sum_{i=n+1}^{\infty} \sum_{k=1}^{\infty} \sum_{l=n+1}^{\infty} \varphi_{ik}\, a_{l-k+1} \frac{q^{l-1}}{q^{i-1}}\, x_i y_k = \sum_{i=n+1}^{\infty} x_i y_i,
+            </md>
+            d. h.
+            <!-- Original: (13) -->
+            <md xml:id="hilb-1921-2-eq-13" number="yes">
+                \sum_{k=1}^{l} \varphi_{ik}\, a_{l-k+1} = \delta_{il} \quad \left( \begin{array}{l} i = n+1, n+2, \ldots, \\ l = n+1, n+2, \ldots, \end{array} \; \delta_{ii} = 1,\ \delta_{il} = 0, \text{ wenn } i \neq l \right)
+            </md>
+            ist. Es ist also, wenn
+            <!-- Original: (14) -->
+            <md xml:id="hilb-1921-2-eq-14" number="yes">
+                \sum_{k=1}^{\infty} \varphi_{ik} z^{k-1} = \varphi_i(z),
+            </md>
+            <!-- Original: (15) -->
+            <md xml:id="hilb-1921-2-eq-15" number="yes">
+                \varphi_i(z)\, a(z) = E_{n-1,i}(z) + z^{i-1},
+            </md>
+            wo <m>E_{n-1,i}(z)</m> ein Polynom <m>(n - 1)</m>-ten Grades ist, dessen
+            Koeffizienten wir so bestimmen müssen, daß die Reihe für <m>\varphi_i(z)</m>
+            konvergiert, wenn <m>|z| \leqq q</m> ist. Man erhält daher für die <m>n</m>
+            Koeffizienten von <m>E_{n-1,i}(z)</m> <m>n</m> lineare inhomogene Gleichungen,
+            deren Determinante aus der Theorie der linearen Differentialgleichungen mit
+            konstanten Koeffizienten als von Null verschieden bekannt ist. Es folgt daraus
+            <m>E_{n-1,i}(z) = O|q^i|</m> für <m>|z| \leqq q</m>. (Vgl. wegen der Bezeichnung
+            I, S. 11 (59)<!-- XREF: Hilb, 1. Mitteilung (Math. Ann. 82), page 11, (59), not in this book -->).
+            Nun ist (I, S. 15<!-- XREF: Hilb, 1. Mitteilung (Math. Ann. 82), page 15, not in this book -->)
+            <!-- page 46 (PDF 52) -->
+            <!-- Original: (16) -->
+            <md xml:id="hilb-1921-2-eq-16" number="yes">
+                \int_0^{2\pi} |\varphi_i(q e^{\sqrt{-1}\,\vartheta})|^2\, d\vartheta = 2\pi \sum_{k=1}^{\infty} |\varphi_{ik}|^2 q^{2(k-1)} = O(q^i),
+            </md>
+            so daß nach der Schwarzschen Ungleichung <m>\Phi(x, \zeta)</m> beschränkt ist.
+            Es gibt also eine und nur eine beschränkte vordere und damit auch nur eine
+            beschränkte hintere Reziproke. (Die bisherigen Ausführungen geben die Theorie der
+            linearen Differentialgleichungen <m>\infty</m> hoher Ordnung mit konstanten
+            Koeffizienten und waren mir bei Ausarbeitung von I natürlich bekannt.)
+        </p>
+
+        <p>
+            Wir betrachten nun das allgemeinere Gleichungssystem
+            <!-- Original: (17) -->
+            <md xml:id="hilb-1921-2-eq-17" number="yes">
+                \left\{ \begin{array}{l}
+                \displaystyle \sum_{k=1}^{\infty} (a_k + b_{ik}) \frac{q^{k+i-2}}{q^{i-1}}\, \zeta_{k+i-1} = y_i \\
+                \text{oder} \\
+                \displaystyle \sum_{k=i}^{\infty} (a_{k-i+1} + b_{i,k-i+1}) \frac{q^{k-1}}{q^{i-1}}\, \zeta_k = y_i,
+                \end{array} \right.
+            </md>
+            wobei wir annehmen, daß <m>b_{ik}</m> für <m>k \lt 1</m>, aber auch
+            <m>b_{i1}</m> selbst Null sei. Ferner soll die Bilinearform
+            <!-- Original: (18) -->
+            <md xml:id="hilb-1921-2-eq-18" number="yes">
+                \sum_{i=1}^{\infty} \sum_{k=1}^{\infty} b_{ik}\, q^{k-1} x_i \zeta_{k+i-1} = B(x, \zeta)
+            </md>
+            vollstetig in Bezug auf die <m>x</m> sein, d. h. es soll
+            <m>|B(x, \zeta)| \lt \varepsilon</m> dadurch gemacht werden können, wenn
+            <m>\varepsilon</m> beliebig vorgegeben ist, daß man endlich viele <m>x_i</m> Null
+            setzt, wenn nur
+            <!-- Original: (19) -->
+            <md xml:id="hilb-1921-2-eq-19" number="yes">
+                \sum_{i=1}^{\infty} |x_i|^2 \leqq 1, \qquad \sum_{i=1}^{\infty} |\zeta_i|^2 \leqq 1.
+            </md>
+            Wir setzen dann <m>x_1 = x_2 = \ldots = x_\mu = 0</m>, so daß, wenn
+            <xref ref="hilb-1921-2-eq-19" text="custom">(19)</xref> erfüllt ist,
+            <m>|B(x, \zeta)| \lt \varepsilon</m> wird, d. h. wir lassen die <m>\mu</m> ersten
+            Gleichungen <xref ref="hilb-1921-2-eq-17" text="custom">(17)</xref> weg. In den
+            übrigbleibenden Gleichungen, die <m>\zeta_1, \zeta_2, \ldots, \zeta_\mu</m> nicht
+            mehr enthalten, setzen wir die <m>\zeta_{\mu+1}, \zeta_{\mu+2}, \ldots, \zeta_{\mu+n}</m>
+            enthaltenden Glieder auf die andere Seite. Die so aus <m>A</m> und <m>B</m>
+            entstehenden Bilinearformen nennen wir <m>A_{\mu+n}</m> und <m>B_{\mu+n}</m>. Es
+            gibt dann eine und nur eine Reziproke <m>\mathrm{A}</m>, daß
+            <!-- Original: (20) -->
+            <md xml:id="hilb-1921-2-eq-20" number="yes">
+                \mathrm{A} A_{\mu+n} = A_{\mu+n} \mathrm{A} = \sum_{i=\mu+1}^{\infty} x_i \zeta_{i+n} = E
+            </md>
+            wird. Ist <m>|\mathrm{A}|</m> bei <xref ref="hilb-1921-2-eq-19" text="custom">(19)</xref>
+            <m>\lt M</m>, so wählen wir <m>\mu</m>, von dem <m>M</m> ja unabhängig ist, so
+            groß, daß <m>\varepsilon M \lt 1</m>, wenn
+            <xref ref="hilb-1921-2-eq-19" text="custom">(19)</xref> erfüllt ist. Dann hat
+            auch <m>A_{\mu+n} + B_{\mu+n}</m> eine beschränkte vordere und hintere
+            Reziproke, also überhaupt nur eine Reziproke. In der Tat setzen wir
+            <!-- Original: (21) -->
+            <md xml:id="hilb-1921-2-eq-21" number="yes">
+                \Gamma \mathrm{A} (A_{\mu+n} + B_{\mu+n}) = E,
+            </md>
+            <!-- page 47 (PDF 53) -->
+            so ist
+            <!-- Original: (22) -->
+            <md xml:id="hilb-1921-2-eq-22" number="yes">
+                \Gamma (E + \mathrm{A} B_{\mu+n}) = E
+            </md>
+            und die Reihe
+            <!-- Original: (23) -->
+            <md xml:id="hilb-1921-2-eq-23" number="yes">
+                \Gamma = E - \mathrm{A} B_{\mu+n} + \mathrm{A} B_{\mu+n} \mathrm{A} B_{\mu+n} - \ldots
+            </md>
+            konvergiert und genügt <xref ref="hilb-1921-2-eq-22" text="custom">(22)</xref>, so
+            daß <m>\Gamma \mathrm{A}</m> eine beschränkte vordere Reziproke ist. Ebenso
+            erhält man eine beschränkte hintere Reziproke <m>\mathrm{A} \Gamma_1</m>, die damit
+            identisch ist, womit gezeigt ist, daß die Gleichungen
+            <xref ref="hilb-1921-2-eq-17" text="custom">(17)</xref> nach Abtrennung der
+            <m>\mu</m> ersten Gleichungen bei gegebenen <m>\zeta_{\mu+1}, \ldots, \zeta_{\mu+n}</m>
+            ein und nur ein erlaubtes Gleichungssystem besitzen. Da <m>a_1 \neq 0</m> war,
+            <m>b_{i1} = 0</m>, so kann man aus den abgetrennten Gleichungen
+            <m>\zeta_\mu, \zeta_{\mu-1}, \ldots, \zeta_1</m> sukzessive eindeutig berechnen,
+            so daß also nach Abtrennung der <m>\zeta_{\mu+1}, \zeta_{\mu+2}, \ldots, \zeta_{\mu+n}</m>
+            enthaltenden Glieder die <xref ref="hilb-1921-2-eq-17" text="custom">(17)</xref>
+            entsprechende Bilinearform eine und nur eine vordere, also auch nur eine hintere
+            Reziproke hat. Also hat das Gleichungssystem, das aus
+            <xref ref="hilb-1921-2-eq-17" text="custom">(17)</xref> durch Vertauschung von
+            Zeilen und Kolonnen entsteht, nach Abtrennung von <m>n</m> geeigneten Gleichungen
+            eine und nur eine erlaubte Lösung. Indem man zu den Größen <m>\xi_i</m> und
+            <m>\eta_i</m> übergeht, erhält man daher die Sätze:
+        </p>
+
+        <!-- Original: Satz 1. (PreTeXt numbers it 2, after the unlabelled theorem of the introduction) -->
+        <theorem xml:id="hilb-1921-2-satz-1">
+            <statement>
+                <p>
+                    Hat <xref ref="hilb-1921-2-eq-4" text="custom">(4)</xref> <m>n</m> von
+                    Null verschiedene Wurzeln vom absoluten Betrag <m>\lt q</m>, ist ferner die
+                    Bilinearform <xref ref="hilb-1921-2-eq-18" text="custom">(18)</xref>
+                    vollstetig in Bezug auf die <m>x</m>, <m>a_1 \neq 0</m>, <m>b_{i1} = 0</m>,
+                    <m>\varlimsup_{i \to \infty} \sqrt[i]{|\eta_i|} \lt q</m>, so hat das
+                    Gleichungssystem
+                    <!-- Original: (24) -->
+                    <md xml:id="hilb-1921-2-eq-24" number="yes">
+                        \sum_{k=1}^{\infty} (a_k + b_{ik})\, \xi_{k+i-1} = \eta_i
+                    </md>
+                    nach Festlegung von <m>n</m> geeignet herausgegriffenen Größen
+                    <m>\xi_i</m> eine und nur eine Lösung, für welche
+                    <m>\varlimsup_{i \to \infty} \sqrt[i]{|\xi_i|} \lt q</m>
+                    ist<fn xml:id="hilb-1921-2-fn-2">Vgl. hierzu Perron,
+                    <xref ref="perron-1921" text="custom">Über Summengleichungen und
+                    Poincarésche Differenzengleichungen</xref>. <pubtitle>Math. Ann.</pubtitle>
+                    84, S. 1. Zunächst folgt nur
+                    <m>\varlimsup_{i \to \infty} \sqrt[i]{|\xi_i|} \leqq q</m>, da man aber in
+                    der ganzen Ableitung <m>q</m> durch eine kleinere Größe ersetzen kann, so
+                    ist <m>=</m> auszuschließen.</fn>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Satz 2. (PreTeXt numbers it 3) -->
+        <theorem xml:id="hilb-1921-2-satz-2">
+            <statement>
+                <p>
+                    Unter denselben Voraussetzungen über die <m>a_k</m> und <m>b_{ik}</m> kann
+                    man bei beliebigen <m>\xi_i</m>, für welche
+                    <m>\varlimsup_{i \to \infty} \sqrt[i]{|\xi_i|} \lt q</m>, die linken Seiten
+                    der Gleichungen <xref ref="hilb-1921-2-eq-24" text="custom">(24)</xref> auf
+                    eine und nur eine Weise mit Größen <m>x_i</m>, für welche
+                    <m>\varlimsup_{i \to \infty} \sqrt[i]{|x_i|} \lt \frac{1}{q}</m> so
+                    multiplizieren, daß nach Addition aller linken Seiten die Koeffizienten der
+                    Größen <m>\xi_k</m>, mit Ausnahme von <m>n</m> geeignet herausgegriffenen,
+                    vorgegebene Werte <m>\eta_k</m> haben, sofern
+                    <m>\varlimsup_{k \to \infty} \sqrt[k]{|\eta_k|} \lt \frac{1}{q}</m> ist.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="hilb-1921-2-paragraph-2">
+        <title>Anwendung auf lineare Differentialgleichungen unendlich hoher Ordnung</title>
+
+        <!-- page 48 (PDF 54) -->
+        <p>
+            Indem man in <xref ref="hilb-1921-2-eq-1" text="custom">(1)</xref> allenfalls
+            <m>y</m> durch <m>y e^{\alpha x}</m> ersetzt, wo <m>\alpha</m> eine geeignete
+            Konstante ist, kann man stets erreichen<fn xml:id="hilb-1921-2-fn-3">Diesen
+            Gedanken fand ich schon in Perrons Manuskript.</fn>, daß <m>g_1(x)</m> genau vom
+            Grade <m>p</m> ist, ohne daß die folgenden Sätze durch Rückgängigmachung der
+            Substitution geändert werden. Wir nehmen also an, daß <m>g_1(x)</m> vom Grade
+            <m>p</m> sei. <m>f(x)</m> sei von der Klasse <m>q</m>. Setzt man dann das
+            Integral von <xref ref="hilb-1921-2-eq-1" text="custom">(1)</xref> in der Form
+            <!-- Original: (25) -->
+            <md xml:id="hilb-1921-2-eq-25" number="yes">
+                y = \sum_{\nu=1}^{\infty} \frac{d^{\nu-1} y(x_0)}{dx^{\nu-1}} \frac{1}{(\nu-1)!} (x - x_0)^{\nu-1} = \sum_{\nu=1}^{\infty} \frac{\xi_\nu}{(\nu-1)!} (x - x_0)^{\nu-1}
+            </md>
+            an, so erhält man für die <m>\xi_\nu</m> das Gleichungssystem
+            <!-- Original: (26) -->
+            <!-- The minus in the first f^{(j-1)} is broken in the print (it looks like two short dashes, PDF 54). -->
+            <md xml:id="hilb-1921-2-eq-26" number="yes">
+                \left\{ \begin{array}{l}
+                \displaystyle \sum_{k=1}^{\infty} \sum_{\mu=0}^{p} \binom{j-1}{\mu} g^{(\mu)}_{k+\mu-j+1}(x_0)\, \xi_k = f^{(j-1)}(x_0) \\
+                \text{oder} \\
+                \displaystyle \sum_{k=-p+1}^{\infty} \sum_{\mu=0}^{p} \binom{j-1}{\mu} g^{(\mu)}_{k+\mu}(x_0)\, \xi_{k+j-1} = f^{(j-1)}(x_0).
+                \end{array} \right.
+            </md>
+            Dabei sind alle <m>g_k</m> für <m>k \lt 1</m> Null. Ist <m>y</m> von der Klasse
+            <m>q</m>, so ist <m>\varlimsup_{k \to \infty} \sqrt[k]{|\xi_k|} \lt q</m> und
+            umgekehrt. Wir lassen nun die <m>p</m> ersten Gleichungen weg und dividieren für
+            <m>j \gt p</m> die <m>j</m>-te Gleichung durch <m>\binom{j-1}{p}</m> und setzen
+            <!-- Original: (27) -->
+            <md xml:id="hilb-1921-2-eq-27" number="yes">
+                g^{(p)}_{k+p}(x) = a_{k+p}, \quad \sum_{\mu=0}^{p-1} \frac{\binom{j-1}{\mu}}{\binom{j-1}{p}} g^{(\mu)}_{k+\mu}(x_0) = b_{i,k+p}, \quad \frac{f^{(j-1)}(x_0)}{\binom{j-1}{p}} = \eta_i, \quad j = i + p,
+            </md>
+            dann gehen die Gleichungen <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref>
+            nach Weglassung der ersten <m>p</m> über in
+            <!-- Original: (28) -->
+            <md xml:id="hilb-1921-2-eq-28" number="yes">
+                \sum_{k=1}^{\infty} (a_k + b_{ik})\, \xi_{k+i-1} = \eta_i, \qquad (i = 1, 2, \ldots).
+            </md>
+        </p>
+
+        <p>
+            Es ist also <m>a_1 \neq 0</m>, <m>b_{i1} = 0</m> und da für
+            <m>\mu \leqq p - 1</m>, <m>j \gt 2p</m>,
+            <m>\frac{\binom{j-1}{\mu}}{\binom{j-1}{p}} \leqq \frac{\binom{j-1}{p-1}}{\binom{j-1}{p}} = \frac{p}{(j-p)}</m>,
+            so folgt, daß die entsprechende Bilinearform <m>B(x, \zeta)</m> in
+            <xref ref="hilb-1921-2-eq-18" text="custom">(18)</xref> vollstetig ist.
+        </p>
+
+        <p>
+            Wir dürfen also die Sätze des <xref ref="hilb-1921-2-paragraph-1" text="custom">§ 1</xref>
+            unmittelbar anwenden. Wegen <xref ref="hilb-1921-2-eq-4" text="custom">(4)</xref>
+            und <xref ref="hilb-1921-2-eq-27" text="custom">(27)</xref> ist
+            <!-- Original: (29) -->
+            <md xml:id="hilb-1921-2-eq-29" number="yes">
+                a(z) = p!\, h_{p+1}(z).
+            </md>
+            <!-- page 49 (PDF 55) -->
+            Hat also <m>a(z) = 0</m> <m>n</m> der Vielfachheit entsprechend gezählte Wurzeln
+            vom absoluten Betrag <m>\lt q</m>, so kann man in
+            <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref> nach Weglassen der
+            <m>p</m> ersten Gleichungen <m>n</m> Größen <m>\xi_k</m> mit geeignet gewählten
+            Indizes beliebig vorgeben; dann gibt es ein und nur ein Lösungssystem
+            <m>\xi_k</m>, für welches
+            <!-- Original: (30) -->
+            <md xml:id="hilb-1921-2-eq-30" number="yes">
+                \varlimsup_{k \to \infty} \sqrt[k]{|\xi_k|} \lt q
+            </md>
+            ist. Nimmt man die <m>p</m> ersten Gleichungen hinzu, so erhält man ein lineares
+            Gleichungssystem <m>\Gamma</m> von <m>p</m> Gleichungen für die noch
+            unbestimmten <m>n</m> Größen <m>\xi</m>. Diese <m>p</m> Gleichungen sind
+            inhomogen, wenn <m>f(x) \neq 0</m>, haben also dann und nur dann für jedes
+            <m>f(x)</m> der Klasse <m>q</m> eine Lösung, wenn <m>n \geqq p</m> und der Rang
+            <m>R</m> der Koeffizientenmatrix von <m>\Gamma</m> gerade <m>p</m> ist. In diesem
+            und nur in diesem Falle besitzt <xref ref="hilb-1921-2-eq-1" text="custom">(1)</xref>
+            ein Integral der Klasse <m>q</m> für jedes <m>f(x)</m> der Klasse <m>q</m>. Ist
+            <m>f(x) \equiv 0</m>, so ist <m>\Gamma</m> homogen und
+            <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref> besitzt entsprechend den
+            mindestens <m>n - p</m> und höchstens <m>n</m> Lösungssystemen des jetzt homogenen
+            Gleichungssytems<!-- As printed: "Gleichungssytems", for "Gleichungssystems" (PDF 55). -->
+            <m>\Gamma</m> mindestens <m>n - p</m>, höchstens <m>n</m> Integrale der Klasse
+            <m>q</m>.
+        </p>
+
+        <p>
+            Um <m>R</m> näher zu bestimmen, multiplizieren wir die <m>j</m>-te Gleichung
+            <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref> mit <m>\varphi_j</m>.
+            Durch Addition der <m>p</m> ersten Gleichungen erhält man einen Ausdruck
+            <m>\sum_{k=1}^{\infty} v_k \xi_k</m>, worin
+            <m>\varlimsup_{k \to \infty} \sqrt[k]{|v_k|} \lt q^{-1}</m>, da
+            <m>\sum_{k=1}^{\infty} g_k z^{k-1}</m> für <m>|z| = q</m> regulär ist.
+        </p>
+
+        <p>
+            Nun kann man nach <xref ref="hilb-1921-2-satz-2" text="custom">Satz 2</xref> für
+            alle <m>\xi_k</m>, für welche <m>\varlimsup_{k \to \infty} \sqrt[k]{|\xi_k|} \lt q</m>,
+            die Gleichungen <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref> nach
+            Streichung der <m>p</m> ersten so mit Größen <m>\varphi_i</m>, für welche
+            <m>\varlimsup_{i \to \infty} \sqrt[i]{|\varphi_i|} \lt \frac{1}{q}</m> ist,
+            multiplizieren, daß man nach Addition der linken Seiten eine Linearform
+            <m>\sum_{k=1}^{\infty} \eta_k \xi_k</m> erhält, in der die <m>\eta_k</m> mit
+            Ausnahme von <m>n</m> geeignet gewählten beliebig vorgebbar sind, sofern
+            <m>\varlimsup_{k \to \infty} \sqrt[k]{|\eta_k|} \lt q^{-1}</m> ist. Die nicht
+            vorgebbaren <m>n</m> Größen <m>\eta</m> folgen als lineare und homogene
+            Funktionen der <m>\varphi</m>, also auch der anderen <m>\eta</m>. Wir suchen nun
+            die Größen <m>\varphi_{jk}</m> so zu bestimmen, daß man nach Addition aller
+            entsprechend multiplizierten linken Seiten von
+            <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref> einen Ausdruck
+            <md>
+                E_{k1} \xi_1 + E_{k2} \xi_2 + \ldots + E_{k,n-p} \xi_{n-p} + E_{k,n-p+k} \xi_{n-p+k}
+            </md>
+            erhält, in welchem <m>E_{k1}, E_{k2}, \ldots</m> zunächst unbestimmt sind. Hält
+            man diese Größen, sowie <m>\varphi_{k1}, \varphi_{k2}, \ldots, \varphi_{kp}</m>,
+            fest, so kann man nach <xref ref="hilb-1921-2-satz-2" text="custom">Satz 2</xref>
+            die anderen Größen <m>\varphi_{kj}</m> homogen und linear durch diese Größen
+            ausdrücken, wenn man von den die Größen
+            <m>\varphi_{k\,p+1}, \varphi_{k\,p+2}, \ldots</m> bestimmenden Gleichungen
+            <m>n</m> geeignete wegläßt. Diese <m>n</m> weggelassenen Gleichungen geben dann
+            ein System <m>\Gamma_1</m> von <m>n</m> inhomogenen Gleichungen für die noch
+            <!-- page 50 (PDF 56) -->
+            unbestimmten <m>n + 1</m> Größen, haben also sicher eine Lösung, bei der nicht
+            alle diese Größen verschwinden.<!-- A white spot covers the end of "verschwinden." (PDF 56). -->
+            Setzt man aber
+            <!-- Original: (31) -->
+            <md xml:id="hilb-1921-2-eq-31" number="yes">
+                \sum_{j=1}^{\infty} \varphi_{kj} z^{j-1} = \varphi_k(z),
+            </md>
+            so genügt <m>\varphi_k(z)</m> wegen <xref ref="hilb-1921-2-eq-2" text="custom">(2)</xref>
+            der Differentialgleichung
+            <!-- Original: (32), label on the first line -->
+            <md>
+                <mrow xml:id="hilb-1921-2-eq-32" number="yes">L(\varphi_k(z)) \amp \equiv \sum_{\mu=0}^{p} \frac{1}{\mu!} \frac{d^\mu g(x_0, z)}{dx_0^\mu} \frac{d^\mu \varphi_k(z)}{dz^\mu}</mrow>
+                <mrow number="no">\amp = E_{k1} + \ldots + E_{k,n-p} z^{n-p-1} + E_{k,n-p+k} z^{n-p+k-1}</mrow>
+            </md>
+            und es hat diese Differentialgleichung ein für <m>|z| \leqq q</m> reguläres
+            Integral. Wir setzen nun <m>k = 1</m> und zeigen, daß wir
+            <m>E_{1,n-p+1} = 1</m> setzen dürfen, wenn nicht die homogene
+            Differentialgleichung
+            <!-- Original: (33) -->
+            <md xml:id="hilb-1921-2-eq-33" number="yes">
+                L(\varphi(z)) = 0
+            </md>
+            ein für <m>|z| \leqq q</m> reguläres Integral hat.
+        </p>
+
+        <p>
+            Es ist nun
+            <md>
+                L(\varphi(z)) \equiv e^{-x_0 z} \sum_{\nu=1}^{p+1} h_\nu(z) \frac{d^{\nu-1} (e^{x_0 z} \varphi(z))}{dz^{\nu-1}}
+            </md>
+            und
+            <md>
+                \sum_{\nu=1}^{p+1} h_\nu(z) \frac{d^{\nu-1} \varphi(z)}{dz^{\nu-1}} = 0
+            </md>
+            die Adjungierte der Laplaceschen Transformierten von
+            <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref>.
+        </p>
+
+        <p>
+            <em>Wir nehmen also an, daß</em> <xref ref="hilb-1921-2-eq-33" text="custom">(33)</xref>
+            <em>kein für <m>z \leqq q</m> reguläres Integral hat.</em> Sei dann
+            <m>E_{1,s+1}</m> das letzte der Folge <m>E_{11}, E_{12}, \ldots</m>, das nicht
+            identisch in <m>x_0</m> verschwindet, also für geeignetes <m>x_0</m> sicher von
+            Null verschieden ist, so daß wir <xref ref="hilb-1921-2-eq-32" text="custom">(32)</xref>
+            für <m>k = 1</m> durch <m>E_{1,s+1}</m> dividieren dürfen. Es gibt dann ein für
+            <m>|z| \leqq q</m> reguläres Integral <m>\varphi_0(z)</m> der
+            Differentialgleichung
+            <!-- Original: (34), label on the first line -->
+            <md>
+                <mrow xml:id="hilb-1921-2-eq-34" number="yes">L(\varphi_0(z)) \amp = \frac{E_{11}}{E_{1,s+1}} + \frac{E_{12} z}{E_{1,s+1}} + \ldots + \frac{E_{1,s}}{E_{1,s+1}} z^{s-1} + z^s</mrow>
+                <mrow number="no">\amp = F_{01} + F_{02} z + \ldots + F_{0,s} z^{s-1} + z^s \qquad (s \leqq n - p).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nun ist (vgl. II, <xref ref="hilb-1921-eq-55" text="custom">(55)</xref>)
+            <!-- Original: (35) -->
+            <md xml:id="hilb-1921-2-eq-35" number="yes">
+                L\left(\frac{d\varphi(z)}{dz} + z \varphi(z)\right) \equiv \frac{d}{dz} \bigl(L(\varphi(z))\bigr) + z L(\varphi(z)).
+            </md>
+            Es genügt also <m>\frac{d\varphi(z)}{dz} + z \varphi(z) - F_{0,s} \varphi(z) = \varphi_1(z)</m>
+            einer Differentialgleichung der Form
+            <!-- Original: (36) -->
+            <md xml:id="hilb-1921-2-eq-36" number="yes">
+                L(\varphi_1(z)) = F_{11} + F_{12} z + \ldots + F_{1s} z^{s-1} + z^{s+1}
+            </md>
+            <!-- page 51 (PDF 57) -->
+            und ist für <m>|z| \leqq q</m> regulär. Durch Fortsetzung dieses Prozesses erhält
+            man allgemein für <m>|z| \leqq q</m> reguläre Funktionen <m>\varphi_l</m>, die
+            Differentialgleichungen
+            <!-- Original: (37) -->
+            <md xml:id="hilb-1921-2-eq-37" number="yes">
+                L(\varphi_l(z)) = F_{l1} + F_{l2} z + \ldots + F_{ls} z^{s-1} + z^{s+l} \qquad (l = 0, 1, 2, \ldots)
+            </md>
+            genügen. Für die Koeffizienten <m>\varphi_{lj}</m> der Potenzreihen
+            <m>\varphi_l(z)</m> ist <m>\varlimsup_{j \to \infty} \sqrt[j]{|\varphi_{lj}|} \lt \frac{1}{q}</m>;
+            man darf daher die mit <m>\varphi_{lj}</m> multiplizierten Gleichungen
+            <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref> addieren und umordnen, wenn
+            die <m>\xi_k</m> ein erlaubtes Lösungssystem der Gleichungen
+            <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref> für <m>f(x) \equiv 0</m>
+            sind. Es ergeben sich dann die Gleichungen
+            <!-- Original: (38) -->
+            <md xml:id="hilb-1921-2-eq-38" number="yes">
+                F_{l1} \xi_1 + F_{l2} \xi_2 + \ldots + F_{ls} \xi_s + \xi_{s+l+1} = 0,
+            </md>
+            so daß es also höchstens <m>s</m> linear unabhängige Lösungen des jetzt homogenen
+            Gleichungssystems <m>\Gamma</m> gibt, wo <m>s \leqq n - p</m>. Es gibt also
+            höchstens <m>n - p</m> Integrale der Klasse <m>q</m> von
+            <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref>, und da es, wie wir gesehen
+            haben, mindestens so viele gibt, gibt es genau <m>n - p</m> Integrale. Der Rang
+            der Koeffizientenmatrix von <m>\Gamma</m> ist also <m>p</m>, die inhomogenen
+            Gleichungen haben eine Lösung, wenn <m>n \geqq p</m>, und
+            <xref ref="hilb-1921-2-eq-1" text="custom">(1)</xref> hat für jedes <m>f(x)</m>
+            der Klasse <m>q</m> ein Integral der Klasse <m>q</m>,
+            <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref> <m>n - p</m> Integrale.
+        </p>
+
+        <p>
+            Wir nehmen jetzt an, <xref ref="hilb-1921-2-eq-33" text="custom">(33)</xref>
+            besitze genau <m>t</m> linear unabhängige, für <m>|z| \leqq q</m> reguläre
+            Integrale, die wir so normiert denken, daß ihre Potenzreihen in bezug auf
+            <m>z</m> mit der <m>r_1 - 1</m>-ten, <m>r_2 - 1</m>-ten, …, <m>r_t - 1</m>-ten
+            Potenz beginnen. Die <m>r</m> seien der Größe nach geordnet, alle sind kleiner
+            als <m>p</m>. Es gibt also <m>t</m> Systeme <m>\varphi_j</m>, daß die Summen der
+            mit diesen Größen multiplizierten linken Seiten von
+            <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref> identisch in den
+            <m>\xi</m> Null werden. Es ist also für <m>f(x) \equiv 0</m> die
+            <m>r_1</m>-te Gleichung eine Folge der übrigen, ebenso die <m>r_2</m>-te usf.
+            Zunächst kann also jetzt <xref ref="hilb-1921-2-eq-1" text="custom">(1)</xref> für
+            beliebiges <m>f(x)</m> der Klasse <m>q</m> kein Integral der Klasse <m>q</m>
+            haben, <em>womit der auf</em> <xref ref="hilb-1921-2-eq-1" text="custom">(1)</xref>
+            <em>bezügliche Teil des</em>
+            <xref ref="hilb-1921-2-satz-einleitung" text="custom">Satzes der Einleitung</xref>
+            <em>vollständig bewiesen ist.</em> Wir setzen jetzt <m>f(x) \equiv 0</m>, dann
+            kann man in <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref> die
+            <m>r_1</m>-te, <m>r_2</m>-te, …, <m>r_t</m>-te Gleichung weglassen und
+            <m>\Gamma</m> besteht jetzt aus höchstens <m>p - t</m> linear unabhängigen
+            homogenen Gleichungen für die <m>n</m> noch unbestimmten Größen <m>\xi</m>. Es
+            gibt also mindestens <m>n - p + t</m> Integrale von
+            <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref> der Klasse <m>q</m>,
+            wobei wir <m>n - p + t \gt 0</m> annehmen. Wir zeigen, daß es genau so viele gibt
+            und gehen so vor, wie bei <m>t = 0</m>. Wir streichen in
+            <xref ref="hilb-1921-2-eq-26" text="custom">(26)</xref> für
+            <m>f(x) \equiv 0</m><!-- The 0 is worn in the print (PDF 57). --> die
+            <m>r_1</m>-te, <m>r_2</m>-te, …, <m>r_t</m>-te Gleichung und bestimmen die
+            Größen <m>\varphi_j</m> so, daß die Summe der übrigbleibenden linken Seiten
+            <md>
+                G_{k1} \xi_1 + G_{k2} \xi_2 + \ldots + G_{k,n-p+t} \xi_{n-p+t} + G_{k,n-p+t+k} \xi_{n-p+t+k}
+            </md>
+            wird. Man erhält nämlich für <m>p - t + n - p + t + 1</m> unbestimmte Größen ein
+            Gleichungssystem <m>\Gamma_2</m> von <m>n</m> homogenen Gleichungen, die immer
+            eine Lösung haben. <m>\varphi_{r_1}, \varphi_{r_2}, \ldots, \varphi_{r_t}</m>, die
+            überhaupt nicht vorkamen, setzen
+            <!-- page 52 (PDF 58) -->
+            wir Null. Die Funktion <m>\varphi(z)</m>, die diese <m>\varphi</m> als
+            Koeffizienten hat, genügt, wenn <m>k = 1</m> ist, der Differentialgleichung
+            <!-- Original: (39) -->
+            <md xml:id="hilb-1921-2-eq-39" number="yes">
+                L(\varphi(z)) = G_{1,1} + \ldots + G_{1,n-p+t} z^{n-p+t-1} + G_{1,n-p+t+1} z^{n-p+t};
+            </md>
+            sie ist für <m>|z| \leqq q</m> regulär und genügt der Bedingung
+            (<m>\alpha</m>), daß ihre <m>r_1</m>-te, <m>r_2</m>-te, …, <m>r_t</m>-te
+            Ableitung für <m>z = 0</m> verschwindet.
+            <xref ref="hilb-1921-2-eq-33" text="custom">(33)</xref> hat kein solches Integral,
+            so daß eine Größe <m>G</m> von Null verschieden sein muß. <m>G_{1,s+1}</m> sei
+            das letzte der Folge, das nicht verschwindet. Es gibt also eine Funktion
+            <m>\varphi_0</m>, die für <m>|z| \leqq q</m> regulär ist und den Bedingungen
+            (<m>\alpha</m>) sowie einer Differentialgleichung der Form
+            <!-- Original: (40) -->
+            <md xml:id="hilb-1921-2-eq-40" number="yes">
+                L(\varphi_0(z)) = H_{01} + H_{02} z + \ldots + H_{0s} z^{s-1} + z^s \qquad (s \leqq n - p + t)
+            </md>
+            genügt. Daraus leiten wir wie oben, indem wir nur die mit geeigneten Konstanten
+            multiplizierten Integrale von <xref ref="hilb-1921-2-eq-33" text="custom">(33)</xref>,
+            die für <m>|z| \leqq q</m> regulär sind, so hinzusetzen, daß (<m>\alpha</m>)
+            erfüllt bleibt, die Gleichungen
+            <!-- Original: (41) -->
+            <md xml:id="hilb-1921-2-eq-41" number="yes">
+                L(\varphi_k(z)) = H_{k1} + H_{k2} z + \ldots + H_{ks} z^{s-1} + z^{s+k} \qquad (k = 0, 1, 2, \ldots)
+            </md>
+            ab, die alle die Bedingungen (<m>\alpha</m>) erfüllende, für <m>|z| \leqq q</m>
+            reguläre Integrale haben. Entsprechend
+            <xref ref="hilb-1921-2-eq-38" text="custom">(38)</xref> erhält man
+            <!-- Original: (42) -->
+            <!-- As printed: no "+ ... +" between H_{k2} xi_2 and H_{ks} xi_s, unlike (38). -->
+            <md xml:id="hilb-1921-2-eq-42" number="yes">
+                H_{k1} \xi_1 + H_{k2} \xi_2 + H_{ks} \xi_s + \xi_{s+k+1} = 0 \qquad (k = 0, 1, 2, \ldots),
+            </md>
+            woraus aber folgt, daß <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref>
+            höchstens <m>s</m> linear unabhängige Integrale der Klasse <m>q</m> hat. Da es
+            aber mindestens <m>n - p + t</m> solche Integrale gibt, <m>s \leqq n - p + t</m>
+            ist, ist <m>s</m> genau gleich <m>n - p + t</m> und
+            <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref> hat genau
+            <m>n - p + t</m> Integrale der Klasse <m>q</m>.
+        </p>
+
+        <!-- Closing line of the article, centred in the original. -->
+        <p>
+            (Eingegangen am 19. 4. 21.)
+        </p>
+    </section>
 </chapter>
