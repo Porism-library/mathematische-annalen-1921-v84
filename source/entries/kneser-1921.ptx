@@ -1,8 +1,1554 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="kneser-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Untersuchungen zur Quantentheorie</title>
+    <!-- Byline as printed: "Von Hellmuth Kneser in Göttingen." -->
     <author>Hellmuth Kneser</author>
-    <p>
-        Not yet transcribed (printed pages 277-302).
-    </p>
+
+    <!-- Original: unnumbered heading "Einleitung." -->
+    <introduction>
+        <!-- The original heads this part "Einleitung."; PreTeXt's introduction holds no title, so the heading is not printed. -->
+        <!-- page 277 (PDF 283) -->
+        <p>
+            Bei der quantentheoretischen Behandlung mechanischer Probleme wird
+            die Gesamtheit der bei verschiedener Wahl der Anfangsbedingungen
+            mechanisch möglichen Bewegungen in bestimmter Weise eingeteilt in
+            <q>Elementargebiete der Wahrscheinlichkeit</q>. Die auf den Grenzen dieser
+            Gebiete verlaufenden Bewegungen gelten als <q>statistisch ausgezeichnet</q>.
+            Auf welche Weise diese Einteilung vorzunehmen ist, darüber geben die
+            <em>Quantenvorschriften</em> Auskunft, die von verschiedenen Forschern in
+            verschiedenen Fassungen aufgestellt werden. Es drängen sich dabei die
+            folgenden Fragen auf, zu deren Klärung die vorliegende Arbeit beitragen soll.
+        </p>
+
+        <p xml:id="kneser-1921-frage-1">
+            1. <em>Welche Voraussetzungen muß ein mechanisches System erfüllen, damit
+            eine bestimmte Quantenvorschrift darauf anwendbar wird?</em>
+        </p>
+
+        <p>
+            Hierbei ist hervorzuheben, daß die qualitativen Voraussetzungen über
+            Regularität der Bewegung und Verlauf im Endlichen in der physikalischen
+            Literatur vielfach nicht erwähnt werden, da sie bei den meisten Systemen
+            erfüllt sind, die analytisch vollständig behandelt werden konnten.
+        </p>
+
+        <p xml:id="kneser-1921-frage-2">
+            2. <em>Wenn eine Quantenvorschrift in zwei verschiedenen
+            Koordinatensystemen anwendbar ist, ergibt sie dann dasselbe?</em>
+        </p>
+
+        <p xml:id="kneser-1921-frage-3">
+            3. <em>Wenn zwei Quantenvorschriften auf dasselbe System angewandt werden
+            können, ergeben sie dann dasselbe?</em>
+        </p>
+
+        <p>
+            Im ersten Teile werden diese Fragen bezüglich der von
+            Sommerfeld<!-- Original: footnote 1 --><fn xml:id="kneser-1921-fn-1"><pubtitle>Sitzungsber. d. Kgl. Bayr. Ak. d. Wiss.</pubtitle> 1915, S. 425f., 459f.</fn>,
+            P. S. Epstein<!-- Original: footnote 2 --><fn xml:id="kneser-1921-fn-2"><pubtitle>Ann. d. Phys.</pubtitle> (4), 51 (1916), S. 489f.<!-- The third digit of the page number is broken on the page (PDF 283): only a hook like the tail of a 9 is printed; read as 9. --></fn>,
+            Schwarzschild<!-- Original: footnote 3 --><fn xml:id="kneser-1921-fn-3"><pubtitle>Sitzungsber. d. Kgl. Preuß. Ak. d. Wiss.</pubtitle> 1916, S 548f.</fn>
+            und anderen aufgestellten Quantenvorschriften behandelt. Nachdem zu diesem
+            Zwecke die Grundtatsachen aus
+            <!-- page 278 (PDF 284) -->
+            der Hamilton-Jacobischen Integrationstheorie kurz berührt sind, wird die
+            Frage <xref ref="kneser-1921-frage-1" text="custom">1</xref> bezüglich der
+            Vorschrift von Sommerfeld<!-- The d of "Sommerfeld" is broken on the page (PDF 284). -->
+            und Epstein durch eine von
+            T. Levi-Civita<!-- Original: footnote 4 --><fn xml:id="kneser-1921-fn-4"><pubtitle>Math. Ann.</pubtitle> 59 (1904), S. 383f.</fn>
+            aufgestellte Bedingung beantwortet
+            (<xref ref="kneser-1921-art-3" text="custom">§ 3</xref>). Sodann wird die
+            genannte Vorschrift durch Einführung der Winkelvariablen auf die von
+            Schwarzschild zurückgeführt und damit die
+            Frage <xref ref="kneser-1921-frage-3" text="custom">3</xref> bejahend
+            beantwortet. Dasselbe geschieht mit der
+            Frage <xref ref="kneser-1921-frage-2" text="custom">2</xref> dadurch, daß
+            (<xref ref="kneser-1921-art-5" text="custom">§ 5</xref>) gezeigt wird, daß die
+            Vorschrift von Schwarzschild in jedem Koordinatensystem zu demselben
+            Ergebnis führt. Schließlich
+            (<xref ref="kneser-1921-art-6" text="custom">§ 6</xref>) werden zwei weitere
+            Quantenvorschriften ebenfalls auf die von Schwarzschild zurückgeführt, die
+            sich demnach als die eindringendste herausstellt.
+        </p>
+
+        <p>
+            Der zweite Teil beschäftigt sich mit der Vorschrift von
+            Planck<!-- Original: footnote 5 --><fn xml:id="kneser-1921-fn-5"><pubtitle>Ann. d. Phys.</pubtitle> (4), 50 (1916), S. 385f.</fn>.
+            Da diese, wie
+            Epstein<!-- Original: footnote 6 --><fn xml:id="kneser-1921-fn-6"><pubtitle>Sitzungsber. d. Kgl. Preuß. Ak. d. Wiss.</pubtitle> 1918, S. 435f.</fn>
+            gezeigt hat, die Schwarzschildsche umfaßt, sind nur die
+            Fragen <xref ref="kneser-1921-frage-1" text="custom">1</xref> und
+            <xref ref="kneser-1921-frage-3" text="custom">3</xref> zu erörtern. Zunächst
+            (<xref ref="kneser-1921-art-7" text="custom">§ 7</xref>) wird die Bedeutung
+            der <em>Ergodenhypothese</em> und der Existenz eindeutiger Integrale
+            aufgewiesen, dann (<xref ref="kneser-1921-art-8" text="custom">§ 8</xref>) mit
+            topologischen Hilfsmitteln gezeigt, daß bei zwei Freiheitsgraden die
+            Plancksche Vorschrift nicht weiter reicht als die von Schwarzschild.
+            Schließlich (<xref ref="kneser-1921-art-9" text="custom">§ 9</xref>) werden
+            bei einem System, das in einem Grenzfalle der Schwarzschildschen Vorschrift
+            zugänglich wird, Reihenentwicklungen für die eindeutigen Integrale
+            aufgestellt, deren Koeffizienten bis auf einen gewissen Teil vollkommen
+            bestimmt sind. Da sich auch diese mit Hilfe der
+            <em>Adiabatenhypothese</em> festlegen lassen, ist auch hier die
+            Frage <xref ref="kneser-1921-frage-3" text="custom">3</xref> mit ja
+            beantwortet.
+        </p>
+    </introduction>
+
+    <!-- Original: I. (Roman numeral; PreTeXt numbers this section 1) -->
+    <section xml:id="kneser-1921-teil-1">
+        <title>Besondere Quantenvorschriften</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="kneser-1921-art-1">
+            <title>Vorbereitungen</title>
+
+            <p>
+                Die mechanischen Systeme, von denen die Rede sein wird, sollen die
+                folgenden Voraussetzungen erfüllen. Der Zustand des Systems
+                <m>\mathfrak{S}</m> ist eindeutig bestimmt durch die Werte, die den
+                <m>n</m> allgemeinen Koordinaten <m>q_1, q_2, \ldots, q_n</m> beigelegt
+                werden; dagegen kann verschiedenen Werten <m>q</m> der gleiche Zustand
+                entsprechen. Der Einfachheit halber soll nur der Fall der
+                <q>winkelartigen</q> Koordinate <m>q_i</m> betrachtet werden, in dem zu den
+                Werten <m>q_1, \ldots, q_{i-1}, q_i + 1, q_{i+1}, \ldots, q_n</m><fn xml:id="kneser-1921-corrected-1">The original prints <m>q_{+1}</m>, an apparent misprint. The list <m>q_1, \ldots, q_{i-1}, q_i + 1, \ldots, q_n</m> changes only the <m>i</m>-th coordinate, so the next term is <m>q_{i+1}</m>.</fn>
+                derselbe Zustand des Systems <m>\mathfrak{S}</m> gehört wie zu den Werten
+                <m>q_1, \ldots, q_i, \ldots, q_n</m>. Ein Beispiel hierfür ist das Azimut
+                bei Polarkoordinaten eines Punktes, das noch mit <m>2\pi</m> zu dividieren
+                ist. Eine winkelartige Koordinate braucht keine zyklische zu sein. Die
+                Koordinaten dürfen alle Werte eines Gebietes annehmen (die
+                <!-- page 279 (PDF 285) -->
+                winkelartigen sind unbeschränkt), wobei das System nur einen Teil der
+                möglichen Zustände zu durchlaufen braucht. Doch soll es möglich sein, mit
+                endlich vielen Koordinatensystemen dieser Art jeden Zustand von
+                <m>\mathfrak{S}</m> darzustellen und insbesondere werden nur solche
+                Bewegungen betrachtet, die ganz im Inneren des Gebietes verlaufen, in dem
+                eines dieser Koordinatensysteme gilt.
+            </p>
+
+            <p>
+                Die Bewegung werde durch ein Variationsprinzip
+                <!-- Original: (1) -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-1" number="yes">\delta \int L(q_1, \ldots, q_n, \dot{q}_1; \ldots, \dot{q}_n)\, dt = 0,</mrow>
+                </md>
+                d. h.
+                <!-- Original: (1') -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-1p">\frac{d}{dt} \frac{\partial L}{\partial \dot{q}_i} - \frac{\partial L}{\partial q_i} = 0 \qquad (i = 1, 2, \ldots, n) \tag{1'}</mrow>
+                </md>
+                bestimmt, worin die Lagrangesche Funktion <m>L</m> in jedem
+                Koordinatensystem eine im Gültigkeitsgebiet reguläre Funktion der Argumente
+                ist. Durch diesen Ansatz werden auch Bewegungen umfaßt, bei denen die Kraft
+                von der Geschwindigkeit abhängt, wie die Bewegung eines elektrisch geladenen
+                Körpers im Magnetfelde.
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="kneser-1921-art-2">
+            <title>Kanonische Variable</title>
+
+            <p>
+                Die Variationsaufgabe <xref ref="kneser-1921-eq-1" text="custom">(1)</xref>
+                wird in bekannter Weise auf übersichtlichere Formen gebracht. Zunächst ist
+                sie gleichbedeutend mit der Aufgabe
+                <!-- Original: (2a) -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-2a">\delta \int L(q_1, \ldots, q_n, r_1, \ldots, r_n)\, dt = 0 \tag{2a}</mrow>
+                </md>
+                mit den unbekannten Funktionen <m>q_1, \ldots, q_n, r_1, \ldots, r_n</m> und
+                den Nebenbedingungen
+                <!-- Original: (2a') -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-2ap">\dot{q}_i - r_i = 0 \qquad (i = 1, \ldots, n). \tag{2a'}</mrow>
+                </md>
+                Multipliziert man die linken Seiten dieser Gleichungen mit unbestimmten
+                Funktionen <m>\lambda_i</m> und fügt sie zum Integranden <m>L</m> hinzu, so
+                ist eben wegen <xref ref="kneser-1921-eq-2ap" text="custom">(2a')</xref>
+                <!-- Original: (2b) -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-2b">\delta \int \Bigl(L(q, r) + \sum_{k=1}^{n} \lambda_k (\dot{q}_k - r_k)\Bigr)\, dt = 0, \tag{2b}</mrow>
+                </md>
+                und weil <xref ref="kneser-1921-eq-2b" text="custom">(2b)</xref> identisch
+                in <m>\lambda_1, \ldots, \lambda_n</m> gilt, folgt rückwärts
+                <xref ref="kneser-1921-eq-2a" text="custom">(2a)</xref>. Die
+                Variationsgleichung für <m>r_i</m> lautet
+                <!-- Original: (2b') -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-2bp">\frac{\partial L}{\partial \dot{q}_i}(q, r) - \lambda_i = L_{\dot{q}_i}(q, r) - \lambda_i = 0. \tag{2b'}</mrow>
+                </md>
+                Setzt man hieraus <m>\lambda_i</m> ein, so wird
+                <!-- Original: (2c) -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-2c">\delta \int \Bigl(L(q, r) + \sum_{k} L_{\dot{q}_k}(q, r) \cdot (\dot{q}_k - r_k)\Bigr)\, dt = 0. \tag{2c}</mrow>
+                </md>
+                <!-- page 280 (PDF 286) -->
+                Hier kommen zwar, wie schon in
+                <xref ref="kneser-1921-eq-2a" text="custom">(2a)</xref>, nicht mehr
+                <m>n</m> sondern <m>2n</m> unbekannte Funktionen vor, doch treten die
+                Ableitungen der einen Reihe <m>(r)</m> gar nicht, die der anderen linear auf,
+                so daß die Variationsgleichungen von der ersten Ordnung werden. Die
+                Koeffizienten von <m>\dot{q}_1, \ldots, \dot{q}_n</m>, die <q>Impulse</q>
+                <m>p_1, \ldots, p_n</m> werden an Stelle von <m>r_1, \ldots, r_n</m>
+                eingeführt; es wird gesetzt:
+                <md>
+                    <mrow>L_{\dot{q}_i}(q, r) = p_i, \qquad \sum_{k} p_k r_k - L(q, r) = H(q, p).</mrow>
+                </md>
+                Um dies zu ermöglichen, werde vorausgesetzt, daß in jedem
+                Koordinatensystem die Geschwindigkeiten <m>\dot{q}_1, \ldots, \dot{q}_n</m>
+                sich als reguläre Funktionen der Größen <m>q, p</m> darstellen, wenn diese
+                die Werte des Gültigkeitsgebiets annehmen. Das ist z. B. der Fall, wenn
+                <m>L</m> ein Polynom zweiten Grades in <m>\dot{q}_1, \ldots, \dot{q}_n</m><fn xml:id="kneser-1921-corrected-2">The original prints <m>\dot{q}_1, \ldots, q_n</m>, an apparent misprint. The Lagrangian is a polynomial in the velocities, listed as <m>\dot{q}_1, \ldots, \dot{q}_n</m> two lines earlier.</fn>
+                mit definitem quadratischem Teil ist. Die Variationsforderung hat dann die
+                kanonische Form
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-3">\delta \int \Bigl(\sum_{k} p_k \dot{q}_k - H(q, p)\Bigr)\, dt = 0; \tag{3}</mrow>
+                </md>
+                die Variationsgleichungen sind<fn xml:id="kneser-1921-corrected-3">The original prints <m>\dot{q}_i = H_{r_i}</m>, an apparent misprint. Here <m>H = H(q, p)</m> no longer contains the <m>r</m>, and the canonical equations of (3) are <m>\dot{q}_i = H_{p_i}</m>, <m>\dot{p}_i = -H_{q_i}</m>.</fn>
+                <!-- Original: (3') -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-3p">\dot{q}_i = H_{p_i}, \qquad \dot{p}_i = - H_{q_i}. \tag{3'}</mrow>
+                </md>
+                Sogleich ergibt sich das Energieintegral
+                <md>
+                    <mrow>\frac{dH}{dt} = 0, \qquad H(q, p) = \alpha.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Bei der kanonischen Form des Variationsprinzipes und der
+                Bewegungsgleichungen ist an die Stelle der Funktion <m>L</m> die gleichfalls
+                von <m>2n</m> Argumenten abhängende Funktion <m>H</m> getreten. Die
+                quantentheoretisch vollständig behandelten Probleme sind nun, wie sich
+                zeigen wird, die, bei denen sich solche kanonische Veränderliche einführen
+                lassen, daß <m>H</m> nur von der einen Reihe abhängt.
+            </p>
+        </subsection>
+
+        <!-- Original: § 3. -->
+        <subsection xml:id="kneser-1921-art-3">
+            <title>Hamiltonsche Differentialgleichung. Trennung der Variablen</title>
+
+            <p>
+                Die Lösung der Variationsaufgabe
+                <xref ref="kneser-1921-eq-1" text="custom">(1)</xref> oder
+                <xref ref="kneser-1921-eq-3" text="custom">(3)</xref> kommt bekanntlich mit
+                dem Auffinden einer vollständigen Lösung der Hamiltonschen partiellen
+                Differentialgleichung
+                <md>
+                    <mrow>H\Bigl(q, \frac{\partial W}{\partial q}\Bigr) - \frac{\partial W}{\partial t} = 0</mrow>
+                </md>
+                überein, d. h. einer solchen Lösung
+                <m>W(q_1, \ldots, q_n, t, \alpha_1, \ldots, \alpha_n)</m>, die von <m>n</m>
+                Parametern <m>\alpha_1, \ldots, \alpha_n</m> derart abhängt, daß es zu
+                gegebenen Werten <m>t, \mathring{q}, \mathring{p}</m> im Gültigkeitsgebiete
+                immer ein Wertsystem <m>\alpha_1, \ldots, \alpha_n</m> gibt, so daß
+                <md>
+                    <mrow>\frac{\partial W(\mathring{q}, t, \alpha_1, \ldots, \alpha_n)}{\partial q_i} = \mathring{p}_i</mrow>
+                </md>
+                <!-- page 281 (PDF 287) -->
+                ist. Die Lösungen der Bewegungsgleichungen
+                <xref ref="kneser-1921-eq-3p" text="custom">(3')</xref> ergeben sich durch
+                Elimination aus
+                <md>
+                    <mrow>\frac{\partial W}{\partial \alpha_i} = \beta_i, \qquad \frac{\partial W}{\partial q_i} = p_i, \qquad \frac{\partial W}{\partial t} = H(q, p).</mrow>
+                </md>
+                Da <m>H = \alpha</m> ein Integral ist, setzt man
+                <md>
+                    <mrow>W = S(q, \alpha_1, \ldots, \alpha_n) + \alpha t</mrow>
+                </md>
+                und kommt zu der Hamiltonschen partiellen Differentialgleichung des
+                Jacobischen Prinzips
+                <!-- Original: (4) -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-4">H(q, p) = \alpha, \qquad p_i = \frac{\partial S}{\partial q_i}, \tag{4}</mrow>
+                </md>
+                deren vollständige Integration wiederum mit der der Gleichungen
+                <xref ref="kneser-1921-eq-3p" text="custom">(3')</xref> gleichbedeutend ist.
+            </p>
+
+            <p>
+                In den Fällen, wo diese Integrationsmethode zum Ziele geführt hat, war die
+                vollständige Lösung <m>S</m> immer von der Gestalt
+                <!-- Original: (5) -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-5">S = S_1(q_1, \alpha_1, \ldots, \alpha_n) + S_2(q_2, \alpha_1, \ldots, \alpha_n) + \ldots + S_n(q_n, \alpha_1, \ldots, \alpha_n). \tag{5}</mrow>
+                </md>
+                Die Bedingungen, die dafür notwendig sind, hat T.
+                Levi-Civita<xref ref="kneser-1921-fn-4" text="custom">4)</xref><!-- A second mark for footnote 4, printed as a superscript. -->
+                aufgestellt. Setzt man nämlich
+                <xref ref="kneser-1921-eq-5" text="custom">(5)</xref> in
+                <xref ref="kneser-1921-eq-4" text="custom">(4)</xref> ein und differenziert
+                nach <m>q_i</m> und dann nach <m>q_k</m> <m>(k \neq i)</m>, so wird
+                <md>
+                    <mrow>H_{q_i} + \frac{\partial^2 S_i}{\partial q_i^2} H_{p_i} = 0 \qquad (i = 1, \ldots, n),</mrow>
+                    <mrow>H_{q_i q_k} + \frac{\partial^2 S_i}{\partial q_i^2} H_{p_i q_k} + \frac{\partial^2 S_k}{\partial q_k^2} H_{q_i p_k} + \frac{\partial^2 S_i}{\partial q_i^2} \frac{\partial^2 S_k}{\partial q_k^2} H_{p_i p_k} = 0</mrow>
+                    <mrow>\qquad (i = 1, \ldots, n;\ k = 1, \ldots, i - 1, i + 1, \ldots n).</mrow>
+                </md>
+                Elimination der zweiten Ableitungen von <m>S</m> ergibt
+                <!-- Original: (6) -->
+                <md>
+                    <mrow>H_{p_i} H_{p_k} H_{q_i q_k} - H_{p_i} H_{q_k} H_{q_i p_k} - H_{q_i} H_{p_k} H_{p_i q_k} + H_{q_i} H_{q_k} H_{p_i p_k}</mrow>
+                    <mrow xml:id="kneser-1921-eq-6">\qquad = - \begin{vmatrix} 0 \amp H_{q_i} \amp H_{p_i} \\ H_{q_k} \amp H_{q_i q_k} \amp H_{p_i q_k} \\ H_{p_k} \amp H_{q_i p_k} \amp H_{p_i p_k} \end{vmatrix} = 0. \tag{6}</mrow>
+                </md>
+                Da die Lösung <m>S</m> eine vollständige sein soll, muß die Funktion
+                <m>H</m> den <m>\frac{n \cdot n - 1}{2}</m><!-- As printed: n·n − 1 over 2, without brackets; the number of pairs i, k is n(n − 1)/2. -->
+                Differentialgleichungen <xref ref="kneser-1921-eq-6" text="custom">(6)</xref>
+                für alle Argumentwerte genügen.
+            </p>
+
+            <p>
+                Gelten umgekehrt die Gleichungen
+                <xref ref="kneser-1921-eq-6" text="custom">(6)</xref>, so findet man eine
+                vollständige Lösung von <xref ref="kneser-1921-eq-4" text="custom">(4)</xref>
+                in der Form <xref ref="kneser-1921-eq-5" text="custom">(5)</xref> auch ohne
+                Benutzung von Potenzreihen in folgender Weise. Sind irgendwelche
+                Anfangswerte
+                <m>\mathring{q}_1, \ldots, \mathring{q}_n, \mathring{p}_1, \ldots, \mathring{p}_n</m>
+                gegeben, die nur keine der Ableitungen <m>H_{p_i}</m> zu Null machen, so
+                definiere man <m>p_1</m> als Funktion der <m>q</m> durch
+                <md>
+                    <mrow>p_1(\mathring{q}_1, q_2, \ldots, q_n) = \mathring{p}_1</mrow>
+                </md>
+                <!-- page 282 (PDF 288) -->
+                und die Differentialgleichung
+                <md>
+                    <mrow>\frac{\partial p_1}{\partial q_1} = - \frac{H_{q_1}}{H_{p_1}}(1).</mrow>
+                </md>
+                Dabei soll hier und im folgenden eine Klammer <m>(l)</m> bedeuten, daß den
+                Argumenten <m>q_{l+1}, \ldots, q_n, p_{l+1}, \ldots, p_n</m> die
+                Anfangswerte <m>\mathring{q}, \mathring{p}</m> beizulegen sind. Schritt für
+                Schritt wird <m>p_i</m> durch
+                <md>
+                    <mrow>p_i(q_1, \ldots, q_{i-1}, \mathring{q}_i, q_{i+1}, \ldots, q_n) = \mathring{p}_i, \qquad \frac{\partial p_i}{\partial q_i} = - \frac{H_{q_i}}{H_{p_i}}(i)</mrow>
+                </md>
+                als eine in einer Umgebung der Anfangswerte reguläre Funktion der Argumente
+                <m>q</m> definiert, die offenbar nur von <m>q_1, \ldots, q_i</m> abhängt. Daß
+                <m>p_i</m> von <m>q_i</m> allein abhängt, zeigt sich so. Weiß man, daß
+                <m>p_1</m> nur von <m>q_1</m>, <m>p_2</m> nur von <m>q_2, \ldots, p_{i-1}</m>
+                nur von <m>q_{i-1}</m> abhängt, so ist für jedes <m>k \leqq l \leqq i</m><fn xml:id="kneser-1921-corrected-4">The original prints <m>H_{p_k p_l}/H_{p_k}</m>, an apparent misprint. The bracket is the derivative of <m>H_{q_k}/H_{p_k}</m> with respect to <m>p_l</m>, whose first term is <m>H_{q_k p_l}/H_{p_k}</m>; only then does the right side vanish by <xref ref="kneser-1921-eq-6" text="custom">(6)</xref>.</fn>
+                <!-- Original: (7) -->
+                <!-- In the last fraction the page prints the k of H_{p_k p_l} on the line ("H_{pk p_l}"), set here as a subscript. -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-7">\frac{\partial}{\partial q_l} \frac{H_{q_k}}{H_{p_k}}(l) = \frac{H_{q_k q_l}}{H_{p_k}}(l) - \frac{H_{q_k} H_{p_k q_l}}{H_{p_k}^2}(l) + \frac{\partial p_l}{\partial q_l} \Bigl(\frac{H_{q_k p_l}}{H_{p_k}}(l) - \frac{H_{q_k} H_{p_k p_l}}{H_{p_k}^2}(l)\Bigr). \tag{7}</mrow>
+                </md>
+                Nun ist
+                <md>
+                    <mrow>\frac{\partial p_l}{\partial q_l} = - \frac{H_{q_l}}{H_{p_l}}(l);</mrow>
+                </md>
+                also verschwindet die rechte Seite von
+                <xref ref="kneser-1921-eq-7" text="custom">(7)</xref> zufolge den
+                Gleichungen <xref ref="kneser-1921-eq-6" text="custom">(6)</xref>. Setzt man
+                nacheinander in <xref ref="kneser-1921-eq-7" text="custom">(7)</xref>
+                <m>l = i, l = i - 1, \ldots, l = k + 1</m>, so erhält man
+                <!-- Original: (7') -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-7p">\frac{H_{q_k}}{H_{p_k}}(i) = \frac{H_{q_k}}{H_{p_k}}(i - 1) = \ldots = \frac{H_{q_k}}{H_{p_k}}(k). \tag{7'}</mrow>
+                </md>
+                Jetzt ist<fn xml:id="kneser-1921-reading-1">In the display after <q>Jetzt ist</q> the original ends with <m>-\bigl(\dots\bigr)\frac{H_{p_k}}{H_{q_k}}(k)</m>. Since <m>\partial p_k/\partial q_k = -H_{q_k}/H_{p_k}(k)</m>, the computation gives <m>+\bigl(\dots\bigr)\frac{H_{q_k}}{H_{p_k}}(k)</m>, and only this vanishes by (6) as the text says. We keep the printed form. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/24" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <!-- As printed: the last factor is H_{p_k}/H_{q_k}(k) after a minus sign (PDF 288, zoomed at 1000 dpi); since ∂p_k/∂q_k = −H_{q_k}/H_{p_k}(k), the argument needs "+ (...) H_{q_k}/H_{p_k}(k)", i.e. both the sign and the fraction differ. -->
+                <md>
+                    <mrow>\frac{\partial^2 p_i}{\partial q_i \partial q_k} = - \frac{\partial}{\partial q_k} \frac{H_{q_i}}{H_{p_i}}(i)</mrow>
+                    <mrow>= - \frac{H_{q_i q_k}}{H_{p_i}}(i) + \frac{H_{q_i} H_{p_i q_k}}{H_{p_i}^2}(i) - \Bigl(\frac{H_{q_i p_k}}{H_{p_i}}(i) - \frac{H_{q_i} H_{p_i p_k}}{H_{p_i}^2}(i)\Bigr) \frac{H_{p_k}}{H_{q_k}}(k).</mrow>
+                </md>
+                Nach <xref ref="kneser-1921-eq-7p" text="custom">(7')</xref> darf man die
+                letzte Klammer <m>(k)</m> durch <m>(i)</m> ersetzen, und so verschwindet die
+                rechte Seite nach <xref ref="kneser-1921-eq-6" text="custom">(6)</xref>. Für
+                <m>q_i = \mathring{q}_i</m> ist aber <m>p_i</m> konstant gleich
+                <m>\mathring{p}_i</m>, <m>\frac{\partial p_i}{\partial q_k} = 0</m>, so daß
+                überall <m>\frac{\partial p_i}{\partial q_k} = 0</m> wird, d. h. <m>p_i</m>
+                nur von <m>q_i</m> abhängt. Setzt man also
+                <md>
+                    <mrow>S = \sum_{i=1}^{n} S_i, \qquad S_i = \int_{\mathring{q}_i}^{q_i} p_i\, dq_i,</mrow>
+                </md>
+                so ist
+                <md>
+                    <mrow>\frac{\partial S}{\partial q_i} = \frac{\partial S_i}{\partial q_i} = p_i,</mrow>
+                    <mrow>\frac{\partial}{\partial q_i} H\Bigl(q, \frac{\partial S}{\partial q}\Bigr) = H_{q_i} + H_{p_i} \frac{\partial^2 S}{\partial q_i^2} = H_{q_i} - H_{p_i} \frac{H_{q_i}}{H_{p_i}} = 0,</mrow>
+                    <mrow>H\Bigl(q, \frac{\partial S}{\partial q}\Bigr) = H(\mathring{q}, \mathring{p}) = \alpha;</mrow>
+                </md>
+                <m>S</m> ist eine vollständige Lösung der Gleichung
+                <xref ref="kneser-1921-eq-4" text="custom">(4)</xref> in der Gestalt
+                <xref ref="kneser-1921-eq-5" text="custom">(5)</xref>.
+            </p>
+
+            <p>
+                <!-- page 283 (PDF 289) -->
+                Nachträglich läßt sich die Bildung der Funktion <m>S</m> sehr leicht
+                überblicken. Man löst die Gleichung <m>H(q_i, p_i) = \alpha</m> nach
+                <m>p_i</m> auf und erhält <m>p_i</m> als Funktion von <m>q_i</m>, die durch
+                die Kurve <m>H = \alpha</m> in der <m>q_i</m>-<m>p_i</m>-Ebene dargestellt
+                wird. Für die Trennung der Variablen ist es kennzeichnend,<!-- The mark after "kennzeichnend" looks like a full stop on the page (PDF 289), probably a comma with a broken tail; the next line begins with lower-case "daß". Read as a comma. --> daß sich der
+                Punkt <m>(q_i, p_i)</m> nicht nur augenblicklich in der Richtung dieser
+                Kurve bewegt, sondern dauernd auf ihr verbleibt. Liegt auf der Kurve kein
+                Punkt <m>H_{q_i} = H_{p_i} = 0</m> und führt sie aus dem Gültigkeitsgebiet
+                hinaus, so verläßt der Punkt <m>(q_i, p_i)</m> das Gebiet. Kommt es daher auf
+                Bewegungen an, die dauernd im Gültigkeitsgebiete verlaufen, so muß die
+                Kurve entweder einen Punkt <m>H_{q_i} = H_{p_i} = 0</m> enthalten
+                <mdash/> das ist nur bei isolierten Anfangswerten <m>\mathring{p}_i</m> der
+                Fall <mdash/> oder sie muß ganz im Inneren des Gültigkeitsgebietes liegen.
+                Das kann sie bei der Regularität der Funktion <m>H</m> nur, wenn sie
+                geschlossen ist. Ist die Koordinate <m>q_i</m> winkelartig, so muß
+                entsprechend die Kurve <m>H(q_i, p_i) = \alpha</m> durch Verschiebung längs
+                der <m>q_i</m>-Achse um eine ganzzahlige Strecke <m>m</m> in sich übergehen.
+                Der Beweis dafür, daß <m>m = 1</m> ist, soll nur angedeutet werden. Ist
+                <m>\mathfrak{C}</m> eine Kurve dieser Art und <m>R</m> ein Punkt außerhalb
+                von <m>\mathfrak{C}</m>, so dreht sich der Strahl <m>RP</m> asymptotisch um
+                <m>180^{\circ}</m>, wenn der Punkt <m>P</m> die Kurve <m>\mathfrak{C}</m> von
+                <m>q_i = -\infty</m> bis <m>q_i = +\infty</m> durchläuft. Je nachdem, ob dies
+                im positiven oder negativen Sinne geschieht, heiße es: <m>R</m> liegt über
+                oder unter <m>\mathfrak{C}</m>. Ist <m>\mathfrak{D}</m> eine andere Kurve der
+                gleichen Art, die <m>\mathfrak{C}</m> nicht schneidet, und liegt ein Punkt
+                von <m>\mathfrak{D}</m> über <m>\mathfrak{C}</m>, so liegt jeder Punkt von
+                und über <m>\mathfrak{D}</m> auch über <m>\mathfrak{C}</m>, ja auch jeder
+                Punkt einer gewissen Umgebung von <m>\mathfrak{D}</m>. Nimmt man nun an, daß
+                eine Kurve <m>H = \alpha</m> erst durch <m>m</m>-malige Verschiebung um die
+                Strecke 1 in sich übergeht, so wendet man dies auf diese Kurve und die aus
+                ihr durch Verschiebung um die Strecken <m>1, 2, \ldots, m</m>
+                hervorgehenden Kurven an, so folgt, daß jeder Punkt in der Umgebung der
+                <m>m</m>-ten Kurve, die ja mit der ursprünglichen zusammenfällt, über dieser
+                liegt, was offenbar nicht zutrifft. Es müßten sich also zwei dieser
+                <m>m</m> Kurven schneiden, d. h. auf der Kurve <m>H = \alpha</m> müßte ein
+                Doppelpunkt, ein Punkt <m>H_{q_i} = H_{p_i} = 0</m> liegen. Eine Kurve
+                <m>H = \alpha</m>, auf der kein solcher Punkt liegt, geht daher schon durch
+                Verschiebung um 1 in sich über.
+            </p>
+        </subsection>
+
+        <!-- Original: § 4. -->
+        <subsection xml:id="kneser-1921-art-4">
+            <title>Die Quantenvorschrift nach Sommerfeld und Epstein</title>
+
+            <p>
+                Die Quantenvorschrift in der Gestalt, wie sie
+                Sommerfeld<xref ref="kneser-1921-fn-1" text="custom">1)</xref><!-- A second mark for footnote 1, printed as a superscript. -->
+                zuerst angewandt und P. S.
+                Epstein<xref ref="kneser-1921-fn-2" text="custom">2)</xref><!-- A second mark for footnote 2, printed as a superscript. -->
+                genauer ausgeführt hat, lautet:
+            </p>
+
+            <!-- Original: the prescription (𝔄), an italic statement set in from both margins, its label in the left margin. The label is printed twice, beside each page's part of the statement (PDF 289 and 290). -->
+            <p xml:id="kneser-1921-vorschrift-A">
+                <m>(\mathfrak{A})</m> <em>Statistisch ausgezeichnet sind die Bewegungen,
+                bei denen in jeder <m>q_i</m>-<m>p_i</m>-Ebene die Kurve <m>H = \alpha</m>,
+                die Bahnkurve des Punktes <m>(q_i, p_i)</m>, eine Fläche umschließt, die ein
+                ganzes Vielfaches des
+                <!-- page 284 (PDF 290) -->
+                elementaren Wirkungsquantums <m>h</m> ist; oder, analytisch ausgedrückt,
+                bei denen</em>
+                <md>
+                    <mrow>P_i = \oint p_i\, dq_i = n_i h</mrow>
+                </md>
+                <em>ist.</em>
+            </p>
+
+            <p>
+                Dabei bedeutet das Zeichen <m>\oint</m>, daß längs der geschlossenen Kurve
+                <m>H = \alpha</m>, auf der sich der Punkt <m>(q_i, p_i)</m> bewegt, in der
+                Richtung der wirklichen Bewegung integriert wird. Betrachtet man
+                <m>p_i</m> als mehrdeutige Funktion von <m>q_i</m>, bestimmt durch die
+                Gleichung <m>H = \alpha</m>, so ist der Integrationsweg auf der Riemannschen
+                Fläche dieser Funktion geschlossen und geht durch ihre Verzweigungspunkte.
+                Verschiebt man ihn aber ins Komplexe, so daß er ganz im
+                Regularitätsgebiete verläuft, so erkennt man, daß <m>P_i</m> ebenso wie
+                <m>p_i</m> von den Anfangswerten <m>\mathring{p}</m> an der Stelle
+                <m>\mathring{q}</m> regulär abhängt.
+            </p>
+
+            <p>
+                Ist <m>q_i</m> eine winkelartige Koordinate, und ist die Kurve
+                <m>H = \alpha</m> nicht geschlossen <mdash/> dann würde das soeben Gesagte
+                gelten <mdash/>, sondern geht sie durch Verschiebung um die Strecke 1 in der
+                <m>q_i</m>-Richtung in sich über, so bildet man nach der gewöhnlichen Übung
+                <md>
+                    <mrow>P_i = \int_0^1 p_i\, dq_i.</mrow>
+                </md>
+                Dieser Wert ist nicht eindeutig bestimmt: ersetzt man die Lagrangesche
+                Funktion <m>L</m> durch <m>L + c\dot{q}_i</m> <mdash/> dabei bleiben die
+                Bewegungsgleichungen ungeändert <mdash/>, so erhalten <m>p_i</m> und
+                <m>P_i</m> den beliebigen Zuwachs <m>c</m>. Nun ist bei nicht winkelartigen
+                Koordinaten der Wert <m>P = 0</m> dadurch ausgezeichnet, daß die Kurve
+                <m>H = \alpha</m> sich auf einen Punkt zusammenzieht, in dem
+                <m>H_{q_i} = H_{p_i} = 0</m> ist. Verlangt man dasselbe bei winkelartigen
+                Koordinaten, so ist dadurch die Konstante eindeutig festgelegt, wenn die
+                Kurve <m>H = \alpha</m> nur für einen Wert <m>\alpha</m> durch einen Punkt
+                <m>H_{q_i} = H_{p_i} = 0</m> geht. Dies trifft zu in dem Falle der
+                zyklischen Koordinate, d. h. wenn <m>H</m> von <m>q_i</m> nicht abhängt und
+                <m>H_{p_i}</m> nur für einen Wert <m>p_i</m> verschwindet.
+            </p>
+
+            <p>
+                Die Vorschrift <xref ref="kneser-1921-vorschrift-A" text="custom"><m>(\mathfrak{A})</m></xref>
+                wird im allgemeinen nur dann ausführbar sein, wenn die <m>n</m> Größen
+                <m>P_1, \ldots, P_n</m> voneinander unabhängig sind; hinge eine Anzahl von
+                ihnen von den übrigen ab, so wären dadurch, daß man diesen die Werte
+                <m>n_i h</m> beilegt, die Werte der ersteren bestimmt und im allgemeinen
+                keine Vielfachen von <m>h</m>. Es werde nunmehr vorausgesetzt, daß
+                <m>P_1, \ldots, P_n</m> voneinander unabhängig sind. In die Funktion
+                <m>S(q_1, \ldots, q_n, \mathring{p}_1, \ldots, \mathring{p}_n)</m> kann man
+                statt der Anfangswerte <m>\mathring{p}</m> die Größen <m>P_1, \ldots, P_n</m>
+                einführen und erhält so
+                <md>
+                    <mrow>S(q, \mathring{p}) = S'(q, P).</mrow>
+                </md>
+                Als Funktion der <m>P</m> ist <m>S'</m> in der Umgebung eines Wertsystems
+                regulär; als Funktion der <m>q</m> ist <m>dS'</m> endlichvieldeutig und
+                <m>S'</m> erhält bei Fortsetzung längs geschlossener Wege die Zuwächse
+                <m>P_1, \ldots, P_n</m>.
+            </p>
+
+            <p>
+                <!-- page 285 (PDF 291) -->
+                Setzt man
+                <!-- Original: (8) -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-8">Q_i = \frac{\partial S'}{\partial P_i}, \qquad p_i = \frac{\partial S'}{\partial q_i}, \tag{8}</mrow>
+                </md>
+                so ist
+                <md>
+                    <mrow>\sum_{i=1}^{n} P_i\, dQ_i - \sum_{i=1}^{n} p_i\, dq_i = d\Bigl(\sum_{i=1}^{n} P_i Q_i - S'(q, P)\Bigr);</mrow>
+                </md>
+                man hat eine kanonische Transformation, sobald man weiß, daß sich in einem
+                Gebiete die Werte <m>q, p</m> und <m>Q, P</m> eineindeutig entsprechen. Nun
+                wurden in <xref ref="kneser-1921-art-3" text="custom">§ 3</xref> die Impulse
+                <m>p</m> in einer Umgebung der Werte <m>\mathring{q}, \mathring{p}</m> als
+                reguläre Funktionen der <m>q</m> und der Anfangswerte <m>\mathring{p}</m>
+                definiert, die für <m>q_i = \mathring{q}_i</m> in diese Werte übergingen.
+                Die Funktionaldeterminante der <m>p</m> nach den <m>\mathring{p}</m> ist also
+                1 für <m>q_i = \mathring{q}_i</m>; daher können in einer Umgebung dieser
+                Werte die <m>p</m> statt der <m>\mathring{p}</m> in die Funktion
+                <m>S(q, \mathring{p})</m> eingeführt werden. In dieser Umgebung hängen daher
+                die <m>Q</m> und <m>P</m> regulär von <m>q</m> und <m>p</m> ab. Die
+                Funktionaldeterminante ist, in verständlicher Abkürzung,
+                <md>
+                    <mrow>\frac{\partial(Q, P)}{\partial(q, p)} = \begin{vmatrix} \Bigl(\frac{\partial^2 S'}{\partial P_i \partial q_k}\Bigr) \amp \Bigl(\frac{\partial P_i}{\partial q_k}\Bigr) \\ \Bigl(\frac{\partial^2 S'}{\partial P_i \partial p_k}\Bigr) \amp \Bigl(\frac{\partial P_i}{\partial p_k}\Bigr) \end{vmatrix}.</mrow>
+                </md>
+                Die Differentiationen sind so zu verstehen, daß <m>S'</m> zuerst als
+                Funktion der <m>q</m> und <m>P</m> nach <m>P_i</m>, dann als Funktion der
+                <m>q</m> und <m>p</m> nach <m>q_k</m> bzw. <m>p_k</m><!-- The k of p_k is a blot on the page (PDF 291). -->,
+                und <m>P_i</m> als Funktion der <m>q</m> und <m>p</m> differenziert wird.
+                Setzt man <m>q_i = \mathring{q}_i</m><fn xml:id="kneser-1921-corrected-5">The original prints <m>q_i = q_i</m>, an apparent misprint. Only at <m>q_i = \mathring{q}_i</m> is <m>S' = 0</m>, and the next sentence speaks of <q>der Stelle <m>q_i = \mathring{q}_i</m></q>.</fn>,
+                so ist <m>S' = 0</m> für alle Werte <m>P</m> oder <m>\mathring{p}</m>; daher
+                verschwinden an dieser Stelle die Elemente des linken unteren
+                Teilquadrates. Die Elemente des linken oberen Teilquadrates<fn xml:id="kneser-1921-corrected-6">The original prints <q>linken unteren</q>, an apparent typo. The sentence concerns <m>\partial^2 S'/\partial P_i \partial q_k</m>, the upper left block of the determinant; the lower left block has just been shown to vanish.</fn> bleiben an der
+                Stelle <m>q_i = \mathring{q}_i</m> ungeändert, wenn man die Reihenfolge der
+                Differentiationen umkehrt: es ist
+                <!-- The p_l in this display carry no ring on the page (PDF 291, zoomed at 1200 dpi). -->
+                <md>
+                    <mrow>\frac{\partial}{\partial q_k} \frac{\partial S'}{\partial P_i} = \frac{\partial}{\partial q_k} \sum_{l=1}^{n} \frac{\partial S}{\partial p_l} \frac{\partial p_l}{\partial P_i} = \sum_{l=1}^{n} \Bigl[\frac{\partial^2 S}{\partial p_l \partial q_k} \frac{\partial p_l}{\partial P_i} + \frac{\partial S}{\partial p_l} \frac{\partial}{\partial q_k} \Bigl(\frac{\partial p_l}{\partial P_i}\Bigr)\Bigr]</mrow>
+                    <mrow>= \sum_{l=1}^{n} \frac{\partial^2 S}{\partial q_k \partial p_l} \frac{\partial p_l}{\partial P_i} + \sum_{l=1}^{n} \frac{\partial S}{\partial p_l} \frac{\partial}{\partial q_k} \Bigl(\frac{\partial p_l}{\partial P_i}\Bigr)</mrow>
+                    <mrow>= \frac{\partial}{\partial P_i} \Bigl(\frac{\partial S}{\partial q_k}\Bigr) + \sum_{l=1}^{n} \frac{\partial S}{\partial p_l} \frac{\partial}{\partial q_k} \Bigl(\frac{\partial p_l}{\partial P_i}\Bigr),</mrow>
+                </md>
+                und hier verschwindet das zweite Glied bei <m>q_i = \mathring{q}_i</m>, da
+                dann <m>S = 0</m> ist und nicht von <m>p</m> abhängt. Die Determinante wird
+                daher
+                <md>
+                    <mrow>\frac{\partial(Q, P)}{\partial(q, p)} = \frac{\partial(\mathring{p})}{\partial(P)} \cdot \frac{\partial(P)}{\partial(\mathring{p})} = 1,</mrow>
+                </md>
+                die Einführung der <m>Q, P</m> an Stelle der <m>q, p</m> ist eine kanonische
+                <!-- page 286 (PDF 292) -->
+                Transformation. Da bei einer solchen die Funktionaldeterminante überall 1
+                ist, kann die vieldeutige Abhängigkeit zwischen <m>q, p</m> und <m>Q, P</m>
+                nur dadurch zuwege kommen, daß der Punkt <m>q, p</m> einen geschlossenen Weg
+                beschreibt. Bleibt dieser in einer genügend engen Umgebung der Punkte
+                <m>p_i = \frac{\partial S(q, \mathring{p})}{\partial q_i}</m>, d. h. der
+                Punkte, die der Punkt <m>\mathring{q}, \mathring{p}</m> im Verlaufe der
+                Bewegung möglicherweise trifft, so vermehrt sich <m>S</m> um eine Summe von
+                Größen <m>P</m>. Da <m>\frac{\partial P_i}{\partial P_k} = 1</m> oder
+                <m>= 0</m> ist, je nachdem <m>i = k</m> oder <m>i \neq k</m> ist,
+                entsprechen einem Wertsystem <m>q, p</m> Werte <m>Q</m>, die sich um ganze
+                Zahlen unterscheiden.
+            </p>
+
+            <p>
+                Es soll nunmehr bewiesen werden, daß bei festem <m>P</m> die Koordinaten
+                <m>Q</m> jedes Wertsystem annehmen, und zwar ist nur von den Wertsystemen
+                die Rede, die durch Fortsetzung im Reellen erreichbar sind. Es genügt, dies
+                von den Werten <m>0 \leqq Q_i \leqq 1</m> zu beweisen; denn wenn die Werte
+                <m>Q_i = a_i</m><fn xml:id="kneser-1921-corrected-7">The original prints <m>Q_i = a</m>, an apparent misprint. The values are then shifted to <m>Q_i = a_i + m_i</m>.</fn>
+                angenommen werden, so werden es auch die Werte <m>Q_i = a_i + m_i</m> mit
+                ganzzahligen <m>m_i</m>. Man führe auf der Kurve <m>H = \alpha</m> in der
+                <m>q_i</m>-<m>p_i</m>-Ebene einen Parameter <m>R_i</m> ein, der sich stetig
+                wachsend um 1 vermehrt, wenn der Punkt <m>(q_i, p_i)</m> die Kurve einmal im
+                Sinne der wirklichen Bewegung durchläuft. Dann sind sämtliche <m>q</m> und
+                <m>p</m> eindeutige stetige periodische Funktionen der <m>R</m>. Die
+                <m>Q</m> dagegen sind eindeutig und stetig mit der Eigenschaft
+                <md>
+                    <mrow>Q_i(R_1, \ldots, R_{k-1}, R_k + 1, R_{k+1}, \ldots, R_n) = Q_i(R_1, \ldots, R_n) + \delta_{ik}</mrow>
+                    <mrow>(\delta_{ik} = 1, \text{ wenn } i = k, \quad \delta_{ik} = 0, \text{ wenn } i \neq k),</mrow>
+                </md>
+                so daß <m>R_i - Q_i</m> eindeutige stetige periodische Funktionen der
+                <m>R</m> und als solche beschränkt sind. Ist also durchweg<fn xml:id="kneser-1921-corrected-8">The original prints <m>R_i - Q_i| &lt; M</m>, an apparent misprint. The bound on the bounded functions <m>R_i - Q_i</m> is on their absolute value, as the cube <m>-(M+1) \leqq R_i \leqq M+1</m> requires.</fn>
+                <md>
+                    <mrow>|R_i - Q_i| \lt M,</mrow>
+                </md>
+                so betrachte man die Funktionen <m>Q_i</m> in dem Würfel
+                <md>
+                    <mrow>-(M + 1) \leqq R_i \leqq M + 1.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Nach einem Satze von
+                Brouwer<!-- Original: footnote 7 --><fn xml:id="kneser-1921-fn-7">Es ist der <q>Hilfssatz</q> in der Arbeit <pubtitle>Math. Ann.</pubtitle> 71 (1911), S. 161f. Man sieht sofort, daß genau der hier gebrauchte Satz bewiesen<!-- The mark after "bewiesen" is a speck that may be a comma or a period (PDF 292); read as a comma. -->, obgleich in etwas geringerem Umfange ausgesprochen ist. Etwas weniger bequem wären ähnliche Sätze von P. Bohl (<pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> 127 (1905), S. 173f., insbesondere § 3) anzuwenden. Daß hier, im Gegensatze zu der eingehenden rechnerischen Behandlung ähnlicher Fragen bei Staude (<pubtitle>Math. Ann.</pubtitle> 29 (1887), S. 468f.; <pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> 105 (1889), S. 298 f.) und Stäckel (<pubtitle>Journ. f. d. r. u. ang. Math.</pubtitle> 128 (1905), S. 222 f.)<!-- A speck after "128" (PDF 292) is not transcribed. --> ein bloßer Existenzbeweis gegeben ist, fällt nicht schwer ins Gewicht, da man die <m>Q</m> analytisch von ihrer Definition her kennt.</fn>
+                wird jedes Wertsystem <m>|Q_i| \leqq 1</m> mindestens in einem Punkte des
+                Würfels angenommen. Durch Vermehrung
+                <!-- page 287 (PDF 293) -->
+                der <m>Q</m> und <m>R</m> um ganze Zahlen zeigt sich, daß jedes Wertsystem
+                der <m>Q</m> angenommen wird. Da die Funktionaldeterminante der <m>Q, P</m>
+                nach den <m>q, p</m> überall 1 ist, können die <m>q, p</m> in der Umgebung
+                jedes Wertsystems der <m>Q</m> als reguläre Funktionen der <m>Q</m> (bei
+                festen <m>P</m>) dargestellt werden. Eine in der Umgebung jedes Punktes des
+                einfach zusammenhängenden Bereichs aller reellen<fn xml:id="kneser-1921-corrected-9">The original prints <q>rellen</q>, an apparent typo.</fn>
+                <m>Q</m> eindeutige Funktion ist aber überhaupt im Reellen eindeutig: so hat
+                man <m>q, p</m> als im Reellen durchweg reguläre Funktionen der <m>Q</m>. Nun
+                konnte man durch Fortsetzung im Reellen bei Rückkehr zu denselben Werten
+                <m>q, p</m> bei festen <m>P</m> die <m>Q</m> um beliebige ganze Zahlen
+                <m>m_i</m> vermehren; daher gehören zu den Werten <m>Q_i + m_i</m> dieselben
+                Werte der <m>q</m> und <m>p</m> wie zu <m>Q_i</m>: <em>die ursprünglichen
+                Koordinaten sind reguläre periodische Funktionen der <m>Q</m>.</em>
+            </p>
+
+            <p>
+                Nach der Definition der <m>P</m> sind diese längs der Bahnkurve konstant;
+                so folgt aus den Bewegungsgleichungen
+                <md>
+                    <mrow>\dot{P}_i = - H_{Q_i} = 0</mrow>
+                </md>
+                <mdash/> hier sind <m>Q, P</m> statt <m>q, p</m> in <m>H</m> einzuführen
+                <mdash/>, daß <m>H</m> nur von den <m>P</m> abhängt. Demnach ist
+                <md>
+                    <mrow>\dot{Q}_i = H_{P_i} = \mathfrak{N}_i</mrow>
+                </md>
+                zeitlich konstant; die <m>Q</m> sind lineare Funktionen der Zeit. Dieser
+                Bewegungstypus, bei dem die ursprünglichen Koordinaten periodische
+                Funktionen von <m>n</m> linearen Funktionen der Zeit sind, heißt der bedingt
+                periodische.
+            </p>
+
+            <p>
+                Die Größen <m>\mathfrak{N}_i</m> heißen die mittleren Bewegungen. Sollte
+                zwischen ihnen identisch, d. h. für alle Werte <m>P</m>, eine Anzahl
+                linearer Gleichungen der Form
+                <!-- Original: (9) -->
+                <md>
+                    <mrow xml:id="kneser-1921-eq-9">m_1 \mathfrak{N}_1 + \ldots + m_n \mathfrak{N}_n = 0 \tag{9}</mrow>
+                </md>
+                mit ganzzahligen Koeffizienten <m>m</m>, die nicht alle Null sind, bestehen,
+                so kann man durch eine ganzzahlige lineare Substitution
+                <m>\mathfrak{N}_i = \sum_{k=1}^{n} \alpha_{ik} \mathfrak{N}'_k</m> mit der
+                Determinante 1 bewirken, daß ein Teil der Größen <m>\mathfrak{N}'</m>
+                identisch verschwindet und zwischen den übrigen <mdash/> es seien dies
+                <m>\mathfrak{N}'_1, \ldots, \mathfrak{N}'_s</m> <mdash/> keine Gleichung der
+                Form <xref ref="kneser-1921-eq-9" text="custom">(9)</xref> gilt. Übt man
+                diese Substitution auf die <m>Q</m> und die kontragrediente auf die
+                <m>P</m> aus <mdash/> das ist eine kanonische Transformation <mdash/>, so
+                erhält man ein Koordinatensystem mit denselben ausgezeichneten
+                Eigenschaften <mdash/> es werde gleich wieder mit <m>Q, P</m> bezeichnet
+                <mdash/>, in dem
+                <md>
+                    <mrow>\mathfrak{N}_{s+1} = \mathfrak{N}_{s+2} = \ldots = \mathfrak{N}_n = 0</mrow>
+                </md>
+                ist, d. h. <m>H</m> nur von <m>P_1, \ldots, P_s</m> abhängt, und zwischen
+                <m>\mathfrak{N}_1, \ldots, \mathfrak{N}_s</m> keine Gleichung
+                <xref ref="kneser-1921-eq-9" text="custom">(9)</xref> identisch besteht.
+            </p>
+        </subsection>
+
+        <!-- page 288 (PDF 294) -->
+        <!-- Original: § 5. -->
+        <subsection xml:id="kneser-1921-art-5">
+            <title>Die Quantenvorschrift nach Schwarzschild. Eindeutigkeit der Quantenvorschrift</title>
+
+            <p>
+                Schwarzschild<xref ref="kneser-1921-fn-3" text="custom">3)</xref><!-- A second mark for footnote 3, printed as a superscript. -->
+                benutzte die hier gefundenen kanonischen Variablen, die
+                <q>Winkelvariablen</q> <m>Q</m> und die zugehörigen Impulse <m>P</m>, die
+                <q>Wirkungsvariablen</q>, um allgemein, auch für die <q>entarteten</q>
+                Fälle, d. h. die, in denen <m>s \lt n</m> ist, die Quantenvorschrift
+                folgendermaßen auszusprechen:
+            </p>
+
+            <!-- Original: the prescription (𝔅), an italic statement set in from both margins, its label in the left margin. -->
+            <p xml:id="kneser-1921-vorschrift-B">
+                <m>(\mathfrak{B})</m> <em>Hat man ein System kanonischer Variablen
+                <m>Q, P</m> derart, daß <m>H</m> (die Energie) nur von den <m>P</m> abhängt,
+                und sind die <m>Q</m> winkelartige Koordinaten (siehe
+                <xref ref="kneser-1921-art-1" text="custom">§ 1</xref>), bestehen ferner
+                zwischen den mittleren Bewegungen <m>\mathfrak{N}_1, \ldots, \mathfrak{N}_s</m>
+                <m>(\mathfrak{N}_i = H_{P_i})</m> keine Gleichungen
+                <xref ref="kneser-1921-eq-9" text="custom">(9)</xref> für alle Werte
+                <m>P</m>, während <m>\mathfrak{N}_{s+1} = \ldots = \mathfrak{N}_n = 0</m> ist,
+                so sind die Bewegungen mit</em>
+                <md>
+                    <mrow>P_i = \mathring{P}_i + n_i h \qquad (i = 1, 2, \ldots, s)</mrow>
+                </md>
+                <em>statistisch ausgezeichnet.</em>
+            </p>
+
+            <p>
+                Die Konstanten <m>\mathring{P}_i</m> sollen dabei die von Planck so
+                genannten Singularitäten des Phasenraumes bezeichnen. Ist man auf dem in
+                <xref ref="kneser-1921-art-4" text="custom">§ 4</xref> verfolgten Wege über
+                die Trennung der Variablen in der Hamiltonschen Gleichung
+                <xref ref="kneser-1921-eq-4" text="custom">(4)</xref> zu den Koordinaten
+                <m>Q, P</m> gelangt, so sind die Singularitäten <m>P_i = 0</m> daran zu
+                erkennen, daß sich in ihrer Umgebung die <m>q, p</m> als Funktionen der
+                <m>Q, P</m> verzweigen. Wenn dies, wie es bei den bisher genauer behandelten
+                Fällen zutrifft, die einzigen Verzweigungen sind, so sind dadurch in der Tat
+                die Konstanten <m>\mathring{P}_i</m> eindeutig festgelegt. Gegen die
+                Bezeichnung <q>Singularitäten des Phasenraumes</q> könnte eingewandt werden,
+                daß das Bild der Bewegung etwa bei <m>P_1 = 0</m> keine anderen
+                Besonderheiten aufweist, als wenn den <m>P</m> solche Werte beigelegt werden,
+                daß eine Gleichung <xref ref="kneser-1921-eq-9" text="custom">(9)</xref>
+                besteht. Im <q>Lagenraume</q> der <m>q</m> allein ist freilich das Bild ein
+                anderes.
+            </p>
+
+            <p>
+                Es erhebt sich die Frage, ob die Vorschrift
+                <xref ref="kneser-1921-vorschrift-B" text="custom"><m>(\mathfrak{B})</m></xref>
+                in verschiedenen Koordinatensystemen zu demselben Ergebnis führt. Sei also
+                <m>Q'_1, \ldots, Q'_n</m>, <m>P'_1, \ldots, P'_n</m> ein zweites
+                Koordinatensystem mit denselben Eigenschaften, bei dem zwischen den von Null
+                verschiedenen mittleren Bewegungen <m>\mathfrak{N}'_1, \ldots, \mathfrak{N}'_{s'}</m>
+                keine Gleichung der Form
+                <xref ref="kneser-1921-eq-9" text="custom">(9)</xref> identisch besteht. Die
+                besonderen Wertsysteme der <m>Q, P</m>, für die zwischen den
+                <m>\mathfrak{N}</m> oder <m>\mathfrak{N}'</m> eine solche Gleichung besteht,
+                sind die Nullstellen der abzählbar unendlich vielen nicht identisch
+                verschwindenden analytischen Funktionen
+                <m>m_1 \mathfrak{N}_1 + \ldots + m_s \mathfrak{N}_s</m> und
+                <m>m_1 \mathfrak{N}'_1 + \ldots + m_{s'} \mathfrak{N}'_{s'}</m><fn xml:id="kneser-1921-corrected-10">The original prints <m>m_{s'} \mathfrak{N}_{s'}</m>, an apparent misprint. The second function is formed from the mean motions <m>\mathfrak{N}'_1, \ldots, \mathfrak{N}'_{s'}</m> of the second coordinate system.</fn>
+                (mit allen ganzzahligen Werten <m>m</m>, außer
+                <m>m_1 = m_2 = \ldots = 0</m>). Sie bilden die Vereinigungsmenge von abzählbar
+                unendlich vielen Mengen des Maßes Null, die selbst das Maß Null hat.
+                <!-- page 289 (PDF 295) -->
+                Daher liegen die Wertsysteme <m>(Q, P)</m>, für die keine jener Gleichungen
+                gilt, überall dicht. Wählt man die Bahnkurve durch einen solchen Punkt, so
+                kommt sie nach dem Annäherungssatze von
+                Kronecker<!-- Original: footnote 8 --><fn xml:id="kneser-1921-fn-8">Werke 3, 1 (Berlin 1899), S. 31f.</fn>
+                jedem Wertsysteme der <m>Q_1 \ldots Q_s</m> bis auf ganze Zahlen beliebig
+                nahe; sie bedeckt im Phasenraume der <m>q, p</m> ein <m>s</m>-fach
+                ausgedehntes analytisches Gebilde <m>\mathfrak{G}</m> überall dicht. Aus der
+                Betrachtung der <m>Q'</m> folgt, daß das Gebilde <m>s'</m>-fach ausgedehnt
+                ist; also ist <m>s = s'</m>.
+            </p>
+
+            <p>
+                Hält man jetzt alle <m>Q</m> und <m>P</m> außer <m>Q_i</m> fest und vermehrt
+                <m>Q_i</m> um 1, so beschreibt der entsprechende Punkt des Phasenraumes eine
+                geschlossene Kurve auf dem Gebilde <m>\mathfrak{G}</m>. Es müssen also
+                <m>P'_1, \ldots, P'_n, Q'_{s+1}, \ldots, Q'_n</m> festbleiben, während
+                <m>Q'_k</m> <m>(k \leqq s)</m> einen ganzzahligen Zuwachs <m>\alpha_{ik}</m>
+                erfährt. Die Funktion
+                <m>C_k = \sum_{i=1}^{s} \alpha_{ik} Q_i - Q'_k</m> ist daher periodisch in
+                <m>Q_1, \ldots, Q_s</m> und als reguläre Funktion beschränkt. Da
+                <m>\dot{C}_k = \sum_{i=1}^{s} \alpha_{ik} \mathfrak{N}_i - \mathfrak{N}'_k</m>
+                zeitlich konstant ist, <m>C_k</m> aber nicht unbegrenzt anwachsen kann, ist
+                <m>\dot{C}_k = 0</m>; <m>C_k</m> ist längs einer Bahnkurve, und da diese
+                jedem Wertsysteme <m>Q_1, \ldots, Q_s</m> bis auf ganze Zahlen beliebig nahe
+                kommt, für alle <m>Q_1, \ldots, Q_s</m> konstant: es ist
+                <md>
+                    <mrow>Q'_k = \sum_{i=1}^{s} \alpha_{ik} Q_i + C_k.</mrow>
+                </md>
+                Da dasselbe von der Umkehrung gilt:
+                <md>
+                    <mrow>Q_k = \sum_{i=1}^{s} \beta_{ik} Q'_i + C'_k,</mrow>
+                </md>
+                ist die Determinante <m>|\alpha_{ik}| = \pm 1</m>.
+            </p>
+
+            <p>
+                Das Bisherige gilt für überall dicht verteilte Wertsysteme
+                <m>Q_{s+1}, \ldots, Q_n</m>, <m>P_1, \ldots, P_n</m>. Da die <m>Q'</m> stetig
+                von den <m>Q, P</m> abhängen, sind die ganzen Zahlen <m>\alpha_{ik}</m>
+                überall dieselben. Führt man daher <m>Q'', P''</m> ein durch die kanonische
+                Transformation<fn xml:id="kneser-1921-corrected-11">The original prints <m>P_i = \sum_{i=1}^{s} \alpha_{ik} P''_k</m>, an apparent misprint. The free index is <m>i</m>, so the sum runs over <m>k</m>, as in the same formula on the next page.</fn>
+                <md>
+                    <mrow>Q''_k = \sum_{i=1}^{s} \alpha_{ik} Q_i, \qquad P_i = \sum_{k=1}^{s} \alpha_{ik} P''_k \qquad (i, k = 1, \ldots, s)</mrow>
+                    <mrow>Q''_i = Q_i, \qquad P''_i = P_i \qquad (i = s + 1, \ldots, n),</mrow>
+                </md>
+                so ist
+                <md>
+                    <mrow>\begin{aligned} Q'_i \amp = Q''_i + \varphi_i(P''_1, \ldots, P''_n, Q''_{s+1}, \ldots, Q''_n) \\ P'_i \amp = \phantom{Q''_i + {}} \psi_i(P''_1, \ldots, P''_n, Q''_{s+1}, \ldots, Q''_n) \end{aligned} \qquad (i = 1, \ldots, n).</mrow>
+                </md>
+                <!-- page 290 (PDF 296) -->
+                Damit dies eine kanonische Transformation ist, muß
+                <md>
+                    <mrow>\sum_{i=1}^{n} (P'_i\, dQ'_i - P''_i\, dQ''_i) = \sum_{i=1}^{n} \Bigl[\Bigl(\psi_i - P''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_i}\Bigr) dQ''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial P''_i}\, dP''_i\Bigr]</mrow>
+                </md>
+                ein vollständiges Differential sein. Es ist also
+                <md>
+                    <mrow>\frac{\partial}{\partial Q''_k} \Bigl(\psi_i - P''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_i}\Bigr) = \frac{\partial}{\partial Q''_i} \Bigl(\psi_k - P''_k + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_k}\Bigr)</mrow>
+                </md>
+                Ist <m>i \leqq s</m>, so bleibt nur<fn xml:id="kneser-1921-reading-2">The original prints <m>\partial \varphi_i / \partial Q''_k = 0</m>, perhaps a misprint for <m>\partial \psi_i / \partial Q''_k = 0</m>. For <m>i \leqq s</m> nothing depends on <m>Q''_i</m>, so the condition reduces to <m>\partial \psi_i/\partial Q''_k = 0</m>, which is what gives <q><m>P'_1, \ldots, P'_s</m> hängen nur von den <m>P''</m> ab</q>, since <m>P'_i = \psi_i</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/24" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <md>
+                    <mrow>\frac{\partial \varphi_i}{\partial Q''_k} = 0,</mrow>
+                </md>
+                d. h. <m>P'_1, \ldots, P'_s</m> hängen nur von den <m>P''</m> ab. Weiter wird<fn xml:id="kneser-1921-corrected-12">The original prints <m>\frac{\partial}{\partial Q''_i} \sum_{l} \frac{\partial \varphi_l}{\partial P''_k}</m>, an apparent misprint. The coefficient of <m>dP''_k</m> in the differential above is <m>\sum_l \psi_l\, \partial \varphi_l/\partial P''_k</m>, and exactness equates the cross derivatives of the two coefficients.</fn>
+                <md>
+                    <mrow>\frac{\partial}{\partial P''_k} \Bigl(\psi_i - P''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_i}\Bigr) = \frac{\partial}{\partial Q''_i} \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial P''_k},</mrow>
+                </md>
+                d. h. für <m>i \leqq s</m> ist
+                <m>\frac{\partial \varphi_i}{\partial P''_k} = 1</m><fn xml:id="kneser-1921-reading-3">The original prints <m>\partial \varphi_i / \partial P''_k = 1</m>, perhaps a misprint for <m>\partial \psi_i / \partial P''_k = 1</m>. For <m>i \leqq s</m> the display gives <m>\partial \psi_i/\partial P''_k - \delta_{ik} = 0</m>, from which <m>\psi_i = P''_i + a_i</m> follows. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/24" visual="the question on GitHub">See the question on GitHub</url></fn>
+                oder 0, je nachdem ob <m>i = k</m> oder <m>i \neq k</m> ist;
+                <md>
+                    <mrow>\psi_i = P''_i + a_i,</mrow>
+                </md>
+                worin <m>a_i</m> von keiner der Variablen <m>Q'', P''</m> mehr abhängt. Man
+                hat also
+                <md>
+                    <mrow>P_i = \sum_{k=1}^{s} \alpha_{ik} P''_k = \sum_{k=1}^{s} \alpha_{ik} (P'_k - a_k),</mrow>
+                </md>
+                woraus man sieht, daß die Quantenvorschrift
+                <xref ref="kneser-1921-vorschrift-B" text="custom"><m>(\mathfrak{B})</m></xref>
+                beim Übergange von <m>Q, P</m> zu <m>Q', P'</m> in eine Vorschrift derselben
+                Form, nur natürlich mit anderen ganzen Zahlen <m>n_i</m> und anderen Werten
+                <m>\mathring{P}</m>, übergeht, <em>daß also die Vorschrift
+                <xref ref="kneser-1921-vorschrift-B" text="custom"><m>(\mathfrak{B})</m></xref>
+                in der Tat vom Koordinatensystem unabhängig ist.</em>
+            </p>
+        </subsection>
+
+        <!-- Original: § 6. -->
+        <subsection xml:id="kneser-1921-art-6">
+            <title>Weitere Formulierungen der Quantenvorschrift</title>
+            <!-- The n of "Quantenvorschrift" in the heading is damaged and looks like an r (PDF 296). -->
+
+            <p>
+                Eine Formulierung der Quantenvorschrift, die auf kein besonderes
+                Koordinatensystem Bezug nimmt, wurde von
+                Einstein<!-- Original: footnote 9 --><fn xml:id="kneser-1921-fn-9"><pubtitle>Ber. d. D. Phys. Ges.</pubtitle> 1917, S. 82f.</fn>
+                für zwei Freiheitsgrade gegeben. Für <m>n</m> Freiheitsgrade lautet sie (in
+                einer Fassung, die dem Verfasser von Herrn Prof. Hilbert mitgeteilt wurde):
+            </p>
+
+            <!-- Original: the prescription (ℭ), an italic statement set in from both margins, its label in the left margin. The label is printed twice, beside each page's part of the statement (PDF 296 and 297). -->
+            <p xml:id="kneser-1921-vorschrift-C">
+                <m>(\mathfrak{C})</m> <em>Die statistisch<!-- The a of "statistisch" is damaged on the page (PDF 296). --> ausgezeichneten
+                Bewegungen sind diejenigen, die in Feldern des Jacobischen Prinzips
+                verlaufen, deren Feldintegral <m>S</m> (die Lösung der Gleichung
+                <xref ref="kneser-1921-eq-4" text="custom">(4)</xref>) die folgende
+                Eigenschaft hat: alle durch Fortsetzung im Reellen erreichbaren Zweige der
+                vieldeutigen
+                <!-- page 291 (PDF 297) -->
+                Funktion <m>S</m> entstehen aus endlich vielen durch Addition gewisser
+                Konstanten, der Perioden, die ganze Vielfache des elementaren
+                Wirkungsquantums sind.</em>
+            </p>
+
+            <p>
+                Auch diese Vorschrift ist nur da anwendbar, wo die von Schwarzschild
+                ausreicht. Um sie nämlich anwenden zu können, wird man voraussetzen müssen,
+                daß man eine vollständige Lösung <m>S</m> der Gleichung
+                <xref ref="kneser-1921-eq-4" text="custom">(4)</xref> hat, deren <m>n</m>
+                Perioden voneinander unabhängige Funktionen der Parameter sind; denn sonst
+                könnte man den Perioden nicht mit Sicherheit die Werte <m>n_i \cdot h</m>
+                beilegen. Unter diesen Voraussetzungen werden die Schlüsse des
+                <xref ref="kneser-1921-art-4" text="custom">§ 4</xref> bis ins einzelne
+                anwendbar. Man führt die Perioden als <m>P_1, \ldots, P_n</m> an Stelle der
+                Parameter in die Funktion <m>S</m> ein. Da <m>S</m> eine vollständige Lösung
+                ist, ist die durch
+                <md>
+                    <mrow>p_i = \frac{\partial S}{\partial q_i}, \qquad Q_i = \frac{\partial S}{\partial P_i}</mrow>
+                </md>
+                gegebene Transformation im kleinen umkehrbar. Genau wie in
+                <xref ref="kneser-1921-art-4" text="custom">§ 4</xref> zeigt man, daß die
+                <m>q, p</m> von den <m>Q</m> periodisch abhängen, und daß die Funktion
+                <m>H</m> die <m>Q</m> nicht enthält. Damit ist die Vorschrift
+                <xref ref="kneser-1921-vorschrift-B" text="custom"><m>(\mathfrak{B})</m></xref>
+                anwendbar, und wenn <m>P_i = 0</m> die einzigen Singularitäten sind, sind
+                auch die Konstanten <m>\mathring{P}_i</m> festgelegt.
+            </p>
+
+            <p>
+                Auf die Vorschrift
+                <xref ref="kneser-1921-vorschrift-B" text="custom"><m>(\mathfrak{B})</m></xref>
+                kommt man auch, wenn man nur weiß, daß das kinematische Bild der Bewegung das
+                einer bedingt periodischen ist, d. h. daß die Koordinaten
+                <m>q_1, \ldots, q_n</m> und demzufolge auch die Impulse
+                <m>p_1, \ldots, p_n</m> periodische Funktionen (mit der Periode 1) von
+                <m>n</m> linearen Funktionen <m>w_1, \ldots, w_n</m> der Zeit sind, die jedes
+                Wertsystem annehmen:
+                <md>
+                    <mrow>q_i = q_i(w_1, \ldots, w_n, \alpha_1, \ldots, \alpha_n), \qquad p_i = p_i(w_1, \ldots, w_n, \alpha_1, \ldots, \alpha_n),</mrow>
+                    <mrow>w_i = \mathfrak{N}_i(\alpha_1, \ldots, \alpha_n) \cdot t + \delta_i.</mrow>
+                </md>
+                (Die Größen <m>\alpha</m> und <m>\delta</m> sind Integrationskonstante.) Es
+                soll angenommen werden, daß kein entarteter Fall vorliegt, daß keine
+                Gleichung von der Form <xref ref="kneser-1921-eq-9" text="custom">(9)</xref>
+                für alle Werte der <m>\alpha</m> gilt.
+            </p>
+
+            <p>
+                Die Quantenvorschrift wird hier so ausgesprochen:
+            </p>
+
+            <!-- Original: the prescription (𝔇), an italic statement set in, its label in the left margin. -->
+            <p xml:id="kneser-1921-vorschrift-D">
+                <m>(\mathfrak{D})</m> <em>Statistisch ausgezeichnet sind die Bewegungen,
+                für die</em>
+                <md>
+                    <mrow>\Pi_i = \int_0^1 \sum_{l=1}^{n} p_l \frac{\partial q_l}{\partial w_i}\, dw_i = n_i h</mrow>
+                </md>
+                <em>ist.</em>
+            </p>
+
+            <p>
+                Durch Zurückführung auf den vorigen Fall soll bewiesen werden, daß die
+                Größen <m>\Pi_i</m>, wenn sie voneinander unabhängig sind, in der Tat die
+                kanonischen Variablen <m>P_i</m> vorstellen, die in der Vorschrift
+                <xref ref="kneser-1921-vorschrift-B" text="custom"><m>(\mathfrak{B})</m></xref>
+                auftreten, wobei sich zugleich ergibt, daß die <m>\Pi</m> von den <m>w</m>
+                nicht abhängen.
+            </p>
+
+            <p>
+                <!-- page 292 (PDF 298) -->
+                Das ist längst bekannt, z. B. erwähnt es
+                Schwarzschild<xref ref="kneser-1921-fn-3" text="custom">3)</xref><!-- A second mark for footnote 3, printed as a superscript. -->;
+                doch scheint in den vorliegenden Arbeiten kein Beweis dafür gegeben zu sein.
+                Benutzt wird eine Überlegung, die bei
+                Einstein<xref ref="kneser-1921-fn-9" text="custom">9)</xref><!-- A second mark for footnote 9, printed as a superscript. -->
+                angedeutet ist, aber einer wesentlichen Ergänzung bedarf. Hat man nämlich
+                gezeigt, daß
+                <md>
+                    <mrow>\sum_{k=1}^{n} p_k\, dq_k = \sum_{k, l=1}^{n} p_k \frac{\partial q_k}{\partial w_l}\, dw_l</mrow>
+                </md>
+                ein vollständiges Differential ist, so setzt man
+                <md>
+                    <mrow>dS = \sum_{k=1}^{n} p_k\, dq_k.</mrow>
+                </md>
+                Führt man in <m>S</m> die <m>q</m> statt der <m>w</m> ein, so ist <m>S</m>
+                eine Lösung der Gleichung
+                <xref ref="kneser-1921-eq-4" text="custom">(4)</xref>; sie ist vollständig,
+                weil die <m>q</m> und <m>p</m> alle Werte annehmen, und ist periodisch mit
+                den <m>n</m> Perioden <m>\Pi_i</m>, die unabhängig sein müssen, damit die
+                Vorschrift
+                <xref ref="kneser-1921-vorschrift-D" text="custom"><m>(\mathfrak{D})</m></xref>
+                angewandt werden kann. Damit <m>\Sigma p\, dq</m> ein vollständiges
+                Differential ist (und dies ist bei Einstein nicht bewiesen), müssen die
+                Größen<fn xml:id="kneser-1921-corrected-13">The original prints <m>\frac{\partial p_l}{\partial w_i} \frac{\partial q_k}{\partial w_k}</m>, an apparent misprint. Expanding the left side term by term gives <m>\sum_l \partial p_l/\partial w_i \cdot \partial q_l/\partial w_k</m>; the summation index is <m>l</m>.</fn>
+                <md>
+                    <mrow>\frac{\partial}{\partial w_i} \sum_{l=1}^{n} p_l \frac{\partial q_l}{\partial w_k} - \frac{\partial}{\partial w_k} \sum_{l=1}^{n} p_l \frac{\partial q_l}{\partial w_i} = \sum_{l} \Bigl(\frac{\partial p_l}{\partial w_i} \frac{\partial q_l}{\partial w_k} - \frac{\partial p_l}{\partial w_k} \frac{\partial q_l}{\partial w_i}\Bigr) = [w_k, w_i],</mrow>
+                </md>
+                die Lagrangeschen Klammerausdrücke, verschwinden. Sie sind konstant längs
+                jeder Bahnkurve; denn es ist
+                <md>
+                    <mrow>\frac{d}{dt} [w_k, w_i] = \sum_{l} \mathfrak{N}_l \frac{\partial}{\partial w_l} [w_k, w_i]</mrow>
+                    <mrow>= \sum_{l, s} \mathfrak{N}_l \Bigl(\frac{\partial^2 p_s}{\partial w_k \partial w_l} \frac{\partial q_s}{\partial w_i} - \frac{\partial^2 p_s}{\partial w_i \partial w_l} \frac{\partial q_s}{\partial w_k} + \frac{\partial p_s}{\partial w_k} \frac{\partial^2 q_s}{\partial w_i \partial w_l} - \frac{\partial p_s}{\partial w_i} \frac{\partial^2 q_s}{\partial w_k \partial w_l}\Bigr).</mrow>
+                </md>
+                Setzt man hier ein, was sich durch Differenzieren der Bewegungsgleichungen
+                ergibt:
+                <md>
+                    <mrow>\sum_{l} \mathfrak{N}_l \frac{\partial q_i}{\partial w_l} = H_{p_i}, \qquad \sum_{l} \mathfrak{N}_l \frac{\partial p_i}{\partial w_l} = - H_{q_i},</mrow>
+                    <mrow>\sum_{l} \mathfrak{N}_l \frac{\partial^2 q_i}{\partial w_l \partial w_s} = \sum_{l} \Bigl(H_{p_i q_l} \frac{\partial q_l}{\partial w_s} + H_{p_i p_l} \frac{\partial p_l}{\partial w_s}\Bigr),</mrow>
+                    <mrow>\sum_{l} \mathfrak{N}_l \frac{\partial^2 p_i}{\partial w_l \partial w_s} = - \sum_{l} \Bigl(H_{q_i q_l} \frac{\partial q_l}{\partial w_s} + H_{q_i p_l} \frac{\partial p_l}{\partial w_s}\Bigr),</mrow>
+                </md>
+                so hebt sich rechts alles weg. Die Klammern sind also konstant längs jeder
+                Bahnkurve. Wenn keine Gleichung
+                <xref ref="kneser-1921-eq-9" text="custom">(9)</xref> besteht, müssen sie
+                daher als stetige, periodische Funktionen der <m>w</m> überhaupt konstant
+                sein; und da dies für überall dicht liegende Wertsysteme der <m>\alpha</m>
+                eintritt, ist es immer der Fall. Daher ist
+                <!-- page 293 (PDF 299) -->
+                <md>
+                    <mrow>[w_k, w_i] = \int_0^1 \int_0^1 [w_k, w_i]\, dw_i\, dw_k</mrow>
+                    <mrow>= \int_0^1 \int_0^1 \Bigl(\frac{\partial}{\partial w_i} \sum_{l} p_l \frac{\partial q_l}{\partial w_k} - \frac{\partial}{\partial w_k} \sum_{l} p_l \frac{\partial q_l}{\partial w_i}\Bigr) dw_i\, dw_k</mrow>
+                    <mrow>= \int_0^1 \sum_{l} p_l \frac{\partial q_l}{\partial w_k}\, dw_k \Big|_{w_i = 0}^{w_i = 1} - \int_0^1 \sum_{l} p_l \frac{\partial q_l}{\partial w_i}\, dw_i \Big|_{w_k = 0}^{w_k = 1},</mrow>
+                </md>
+                und hier sind beide Glieder Null wegen der Periodizität der Integranden in
+                <m>w_i</m> und <m>w_k</m>. Damit ist die Zurückführung auf den vorigen Fall
+                und damit auf die Vorschrift
+                <xref ref="kneser-1921-vorschrift-B" text="custom"><m>(\mathfrak{B})</m></xref>
+                geleistet.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: II. (Roman numeral; PreTeXt numbers this section 2) -->
+    <section xml:id="kneser-1921-teil-2">
+        <title>Allgemeine Quantenvorschrift. Eindeutige Integrale</title>
+
+        <!-- Original: § 7. -->
+        <subsection xml:id="kneser-1921-art-7">
+            <title>Die allgemeine Quantenvorschrift von Planck</title>
+
+            <p>
+                Planck hat<xref ref="kneser-1921-fn-5" text="custom">5)</xref><!-- A second mark for footnote 5, printed as a superscript. -->
+                eine Quantenvorschrift angegeben, die sehr allgemein gehalten ist und von
+                gar keiner besonderen Eigenschaft des mechanischen Systems Gebrauch macht.
+                Sie lautet:
+            </p>
+
+            <!-- Original: the prescription (𝔈), an italic statement set in, its label in the left margin. -->
+            <p xml:id="kneser-1921-vorschrift-E">
+                <m>(\mathfrak{E})</m> <em>Man bestimme eine Anzahl von Funktionen
+                <m>\Phi_1, \ldots, \Phi_r</m> der Koordinaten <m>q</m> und Impulse <m>p</m>
+                und zerlege den Phasenraum durch die Hyperflächen</em>
+                <md>
+                    <mrow>\Phi_1 = c_{11}, \ \Phi_1 = c_{12}, \ldots</mrow>
+                    <mrow>\Phi_2 = c_{21}, \ \Phi_2 = c_{22}, \ldots</mrow>
+                    <mrow>\cdots\cdots\cdots\cdots</mrow>
+                    <mrow>\Phi_r = c_{r1}, \ \Phi_r = c_{r2}, \ldots</mrow>
+                </md>
+                <em>in Teilgebiete, die Elementargebiete der Wahrscheinlichkeit.
+                Statistisch ausgezeichnet sind diejenigen Bewegungen, die zugleich in je
+                einer der Grenzflächen aus jeder der <m>r</m> Reihen verlaufen, d. h. für
+                die</em>
+                <md>
+                    <mrow>\Phi_i = c_{i n_i}</mrow>
+                </md>
+                <em>ist, worin <m>n_1, \ldots, n_r</m> ganze Zahlen sind.</em>
+            </p>
+
+            <p>
+                Dabei werden den Funktionen <m>\Phi</m> und den Konstanten <m>c</m> noch
+                zusätzliche Bedingungen auferlegt, die sich auf die Singularitäten und das
+                Volumen des Phasenraumes beziehen. Doch soll hierauf nicht näher eingegangen
+                werden.
+            </p>
+
+            <p>
+                Von den Grenzflächen <m>\Phi_i = c_{ik}</m> wird verlangt, daß sie von
+                keiner Bahnkurve des Systems geschnitten werden und daß jede Bahnkurve
+                durch einen ihrer Punkte ganz in ihnen liegt, d. h. <m>\Phi_i = c_{ik}</m>
+                muß eine <q>relation invariante</q>
+                <!-- page 294 (PDF 300) -->
+                im Sinne von
+                Poincaré<!-- Original: footnote 10 --><fn xml:id="kneser-1921-fn-10"><pubtitle>Les méthodes nouvelles de la mécanique céleste</pubtitle>, 1 (Paris 1892), S. 45f.</fn>
+                sein. Praktisch wird man das aber selten behaupten können, wenn man nicht
+                weiß, daß jede Fläche <m>\Phi_i = c</m> mit beliebigem <m>c</m> diese
+                Eigenschaft hat, d. h. daß <m>\Phi_i</m> ein Integral der
+                Bewegungsgleichungen ist, und so dürfte es auch bei Planck gemeint sein.
+            </p>
+
+            <p>
+                Nun kann man aber nicht jedes Integral zur Durchführung der Vorschrift
+                <xref ref="kneser-1921-vorschrift-E" text="custom"><m>(\mathfrak{E})</m></xref>
+                benutzen. Um erwarten zu dürfen, daß <m>\Phi = c</m> eine reguläre Fläche
+                darstellt, wird man verlangen, daß <m>\Phi</m> in einem Gebiete, das alle
+                Punkte <m>\Phi = c</m> im Inneren enthält, eindeutig ist. So kommt man zu der
+                Frage nach den in dem eben festgesetzten Sinne eindeutigen Integralen und
+                vermutet, daß z. B. bei einem mechanischen Systeme, das, wie das beim
+                Dreikörperproblem mit unbestimmter störender Masse der Fall ist, außer dem
+                Energieintegral kein eindeutiges Integral hat, die Einteilung nach
+                <xref ref="kneser-1921-vorschrift-E" text="custom"><m>(\mathfrak{E})</m></xref>
+                nur mit diesem einen Integral bewirkt werden muß.
+            </p>
+
+            <p>
+                Ähnliche Folgerungen werden bei der Betrachtung der statistisch
+                ausgezeichneten Bewegungen durch die Ergodenhypothese nahegelegt. Sie
+                lautet in der Fassung, die hier zugrunde gelegt werden soll:
+            </p>
+
+            <!-- Original: the ergodic hypothesis, an italic statement set in from the left margin, without heading or label. -->
+            <p xml:id="kneser-1921-ergodenhypothese">
+                <em>Sind <m>\Phi_1, \ldots, \Phi_r</m> die einzigen eindeutigen Integrale des
+                Systems, d. h. gibt es kein weiteres von ihnen unabhängiges, so gibt es eine
+                Bahnkurve, die jedem Punkte des zusammenhängenden Gebietes
+                <m>\Phi_1 = c_1, \ldots, \Phi_r = c_r</m> beliebig nahe kommt, außer wenn das
+                Wertsystem <m>c_i</m> einer gewissen Menge vom Maße Null angehört.</em>
+            </p>
+
+            <p>
+                Hätte man nun eine ausgezeichnete Bewegung durch <m>\Phi_i = c_i</m> und
+                etwa eine zusätzliche Bedingung, eine <q>relation invariante</q>
+                <m>\Psi_{r+1} = c_{r+1}</m>, so festgelegt, daß die Bahnkurve nicht jedem
+                Punkte <m>\Phi_i = c_i</m> beliebig nahekommt, so würde eine beliebig kleine
+                Störung, d. h. Änderung der Anfangswerte der <m>q, p</m>, genügen, um zu
+                bewirken, daß die Bahnkurve einem Punkte <m>\Phi_i = c_i</m>, von dem sie
+                vorher stets um eine endliche Strecke entfernt blieb, so nahe kommt, wie man
+                will. Eine auf diese Weise ausgezeichnete Bewegung würde also unstabil sein.
+                Will man dies vermeiden, so muß man sich darauf beschränken, die
+                statistisch ausgezeichneten Bewegungen dadurch festzulegen, daß man einer
+                Anzahl eindeutiger Integrale bestimmte Werte erteilt.
+            </p>
+        </subsection>
+
+        <!-- Original: § 8. -->
+        <subsection xml:id="kneser-1921-art-8">
+            <title>Existenz zweier eindeutigen Integrale bei <m>n = 2</m></title>
+
+            <p>
+                Hat das mechanische System zwei Freiheitsgrade und gibt es zwei unabhängige
+                eindeutige Integrale, so läßt sich die Frage der Einteilung des
+                Phasenraumes und der ausgezeichneten Bahnen mit Hilfe von
+                <!-- page 295 (PDF 301) -->
+                topologischen Sätzen auf schon behandelte Fälle zurückführen, wenn man
+                gewisse allgemeine Voraussetzungen über das Verhalten der Bahnkurven macht.
+            </p>
+
+            <p>
+                Die Bahnkurve durch einen Punkt des Phasenraumes liege ganz in einem im
+                Endlichen gelegenen Gebiete <m>\mathfrak{G}</m>; ebenso jede Bahnkurve durch
+                einen genügend benachbarten Punkt.
+            </p>
+
+            <p>
+                Sind nun <m>\Phi(q_1, q_2, p_1, p_2)</m> und <m>\Psi(q_1, q_2, p_1, p_2)</m>
+                zwei unabhängige eindeutige Integrale, so sind nicht überall alle
+                Determinanten der Matrix
+                <md>
+                    <mrow>\begin{pmatrix} \Phi_{q_1} \amp \Phi_{q_2} \amp \Phi_{p_1} \amp \Phi_{p_2} \\ \Psi_{q_1} \amp \Psi_{q_2} \amp \Psi_{p_1} \amp \Psi_{p_2} \end{pmatrix}</mrow>
+                </md>
+                Null. Es wird vorausgesetzt, daß für ein Wertsystem <m>(a, b)</m> und
+                demnach für jedes genügend benachbarte in keinem Punkte von
+                <m>\mathfrak{G}</m> mit <m>\Phi = a</m>, <m>\Psi = b</m> alle diese
+                Determinanten verschwinden; doch sollen <m>\Phi</m> und <m>\Psi</m> diese
+                Werte in einem Punkte von <m>\mathfrak{G}</m> annehmen, durch den eine der
+                oben erwähnten Bahnkurven geht. Dann bestimmen die Gleichungen
+                <m>\Phi = a'</m>, <m>\Psi = b'</m> für jedes Wertepaar <m>(a', b')</m>, das
+                von <m>(a, b)</m> hinreichend wenig verschieden ist, eine in
+                <m>\mathfrak{G}</m> reguläre analytische Fläche <m>\mathfrak{F}</m>
+                (zweifach ausgedehntes Gebilde). Nimmt man noch an, daß auf
+                <m>\mathfrak{F}</m> kein Punkt
+                <m>H_{q_1} = H_{q_2} = H_{p_1} = H_{p_2} = 0</m> liegt <mdash/> und das ist in
+                der Tat so, wenn eines der Integrale <m>\Phi</m>, <m>\Psi</m> mit <m>H</m>
+                identisch ist <mdash/>, so hat man in den Bahnkurven eine auf
+                <m>\mathfrak{F}</m> überall reguläre Kurvenschar, d. h. eine Umgebung jedes
+                Punktes von <m>\mathfrak{F}</m> läßt sich eineindeutig und stetig so auf
+                eine Umgebung eines Punktes der Ebene abbilden, daß die Bahnkurven in
+                parallele Grade übergehen.
+            </p>
+
+            <p>
+                Liegt <m>\mathfrak{F}</m> ganz im Gebiete <m>\mathfrak{G}</m>, so muß sie als
+                überall reguläre Fläche geschlossen sein. Projiziert man auf die
+                <m>q_1</m>-<m>q_2</m>-Ebene, so hat man dort eine einparametrige Schar von
+                Extremalen des Jacobischen Prinzips mit derselben Energiekonstanten, d. h.
+                ein Feld. Das Feldintegral <m>S</m>, die Lösung von
+                <xref ref="kneser-1921-eq-4" text="custom">(4)</xref>, ist gegeben durch
+                <m>dS = p_1\, dq_1 + p_2\, dq_2</m>. Hier sind <m>p_1, p_2</m>
+                endlichvieldeutig, da die reguläre geschlossene Fläche <m>\mathfrak{F}</m> nur
+                mit endlich vielen Blättern über der <m>q_1</m>-<m>q_2</m>-Ebene liegen kann.
+                Also ist <m>S</m> eine periodische Lösung, wie sie in
+                <xref ref="kneser-1921-art-6" text="custom">§ 6</xref> behandelt wurde. Eine
+                topologische Überlegung (vgl.
+                <xref ref="kneser-1921-anhang" text="custom">Anhang</xref>) zeigt genauer,
+                daß die Fläche <m>\mathfrak{F}</m> eine einseitige oder zweiseitige
+                Ringfläche ist und sich daher die Perioden der Funktion <m>S</m> aus einer
+                oder zweien ganzzahlig linear zusammensetzen. Diese hätte man, sofern sie
+                unabhängig sind, Vielfachen von <m>h</m> gleichzusetzen.
+            </p>
+
+            <p>
+                Erstreckt sich die Fläche <m>\mathfrak{F}</m> aus dem Gebiete
+                <m>\mathfrak{G}</m> heraus, so kann durch eine endliche Anzahl regulärer
+                Kurven ein ganz im Endlichen gelegenes Stück von <m>\mathfrak{F}</m> begrenzt
+                werden, das den in <m>\mathfrak{G}</m> enthaltenen Teil von
+                <m>\mathfrak{F}</m> enthält. Aus gewissen Voraussetzungen über die ganz in
+                <m>\mathfrak{G}</m> enthaltenen Bahnkurven auf <m>\mathfrak{F}</m> (sie sind
+                im <xref ref="kneser-1921-anhang" text="custom">Anhang</xref> genau
+                ausgesprochen und besagen
+                <!-- page 296 (PDF 302) -->
+                in ungenauer Ausdrucksweise, daß die in <m>\mathfrak{G}</m> verlaufenden und
+                die <m>\mathfrak{G}</m> verlassenden Bahnkurven reinlich zu trennen sind)
+                folgt, daß auf <m>\mathfrak{F}</m> immer eine geschlossene Bahnkurve liegt.
+                In der Umgebung <m>\mathfrak{U}</m> eines Punktes des Phasenraumes, durch den
+                eine solche geht, sollen als Koordinaten eingeführt werden: <m>\Phi</m>,
+                <m>\Psi</m>, und zwei weitere <m>x</m> und <m>y</m>, analytische Funktionen
+                der <m>q</m>, <m>p</m>, von denen <m>y</m> ebenso wie <m>\Phi</m> und
+                <m>\Psi</m> längs jedes Bahnkurvenstückes in <m>\mathfrak{U}</m> konstant
+                ist. Die Bahnkurve <m>\Phi = a</m>, <m>\Psi = b</m>, <m>y = 0</m> sei
+                geschlossen. Verfolgt man sie, bis sie wieder in <m>\mathfrak{U}</m>
+                eintritt, so ist auf ihr wieder <m>\Phi = a</m>, <m>\Psi = b</m>,
+                <m>y = 0</m>. Verfolgt man eine andere Bahnkurve, so müssen zwar <m>\Phi</m>
+                und <m>\Psi</m>, als im gesamten Phasenraume eindeutig, beim <m>k</m>-ten
+                Wiedereintritt in <m>\mathfrak{U}</m> dieselben Werte haben, dagegen wird im
+                allgemeinen <m>y</m> einen anderen Wert <m>y_k</m> annehmen. Die Differenz
+                <m>y_k - y</m> ist eine reguläre Funktion der Argumente <m>\Phi</m>,
+                <m>\Psi</m>, <m>y</m>, und ihre Nullstellen geben die periodischen Lösungen,
+                die geschlossenen Bahnkurven.
+            </p>
+
+            <p>
+                Unter den analytischen Flächen <m>y_k - y = 0</m> im Raume der <m>\Phi</m>,
+                <m>\Psi</m>, <m>y</m> hat mindestens eine einen reellen Mantel, auf dem
+                <m>\Phi</m> und <m>\Psi</m> voneinander unabhängig sind. Denn sonst bestände
+                die Gesamtheit der reellen Werte <m>\Phi</m>, <m>\Psi</m>, für die in
+                <m>\mathfrak{U}</m> <m>y_k - y = 0</m> ist, aus abzählbar unendlich vielen
+                Punkten und analytischen Kurvenstücken. Da man ganz <m>\mathfrak{F}</m> mit
+                endlich vielen Gebieten <m>\mathfrak{U}</m> bedecken kann, würde dasselbe
+                von der Gesamtheit der Werte <m>\Phi</m>, <m>\Psi</m> gelten, für die es
+                überhaupt geschlossene Bahnen in einer gewissen Umgebung von
+                <m>\mathfrak{F}</m> gibt. Diese Gesamtheit hätte also das Maß Null, während
+                es doch für jedes Wertepaar in der Umgebung von <m>\Phi = a</m>,
+                <m>\Psi = b</m> geschlossene Bahnen geben mußte. Es kann also ein Teil einer
+                Fläche <m>y_k - y = 0</m> dargestellt werden durch
+                <md>
+                    <mrow>y = Y(\Phi, \Psi),</mrow>
+                </md>
+                wo die Funktion <m>Y</m> in einem gewissen Bereiche regulär ist. Man darf
+                annehmen, daß für <m>y \gt Y</m> auch <m>y_k \gt Y</m> ist; denn sonst würde
+                <m>y_{2k}</m> das Gewünschte leisten. Da <m>y_k - y</m> eine nicht identisch
+                verschwindende reguläre Funktion ist, die für <m>y = Y</m> Null wird, gibt es
+                ein Gebiet
+                <md>
+                    <mrow>0 \lt y - Y \leqq \varepsilon, \quad |\Phi - a| \leqq \varepsilon, \quad |\Psi - b| \leqq \varepsilon, \quad x = 0,</mrow>
+                </md>
+                in dem etwa <m>y_k - y \lt 0</m> ist. (Sollte statt dessen
+                <m>y_k - y \gt 0</m> sein, so ist bei der folgenden Betrachtung nur <m>t</m>
+                durch <m>-t</m> zu ersetzen.) Man verfolge die Bahnkurven von den Punkten
+                dieses Gebietes bis zum <m>k</m>-ten Wiedereintritt in <m>\mathfrak{U}</m> und
+                zwar bis zum Schnitte mit <m>x = 0</m>.
+            </p>
+
+            <p>
+                Geht man von jedem Punkte der genannten Kurvenstücke zu dem, den er
+                innerhalb der Zeit <m>T\, ({\gt}\, 0)</m> erreicht, so erhält man eine
+                Teilmenge von geringerem Inhalt. Denn die beschriebene Menge enthält mit
+                jedem Punkte auch den Teil der Bahnkurve durch ihn, die er für positive
+                Zeiten
+                <!-- page 297 (PDF 303) -->
+                durchläuft, und in der zweiten Menge sind die Punkte <m>x = \delta</m>,
+                <m>y = Y + \varepsilon - \delta</m> mit genügend kleinem
+                <m>\delta \gt 0</m> nicht enthalten. Dies Ergebnis steht aber im
+                Widerspruche mit der Tatsache, daß der Inhalt des Phasenraumes eine
+                Integralinvariante ist, und es bleibt nur übrig, daß jede Bahnkurve
+                geschlossen ist. Im ganzen ergibt sich also:
+            </p>
+
+            <!-- Original: an italic statement without heading (no "Satz" printed). -->
+            <theorem xml:id="kneser-1921-satz-n2">
+                <statement>
+                    <p>
+                        Hat ein System von zwei Freiheitsgraden außer dem Energieintegral
+                        noch ein eindeutiges Integral, und gibt es für jedes Wertepaar, das
+                        man diesen Integralen beilegt, eine Bahnkurve, die ganz im Endlichen
+                        verläuft und gewisse Voraussetzungen erfüllt (vgl.
+                        <xref ref="kneser-1921-anhang" text="custom">Anhang</xref>), so wird
+                        man entweder auf den Fall periodischer Felder
+                        (<xref ref="kneser-1921-art-6" text="custom">§ 6</xref>) geführt,
+                        oder sämtliche Bewegungen sind periodisch.
+                    </p>
+                </statement>
+            </theorem>
+        </subsection>
+
+        <!-- Original: § 9. -->
+        <subsection xml:id="kneser-1921-art-9">
+            <title>Anschluß an ein bedingt periodisches System</title>
+
+            <p>
+                Bei einem mechanischen System, dessen Bedingungen analytisch von einem
+                Parameter <m>\mu</m> abhängen, und das für <m>\mu = 0</m> in ein bedingt
+                periodisches übergeht, sollen die eindeutigen Integrale mit Hilfe von
+                Reihenentwicklungen verfolgt werden, die sich bei
+                Poincaré<!-- Original: footnote 11 --><fn xml:id="kneser-1921-fn-11">a. a. O. <xref ref="kneser-1921-fn-10" text="custom">10)</xref><!-- The 10 is a superscript footnote mark as printed. --> Chap. V.</fn>
+                finden.
+            </p>
+
+            <p>
+                Ist in dem ursprünglichen Variationsprinzip
+                <xref ref="kneser-1921-eq-1" text="custom">(1)</xref>
+                <md>
+                    <mrow>L = L_0 + \mu L_1 + \mu^2 L_2 + \ldots</mrow>
+                </md>
+                eine Reihe die für kleine <m>\mu</m> im Gültigkeitsgebiete konvergiert, und
+                hängen <m>L_1, L_2, \ldots</m> nicht von den <m>\dot{q}</m>, sondern nur von
+                den <m>q</m> ab, so ist jedes für <m>\mu = 0</m> kanonische
+                Koordinatensystem auch für <m>\mu \neq 0</m> kanonisch. (Diese besondere Art
+                der Abhängigkeit von <m>\mu</m> ist in der Praxis die wichtigste: von dieser
+                Art ist z. B. das astronomische Dreikörperproblem oder ein System, wie ein
+                Atommodell, auf das man ein elektrisches Feld wirken läßt.) Ist das System
+                für <m>\mu = 0</m> bedingt periodisch, so führt man die Winkelvariablen ein
+                und hat:
+                <md>
+                    <mrow>H = H_0 + \mu H_1 + \mu^2 H_2 + \ldots,</mrow>
+                </md>
+                worin <m>H_0</m> nur von <m>P_1, \ldots, P_s</m> und <m>H_1, H_2, \ldots</m>
+                von den <m>Q</m> periodisch abhängen.
+            </p>
+
+            <p>
+                Soll nun ein eindeutiges Integral <m>\Phi(Q, P, \mu)</m>, das analytisch von
+                <m>\mu</m> und periodisch von den <m>Q</m> abhängt, zur Ausführung der
+                Quantenvorschrift benutzt werden, so ist zu verlangen, daß es für
+                <m>\mu = 0</m> in eines der sonst benutzten <m>P_1, \ldots, P_s</m> übergeht;
+                es sei etwa <m>\Phi(Q, P, 0) = P_1</m>. Damit <m>\Phi</m> ein Integral ist,
+                ist notwendig und hinreichend, daß der Poissonsche Klammerausdruck
+                <md>
+                    <mrow>(H, \Phi) = \sum_{k=1}^{n} (H_{Q_k} \Phi_{P_k} - H_{P_k} \Phi_{Q_k})</mrow>
+                </md>
+                <!-- page 298 (PDF 304) -->
+                überall verschwindet. Man entwickelt <m>H</m> und <m>\Phi</m> in Reihen, die
+                nach Potenzen von <m>\mu</m> und trigonometrischen Funktionen der <m>Q</m>
+                fortschreiten, und deren Koeffizienten in dem gemeinsamen
+                Regularitätsgebiet von <m>H</m> und <m>\Phi</m> reguläre Funktionen der
+                <m>P</m> sein müssen:
+                <!-- Original: (10), printed beside the two lines for Phi -->
+                <md>
+                    <mrow>H = H_0 + \mu H_1 + \mu^2 H_2 + \ldots</mrow>
+                    <mrow>H_r = \sum_{m_1 = -\infty}^{+\infty} \cdots \sum_{m_n = -\infty}^{+\infty} A^{(r)}_{(m_1, \ldots, m_n)} e^{2\pi\sqrt{-1}\, (m_1 Q_1 + \ldots + m_n Q_n)}</mrow>
+                    <mrow>= \sum_{(m)} A^{(r)}_{(m)} \zeta_{(m)} \qquad (r = 1, 2, \ldots)</mrow>
+                    <mrow xml:id="kneser-1921-eq-10">\Phi = \Phi_0 + \mu \Phi_1 + \mu^2 \Phi_2 + \ldots \tag{10}</mrow>
+                    <mrow>\Phi_0 = P_1, \qquad \Phi_r = \sum_{(m)} G^{(r)}_{(m)} \zeta_{(m)} \qquad (r = 1, 2, \ldots).</mrow>
+                </md>
+                Es handelt sich darum, aus der Bedingung
+                <md>
+                    <mrow>(H, \Phi) = (H_0, \Phi_0) + \mu \{(H_0, \Phi_1) + (H_1, \Phi_0)\}</mrow>
+                    <mrow>+ \mu^2 \{(H_0, \Phi_2) + (H_1, \Phi_1) + (H_2, \Phi_0)\} + \ldots = 0</mrow>
+                </md>
+                die Abhängigkeit der gesuchten Koeffizienten <m>G</m> von den bekannten
+                <m>A</m> zu erhalten. Von selbst ist
+                <md>
+                    <mrow>(H_0, \Phi_0) = (H_0, P_1) = 0.</mrow>
+                </md>
+                Die Glieder erster Ordnung in <m>\mu</m> geben
+                <md>
+                    <mrow>(H_0, \Phi_1) + (H_1, \Phi_0) = 2\pi\sqrt{-1} \cdot \sum_{(m)} \Bigl\{- \sum_{k=1}^{n} m_k \mathfrak{N}_k \cdot G^{(1)}_{(m)} + m_1 A^{(1)}_{(m)}\Bigr\} \zeta_{(m)},</mrow>
+                </md>
+                oder, da alle Koeffizienten der trigonometrischen Reihe Null sein müssen:
+                <md>
+                    <mrow>G^{(1)}_{(m)} \cdot \sum_{k=1}^{n} m_k \mathfrak{N}_k = m_1 A^{(1)}_{(m)}.</mrow>
+                </md>
+                Man sieht: in dem Gebiete der <m>P</m>, in dem <m>H</m> und <m>\Phi</m>
+                regulär sind, muß <m>m_1 A^{(1)}_{(m)}</m> überall da verschwinden, wo
+                <m>\sum_{k=1}^{n} m_k \mathfrak{N}_k</m><!-- The upper limit of this sum is a blot on the page (PDF 304); read as n, as in the display above. -->
+                verschwindet. Ist diese Bedingung nicht erfüllt, so können die Wertsysteme
+                der <m>P</m>, für die <m>\Sigma\, m_k \mathfrak{N}_k = 0</m> ist, nicht zum
+                Regularitätsgebiete des Integrals <m>\Phi</m> gehören. Kann man beweisen, wie
+                es Poincaré beim Dreikörperproblem getan hat, daß solche Werte (für die
+                verschiedenen Indexsysteme <m>(m)</m>) überall dicht liegen, so weiß man, daß
+                es ein Integral <m>\Phi</m> nicht gibt. Jedenfalls sind die Koeffizienten
+                <m>G</m> eindeutig bestimmt bis auf die, bei denen nur diejenigen Indizes
+                <m>m_{s+1}, \ldots, m_n</m> von Null verschieden sind, die zu den identisch
+                verschwindenden mittleren Bewegungen
+                <m>\mathfrak{N}_{s+1}, \ldots, \mathfrak{N}_n</m> gehören; denn wie vorher ist
+                angenommen, daß zwischen <m>\mathfrak{N}_1, \ldots, \mathfrak{N}_s</m> keine
+                lineare Gleichung <xref ref="kneser-1921-eq-9" text="custom">(9)</xref>
+                identisch besteht.
+            </p>
+
+            <p>
+                <!-- page 299 (PDF 305) -->
+                Die Glieder zweiter Ordnung in <m>\mu</m> liefern:
+                <md>
+                    <mrow>2\pi\sqrt{-1} \sum_{(m)} \sum_{k=1}^{n} m_k \mathfrak{N}_k G^{(2)}_{(m)} \zeta_{(m)}</mrow>
+                    <mrow>+ 2\pi\sqrt{-1} \sum_{k=1}^{n} \Bigl\{\sum_{(m)} \frac{\partial A^{(1)}_{(m)}}{\partial P_k} \zeta_{(m)} \cdot \sum_{(m)} m_k G^{(1)}_{(m)} \zeta_{(m)} - \sum_{(m)} m_k A^{(1)}_{(m)} \zeta_{(m)} \cdot \sum_{(m)} \frac{\partial G^{(1)}_{(m)}}{\partial P_k} \zeta_{(m)}\Bigr\}</mrow>
+                    <mrow>- 2\pi\sqrt{-1} \sum_{(m)} m_1 A^{(2)}_{(m)} \zeta_{(m)} = 0,</mrow>
+                </md>
+                <md>
+                    <mrow>G^{(2)}_{(m)} \cdot \sum_{k=1}^{n} m_k \mathfrak{N}_k = m_1 A^{(2)}_{(m)} - \sum_{(m') + (m'') = (m)} \Bigl\{\sum_{k=1}^{n} \frac{\partial A^{(1)}_{(m')}}{\partial P_k} m''_k G^{(1)}_{(m'')} - \sum_{k=1}^{n} m'_k A^{(1)}_{(m')} \frac{\partial G^{(1)}_{(m'')}}{\partial P_k}\Bigr\}.</mrow>
+                </md>
+                Die unendlichen Summen durften dabei gliedweise multipliziert und umgeordnet
+                werden, da sie als Fouriersche Reihen regulärer Funktionen absolut
+                konvergieren.
+            </p>
+
+            <p>
+                Man sieht schon an diesen Formeln für die Koeffizienten <m>G^{(1)}</m> und
+                <m>G^{(2)}</m>, was allgemein eintritt. (Die allgemeinen Formeln sollen nicht
+                aufgeschrieben werden, da sie doch keine tiefere Einsicht vermitteln.) Aus
+                der Formel für <m>G^{(r)}_{(m)}</m> folgt, daß die rechte Seite, ein
+                Ausdruck, der den Koeffizienten <m>A^{(r)}_{(m)}</m> und die unendlich vielen
+                Koeffizienten <m>A^{(1)}_{(m')}, \ldots, A^{(r-1)}_{(m')}</m> mit beliebigen
+                <m>m'</m> enthält, im Regularitätsgebiete überall da verschwinden muß, wo
+                <m>\sum_{k} m_k \mathfrak{N}_k</m> verschwindet. Weiß man aber selbst, daß
+                dies zutrifft (man weiß es, wenn die Verhältnisse der mittleren Bewegungen
+                <m>\mathfrak{N}_1, \ldots, \mathfrak{N}_n</m> konstant sind und keine
+                Gleichung <xref ref="kneser-1921-eq-9" text="custom">(9)</xref> zwischen
+                ihnen gilt), so ist damit für die Existenz eines Integrales <m>\Phi</m> noch
+                wenig gewonnen; denn die Konvergenz der Potenzreihe in <m>\mu</m> mit den so
+                verwickelt gebauten Koeffizienten müßte erst bewiesen werden.
+            </p>
+
+            <p>
+                Immerhin läßt sich das Folgende aussagen. Die Koeffizienten
+                <m>G^{(r)}_{(m)}</m> werden eindeutig bestimmt, bis auf die, bei welchen
+                <m>m_1 = \ldots = m_s = 0</m> ist. Hat man also ein Integral <m>\Phi</m>, so
+                kann man diese Koeffizienten um so kleine Beträge ändern, daß die Konvergenz
+                der Reihe erhalten bleibt, und erhält so ein anderes Integral, das auch für
+                <m>\mu = 0</m> in ein <m>P</m> übergeht.
+            </p>
+
+            <p>
+                Diese Unbestimmtheit kann durch Anwendung der Adiabatenhypothese von P.
+                Ehrenfest<!-- Original: footnote 12 --><fn xml:id="kneser-1921-fn-12"><pubtitle>Ann. d. Phys.</pubtitle> (4), 52 (1916).</fn>
+                behoben werden. Sie lautet bekanntlich:
+            </p>
+
+            <!-- Original: the adiabatic hypothesis, an italic statement without heading or label. -->
+            <p xml:id="kneser-1921-adiabatenhypothese">
+                <em>Quantentheoretisch erlaubte Zustände gehen bei adiabatischer
+                Beeinflussung in quantentheoretische erlaubte Zustände über.</em>
+            </p>
+
+            <p>
+                Setzt man die Existenz der eindeutigen Integrale voraus, so kann man hieraus
+                Folgerungen ziehen, ohne den Begriff <q>adiabatisch</q> zu benutzen, der erst
+                mathematisch zu fassen wäre. Wird nämlich <m>\mu</m> zeitlich
+                <!-- page 300 (PDF 306) -->
+                geändert, geht aber die Bewegung während dessen gemäß den
+                Bewegungsgleichungen vor sich, so ist:
+                <md>
+                    <mrow>\dot{\Phi} = \sum_{l=0}^{\infty} (\mu^l \dot{\Phi}_l + l \mu^{l-1} \dot{\mu} \Phi_l) = \dot{\mu} \sum_{l=0}^{\infty} l \mu^{l-1} \Phi_l.</mrow>
+                </md>
+                Ist nun für <m>\mu = 0</m> die Quantenvorschrift durch <m>P_1 = n_1 h</m>
+                gegeben, so wird man allgemein <m>\Phi = n_1 h</m> verlangen und ansetzen
+                <md>
+                    <mrow>\sum_{l=1}^{\infty} l \mu^{l-1} \Phi_l = 0.</mrow>
+                </md>
+                Ob dies allgemein erfüllt werden kann, ist nicht sicher. Erfüllt werden kann
+                aber die Forderung, daß <m>\dot{\Psi} = 0</m> ist im Mittel für alle Zustände
+                mit den gegebenen Werten <m>P_1, \ldots, P_n</m>, <m>Q_{s+1}, \ldots, Q_n</m>,
+                d. h. daß
+                <md>
+                    <mrow>\int_0^1 \cdots \int_0^1 \dot{\Psi}\, dQ_1 \ldots dQ_s = \frac{d}{dt} \int_0^1 \cdots \int_0^1 \Psi\, dQ_1 \ldots dQ_s = 0</mrow>
+                </md>
+                ist. Setzt man nämlich
+                <md>
+                    <mrow>\Psi = \Phi - \int_0^1 \cdots \int_0^1 \Phi\, dQ_1 \ldots dQ_s,</mrow>
+                </md>
+                so ist die Differenz <m>\Phi - \Psi</m> von den einzigen zeitlich
+                veränderlichen Größen <m>Q_1, \ldots, Q_s</m> unabhängig; <m>\Psi</m> ist
+                ebenfalls ein Integral, wenn man <m>\mu</m> festhält. Bei
+                veränderlichem<!-- The e of "veränderlichem" is damaged on the page and looks like a u (PDF 306). -->
+                <m>\mu</m> dagegen ist offenbar die obige Forderung erfüllt. Stellt man die
+                Reihenentwicklung <xref ref="kneser-1921-eq-10" text="custom">(10)</xref> für
+                <m>\Psi</m> auf, so sieht man, daß die Koeffizienten <m>G^{(r)}_{(m)}</m>
+                dieselben sind wie bei <m>\Phi</m>, bis auf die mit
+                <m>m_1 = m_2 = \ldots = m_s = 0</m>, die sämtlich verschwinden. Gerade diese
+                Koeffizienten waren unbestimmt geblieben und sind nunmehr festgelegt.
+                Dadurch wird die Konvergenz nicht gestört; denn <m>\Psi</m> ist regulär, wenn
+                es <m>\Phi</m> ist.
+            </p>
+
+            <p>
+                Man hat demnach die folgende Quantenvorschrift:
+            </p>
+
+            <!-- Original: an italic statement set in, without heading or label. -->
+            <p xml:id="kneser-1921-vorschrift-schluss">
+                <em>Man bilde die Reihe
+                <xref ref="kneser-1921-eq-10" text="custom">(10)</xref> und die
+                entsprechenden mit <m>P_2, \ldots, P_s</m> statt <m>P_1</m> und setze die
+                unbestimmten Koeffizienten gleich Null. Wenn diese Reihen in einem Gebiete
+                gleichmäßig konvergieren, stellen sie dort Integrale dar. Diese Integrale
+                setze man gleich Vielfachen von <m>h</m>.</em>
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: unnumbered heading "Anhang. Topologische Hilfssätze." (two lines); PreTeXt numbers this section 3 -->
+    <section xml:id="kneser-1921-anhang">
+        <title>Anhang. Topologische Hilfssätze</title>
+
+        <p>
+            Der eine topologische Hilfssatz aus
+            <xref ref="kneser-1921-art-8" text="custom">§ 8</xref> hieß:
+        </p>
+
+        <!-- Original: an italic statement without heading ("Der eine topologische Hilfssatz ... hieß:"). -->
+        <lemma xml:id="kneser-1921-hilfssatz-1">
+            <statement>
+                <p>
+                    Eine geschlossene Fläche, auf der eine überall reguläre Kurvenschar
+                    liegt, ist eine ein- oder zweiseitige Ringfläche.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            Man lege auf der Fläche eine Anzahl <m>q</m> von Kurvenstücken, die
+            <q>Querstücke</q>, die nirgends eine Scharkurve berühren, derart daß jedes
+            <!-- page 301 (PDF 307) -->
+            Stück einer Scharkurve, dessen Länge eine gegebene Schranke überschreitet,
+            mindestens ein Querstück trifft. (Die genauere Beschreibung dieser Konstruktion
+            würde zu weit führen und bietet keine Schwierigkeiten.) Zwei auf einer
+            Scharkurve aufeinander folgende Schnitte mit Querstücken sollen verschiedenen
+            Querstücken angehören; und legt man die Scharkurve durch einen Endpunkt eines
+            Querstücks, so sollen die beiderseits benachbarten Schnitte mit Querstücken nicht
+            an den Enden liegen. Man ziehe von jedem Ende eines Querstücks die Scharkurve
+            nach beiden Seiten bis zum nächsten Schnitte mit einem Querstück und wende auf
+            die durch diese Scharkurvenstücke und die Querstücke bewirkte Einteilung die
+            Eulersche Polyederformel an. Ecken sind die <m>2q</m> Endpunkte der Querstücke
+            und die <m>4q</m> Endpunkte der von dort ausgehenden Scharkurvenstücke. Kanten
+            sind zunächst die <m>q</m> Querstücke. Durch jeden Endpunkt der <m>4q</m>
+            Scharkurvenstücke wird ein Querstück geteilt, die Kantenzahl um 1 vermehrt. Dazu
+            kommen noch die <m>4q</m> Scharkurvenstücke selbst; das macht <m>9q</m> Kanten.
+            An jedem Querstück liegen zunächst zwei Flächen <m>(2q)</m>. Durch jedes
+            Scharkurvenstück wird die Zahl um eins vermehrt; das macht <m>6q</m>. So ist
+            aber jede Fläche doppelt gezählt: es bleiben <m>3q</m>. Die Eulersche Formel
+            ergibt:
+            <md>
+                <mrow>6q - 9q + 3q = 0,</mrow>
+            </md>
+            d. h. die Fläche ist eine ein- oder zweiseitige Ringfläche.
+        </p>
+
+        <p>
+            Der zweite Hilfssatz behauptet die Existenz einer geschlossenen Scharkurve in
+            einer überall regulären Kurvenschar auf einer regulären berandeten Fläche.
+            Vorausgesetzt wird dabei die Existenz einer Scharkurve oder einer Menge von
+            Scharkurven <m>\mathfrak{C}</m>, deren Entfernung vom Rande immer über einer
+            positiven Schranke bleibt und die die folgenden Eigenschaften hat. Nennt man
+            die Punkte <m>P</m> erreichbar, die mit einem Randpunkte durch eine Kurve
+            verbunden werden können, die außer etwa <m>P</m> keinen Punkt oder
+            Häufungspunkt von <m>\mathfrak{C}</m> enthält, so soll sich um jeden inneren
+            Punkt <m>Q</m> der Fläche eine Umgebung <m>\mathfrak{U}</m> (das topologische
+            Bild einer Kreisscheibe <m>\mathfrak{U}'</m>, deren Mittelpunkt <m>Q</m>
+            entspricht) angeben lassen, so daß einer der folgenden Fälle eintritt:
+            <ol marker="1.">
+                <li xml:id="kneser-1921-typus-1">
+                    Kein Punkt von <m>\mathfrak{U}</m> ist erreichbar.
+                </li>
+                <li xml:id="kneser-1921-typus-2">
+                    Jeder Punkt von <m>\mathfrak{U}</m> ist erreichbar; kein Punkt von
+                    <m>\mathfrak{U}</m> gehört zu <m>\mathfrak{C}</m>.
+                </li>
+                <li xml:id="kneser-1921-typus-3">
+                    Jeder Punkt von <m>\mathfrak{U}</m> ist erreichbar; in
+                    <m>\mathfrak{U}</m> gehören zu <m>\mathfrak{C}</m> nur die Punkte des
+                    Scharkurvenstückes durch <m>Q</m>, das einem Durchmesser von
+                    <m>\mathfrak{U}'</m> entspricht.
+                </li>
+                <li xml:id="kneser-1921-typus-4">
+                    Das Scharkurvenstück durch <m>Q</m>, Bild eines Durchmessers von
+                    <m>\mathfrak{U}'</m>, teilt <m>\mathfrak{U}</m> in zwei Teile, deren
+                    einer erreichbar, deren anderer unerreichbar ist.
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            <!-- page 302 (PDF 308) -->
+            Konstruiert man noch zu jedem Randpunkte <m>R</m> eine <q>Halbumgebung</q>,
+            d. h. das topologische Bild eines Halbkreises, dessen Mittelpunkt <m>R</m>,
+            dessen begrenzender Durchmesser einem Stück der Randkurve entspricht und deren
+            sämtliche Punkte erreichbar sind (das geht, nach der ersten Voraussetzung), so
+            läßt sich die Fläche mit endlich vielen dieser Umgebungen
+            <m>\mathfrak{B}_1, \ldots, \mathfrak{B}_r</m> bedecken. Gibt es unerreichbare
+            Punkte, so sei <m>Y</m> ein Grenzpunkt, d. h. gemeinsamer Häufungspunkt
+            erreichbarer und unerreichbarer Punkte. Man sieht leicht, daß jeder Punkt der
+            Scharkurve durch <m>Y</m> auch Grenzpunkt ist. Eine der Umgebungen
+            <m>\mathfrak{B}_1, \ldots, \mathfrak{B}_r</m> enthält <m>Y</m>; sie ist vom
+            Typus <xref ref="kneser-1921-typus-4" text="custom">4</xref> und heiße
+            <m>\mathfrak{B}'</m>. Der Austrittspunkt der Scharkurve durch <m>Y</m> ist in
+            einer weiteren Umgebung <m>\mathfrak{B}''</m> enthalten, die wieder vom Typus
+            <xref ref="kneser-1921-typus-4" text="custom">4</xref> ist. Fährt man so fort,
+            so erhält man eine endliche Anzahl von Umgebungen <m>\mathfrak{B}</m> vom Typus
+            <xref ref="kneser-1921-typus-4" text="custom">4</xref> derart, daß sich die in
+            ihnen liegenden Grenzkurvenstücke überdecken, so daß kein Ende unbedeckt
+            bleibt: man hat eine geschlossene Kurve, die der Schar angehört.
+        </p>
+
+        <p>
+            Sind alle Punkte erreichbar, so nimmt man einen Punkt von <m>\mathfrak{C}</m>.
+            Die ihn enthaltende Umgebung <m>\mathfrak{B}</m> ist vom Typus
+            <xref ref="kneser-1921-typus-3" text="custom">3</xref>. Durch Anwendung
+            desselben Verfahrens auf die Gebiete <m>\mathfrak{B}</m> vom Typus
+            <xref ref="kneser-1921-typus-3" text="custom">3</xref> erhält man wieder eine
+            geschlossene Scharkurve.
+        </p>
+
+        <!-- Date line as printed, set at the foot of the article: "(Eingegangen am 22. 7. 1921.)" -->
+        <p>
+            (Eingegangen am 22. 7. 1921.)
+        </p>
+    </section>
 </chapter>
