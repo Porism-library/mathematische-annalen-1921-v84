@@ -156,9 +156,8 @@
             <md xml:id="hilb-1921-2-eq-11" number="yes">
                 \Phi(x, \zeta) = \sum_{i=n+1}^{\infty} \sum_{k=1}^{\infty} \frac{\varphi_{ik}\, q^{k-1}}{q^{i-1}}\, x_i \zeta_k
             </md>
-            besitzt, so daß
+            besitzt, so daß<fn xml:id="hilb-1921-2-reading-1">The original prints <m>x_i y_k</m>, perhaps a misprint for <m>x_i y_l</m>. Composing <xref ref="hilb-1921-2-eq-11"/> with <xref ref="hilb-1921-2-eq-10"/> gives the factor <m>x_i y_l</m>, which the summation over <m>l</m> and the conditions <xref ref="hilb-1921-2-eq-13"/> require. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/20" visual="the question on GitHub">See the question on GitHub</url></fn>
             <!-- Original: (12) -->
-            <!-- As printed: x_i y_k in the middle term; the product of (11) and (10) gives x_i y_l. -->
             <md xml:id="hilb-1921-2-eq-12" number="yes">
                 \Phi(x, \zeta) A_n(\zeta, y) = \sum_{i=n+1}^{\infty} \sum_{k=1}^{\infty} \sum_{l=n+1}^{\infty} \varphi_{ik}\, a_{l-k+1} \frac{q^{l-1}}{q^{i-1}}\, x_i y_k = \sum_{i=n+1}^{\infty} x_i y_i,
             </md>
@@ -403,7 +402,7 @@
             <m>f(x) \equiv 0</m>, so ist <m>\Gamma</m> homogen und
             <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref> besitzt entsprechend den
             mindestens <m>n - p</m> und höchstens <m>n</m> Lösungssystemen des jetzt homogenen
-            Gleichungssytems<!-- As printed: "Gleichungssytems", for "Gleichungssystems" (PDF 55). -->
+            Gleichungssystems<fn xml:id="hilb-1921-2-corrected-1">The original prints <q>Gleichungssytems</q>, an apparent typo.</fn>
             <m>\Gamma</m> mindestens <m>n - p</m>, höchstens <m>n</m> Integrale der Klasse
             <m>q</m>.
         </p>
@@ -606,9 +605,8 @@
             </md>
             ab, die alle die Bedingungen (<m>\alpha</m>) erfüllende, für <m>|z| \leqq q</m>
             reguläre Integrale haben. Entsprechend
-            <xref ref="hilb-1921-2-eq-38" text="custom">(38)</xref> erhält man
+            <xref ref="hilb-1921-2-eq-38" text="custom">(38)</xref> erhält man<fn xml:id="hilb-1921-2-reading-2">The original prints <m>H_{k1} \xi_1 + H_{k2} \xi_2 + H_{ks} \xi_s + \xi_{s+k+1} = 0</m>, perhaps a misprint for <m>H_{k1} \xi_1 + H_{k2} \xi_2 + \ldots + H_{ks} \xi_s + \xi_{s+k+1} = 0</m>. The equation comes from <xref ref="hilb-1921-2-eq-41"/>, whose right side runs through all <m>s</m> coefficients <m>H_{k1}, \ldots, H_{ks}</m>, as in the parallel <xref ref="hilb-1921-2-eq-38"/>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/20" visual="the question on GitHub">See the question on GitHub</url></fn>
             <!-- Original: (42) -->
-            <!-- As printed: no "+ ... +" between H_{k2} xi_2 and H_{ks} xi_s, unlike (38). -->
             <md xml:id="hilb-1921-2-eq-42" number="yes">
                 H_{k1} \xi_1 + H_{k2} \xi_2 + H_{ks} \xi_s + \xi_{s+k+1} = 0 \qquad (k = 0, 1, 2, \ldots),
             </md>

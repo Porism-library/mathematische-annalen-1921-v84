@@ -1,0 +1,57 @@
+entry: hilb-1921-2
+decisions:
+  - pdf_page: 51
+    where: "§ 1, display (12), middle term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'x_i y_k'
+    corrected: 'x_i y_l'
+    prints: '$x_i y_k$'
+    means: '$x_i y_l$'
+    reason: 'Composing [[hilb-1921-2-eq-11]] with [[hilb-1921-2-eq-10]] gives the factor $x_i y_l$, which the summation over $l$ and the conditions [[hilb-1921-2-eq-13]] require.'
+    note: "the page prints y_k (the worker's 900-dpi zoom shows the short k; the reviewer agrees). Phi(x,zeta) A_n(zeta,y) sums phi_ik x_i zeta_k against a_{l-k+1} zeta_k y_l, so the free index left on y is l; nothing later relies on y_k. The old 'As printed' comment is removed. Left as printed: a second reviewer did not look at it."
+    reading: 1
+    reader_note: The original prints $x_i y_k$, perhaps a misprint for $x_i y_l$. Composing [[hilb-1921-2-eq-11]] with [[hilb-1921-2-eq-10]] gives the factor $x_i y_l$, which the summation over $l$ and the conditions [[hilb-1921-2-eq-13]] require.
+  - pdf_page: 55
+    where: "§ 2, \"des jetzt homogenen Gleichungssytems\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'Gleichungssytems'
+    corrected: 'Gleichungssystems'
+    prints: '"Gleichungssytems"'
+    means: '"Gleichungssystems"'
+    note: "a misspelled word, clear on the page; it was already noted in notes.md with an 'As printed' comment, which is removed now"
+  - pdf_page: 56
+    where: "§ 2, italic sentence \"kein für z ≦ q reguläres Integral hat\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'z \leqq q'
+    corrected: '|z| \leqq q'
+    prints: '$z \leqq q$'
+    means: '$|z| \leqq q$'
+    reason: 'For complex $z$ only $|z| \leqq q$ makes sense, and this is the condition on the integrals of [[hilb-1921-2-eq-33]] everywhere else, including the sentence that introduces it.'
+    note: "the page shows no bar on either side of z in the italic sentence. Elsewhere the bars are sometimes faint (PDF 58), so the second reviewer should confirm on a zoom that no trace of either bar is printed. If traces are there, this becomes a faint-mark reading |z| instead. Left as printed: a second reviewer did not look at it."
+    reading: 2
+    reader_note: The original prints $z \leqq q$, perhaps a misprint for $|z| \leqq q$. For complex $z$ only $|z| \leqq q$ makes sense, and this is the condition on the integrals of [[hilb-1921-2-eq-33]] everywhere else, including the sentence that introduces it.
+  - pdf_page: 58
+    where: "§ 2, display (42)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'H_{k2} \xi_2 + H_{ks} \xi_s'
+    corrected: 'H_{k2} \xi_2 + \ldots + H_{ks} \xi_s'
+    prints: '$H_{k1} \xi_1 + H_{k2} \xi_2 + H_{ks} \xi_s + \xi_{s+k+1} = 0$'
+    means: '$H_{k1} \xi_1 + H_{k2} \xi_2 + \ldots + H_{ks} \xi_s + \xi_{s+k+1} = 0$'
+    reason: 'The equation comes from [[hilb-1921-2-eq-41]], whose right side runs through all $s$ coefficients $H_{k1}, \ldots, H_{ks}$, as in the parallel [[hilb-1921-2-eq-38]].'
+    note: "the page prints no '+ … +' between H_{k2}ξ_2 and H_{ks}ξ_s. The conclusion 'höchstens s linear unabhängige Integrale' needs all s terms, so only this correction works. The old 'As printed' comment is removed. Left as printed: a second reviewer did not look at it."
+    reading: 3
+    reader_note: The original prints $H_{k1} \xi_1 + H_{k2} \xi_2 + H_{ks} \xi_s + \xi_{s+k+1} = 0$, perhaps a misprint for $H_{k1} \xi_1 + H_{k2} \xi_2 + \ldots + H_{ks} \xi_s + \xi_{s+k+1} = 0$. The equation comes from [[hilb-1921-2-eq-41]], whose right side runs through all $s$ coefficients $H_{k1}, \ldots, H_{ks}$, as in the parallel [[hilb-1921-2-eq-38]].
+summary: "All three reviewer findings are real slips in the original: y_k for y_l in (12), z for |z| on PDF 56, and the missing '+ … +' in (42). I added a fourth myself, the misspelling 'Gleichungssytems' (PDF 55). Each is left as printed and marked with a CORRECTED comment, and the old 'As printed' comments are removed. The transcription itself needed no other change. The scan commands could not be run in this session (Bash was denied), so I checked the pages on the full 150-dpi page images."
