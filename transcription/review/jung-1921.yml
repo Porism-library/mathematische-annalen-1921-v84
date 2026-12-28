@@ -1,0 +1,160 @@
+entry: jung-1921
+decisions:
+  - pdf_page: 169
+    where: "every \\sim in the entry (first at § 1, 'äquivalent (∼)')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints the ordinary tilde-shaped equivalence sign ∼ (zoomed at § 1); \\sim is its standard form and nothing else could be meant. The conventions simply do not list it; no new rule is needed to read it."
+
+  - pdf_page: 169
+    where: "§ 1, italic statement 'daß sich jede Funktion aus R ... zerlegen läßt'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'jede Funktion aus <m>R</m>'
+    corrected: 'jede Funktion aus <m>T</m>'
+    prints: '"jede Funktion aus $R$"'
+    means: '"jede Funktion aus $T$"'
+    reason: 'In the sentence before, $R$ names a single function of the field $T$; the theorem is about every function of $T$.'
+    note: "zoom shows a clear italic R; R is one function 'aus T' two lines above, and the unique factorisation theorem concerns the field T (restated as 'jede Funktion aus T' at the start of § 5). The old 'As printed' comment is removed. Left as printed: PreTeXt allows no note there."
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 173
+    where: "§ 3, display (8)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: 'v = (c_1 l_1 + d_1 + c_1 \mu).'
+    corrected: 'v = (c_1 l_1 + d_1 + c_1 \mu) \lambda.'
+    prints: '$v = (c_1 l_1 + d_1 + c_1 \mu)$'
+    means: '$v = (c_1 l_1 + d_1 + c_1 \mu) \lambda$'
+    reason: 'Substituting $u_1 = \lambda$, $v_1 = l_1 + \mu$ from (7) into $v = c_1 u'' + d_1 v''$ of [[jung-1921-eq-6]] gives the factor $\lambda$, as in the first equation of (8).'
+    note: "zoom shows no λ after the second bracket; v = c_1 u_1 v_1 + d_1 u_1 = λ(c_1 l_1 + d_1 + c_1 μ) from (6), (7). The old 'As printed' comment is removed."
+
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 177
+    where: "§ 5, first paragraph, 'nennen wir eine Kurve'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "'Kurve' is upright on the page (zoomed); the <em> is removed."
+
+  - pdf_page: 179
+    where: "§ 5, display du dv = ∂(u,v)/∂(u,μ) · ∂(u,μ)/∂(λ,μ) dλ dμ = …"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\left\{\alpha_\nu \frac{d a_\nu}{d\mu} u^{\alpha_\nu} + \cdots\right\}'
+    corrected: '\left\{\frac{d a_\nu}{d\mu} u^{\alpha_\nu} + \cdots\right\}'
+    prints: '$\alpha_\nu \frac{d a_\nu}{d\mu} u^{\alpha_\nu}$'
+    means: '$\frac{d a_\nu}{d\mu} u^{\alpha_\nu}$'
+    reason: 'The factor is $\partial(u, v)/\partial(u, \mu) = \partial v/\partial\mu$ at fixed $u$, which by [[jung-1921-eq-20]] has leading term $(d a_\nu/d\mu) u^{\alpha_\nu}$ with no factor $\alpha_\nu$.'
+    note: "zoom shows α_ν clearly before da_ν/dμ. Differentiating v = a_1 u^{α_1} + ⋯ + a_ν(μ) u^{α_ν} + ⋯ in μ at fixed u gives no α_ν. The stray constant does not affect the divisibility argument that follows, so nothing later depends on it. The second reviewer should confirm; if they judge it the author's own slip, leave it as printed. Left as printed: a second reviewer is not certain of the correction (The page clearly prints alpha_nu (fish-shaped, unlike the a in a_nu). d(u,v)/d(u,mu) = dv/dmu at fixed u = (da_nu/dmu) u^{alpha_nu} + ..., with no factor alpha_nu (that factor would come from differentiating in u). But it is only a constant factor, the conclusion (divisibility by lambda^{beta''-1} u^{alpha_nu}) is unaffected, and a whole extra symbol looks more like the author's slip than a compositor's, so I am not certain it is a misprint to be corrected)."
+
+    reading: 6
+    reader_note: The original prints $\alpha_\nu \frac{d a_\nu}{d\mu} u^{\alpha_\nu}$, perhaps a misprint for $\frac{d a_\nu}{d\mu} u^{\alpha_\nu}$. The factor is $\partial(u, v)/\partial(u, \mu) = \partial v/\partial\mu$ at fixed $u$, which by [[jung-1921-eq-20]] has leading term $(d a_\nu/d\mu) u^{\alpha_\nu}$ with no factor $\alpha_\nu$.
+  - pdf_page: 181
+    where: "§ 6, line before display (32): 'so oft auf- aufnehmen'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'so oft aufaufnehmen'
+    corrected: 'so oft aufnehmen'
+    prints: '"aufaufnehmen"'
+    means: '"aufnehmen"'
+    note: "the page has 'auf-' at the line end and 'aufnehmen' on the next line (zoomed). The old 'As printed' comment is removed; the text now stands as one word 'aufaufnehmen', as printed."
+
+  - pdf_page: 186
+    where: "§ 8, sentence before (57): 'Ist 𝔓_k(τ_k) der Primteiler, der der Primkurve P_k(τ_k) entspricht'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "the full-size photograph (zoom p186-primteiler-photo) shows plainly 'Ist 𝔓_k(τ_k) der Primteiler, der der Primkurve P_k(τ_k) entspricht': the first letter is the same Fraktur 𝔓 as in (57) and (58) (p186-eq57-58-photo, p186-eq58-fraktur-photo2), the second the same italic P that the same page calls 'Primteiler P_l(τ_l') und P_k(τ_k'')' (p186-primteiler-italicP-photo2). So the print is certain and the transcription matches it; the photograph cannot say whether the wording is a slip. That rests on the mathematics and usage only: throughout the article Fraktur 𝔓 is the Primkurve and italic P the Primteiler (§ 4, § 7, and on this page), and (57) uses them so; the two nouns are swapped here. The mend is not unique (swap the nouns with their articles, or swap the symbols), and it may be the author's wording, so the text is kept as printed. Decide whether a reader note is enough or the wording should be corrected."
+    reading: 1
+    reader_note: 'The original calls $\mathfrak{P}_k(\tau_k)$ the Primteiler and $P_k(\tau_k)$ the Primkurve. Elsewhere in the article, and in (57), the Fraktur letter is the Primkurve and the italic letter the Primteiler, so the two words appear to be interchanged.'
+
+  - pdf_page: 196
+    where: "§ 10, definition of h_2: 'indem man überall +1 statt −1 schreibt'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "the full-size photograph (zoom p196-statt-photo) shows plainly '+ 1 statt − 1': the first sign has a full vertical stroke like the plus signs of (162) on PDF 206 (p206-plus-162-photo), the second is a bare bar like the minus in 'nur Nullen oder − 1' and 'die Zahl − 1 steht' on the same page (p196-minus1-line1-photo, p196-minus1-steht-photo). So the print is certain and the transcription matches it; whether it is a slip rests on the mathematics alone, not on the photograph. g_2 has +1 off the diagonal and its reciprocal h_2 has −1 there (compare h_1: 'die Einsen außerhalb der Diagonale durch −1 ersetzt'), so the sense is '−1 statt +1'. Both numbers would have to change and it may be the author's phrasing, so it is kept as printed. Decide whether to correct it."
+    reading: 2
+    reader_note: 'The original says that $h_2$ arises from $g_2$ by writing $+1$ instead of $-1$. Since $g_2$ has entries $+1$ off the diagonal and $h_2$ is its reciprocal, the sense appears to be the reverse: $-1$ instead of $+1$, as for $h_1$ above.'
+
+  - pdf_page: 197
+    where: "§ 10, after (115): 'Ferner ist (113) auch die i-te Kolonne von ḡ_1.'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'Ferner ist <xref ref="jung-1921-eq-113" text="custom">(113)</xref>'
+    corrected: 'Ferner ist <xref ref="jung-1921-eq-114" text="custom">(114)</xref>'
+    prints: '"(113)"'
+    means: '"(114)"'
+    reason: 'The $i$-th column of $\bar{g}_1$ is the $i$-th row [[jung-1921-eq-114]] of $g_1$, and the next sentence multiplies the rows (114) and (115); (113) defines the $c^{(k)}$.'
+    note: "zoom shows '(113)' clearly. Only (114) is a row of g_1; the xref target changes with the number. Left as printed: the correction changes markup, not only what is printed."
+
+    reading: 4
+    reader_note: The original prints "(113)", perhaps a misprint for "(114)". The $i$-th column of $\bar{g}_1$ is the $i$-th row [[jung-1921-eq-114]] of $g_1$, and the next sentence multiplies the rows (114) and (115); (113) defines the $c^{(k)}$.
+  - pdf_page: 198
+    where: "§ 10, 'Es ist daher die k-Spalte von h_{ϱ-k+1}'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '<m>k</m>-Spalte'
+    corrected: '<m>k</m>-te Spalte'
+    prints: '"$k$-Spalte"'
+    means: '"$k$-te Spalte"'
+    note: "zoom shows 'k-Spalte'; the sentence before has 'k-te Spalte' and 'k-ten Spalte'. The old 'As printed' comment is removed."
+
+  - pdf_page: 199
+    where: "§ 11, display (131)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: "A' = l_1' A_1' + l_2' A_2' + \\cdots + l_\\sigma' A_\\sigma'"
+    corrected: "A' = l_1' A_1 + l_2' A_2 + \\cdots + l_\\sigma' A_\\sigma"
+    prints: "$A' = l_1' A_1' + \\cdots + l_\\sigma' A_\\sigma'$"
+    means: "$A' = l_1' A_1 + \\cdots + l_\\sigma' A_\\sigma$"
+    reason: "$A'$ is the member of the system [[jung-1921-eq-127]] with parameters $l_i'$ (as said again in § 12), and $A' = \\mathfrak{A}' s A$ beside it needs the same $A_i = \\mathfrak{A}_i s A$ of [[jung-1921-eq-129]]; no $A_i'$ is defined."
+    note: "300-dpi zoom shows the primes on A_1, A_2, A_σ plainly. A_i' is never defined; § 12 (PDF 203) says A' is 'derjenige Divisor A, wo die l_i durch l_i' ersetzt sind'. The old comment on the primes is removed. Left as printed: a second reviewer is not certain of the correction (A' must be a second curve of the same pencil <A> (text: 'zwei beliebige Kurven der Schar', n_0 = (A,A')_0, and A' = A' s A with the same s A), so A' = sum l_i' A_i with the A_i of (127); the A_i' are never defined. But the page puts the prime consistently on all three A_i', which suggests the author's own notation slip rather than a printing error, and the fix needs three changes; not certain)."
+
+    reading: 7
+    reader_note: The original prints $A' = l_1' A_1' + \cdots + l_\sigma' A_\sigma'$, perhaps a misprint for $A' = l_1' A_1 + \cdots + l_\sigma' A_\sigma$. $A'$ is the member of the system [[jung-1921-eq-127]] with parameters $l_i'$ (as said again in § 12), and $A' = \mathfrak{A}' s A$ beside it needs the same $A_i = \mathfrak{A}_i s A$ of [[jung-1921-eq-129]]; no $A_i'$ is defined.
+  - pdf_page: 205
+    where: "§ 12, line before the display (P, Q)_0 = …: 'Nach (47), Nr. 7 wird'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'Nach <xref ref="jung-1921-eq-47" text="custom">(47)</xref>, Nr.'
+    corrected: 'Nach <xref ref="jung-1921-eq-45" text="custom">(45)</xref>, Nr.'
+    prints: '"Nach (47), Nr. 7"'
+    means: '"Nach (45), Nr. 7"'
+    reason: 'The formula that follows, $(P, Q)_0 = (\mathfrak{P}, \mathfrak{Q})_0 - (s P, s Q)$, is [[jung-1921-eq-45]]; (47) concerns $\sigma_P$ and was cited correctly a few lines earlier.'
+    note: "zoom shows '(47)'. The phrase repeats the earlier 'Nach (47), Nr. 7' used for 2d_0; the display here is (45). The marker stands after 'Nr. 7' so that the printed string is unique. The old 'As printed' comment is removed. Left as printed: the correction changes markup, not only what is printed."
+
+    reading: 5
+    reader_note: The original prints "Nach (47), Nr. 7", perhaps a misprint for "Nach (45), Nr. 7". The formula that follows, $(P, Q)_0 = (\mathfrak{P}, \mathfrak{Q})_0 - (s P, s Q)$, is [[jung-1921-eq-45]]; (47) concerns $\sigma_P$ and was cited correctly a few lines earlier.
+  - pdf_page: 206
+    where: "§ 12, italic statement after (163): 'definierte Primteiler zweiter Stufe 𝔅^{(1)}'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "the full-size photograph (zoom p206-stufe-photo) shows plainly the italic 'zweiter Stufe' in the statement, and the upright 'Primteiler zweiter Art' two lines below in the proof (p206-art-photo); neither word is damaged. So the print is certain and the transcription matches it; whether 'Stufe' is a slip rests on the sense alone, not on the photograph. The proof right after says 'es bleibe 𝔅^{(1)} Primteiler zweiter Art', and 'zweiter Stufe' names the primes of a field P (§ 6). It is a one-word slip if anything, but possibly the author's, so it is kept as printed (with its existing comment). Decide whether to correct it to 'zweiter Art'."
+    reading: 3
+    reader_note: 'The original calls the Primteiler defined by (163) one "zweiter Stufe". The proof that follows treats it as a Primteiler "zweiter Art", which seems to be meant; "zweiter Stufe" is the article''s term for the primes of a curve.'
+summary: "Twelve claude findings and one checks finding settled on the page. One transcription error fixed (an added emphasis on 'Kurve'). The ∼ check was rejected. Eight slips of the original are marked for correction: 'aus R', the missing λ in (8), the stray α_ν on PDF 179, 'aufaufnehmen', (113)→(114), 'k-Spalte', the primes on A_i in (131), and (47)→(45). Three wording doubts (Primteiler/Primkurve swapped, '+1 statt −1', 'zweiter Stufe') are left as printed, as questions with reader notes; the archive's full-size photographs of PDF 186, 196 and 206 confirm that each is printed exactly so, which leaves only whether to correct the wording."
