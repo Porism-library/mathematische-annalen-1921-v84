@@ -1,8 +1,990 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bessel-hagen-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Erhaltungssätze der Elektrodynamik</title>
+    <!-- Byline as printed: "Von Erich Bessel-Hagen in Göttingen." -->
     <author>Erich Bessel-Hagen</author>
-    <p>
-        Not yet transcribed (printed pages 258-276).
-    </p>
+
+    <introduction>
+        <!-- page 258 (PDF 264) -->
+        <p>
+            Bei Gelegenheit eines Kolloquiums, das Herr Geheimrat F. Klein im
+            Wintersemester 1920 über mathematische Fragen zu den Relativitätstheorien
+            der Physiker abhielt, äußerte er den Wunsch, es möchten doch die vor etwa
+            zwei Jahren von Fräulein Emmy Noether aufgestellten Sätze über invariante
+            Variationsprobleme<!-- Original: footnote 1 --><fn xml:id="bessel-hagen-1921-fn-1"><pubtitle>Göttinger Nachrichten</pubtitle> 1918, S. 235 ff., im folgenden kurz zitiert mit E. Noether. Siehe auch Felix Klein, <pubtitle>Ges. math. Abhandl.</pubtitle> 1, S. 585. Berlin 1921.</fn>
+            auf die Maxwellschen Gleichungen angewandt werden. Der Inhalt dieser Sätze ist
+            kurz gesagt der, daß aus der Invarianz eines Variationsproblems gegenüber einer
+            kontinuierlichen Transformationsgruppe eine Anzahl von Relationen folgt, die
+            vermöge der Differentialgleichungen des Problems identisch erfüllt sind und im
+            Falle <em>einer</em> unabhängigen Veränderlichen erste Integrale desselben
+            darstellen. Im Falle einer endlichen Gruppe haben diese Beziehungen die Form der
+            von den Physikern so genannten <q>Erhaltungssätze</q>.
+        </p>
+
+        <p>
+            Die Maxwellschen Gleichungen sind nun, wie allgemein bekannt, invariant
+            gegenüber einer endlichen zehngliedrigen Gruppe, der sogenannten Lorentzgruppe,
+            die aus den reellen <q>Bewegungen</q> des vierdimensionalen
+            <m>x, y, z, t</m>-Raumes besteht, wobei der Maßbestimmung der im Unendlichen
+            gelegene Teil des Gebildes
+            <!-- As printed: the exponent of c is a 4 (zoomed at 600 dpi, PDF 264); c^2 is meant, as in c^2 dt^2 on the next page. -->
+            <md>
+                x^2 + y^2 + z^2 - c^4 t^2 = 0
+            </md>
+            zugrunde gelegt ist. Im Jahre 1909 entdeckte aber
+            H. Bateman<!-- Original: footnote 2 --><fn xml:id="bessel-hagen-1921-fn-2"><pubtitle>Proc. London Math. Soc.</pubtitle> (2), 8, S. 228 ff. Im gleichen und im vorhergehenden Bande dieser Zeitschr. finden sich weitere Untersuchungen von Bateman und Cunningham über die Bedeutung unserer <m>\mathfrak{G}_{15}</m> für die Physik. Siehe auch F. Klein, <pubtitle>Ges. math. Abhandl.</pubtitle> 1, S. 552.</fn>,
+            daß die Maxwellschen Gleichungen gegenüber einer viel umfassenderen Gruppe
+            <!-- page 259 (PDF 265) -->
+            von Transformationen invariant sind, nämlich der Gruppe aller derjenigen,
+            welche die Gleichung
+            <md>
+                dx^2 + dy^2 + dz^2 - c^2\, dt^2 = 0
+            </md>
+            ungeändert lassen und den Richtungssinn der vierdimensionalen Figuren nicht
+            umkehren<!-- Original: footnote 3 --><fn xml:id="bessel-hagen-1921-fn-3">Bateman nennt diese <q>spherical wave transformations</q>.</fn>.
+            Schreibt man <m>x_1, x_2, x_3, x_4</m> statt <m>x, y, z, ict</m>, so stimmt
+            diese Gruppe, abgesehen von der Realität der Parameter, mit der größten in der
+            15 gliedrigen Gruppe der Transformationen durch reziproke Radien, der sogenannten
+            konformen Gruppe<!-- Original: footnote 4 --><fn xml:id="bessel-hagen-1921-fn-4">Näheres über die konforme Gruppe zu finden in S. Lie und G. Scheffers, <pubtitle>Geometrie der Berührungstransformationen</pubtitle>, Leipzig 1896, 1, Kap. 10, §§ 1 und 2, S. 441 ff.</fn>
+            im <m>R_4</m>, enthaltenen Untergruppe überein. Da nun, wie schon
+            J. L. Larmor<!-- Original: footnote 5 --><fn xml:id="bessel-hagen-1921-fn-5"><pubtitle>Aether and matter</pubtitle>, Cambridge 1900, § 50, S. 83 ff. Siehe auch F. Klein, <pubtitle>Seminarvorträge über die Entwicklung der Mathematik im neunzehnten Jahrhundert</pubtitle>, Kap. X, B. II, § 4 (1917). (Eine Ausarbeitung dieser Vorträge ist in Abschriften bei zahlreichen mathematischen Universitätsinstituten vorhanden.)</fn>
+            bemerkt hat, die Maxwellschen Gleichungen aus einem Variationsproblem gewonnen
+            werden können, und da auch dieses, wie weiter unten gezeigt wird, gegenüber der
+            genannten <m>\mathfrak{G}_{15}</m> invariant ist, müssen die E. Noetherschen
+            Sätze uns fünfzehn linear unabhängige elektrodynamische Erhaltungssätze liefern.
+            Diese wirklich aufzustellen, ist Zweck der vorliegenden Note.
+        </p>
+
+        <p>
+            Die ersten sieben von ihnen (vgl. Formeln
+            <xref ref="bessel-hagen-1921-eq-27" text="custom">27 <m>\mathrm{a}_r</m>, <m>\mathrm{a}_z</m> und <m>\mathrm{b}_r</m></xref>)
+            sind nichts anderes, als die wohlbekannten Sätze von der Erhaltung der Energie,
+            des Impulses und des Drehimpulses<!-- Original: footnote 6 --><fn xml:id="bessel-hagen-1921-fn-6">Siehe etwa M. v. Laue, <pubtitle>Die Relativitätstheorie</pubtitle> 1, 4. Aufl., Braunschweig 1921, § 15 b<ndash/>e.</fn>;
+            ich brauche daher auf ihre Deutung nicht näher einzugehen. Die drei folgenden
+            (<xref ref="bessel-hagen-1921-eq-27bz" text="custom">27 <m>\mathrm{b}_z</m></xref>)
+            bilden eine genaue Analogie zu den zweiten Schwerpunktssätzen der klassischen
+            Mechanik und wurden für die <em>elektrodynamischen</em> Erscheinungen meines
+            Wissens zum ersten Male von A. Einstein<!-- Original: footnote 7 --><fn xml:id="bessel-hagen-1921-fn-7"><pubtitle>Ann. d. Phys.</pubtitle> (4), 20 (1906), S. 627 ff.</fn>
+            durch formale Integration aus den Maxwellschen Gleichungen gewonnen. Einstein
+            behauptete a. a. O. ihre Gültigkeit nur in erster Annäherung, weil ihm damals
+            anscheinend die Anpassung der Dynamik an die Relativitätstheorie der
+            Lorentzgruppe noch unbekannt war. Für die <em>Mechanik der Kontinua</em> im Sinne
+            der Relativitätstheorie hat G. Herglotz<!-- Original: footnote 8 --><fn xml:id="bessel-hagen-1921-fn-8"><pubtitle>Ann. d. Phys.</pubtitle> (4), 36 (1911), S. 493 ff. Vgl. insbes. die Formeln 96′ auf S. 513.</fn>
+            die entsprechenden Formeln aufgestellt (übrigens genau auf dem gleichen Wege,
+            wie es hier geschieht) und auch ausdrücklich als Schwerpunktssätze gedeutet. Die
+            fünf übrigen Formeln
+            (<xref ref="bessel-hagen-1921-eq-27cd" text="custom">27 c, <m>\mathrm{d}_r</m> und <m>\mathrm{d}_z</m></xref>)
+            <!-- page 260 (PDF 266) -->
+            sind meines Wissens neu. Inwieweit sie den Zwecken der Physiker dienlich sein
+            können, muß die Zukunft entscheiden.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1 -->
+    <section xml:id="bessel-hagen-1921-section-noethersche-saetze">
+        <title>Die E. Noetherschen Sätze</title>
+
+        <p>
+            Zuerst gebe ich die beiden E. Noetherschen Sätze an, und zwar in einer etwas
+            allgemeineren Fassung als sie in der zitierten Note stehen. Ich verdanke diese
+            einer mündlichen Mitteilung von Fräulein Emmy Noether selbst. Vorgelegt sei ein
+            Integral
+            <!-- Original: (1) -->
+            <md xml:id="bessel-hagen-1921-eq-1" number="yes">
+                I_x = \int \cdots \int f\left(x, u, \frac{\partial u}{\partial x}, \frac{\partial^2 u}{\partial x^2}, \ldots\right) dx,
+            </md>
+            erstreckt über ein beliebiges reelles Gebiet der Veränderlichen
+            <m>x_1, x_2, \ldots, x_n</m>.
+            <m>u, \frac{\partial u}{\partial x}, \frac{\partial^2 u}{\partial x^2}, \ldots</m>
+            sind hierin Abkürzungen für <m>\mu</m> reelle Funktionen der
+            <m>x_1, \ldots x_n</m> und deren partielle
+            Ableitungen<!-- Original: footnote 9 --><fn xml:id="bessel-hagen-1921-fn-9">Über die Zulässigkeit komplexer Größen vgl. E. Noether. S. 237, Fußnote 3.</fn>,
+            <m>dx</m> steht kurz für <m>dx_1\, dx_2 \ldots dx_n</m>. Durch eine eindeutige
+            und eindeutig umkehrbare Variablentransformation
+            <!-- Original: (2) -->
+            <md xml:id="bessel-hagen-1921-eq-2" number="yes">
+                \left\{\begin{array}{ll}
+                y_i = A_i\left(x, u, \frac{\partial u}{\partial x}, \ldots\right) \amp [i = 1, 2, \ldots, n], \\
+                v_\varrho(y) = B_\varrho\left(x, u, \frac{\partial u}{\partial x}, \ldots\right) \amp [\varrho = 1, 2, \ldots, \mu]
+                \end{array}\right.
+            </md>
+            <!-- As printed: "Erweitungen" (for "Erweiterungen"), PDF 266. -->
+            und ihre Erweitungen für die Transformation der Ableitungen
+            <m>\frac{\partial v}{\partial y}, \frac{\partial^2 v}{\partial y^2}, \ldots</m>
+            geht <xref ref="bessel-hagen-1921-eq-1" text="custom">(1)</xref> über in
+            <md>
+                I_y = \int \cdots \int \bar{f}\left(y, v, \frac{\partial v}{\partial y}, \frac{\partial^2 v}{\partial y^2}, \ldots\right) dy,
+            </md>
+            wo das Integral über das dem <m>x</m>-Gebiet in
+            <xref ref="bessel-hagen-1921-eq-1" text="custom">(1)</xref> entsprechende
+            <m>y</m>-Gebiet zu erstrecken ist. Ist insbesondere die Funktion <m>\bar{f}</m>
+            mit der Funktion <m>f</m> identisch, so heißt <m>I</m> invariant gegenüber der
+            Transformation <xref ref="bessel-hagen-1921-eq-2" text="custom">(2)</xref>.
+        </p>
+
+        <p>
+            Wir betrachten jetzt eine kontinuierliche Gruppe von Transformationen
+            <xref ref="bessel-hagen-1921-eq-2" text="custom">(2)</xref> und nehmen an, daß die
+            Parameter <m>\varepsilon_1, \varepsilon_2, \ldots, \varepsilon_\varrho</m> im Falle
+            einer endlichen Gruppe <m>\mathfrak{G}_\varrho</m>, bzw. die willkürlichen
+            Funktionen <m>p^{(1)}(x), p^{(2)}(x), \ldots, p^{(\varrho)}(x)</m> im Falle einer
+            unendlichen Gruppe <m>\mathfrak{G}_{\infty\varrho}</m> so gewählt sind, daß der
+            identischen Transformation die Werte <m>\varepsilon = 0</m> bzw. die Funktionen
+            <m>p(x) \equiv 0</m>, <m>\frac{\partial p(x)}{\partial x} \equiv 0, \ldots</m>
+            entsprechen. Dann erhalten die Transformationsformeln
+            <xref ref="bessel-hagen-1921-eq-2" text="custom">(2)</xref> die Gestalt
+            <!-- Original: (3) -->
+            <md xml:id="bessel-hagen-1921-eq-3" number="yes">
+                \left\{\begin{array}{ll}
+                y_i = x_i + \Delta x_i + \ldots \amp [i = 1, 2, \ldots, n], \\
+                v_\varrho(y) = u_\varrho + \Delta u_\varrho + \ldots \amp [\varrho = 1, 2, \ldots, \mu],
+                \end{array}\right.
+            </md>
+            und es ist erlaubt anzunehmen, daß die <m>\Delta x_i</m>, <m>\Delta u_\varrho</m>
+            in den <m>\varepsilon</m> bzw. den <m>p</m>
+            <!-- page 261 (PDF 267) -->
+            und ihren Ableitungen linear
+            sind<!-- Original: footnote 10 --><fn xml:id="bessel-hagen-1921-fn-10">Vgl. E. Noether, S. 244 unten und S. 246, Anfang von § 4.</fn>.
+            Brechen wir die rechten Seiten in
+            <xref ref="bessel-hagen-1921-eq-3" text="custom">(3)</xref> mit diesen linearen
+            Gliedern ab, so heißen die entstehenden Transformationen nach Lie bekanntlich
+            infinitesimale. Die Invarianz des Integrals <m>I</m> gegenüber einer
+            infinitesimalen Transformation bedeutet dementsprechend, daß sich <m>\bar{f}</m>
+            von <m>f</m> nur um Glieder unterscheidet, die in den <m>\varepsilon</m> bzw. den
+            <m>p, \frac{\partial p}{\partial x}, \ldots</m> mindestens von der zweiten Ordnung
+            sind.
+        </p>
+
+        <p>
+            Unter einer Divergenz sei ein Ausdruck der Form verstanden
+            <md>
+                \operatorname{Div} A = \frac{\partial A_1}{\partial x_1} + \frac{\partial A_2}{\partial x_2} + \ldots + \frac{\partial A_n}{\partial x_n},
+            </md>
+            wobei die <m>A_i</m> Funktionen der
+            <m>x, u, \frac{\partial u}{\partial x}, \ldots</m> sind. Die Differentiationen
+            nach den <m>x</m> sind total zu nehmen, d. h. indem die
+            <m>u, \frac{\partial u}{\partial x}, \ldots</m> als Funktionen der <m>x</m>
+            betrachtet werden.
+        </p>
+
+        <p>
+            Ich nenne jetzt <m>I</m> gegenüber einer infinitesimalen Transformation
+            <q>invariant bis auf eine Divergenz</q>, wenn
+            <!-- Original: (4) -->
+            <md xml:id="bessel-hagen-1921-eq-4" number="yes">
+                \bar{f} = f + \operatorname{Div} C + \text{höhere Glieder},
+            </md>
+            wo der Ausdruck <m>C</m> in den <m>\varepsilon</m> bzw.
+            <m>p, \frac{\partial p}{\partial x}, \ldots</m> <em>linear</em> ist. Der Fall,
+            daß <m>C</m> identisch Null ist, sei gelegentlich in dieser Redeweise mit
+            einbegriffen<!-- Original: footnote 11 --><fn xml:id="bessel-hagen-1921-fn-11">Während die vollständige Invarianz gegenüber einer infinitesimalen Transformation <m>T</m> die vollständige Invarianz gegenüber der eingliedrigen Gruppe, die durch <m>T</m> erzeugt wird, ohne weiteres nach sich zieht, ist das entsprechende bei der Invarianz bis auf eine Divergenz im allgemeinen nicht der Fall. Deshalb mußte die Definition dieses Begriffes notwendigerweise an die infinitesimalen Transformationen geknüpft werden.</fn>.
+            In der Einführung dieses Begriffes liegt die am Eingang des Paragraphen
+            erwähnte Verallgemeinerung gegenüber der ursprünglichen Veröffentlichung von
+            Fräulein Emmy Noether.
+        </p>
+
+        <p>
+            Nunmehr können wir die E. Noetherschen Sätze aussprechen:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, run on in the paragraph after "aussprechen:", without a heading (PDF 267) -->
+        <theorem xml:id="bessel-hagen-1921-theorem-noether-1">
+            <statement>
+                <p>
+                    Ist das Integral <m>I</m> gegenüber den infinitesimalen Transformationen
+                    einer endlichen <m>\mathfrak{G}_\varrho</m> bis auf eine Divergenz invariant,
+                    so werden genau <m>\varrho</m> linear unabhängige Verbindungen der
+                    Lagrangeschen Ausdrücke zu Divergenzen.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Man setze nämlich
+            <!-- Original: (5) -->
+            <md xml:id="bessel-hagen-1921-eq-5" number="yes">
+                \delta u_i = v_i(x) - u_i(x) = \Delta u_i - \sum_\lambda \frac{\partial u_i}{\partial x_\lambda} \Delta x_\lambda
+            </md>
+            und definiere <m>A_1, \ldots A_n</m> durch die Identität
+            <md>
+                \sum \psi_i\, \delta u_i = \delta f + \operatorname{Div} A,
+            </md>
+            <!-- page 262 (PDF 268) -->
+            in welcher die <m>\psi_i</m> die Lagrangeschen Ausdrücke der Funktion <m>f</m>
+            bedeuten, und weiter <m>B_1, \ldots B_n</m> durch die Gleichungen
+            <!-- Original: (6) -->
+            <md xml:id="bessel-hagen-1921-eq-6" number="yes">
+                B_i = C_i + A_i - f \Delta x_i.
+            </md>
+            Dann zerspalte man <m>\delta u</m> und <m>B</m> nach den einzelnen
+            <m>\varepsilon</m>:
+            <!-- The second epsilon of the second line carries a speck that looks like an accent (PDF 268); read as a plain epsilon. -->
+            <md>
+                <mrow>\delta u_i \amp = \varepsilon_1\, \delta^{(1)} u_i + \ldots + \varepsilon_\varrho\, \delta^{(\varrho)} u_i,</mrow>
+                <mrow>B_i \amp = \varepsilon_1 B_i^{(1)} + \ldots + \varepsilon_\varrho B_i^{(\varrho)},</mrow>
+            </md>
+            und die gesuchten Divergenzrelationen werden:
+            <!-- Original: (7) -->
+            <md xml:id="bessel-hagen-1921-eq-7" number="yes">
+                \sum \psi_i\, \delta^{(1)} u_i = \operatorname{Div} B^{(1)}, \quad \ldots \quad \sum \psi_i\, \delta^{(\varrho)} u_i = \operatorname{Div} B^{(\varrho)}.
+            </md>
+            <!-- The footnote mark 12 is printed inside the display, after B^{(rho)} and before the full stop. -->
+            <!-- Original: footnote 12 --><fn xml:id="bessel-hagen-1921-fn-12">Vgl. E. Noether, § 2, S. 242.</fn>
+        </p>
+
+        <p>
+            Ist umgekehrt von den Lagrangeschen Ausdrücken bekannt, daß für geeignete
+            Funktionen <m>\delta u</m> und geeignete <m>B</m> genau <m>\varrho</m> linear
+            unabhängige Relationen <xref ref="bessel-hagen-1921-eq-7" text="custom">(7)</xref>
+            bestehen, so kann man
+            rückwärts<!-- Original: footnote 13 --><fn xml:id="bessel-hagen-1921-fn-13">Wie bei E. Noether, § 3, ausgeführt.</fn>
+            <m>\varrho</m> linear unabhängige infinitesimale Transformationen herstellen,
+            gegenüber denen <m>I</m> bis auf eine Divergenz invariant ist. Da die Zerspaltung
+            von <m>B</m> in <m>C</m> und <m>A - f \Delta x</m> auf mannigfache Weise möglich
+            ist, lassen sich auch mannigfache Systeme von solchen infinitesimalen
+            Transformationen angeben. Man überzeugt sich nun leicht von der Richtigkeit der
+            Bemerkung, daß es dann und nur dann möglich ist, die genannte Zerfällung so
+            vorzunehmen, daß die resultierenden Transformationen von den
+            <m>\frac{\partial u}{\partial x}, \frac{\partial^2 u}{\partial x^2}, \ldots</m>
+            frei sind, wenn die Funktionen <m>\delta u</m> von den
+            <m>\frac{\partial^2 u}{\partial x^2}, \frac{\partial^3 u}{\partial x^3}, \ldots</m>
+            frei sind und von den <m>\frac{\partial u}{\partial x}</m> entweder gleichfalls
+            frei sind oder in sehr spezieller Weise linear
+            abhängen<!-- Original: footnote 14 --><fn xml:id="bessel-hagen-1921-fn-14">Nämlich <m>\delta u_i = \alpha_i(x, u) + \sum_\lambda \beta_\lambda(x, u) \frac{\partial u_i}{\partial x_\lambda}</m>. Dann läßt sich erreichen: <m>\Delta x_i = -\beta_i(x, u)</m>, <m>\Delta u_i = \alpha_i(x, u)</m>, <m>C_i = \frac{A_i - B_i}{f} + \beta_i(x, u)</m>.<!-- Both formulas are set on lines of their own in the footnote; a footnote holds no display in PreTeXt. --></fn>.
+            Wenn diese Bedingung erfüllt ist, läßt sich beweisen, daß die <m>\varrho</m>
+            infinitesimalen Transformationen, zu denen man gelangt, genau eine
+            <m>\varrho</m>-gliedrige Gruppe erzeugen.
+        </p>
+
+        <p>
+            Zum Zwecke der späteren Anwendung notiere ich noch den Ausdruck für die
+            <m>B_i</m> im Falle, daß <m>f</m> nur von den ersten Ableitungen
+            <m>\frac{\partial u}{\partial x}</m> abhängt:
+            <!-- Original: (8) -->
+            <!-- "λ ≠ i" is printed with the old sign that looks like "+" (=|= with a vertical stroke). -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-8" number="yes">B_i = C_i - \sum_k \frac{\partial f}{\partial \frac{\partial u_k}{\partial x_i}} \Delta u_k + \sum_\lambda \Delta x_\lambda \left(\sum_k \frac{\partial f}{\partial \frac{\partial u_k}{\partial x_i}} \frac{\partial u_k}{\partial x_\lambda} - \delta_{\lambda i} f\right)</mrow>
+                <mrow>\delta_{\lambda i} = \begin{cases} 0, \text{ wenn } \lambda \neq i, \\ 1, \text{ wenn } \lambda = i. \end{cases}</mrow>
+            </md>
+        </p>
+
+        <!-- page 263 (PDF 269) -->
+        <p>
+            Der zweite Satz bezieht sich auf eine unendliche kontinuierliche Gruppe
+            <m>\mathfrak{G}_{\infty\varrho}</m> und besagt, <em>daß die Invarianz von
+            <m>I</m> bis auf eine Divergenz gegenüber den infinitesimalen Transformationen der
+            <m>\mathfrak{G}_{\infty\varrho}</m> <m>\varrho</m> linear unabhängige
+            Abhängigkeiten zwischen den <m>\psi_i</m> und ihren totalen Ableitungen nach den
+            <m>x</m> zur Folge hat, und daß umgekehrt das Bestehen <m>\varrho</m> solcher
+            linear unabhängiger Abhängigkeiten die Invarianz von <m>I</m> bis auf eine
+            Divergenz gegenüber gewissen <m>\varrho</m> infinitesimalen Transformationen mit
+            <m>\varrho</m> willkürlichen Funktionen nach sich zieht.</em>
+            <!-- The italic statement is a daß-clause inside the sentence, so it is kept as emphasis, not as a theorem block. -->
+            Um die genannten Abhängigkeiten aufzustellen, schreibe man Gleichung
+            <xref ref="bessel-hagen-1921-eq-5" text="custom">(5)</xref> in entwickelter Form
+            auf:
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-9" number="yes">\delta u_i = \sum_{\lambda=1}^{\varrho} \left\{ a_i^{(\lambda)}(x, u, \ldots)\, p^{(\lambda)}(x) + b_i^{(\lambda)}(x, u, \ldots) \frac{\partial p^{(\lambda)}}{\partial x} + \ldots \right.</mrow>
+                <mrow>\qquad\qquad \left. + c_i^{(\lambda)}(x, u, \ldots) \frac{\partial^\sigma p^{(\lambda)}}{\partial x^\sigma} \right\}.</mrow>
+            </md>
+            Dann lauten die Abhängigkeiten einfach:
+            <!-- Original: (10) -->
+            <!-- As printed: the exponent of (-1) is r (zoomed at 600 dpi, PDF 269), where the order of the last term is sigma. -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-10" number="yes">\sum_i \left\{ \left(a_i^{(\lambda)} \psi_i\right) - \frac{\partial}{\partial x}\left(b_i^{(\lambda)} \psi_i\right) + \ldots + (-1)^r \frac{\partial^\sigma}{\partial x^\sigma}\left(c_i^{(\lambda)} \psi_i\right) \right\} = 0</mrow>
+                <mrow>\qquad\qquad\qquad [\lambda = 1, 2, \ldots, \varrho]</mrow>
+            </md>
+            <!-- The footnote mark 15 is printed at the end of the display, after the bracket. -->
+            <!-- Original: footnote 15 --><fn xml:id="bessel-hagen-1921-fn-15">E. Noether. § 2, S. 243.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="bessel-hagen-1921-section-n-koerperproblem">
+        <title>Anwendung auf das <m>n</m>-Körperproblem</title>
+
+        <p>
+            Ein erstes Beispiel für die bequeme Anwendbarkeit der E. Noetherschen Sätze
+            bietet die Herleitung der bekannten zehn Integrale des <m>n</m>-Körperproblems.
+            Obwohl der zugrunde liegende Gedanke wie auch die Ausführung im einzelnen nicht
+            neu sein dürften<!-- Original: footnote 16 --><fn xml:id="bessel-hagen-1921-fn-16">Auch mit Lieschen Methoden, jedoch ohne Ausnützung des vorteilhaften Umstandes, daß die Differentialgleichungen aus einem Variationsproblem entspringen, behandelt diese Frage F. Engel, <pubtitle>Gött. Nachr.</pubtitle> 1916, S. 270 ff. <mdash/> Der Vergleich dürfte den Vorzug des Variationsansatzes deutlich zum Ausdruck bringen. <mdash/> Für die geschichtliche Entwicklung der Einsicht in die Bedeutung und den Zusammenhang der zehn Integrale der Bewegungsgleichungen vergleiche man die betreffenden Stellen in Jacobis <pubtitle>Vorlesungen über Dynamik</pubtitle>; ferner die interessante Note von J. R. Schütz in den <pubtitle>Gött. Nachr.</pubtitle> 1897, S. 110 ff., sowie die zusammenfassende Darstellung von F. Klein in <q><pubtitle>Die Entwicklung der Mathematik im neunzehnten Jahrhundert</pubtitle></q>, Kap. 10, A § 2 und C § 4. 1917.</fn>,
+            führe ich die kurze Rechnung vollständig durch um der formalen Analogie mit den
+            nachher aufzustellenden elektrodynamischen Erhaltungssätzen willen. Die
+            Differentialgleichungen des <m>n</m>-Körperproblems ergeben sich aus dem
+            Variationsproblem
+            <!-- The integral sign carries a bar above and below (the "Querstriche"). -->
+            <md>
+                \delta \overline{\underline{\int}} L\, dt = 0,
+            </md>
+            <!-- page 264 (PDF 270) -->
+            wo die Querstriche andeuten mögen, daß bei festen Grenzen zu variieren ist.
+            Hierin hat die Lagrangesche Funktion <m>L</m> die folgende Bedeutung:
+            <md>
+                <mrow>L \amp = T - U,</mrow>
+                <mrow>T \amp = \frac{1}{2} \sum_{i=1}^{n} m_i \left(\dot{x}_{i1}^2 + \dot{x}_{i2}^2 + \dot{x}_{i3}^2\right),</mrow>
+                <mrow>U \amp = -\sum \frac{\kappa\, m_i m_k}{r_{ik}}, \amp 1 \leqq i \lt k \leqq n,</mrow>
+                <mrow>r_{ik} \amp = \sqrt{(x_{i1} - x_{k1})^2 + (x_{i2} - x_{k2})^2 + (x_{i3} - x_{k3})^2},</mrow>
+                <mrow>\kappa \amp = \text{Gravitationskonstante},</mrow>
+            </md>
+            und die <m>x_{ik}</m> sind aus dem Variationsproblem als Funktionen von <m>t</m>
+            zu bestimmen. Es handelt sich hier also um ein <em>einfaches</em> Integral,
+            <m>t</m> tritt an die Stelle der vorhin mit <m>x</m> und die <m>x_{ik}</m> treten
+            an die Stelle der vorhin mit <m>u</m> bezeichneten Größen.
+        </p>
+
+        <p>
+            Bekanntlich sind die Bewegungsgleichungen des <m>n</m>-Körperproblems gegenüber
+            einer endlichen zehngliedrigen Gruppe, der sogenannten
+            <q>Galilei-Newtongruppe</q> invariant. An dem Variationsproblem zeigt sich diese
+            Invarianz in der Weise, daß <m>L</m> gegenüber den infinitesimalen
+            Transformationen der Gruppe zum Teil vollständig, zum Teil bis auf eine
+            Divergenz invariant ist. Diese lauten nämlich:
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-11" number="yes">\text{a)} \amp \quad \Delta t = \tau, \qquad \Delta x_{ik} = 0,</mrow>
+                <mrow>\text{b)} \amp \quad \Delta t = 0, \qquad \Delta x_{ik} = \alpha_k,</mrow>
+                <mrow>\text{c)} \amp \quad \Delta t = 0, \qquad \Delta x_{ik} = \sum_{\varrho=1}^{3} \beta_{k\varrho} x_{i\varrho} \qquad \begin{pmatrix} \beta_{kk} = 0 \\ \beta_{k\varrho} = -\beta_{\varrho k} \end{pmatrix},</mrow>
+                <mrow>\text{d)} \amp \quad \Delta t = 0, \qquad \Delta x_{ik} = \gamma_k t \qquad [k = 1, 2, 3],</mrow>
+            </md>
+            und man sieht ohne Mühe, daß bei a), b), c) <m>\Delta L = 0</m> ist, dagegen ist
+            bei d)
+            <md>
+                \Delta L = \frac{d}{dt}\left(\sum_{i=1}^{n} \sum_{k=1}^{3} m_i \gamma_k x_{ik}\right) = \frac{d}{dt} C = \operatorname{Div} C.
+            </md>
+            Nunmehr ergeben die Formeln
+            <xref ref="bessel-hagen-1921-eq-5" text="custom">(5)</xref> und
+            <xref ref="bessel-hagen-1921-eq-8" text="custom">(8)</xref>
+            <md>
+                <mrow>\delta x_{ik} \amp = \Delta x_{ik} - \dot{x}_{ik} \Delta t,</mrow>
+                <mrow>B \amp = C - \sum_{i=1}^{n} \sum_{k=1}^{3} m_i \dot{x}_{ik} \Delta x_{ik} + \Delta t (T + U),</mrow>
+            </md>
+            und die E. Noetherschen Divergenzrelationen nehmen die Form an:
+            <!-- page 265 (PDF 271) -->
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-12" number="yes">\text{a)} \amp \quad -\sum_{i=1}^{n} \sum_{k=1}^{3} \dot{x}_{ik} \psi_{ik} = \frac{d}{dt}(T + U),</mrow>
+                <mrow>\text{b)} \amp \quad \sum_{i=1}^{n} \psi_{ik} = -\frac{d}{dt} \sum_{i=1}^{n} m_i \dot{x}_{ik} \qquad [k = 1, 2, 3],</mrow>
+                <mrow>\text{c)} \amp \quad \sum_{i=1}^{n} (x_{i\mu} \psi_{i\nu} - x_{i\nu} \psi_{i\mu}) = -\frac{d}{dt} \sum_{i=1}^{n} m_i (x_{i\mu} \dot{x}_{i\nu} - x_{i\nu} \dot{x}_{i\mu})</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad [(\mu, \nu) = (2, 3), (3, 1), (1, 2)],</mrow>
+                <mrow>\text{d)} \amp \quad \sum_{i=1}^{n} t \psi_{ik} = \frac{d}{dt}\left\{\sum_{i=1}^{n} m_i x_{ik} - t \sum_{i=1}^{n} m_i \dot{x}_{ik}\right\} \quad [k = 1, 2, 3].</mrow>
+            </md>
+        </p>
+
+        <p>
+            Soweit handelte es sich um rein <em>formale</em> Identitäten, die sich übrigens
+            nachträglich leicht direkt verifizieren lassen, indem man
+            <md>
+                \psi_{ik} = \frac{\partial L}{\partial x_{ik}} - \frac{d}{dt}\left(\frac{\partial L}{\partial \dot{x}_{ik}}\right) = \sideset{}{'}\sum_{\substack{\nu=1 \\ \nu \neq i}}^{n} \frac{\kappa\, m_i m_\nu}{r_{i\nu}^3} (x_{\nu k} - x_{ik}) - \frac{d}{dt}(m_i \dot{x}_{ik})
+            </md>
+            einsetzt. Von der Forderung <m>\delta \overline{\underline{\int}} L\, dt = 0</m>
+            ist bisher keinerlei Gebrauch gemacht. Betrachten wir nun jedoch die
+            <em>Differentialgleichungen</em> des <m>n</m>-Körperproblems, so haben wir die
+            Lagrangeschen Ausdrücke <m>\psi_i</m> gleich Null zu setzen, und die Gleichungen
+            <xref ref="bessel-hagen-1921-eq-12" text="custom">(12)</xref>, deren linke Seiten
+            dann verschwinden, liefern uns die zehn bekannten ersten Integrale des Problems,
+            nämlich <xref ref="bessel-hagen-1921-eq-12" text="custom">(12a)</xref> den
+            Energiesatz, b) die drei ersten Schwerpunktssätze (auch Impulssätze genannt),
+            c) die drei Flächensätze, und d) die drei zweiten Schwerpunktssätze. Die Form,
+            in der die letzteren erscheinen, weicht von der sonst üblichen etwas ab; um zu
+            dieser zu gelangen, hat man nur zu beachten, daß nach
+            <xref ref="bessel-hagen-1921-eq-12" text="custom">(12b)</xref>
+            <m>\sum_i m_i \dot{x}_{ik} = c_k</m> ist, woraus dann folgt:
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-13" number="yes">\sum_{i=1}^{n} m_i x_{ik} = c_k t + c'_k \qquad [k = 1, 2, 3].</mrow>
+                <mrow>\qquad\qquad\qquad (c_k, c'_k = \text{Konstanten.})</mrow>
+            </md>
+            Für uns ist aber gerade die Form
+            <xref ref="bessel-hagen-1921-eq-12" text="custom">(12d)</xref> von Bedeutung,
+            erstens, weil sie zeigt, daß die zweiten Schwerpunktssätze sich völlig in die
+            Reihe der übrigen Erhaltungssätze einordnen, zweitens, weil sie uns so den
+            Schlüssel zur Deutung der analogen elektrodynamischen Relationen
+            <xref ref="bessel-hagen-1921-eq-28" text="custom">(28)</xref> geben.
+        </p>
+    </section>
+
+    <!-- Original: § 3 -->
+    <section xml:id="bessel-hagen-1921-section-bezeichnungen">
+        <title>Übersicht über die im folgenden gebrauchten Bezeichnungen</title>
+
+        <p>
+            Vor der Behandlung der elektrodynamischen Gleichungen schicke ich eine Übersicht
+            über die im folgenden gebrauchten Bezeichnungen voraus.
+            <!-- page 266 (PDF 272) -->
+            Im allgemeinen halte ich mich an die von M. v. Laue in seinem Buche
+            <q><pubtitle>Die Relativitätstheorie</pubtitle></q> Bd. I gebrauchten, auch folge
+            ich weiterhin v. Laue in der Symbolik für den drei- und vierdimensionalen Vektor-
+            und Tensorkalkül, so häßlich diese auch ist, so daß der Leser alle ihm etwa
+            unbekannten Symbole dort nachschlagen kann. Das Maßsystem ist das
+            Lorentzsche<!-- Original: footnote 17 --><fn xml:id="bessel-hagen-1921-fn-17">Siehe <pubtitle>Encycl. d. math. Wissenschaften</pubtitle> 5, Art. 13, 7d.</fn>
+            in CGS-Einheiten. <m>c</m> bedeutet fortan, wie immer, die
+            Lichtgeschwindigkeit.<!-- Original: footnote 18. It is printed on the heading of the table, "Tabelle der Bezeichnungen"; PreTeXt allows no footnote in a title or a table cell, so it hangs on the last words before the table. --><fn xml:id="bessel-hagen-1921-fn-18">Bei der Gegenüberstellung sind nicht alle Größen in beide Spalten aufgenommen, um nicht durch weitere Vermehrung an Buchstaben, die doch nicht benutzt werden, zu verwirren.</fn>
+        </p>
+
+        <!-- Original: "Tabelle der Bezeichnungen" (spaced type), with footnote 18 on the heading; a two-column table running over pages 266-268 (PDF 272-274), with a double rule at the top, a rule under the column heads and a vertical rule between the columns. -->
+        <!-- A table cell holds no display in PreTeXt: the formulas the table sets on lines of their own are lines of their cells. -->
+        <table xml:id="bessel-hagen-1921-table-bezeichnungen">
+            <title>Tabelle der Bezeichnungen</title>
+            <tabular top="major" bottom="minor" halign="left">
+                <col width="50%" right="minor"/>
+                <col width="50%"/>
+                <row header="yes" bottom="minor">
+                    <cell halign="center">in vierdimensionaler Schreibweise</cell>
+                    <cell halign="center">in dreidimensionaler Schreibweise</cell>
+                </row>
+                <row>
+                    <cell>
+                        <line><m>x_1, x_2, x_3, x_4</m></line>
+                    </cell>
+                    <cell>
+                        <line><m>x, y, z, ict</m></line>
+                        <line><m>\mathfrak{r} =</m> Vektor vom Koordinatenanfangspunkt nach einem festen Raumpunkt, nicht nach beweglichem Teilchen.</line>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <line>Elektromagnetischer Sechsertensor:</line>
+                        <line><m>f\colon\ f_{23}, f_{31}, f_{12};\ \ f_{14}, f_{24}, f_{34}</m></line>
+                        <line><m>f_{ik} = -f_{ki}</m></line>
+                    </cell>
+                    <cell>
+                        <line><m>\mathfrak{H}_x, \mathfrak{H}_y, \mathfrak{H}_z;\ \ -i\mathfrak{E}_x, -i\mathfrak{E}_y, -i\mathfrak{E}_z</m></line>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <line>Der dazu duale Sechsertensor:</line>
+                        <line><m>f^*\colon\ f^*_{12} = f_{34},\ f^*_{13} = f_{42},\ f^*_{14} = f_{23}</m></line>
+                        <line><m>\phantom{f^*\colon\ } f^*_{23} = f_{14},\ f^*_{24} = f_{31},\ f^*_{34} = f_{12}</m></line>
+                    </cell>
+                    <cell/>
+                </row>
+                <row>
+                    <cell>
+                        <line>Viererpotential:</line>
+                        <line><m>\varphi\colon\ \varphi_1, \varphi_2, \varphi_3, \varphi_4</m></line>
+                    </cell>
+                    <cell/>
+                </row>
+                <row>
+                    <cell>
+                        <line>Analogon zur Lagrangeschen Funktion:</line>
+                        <line><m>\Lambda = \frac{1}{4} \sum_{i=1}^{4} \sum_{k=1}^{4} f_{ik}^2 = \frac{1}{2} \sum_{1 \leqq i \lt k \leqq 4} f_{ik}^2</m></line>
+                    </cell>
+                    <cell>
+                        <line><m>\frac{1}{2}\left(\mathfrak{H}^2 - \mathfrak{E}^2\right)</m></line>
+                    </cell>
+                </row>
+                <!-- page 267 (PDF 273); the column heads are printed again -->
+                <row>
+                    <cell>
+                        <line>Elektromagnetischer Energie-Impulstensor:</line>
+                        <line><m>S_{ik} = S_{ki} = \sum_{\lambda=1}^{4} f_{i\lambda} f_{\lambda k} + \delta_{ik} \Lambda</m></line>
+                        <line><m>\delta_{ik} = \begin{cases} 0, \text{ wenn } i \neq k \\ 1, \text{ wenn } i = k \end{cases}</m></line>
+                    </cell>
+                    <cell>
+                        <line><m>\begin{pmatrix} \mathfrak{p}_{exx} \amp \mathfrak{p}_{exy} \amp \mathfrak{p}_{exz} \amp \frac{i}{c} \mathfrak{S}_{ex} \\ \mathfrak{p}_{eyx} \amp \mathfrak{p}_{eyy} \amp \mathfrak{p}_{eyz} \amp \frac{i}{c} \mathfrak{S}_{ey} \\ \mathfrak{p}_{ezx} \amp \mathfrak{p}_{ezy} \amp \mathfrak{p}_{ezz} \amp \frac{i}{c} \mathfrak{S}_{ez} \\ \frac{i}{c} \mathfrak{S}_{ex} \amp \frac{i}{c} \mathfrak{S}_{ey} \amp \frac{i}{c} \mathfrak{S}_{ez} \amp -W_e \end{pmatrix}</m></line>
+                        <line><m>\mathfrak{p}_e =</m> Dichte der Maxwellschen Spannungen</line>
+                        <line><m>\mathfrak{S}_e = c[\mathfrak{E}, \mathfrak{H}] =</m> Poyntingscher Vektor der elektromagnetischen Energieströmung</line>
+                        <line><m>W_e = \frac{1}{2}\left(\mathfrak{E}^2 + \mathfrak{H}^2\right) =</m> Dichte der elektromagnetischen Feldenergie.</line>
+                        <line><m>\mathfrak{g}_e = \frac{\mathfrak{S}_e}{c^2} =</m> Dichte des elektromagnetischen Impulses des Feldes</line>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <line>Dichte des Viererstromes:</line>
+                        <line><m>P_1, P_2, P_3, P_4</m></line>
+                    </cell>
+                    <cell>
+                        <line><m>\frac{\varrho \mathfrak{q}_x}{c}, \frac{\varrho \mathfrak{q}_y}{c}, \frac{\varrho \mathfrak{q}_z}{c}, i\varrho</m></line>
+                        <line><m>\varrho =</m> räumliche Dichte der elektrischen Ladung</line>
+                        <line><m>\mathfrak{q} =</m> Geschwindigkeitsvektor der elektrischen Ladungen bzw. ihrer materiellen Träger.</line>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <line>Dichte der elektrischen Viererkraft:</line>
+                        <line><m>F_1, F_2, F_3, F_4</m></line>
+                        <line><m>F_i = \sum_k f_{ik} P_k</m></line>
+                    </cell>
+                    <cell>
+                        <line>Dichte der vom Felde auf die Ladungen ausgeübten Kraft:</line>
+                        <line><m>\mathfrak{F} = \varrho\left(\mathfrak{E} + \frac{1}{c}[\mathfrak{q}, \mathfrak{H}]\right)</m></line>
+                        <line>Dichte der Leistung dieser Kraft:</line>
+                        <line><m>(\mathfrak{F}\mathfrak{q}) = \varrho(\mathfrak{E}\mathfrak{q})</m></line>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <line>Mechanischer Energie-Impulstensor:</line>
+                        <line><m>R_{ik} = R_{ki}</m></line>
+                    </cell>
+                    <cell>
+                        <line><m>\left(\begin{array}{c|c} [[\mathfrak{g}_m, \mathfrak{q}]] \amp ic\mathfrak{g}_m \\ \hline \frac{i}{c} \mathfrak{S}_m \amp -W_m \end{array}\right)</m></line>
+                        <!-- page 268 (PDF 274); the column heads are printed again -->
+                        <line><m>\mathfrak{g}_m =</m> Dichte des mechanischen Impulses</line>
+                        <line><m>\phantom{\mathfrak{g}_m} = \frac{k_0 \mathfrak{q}}{\sqrt{1 - \frac{\mathfrak{q}^2}{c^2}}}</m></line>
+                        <line><m>k_0 =</m> Massendichte</line>
+                        <line><m>W_m =</m> Dichte der kinetischen Energie der bewegten Materie</line>
+                        <line><m>\phantom{W_m} = \frac{k_0 c^2}{\sqrt{1 - \frac{\mathfrak{q}^2}{c^2}}}</m></line>
+                        <line><m>\mathfrak{S}_m = \mathfrak{q} W_m =</m> Dichte der durch die Bewegung der Materie vermittelten Energieströmung</line>
+                    </cell>
+                </row>
+                <row>
+                    <cell>
+                        <line>Gesamter Energie-Impulstensor:</line>
+                        <line><m>T_{ik} = T_{ki} = R_{ik} + S_{ik}</m></line>
+                    </cell>
+                    <cell>
+                        <line><m>\left(\begin{array}{c|c} \mathfrak{p} \amp ic\mathfrak{g} \\ \hline \frac{i}{c} \mathfrak{S} \amp -W \end{array}\right)</m></line>
+                        <line><m>\mathfrak{p} = \mathfrak{p}_e + [[\mathfrak{g}_m, \mathfrak{q}]] =</m> gesamter Spannungstensor</line>
+                        <line><m>\mathfrak{g} = \mathfrak{g}_e + \mathfrak{g}_m =</m> gesamte Impulsdichte</line>
+                        <line><m>\mathfrak{S} = \mathfrak{S}_e + \mathfrak{S}_m =</m> gesamte Energieströmung</line>
+                        <line><m>W = W_e + W_m =</m> gesamte Energiedichte.</line>
+                    </cell>
+                </row>
+            </tabular>
+        </table>
+    </section>
+
+    <!-- Original: § 4 -->
+    <section xml:id="bessel-hagen-1921-section-konforme-gruppe">
+        <title>Die Invarianz der Maxwellschen Gleichungen gegen die konforme Gruppe</title>
+
+        <p>
+            Von den beiden Systemen der Maxwellschen Gleichungen für den freien Äther
+            <!-- Original: (14). "Δiv" is v. Laue's four-dimensional divergence, printed with a capital Delta. -->
+            <md xml:id="bessel-hagen-1921-eq-14" number="yes">
+                \text{I.} \quad \mathop{\Delta iv} f^* = 0 \qquad \text{II.} \quad \mathop{\Delta iv} f = 0
+            </md>
+            wird das erste identisch befriedigt durch den Ansatz
+            <!-- Original: (15) -->
+            <md xml:id="bessel-hagen-1921-eq-15" number="yes">
+                f = \mathop{\mathfrak{Rot}} \varphi.
+            </md>
+            <!-- page 269 (PDF 275) -->
+            Führt man diesen in <xref ref="bessel-hagen-1921-eq-14" text="custom">II.</xref>
+            ein, so werden die linken Seiten von
+            <xref ref="bessel-hagen-1921-eq-14" text="custom">II.</xref> genau die
+            Lagrangeschen Ausdrücke <m>\psi_i</m> des Variationsproblems
+            <!-- The four integral signs carry one bar above and one below (the "Horizontalstriche"). -->
+            <md>
+                \delta \overline{\underline{\iiiint}} \Lambda\, dx_1\, dx_2\, dx_3\, dx_4 = 0,
+            </md>
+            bei dem <m>x_1, x_2, x_3, x_4</m> als unabhängige Variable und
+            <m>\varphi_1, \varphi_2, \varphi_3, \varphi_4</m> als gesuchte Funktionen dieser zu
+            betrachten sind und die Variation bei festem Rande und festen Randwerten der
+            <m>\varphi</m> vorzunehmen ist, woran die Horizontalstriche erinnern sollen. Das
+            hier auftretende Integral bleibt nun ungeändert, wenn man die
+            <m>x_1, \ldots x_4</m> einer beliebigen Transformation der 15 gliedrigen
+            konformen Gruppe des <m>R_4</m> unterwirft und gleichzeitig die Komponenten des
+            Viererpotentials <m>\varphi_1, \varphi_2, \varphi_3, \varphi_4</m> kontragredient
+            zu den Differentialen <m>dx_1, dx_2, dx_3, dx_4</m> umformt. Da wir es nur mit
+            rein formalen Operationen zu tun haben, brauchen wir uns um die (vom Standpunkt
+            des Physikers notwendigen) Realitätseinschränkungen der Parameter der Gruppe
+            nicht zu kümmern. Die genannte Invarianz erkennt man leicht, wenn man unter
+            Beachtung des Umstandes, daß sich die Größen
+            <m>f_{ik} = \frac{\partial \varphi_k}{\partial x_i} - \frac{\partial \varphi_i}{\partial x_k}</m>
+            kontragredient zu den Größen <m>dx_i\, dx_k</m> umsetzen, den Ausdruck
+            ausrechnet, der durch beliebige lineare Transformation der <m>dx</m> aus dem
+            Ausdruck
+            <md>
+                \left(\sum_{i, k} f_{ik}^2\right) dx_1\, dx_2\, dx_3\, dx_4
+            </md>
+            entsteht. Man findet so, daß er dann und nur dann in den neuen Variablen die
+            gleiche Form
+            <md>
+                \left(\sum_{i, k} \bar{f}_{ik}^2\right) d\bar{x}_1\, d\bar{x}_2\, d\bar{x}_3\, d\bar{x}_4
+            </md>
+            erhält wie in den alten, wenn die Transformation die Gleichung
+            <m>\sum_i dx_i^2 = 0</m> in die entsprechende <m>\sum_i d\bar{x}_i^2 = 0</m>
+            überführt. Die Gesamtheit dieser Transformationen bildet aber genau die konforme
+            Gruppe.
+        </p>
+
+        <p>
+            Neben dieser endlichen kontinuierlichen Gruppe läßt das Variationsproblem
+            offensichtlich noch eine unendliche Gruppe zu, welche die ersten Ableitungen
+            einer willkürlichen Funktion enthält:
+            <md>
+                \bar{x}_i = x_i, \qquad \bar{\varphi}_i = \varphi_i + \frac{\partial p}{\partial x_i} \qquad [i = 1, 2, 3, 4],
+            </md>
+            da (vgl. <xref ref="bessel-hagen-1921-eq-15" text="custom">15</xref>) die
+            Rotation eines Gradienten identisch verschwindet.
+        </p>
+    </section>
+
+    <!-- Original: § 5 -->
+    <section xml:id="bessel-hagen-1921-section-formale-identitaeten">
+        <title>Aufstellung der formalen Identitäten</title>
+
+        <!-- page 270 (PDF 276) -->
+        <p>
+            Auf Grund der E. Noetherschen Sätze müssen jetzt 15 linear unabhängige lineare
+            Verbindungen der Lagrangeschen Ausdrücke
+            <!-- Original: (16) -->
+            <md xml:id="bessel-hagen-1921-eq-16" number="yes">
+                \psi_i = \sum_k \frac{\partial f_{ik}}{\partial x_k} = \sum_k \frac{\partial}{\partial x_k}\left(\frac{\partial \varphi_k}{\partial x_i} - \frac{\partial \varphi_i}{\partial x_k}\right)
+            </md>
+            identisch zu Divergenzen werden, und außerdem muß zwischen den <m>\psi_i</m> und
+            ihren ersten partiellen Ableitungen eine Abhängigkeit identisch erfüllt sein.
+        </p>
+
+        <p>
+            Ein System von 15 linear unabhängigen infinitesimalen Transformationen unserer
+            <m>\mathfrak{G}_{15}</m> ist das
+            folgende<!-- Original: footnote 19 --><fn xml:id="bessel-hagen-1921-fn-19">Siehe z. B. S. Lie und F. Engel, <pubtitle>Theorie der Transformationsgruppen</pubtitle> 3, Leipzig 1893, S. 281.</fn>:
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-17" number="yes">\text{a)} \amp \quad \Delta x_k = \alpha_k,</mrow>
+                <mrow>\text{b)} \amp \quad \Delta x_k = \sum_\varrho \beta_{k\varrho} x_\varrho \qquad \begin{pmatrix} \beta_{kk} = 0 \\ \beta_{k\varrho} = -\beta_{\varrho k} \end{pmatrix},</mrow>
+                <mrow>\text{c)} \amp \quad \Delta x_k = \gamma x_k,</mrow>
+                <mrow>\text{d)} \amp \quad \Delta x_k = 2x_k \sum_\varrho \varepsilon_\varrho x_\varrho - \varepsilon_k \sum_\varrho x_\varrho^2 \qquad [k = 1, 2, 3, 4].</mrow>
+            </md>
+            Von diesen Transformationen entspricht die auf <m>k = 4</m> bezügliche von a) der
+            Transformation <xref ref="bessel-hagen-1921-eq-11" text="custom">(11a)</xref> der
+            Galilei-Newtongruppe, die drei andern
+            <xref ref="bessel-hagen-1921-eq-17" text="custom">(17a)</xref> den räumlichen
+            Translationen <xref ref="bessel-hagen-1921-eq-11" text="custom">(11b)</xref>; die
+            zu den Parametern <m>\beta_{23}, \beta_{31}, \beta_{12}</m> gehörigen
+            <q>räumlichen Rotationen</q> von
+            <xref ref="bessel-hagen-1921-eq-17" text="custom">(17b)</xref> entsprechen den
+            Rotationen <xref ref="bessel-hagen-1921-eq-11" text="custom">(11c)</xref> der
+            Galilei-Newtongruppe, die drei übrigen zu <m>\beta_{14}, \beta_{24}, \beta_{34}</m>
+            gehörigen <q>zeitlichen Rotationen</q> entsprechen der Einführung einer anders
+            gerichteten <m>t</m>-Achse bei festgehaltenem <m>x, y, z</m>-Raum in der
+            Galilei-Newtongruppe
+            <xref ref="bessel-hagen-1921-eq-11" text="custom">(11d)</xref>. Die Formeln
+            <xref ref="bessel-hagen-1921-eq-17" text="custom">(17c)</xref> und d) entspringen
+            der Zusammensetzung je zweier Transformationen durch reziproke Radien. Die zu den
+            <m>dx</m> kontragrediente Transformation der <m>\varphi</m> ist einfach gegeben
+            durch die Formel
+            <!-- Original: (18) -->
+            <md xml:id="bessel-hagen-1921-eq-18" number="yes">
+                \Delta \varphi_k = -\sum_\lambda \frac{\partial \Delta x_\lambda}{\partial x_k} \varphi_\lambda \qquad [k = 1, 2, 3, 4]
+            </md>
+            und die infinitesimale Transformation der unendlichen kontinuierlichen Gruppe
+            durch
+            <md>
+                \Delta x_k = 0 \qquad \Delta \varphi_k = \frac{\partial p}{\partial x_k}.
+            </md>
+        </p>
+
+        <!-- page 271 (PDF 277) -->
+        <p>
+            Betrachten wir zunächst die der letzten entsprechende Abhängigkeit. Nach
+            <xref ref="bessel-hagen-1921-eq-5" text="custom">(5)</xref> wird
+            <md>
+                \delta \varphi_i = \frac{\partial p}{\partial x_i},
+            </md>
+            somit ergibt der Vergleich mit
+            <xref ref="bessel-hagen-1921-eq-9" text="custom">(9)</xref> und
+            <xref ref="bessel-hagen-1921-eq-10" text="custom">(10)</xref>
+            <!-- Original: (19) -->
+            <md xml:id="bessel-hagen-1921-eq-19" number="yes">
+                \sum_i \frac{\partial}{\partial x_i} \psi_i = 0.
+            </md>
+        </p>
+
+        <p>
+            Um die Divergenzrelationen aufzustellen, bilden wir nach
+            <xref ref="bessel-hagen-1921-eq-8" text="custom">(8)</xref>
+            <md>
+                B_i = -\sum_k f_{ik} \Delta \varphi_k + \sum_\lambda \Delta x_\lambda \left\{\sum_k f_{ik} \frac{\partial \varphi_k}{\partial x_\lambda} - \delta_{\lambda i} \Lambda\right\},
+            </md>
+            was auf Grund der Definition des elektromagnetischen Energie-Impulstensors
+            <m>S_{ik}</m> übergeht in
+            <!-- Original: (20) -->
+            <md xml:id="bessel-hagen-1921-eq-20" number="yes">
+                B_i = -\sum_k f_{ik} \Delta \varphi_k + \sum_\lambda \Delta x_\lambda \left\{-S_{\lambda i} + \sum_k f_{ik} \frac{\partial \varphi_\lambda}{\partial x_k}\right\}.
+            </md>
+            Würden wir jetzt für <m>\Delta x</m>, <m>\Delta \varphi</m> die Ausdrücke aus den
+            Formeln <xref ref="bessel-hagen-1921-eq-17" text="custom">(17)</xref> und
+            <xref ref="bessel-hagen-1921-eq-18" text="custom">(18)</xref> einsetzen, so
+            würden wir zu Divergenzrelationen gelangen, die sehr lang und unübersichtlich
+            gebaut sind<!-- Original: footnote 20 --><fn xml:id="bessel-hagen-1921-fn-20">Nur als Beispiel gebe ich die aus <xref ref="bessel-hagen-1921-eq-17" text="custom">(17d)</xref> fließenden Formeln <m>\sum_i \frac{\partial}{\partial x_i}\Bigl\{2 f_{ik} \sum_r x_r \varphi_r - 2 x_i x_k \Lambda + \sum_r f_{ir} \Bigl[2(x_k \varphi_r - x_r \varphi_k) + 2 x_k \sum_s x_s \frac{\partial \varphi_r}{\partial x_s} - \frac{\partial \varphi_r}{\partial x_k} \sum_s x_s^2\Bigr]\Bigr\} + \frac{\partial}{\partial x_k}\Bigl(\Lambda \sum_s x_s^2\Bigr) = -\sum_i \psi_i \Bigl\{2(x_k \varphi_i - x_i \varphi_k) + 2 x_k \sum_s x_s \frac{\partial \varphi_i}{\partial x_s} - \frac{\partial \varphi_i}{\partial x_k} \sum_s x_s^2\Bigr\} - 2 \psi_k \sum_r x_r \varphi_r</m> <m>[k = 1, 2, 3, 4]</m>.<!-- Set in the footnote as a display of three lines; a footnote holds no display in PreTeXt. --></fn>
+            und vor allem an dem wesentlichen Mangel leiden, daß in ihnen die
+            Viererpotentialkomponenten <m>\varphi</m>, die doch hier nur mathematische
+            Hilfsgrößen sind und keine selbständige reale physikalische Bedeutung haben,
+            explizite und nicht nur in den physikalisch allein sinnvollen Verbindungen
+            <m>f_{ik}</m> auftreten. Diesem Mangel läßt sich jedoch durch einen Kunstgriff
+            abhelfen. Aus der unendlichen kontinuierlichen Gruppe lassen sich doch auf
+            mannigfache Weisen endliche Gruppen aussondern, indem die Funktion <m>p</m> nicht
+            völlig willkürlich, sondern nur von endlich viel Parametern abhängig genommen
+            wird. Indem wir nun zu der Transformation
+            <xref ref="bessel-hagen-1921-eq-18" text="custom">(18)</xref> für ein in
+            geeigneter Weise spezialisiertes <m>p</m> den Ausdruck
+            <m>\frac{\partial p}{\partial x_k}</m> hinzufügen, gewinnen wir gerade solche
+            infinitesimale Transformationen, die zu Divergenzrelationen führen, in denen die
+            <m>\varphi</m> nur noch in den Kombinationen <m>f_{ik}</m> auftreten. Wie wir das
+            <m>p</m> zu spezialisieren haben, wird sich im Verlauf der Rechnung zeigen.
+        </p>
+
+        <!-- page 272 (PDF 278) -->
+        <p>
+            Setzen wir demgemäß in
+            <xref ref="bessel-hagen-1921-eq-20" text="custom">(20)</xref> für
+            <m>\Delta \varphi_k</m> den Ausdruck
+            <!-- Original: (21) -->
+            <md xml:id="bessel-hagen-1921-eq-21" number="yes">
+                -\sum_\lambda \frac{\partial \Delta x_\lambda}{\partial x_k} \varphi_\lambda + \frac{\partial p}{\partial x_k}
+            </md>
+            ein, so gewinnen wir
+            <md>
+                <mrow>B_i \amp = \sum_k f_{ik} \left\{\sum_\lambda \frac{\partial \Delta x_\lambda}{\partial x_k} \varphi_\lambda - \frac{\partial p}{\partial x_k} + \sum_\lambda \Delta x_\lambda \frac{\partial \varphi_\lambda}{\partial x_k}\right\} - \sum_\lambda S_{\lambda i} \Delta x_\lambda</mrow>
+                <mrow>\amp = \sum_k f_{ik} \frac{\partial}{\partial x_k}\left(\sum_\lambda \varphi_\lambda \Delta x_\lambda - p\right) - \sum_\lambda S_{\lambda i} \Delta x_\lambda,</mrow>
+            </md>
+            und nun erkennt man, daß die richtige Spezialisierung von <m>p</m>
+            <md>
+                p = \sum_\lambda \varphi_\lambda \Delta x_\lambda
+            </md>
+            ist. Nach <xref ref="bessel-hagen-1921-eq-5" text="custom">(5)</xref> und
+            <xref ref="bessel-hagen-1921-eq-21" text="custom">(21)</xref> wird jetzt
+            <md>
+                \delta \varphi_i = \sum_\lambda f_{i\lambda} \Delta x_\lambda,
+            </md>
+            so daß die Divergenzrelationen die Gestalt annehmen
+            <!-- Original: (22) -->
+            <md xml:id="bessel-hagen-1921-eq-22" number="yes">
+                \sum_i \sum_\lambda \psi_i f_{i\lambda} \Delta x_\lambda = \sum_i \frac{\partial}{\partial x_i}\left(\sum_\lambda S_{\lambda i} \Delta x_\lambda\right).
+            </md>
+            Setzen wir jetzt die Ausdrücke
+            <xref ref="bessel-hagen-1921-eq-17" text="custom">(17)</xref> ein, so erhalten wir
+            <!-- Original: (23) -->
+            <!-- In a) the denominator of the first fraction is broken in the print: only the subscript i is printed under the bar (PDF 278, zoomed at 600 dpi). "∂x" is supplied, as in b) to d). -->
+            <!-- UNREADABLE: PDF page 278, (23 a), the "\partial x" of the denominator is not printed; supplied from b) to d) -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-23" number="yes">\text{a)} \amp \quad \sum_i \frac{\partial}{\partial x_i} S_{\lambda i} = \sum_i \psi_i f_{i\lambda} \qquad [\lambda = 1, 2, 3, 4],</mrow>
+                <mrow>\text{b)} \amp \quad \sum_i \frac{\partial}{\partial x_i}(x_\mu S_{\nu i} - x_\nu S_{\mu i}) = \sum_i \psi_i (x_\mu f_{i\nu} - x_\nu f_{i\mu})</mrow>
+                <mrow>\amp \qquad\qquad [(\mu, \nu) = (1, 2), (1, 3), (1, 4), (2, 3), (2, 4), (3, 4)],</mrow>
+                <mrow>\text{c)} \amp \quad \sum_i \frac{\partial}{\partial x_i}\left(\sum_\varrho x_\varrho S_{\varrho i}\right) = \sum_i \psi_i \left(\sum_\varrho x_\varrho f_{i\varrho}\right),</mrow>
+                <mrow>\text{d)} \amp \quad \sum_i \frac{\partial}{\partial x_i}\left\{2 x_\lambda \sum_\varrho x_\varrho S_{\varrho i} - S_{\lambda i} \sum_\varrho x_\varrho^2\right\}</mrow>
+                <mrow>\amp \qquad = \sum_i \psi_i \left\{2 x_\lambda \sum_\varrho x_\varrho f_{i\varrho} - f_{i\lambda} \sum_\varrho x_\varrho^2\right\} \qquad [\lambda = 1, 2, 3, 4].</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 6 -->
+    <section xml:id="bessel-hagen-1921-section-physikalische-ansaetze">
+        <title>Einführung der physikalischen Ansätze</title>
+
+        <p>
+            Bis zu diesem Punkte handelte es sich wiederum nur um rein formale Identitäten,
+            die sich durch Einsetzen von
+            <xref ref="bessel-hagen-1921-eq-16" text="custom">(16)</xref> und der aus der
+            Tabelle auf Seite
+            <xref ref="bessel-hagen-1921-table-bezeichnungen" text="custom">266<ndash/>268</xref>
+            folgenden Werte der <m>S_{ik}</m> als Funktionen der <m>\varphi</m> verifizieren
+            <!-- page 273 (PDF 279) -->
+            lassen. Erst jetzt setzt der physikalische Ansatz ein, indem für den freien Äther
+            die Lagrangeschen Ausdrücke <m>\psi_i</m> gemäß
+            (<xref ref="bessel-hagen-1921-eq-14" text="custom">14 II</xref>) gleich Null
+            gesetzt werden und für mit ponderabler Materie erfüllte Gebiete gleich den
+            bezüglichen Komponenten des Viererstromes
+            <m>P_i</m><!-- Original: footnote 21 --><fn xml:id="bessel-hagen-1921-fn-21">Ich beschränke mich der Einfachheit halber auf die Grundgleichungen der Elektronentheorie, d. h. auf den Grenzfall <m>\varepsilon = 1</m>, <m>\mu = 1</m>, <m>\sigma = 0</m> der Gleichungen für ponderable Materie.</fn>.
+            Solcherweise folgen aus den Identitäten
+            <xref ref="bessel-hagen-1921-eq-19" text="custom">(19)</xref> und
+            <xref ref="bessel-hagen-1921-eq-23" text="custom">(23)</xref> nunmehr
+            physikalische Sätze, die mit dem Namen <q>Erhaltungssätze</q> benannt zu werden
+            pflegen. Um aber den physikalischen Inhalt in aller Vollständigkeit
+            herauszubringen, dürfen wir uns bei Anwesenheit ponderabler Materie nicht auf die
+            durch den Ansatz <m>\psi_i = P_i</m> gelieferten Erscheinungen im
+            elektromagnetischen Feld allein beschränken, sondern müssen die Wechselwirkung
+            von Feld und ponderablen Massen berücksichtigen, die durch den Ausdruck für die
+            Viererkraft
+            <md>
+                F_k = \sum_i f_{ki} P_i
+            </md>
+            geliefert wird. Diese Kraft- bzw. Leistungsdichte steht ihrerseits auf Grund der
+            relativistischen Dynamik mit der Impuls- und der Energiedichte der durch sie
+            bewegten Massen in der Beziehung
+            <!-- "div" in the first line is printed in Fraktur (v. Laue's tensor divergence), in the second in roman. -->
+            <md>
+                <mrow>\mathfrak{F} \amp = \frac{\partial \mathfrak{g}_m}{\partial t} + \mathop{\mathfrak{div}} [[\mathfrak{g}_m, \mathfrak{q}]],</mrow>
+                <mrow>(\mathfrak{F}\mathfrak{q}) \amp = \frac{\partial W_m}{\partial t} + \operatorname{div} \mathfrak{q} W_m,</mrow>
+            </md>
+            oder vierdimensional geschrieben
+            <md>
+                F_k = \sum_i \frac{\partial}{\partial x_i} R_{ki}.
+            </md>
+            Hiernach nehmen die Erhaltungssätze die Form an
+            <!-- Original: (24) -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-24" number="yes">\text{a)} \amp \quad \sum_i \frac{\partial}{\partial x_i} T_{\lambda i} = 0 \qquad [\lambda = 1, 2, 3, 4],</mrow>
+                <mrow>\text{b)} \amp \quad \sum_i \frac{\partial}{\partial x_i}(x_\mu T_{\nu i} - x_\nu T_{\mu i}) = 0 \qquad [(\mu, \nu) = (1, 2), \ldots (3, 4)],</mrow>
+                <mrow>\text{c)} \amp \quad \sum_i \frac{\partial}{\partial x_i}\left(\sum_\varrho x_\varrho T_{\varrho i}\right) = \sum_i R_{ii},</mrow>
+                <mrow>\text{d)} \amp \quad \sum_i \frac{\partial}{\partial x_i}\left\{2 x_\lambda \sum_\varrho x_\varrho T_{\varrho i} - T_{\lambda i} \sum_\varrho x_\varrho^2\right\} = 2 x_\lambda \sum_i R_{ii}</mrow>
+                <mrow>\amp \qquad\qquad\qquad\qquad [\lambda = 1, 2, 3, 4],</mrow>
+            </md>
+            wobei <m>S_{\lambda i} + R_{\lambda i} = T_{\lambda i}</m> geschrieben und von der
+            Symmetrie <m>R_{ik} = R_{ki}</m> Gebrauch gemacht worden ist.
+        </p>
+    </section>
+
+    <!-- Original: § 7 -->
+    <section xml:id="bessel-hagen-1921-section-physikalische-deutung">
+        <title>Die physikalische Deutung der Ergebnisse</title>
+
+        <!-- page 274 (PDF 280) -->
+        <p>
+            Um die physikalische Bedeutung der Sätze
+            <xref ref="bessel-hagen-1921-eq-24" text="custom">(24)</xref> zu ermitteln,
+            spalten wir sie notgedrungen in ihre räumlichen und zeitlichen Bestandteile,
+            obwohl die schöne Symmetrie der Formeln dadurch auf das Grausamste zerstört wird.
+            Die Umschreibung in die dreidimensionale Vektoranalysis liefert, wenn noch
+            <m>K</m> zur Abkürzung für die Summe <m>\Sigma R_{ii}</m> geschrieben wird,
+            <!-- Original: (25). "div" in Fraktur is v. Laue's divergence of a tensor; "div" in roman that of a vector. Rows d_r and d_z are printed in two lines each. -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-25" number="yes">\mathrm{a}_r) \amp \quad \frac{\partial}{\partial t} \mathfrak{g} + \mathop{\mathfrak{div}} \mathfrak{p} = 0,</mrow>
+                <mrow>\mathrm{a}_z) \amp \quad \frac{\partial}{\partial t} W + \operatorname{div} \mathfrak{S} = 0,</mrow>
+                <mrow>\mathrm{b}_r) \amp \quad \frac{\partial}{\partial t} [\mathfrak{r}, \mathfrak{g}] + \mathop{\mathfrak{div}} [\mathfrak{r} \times \mathfrak{p}] = 0,</mrow>
+                <mrow>\mathrm{b}_z) \amp \quad \frac{\partial}{\partial t} \left\{\mathfrak{r} \frac{W}{c^2} - t \mathfrak{g}\right\} + \mathop{\mathfrak{div}} \left\{\left[\left[\mathfrak{r}, \frac{\mathfrak{S}}{c^2}\right]\right] - t \mathfrak{p}\right\} = 0,</mrow>
+                <mrow>\mathrm{c}) \amp \quad \frac{\partial}{\partial t} \{(\mathfrak{r}\mathfrak{g}) - W t\} + \operatorname{div} \{[\mathfrak{r}, \mathfrak{p}] - \mathfrak{S} t\} = K,</mrow>
+                <mrow>\mathrm{d}_r) \amp \quad \frac{\partial}{\partial t} \{\mathfrak{r}(\mathfrak{r}\mathfrak{g}) + [\mathfrak{r}, [\mathfrak{r}, \mathfrak{g}]] - 2 \mathfrak{r} t W + c^2 t^2 \mathfrak{g}\}</mrow>
+                <mrow>\amp \qquad + \mathop{\mathfrak{div}} \{[[\mathfrak{r}, [\mathfrak{r}, \mathfrak{p}]]] + [\mathfrak{r} \times [\mathfrak{r} \times \mathfrak{p}]] - 2t [[\mathfrak{r}, \mathfrak{S}]] + c^2 t^2 \mathfrak{p}\} = 2 \mathfrak{r} K</mrow>
+                <mrow>\mathrm{d}_z) \amp \quad \frac{\partial}{\partial t} \left\{2t (\mathfrak{r}\mathfrak{g}) - \frac{W}{c^2} (\mathfrak{r}^2 + c^2 t^2)\right\}</mrow>
+                <mrow>\amp \qquad + \operatorname{div} \{2t [\mathfrak{r}, \mathfrak{p}] - \mathfrak{g} (\mathfrak{r}^2 + c^2 t^2)\} = 2t K.</mrow>
+            </md>
+            <!-- The footnote mark 22 is printed in the display after the label "a_r)", and the mark 23 at the end of row b_r), before the comma. -->
+            <!-- Original: footnote 22 --><fn xml:id="bessel-hagen-1921-fn-22">Der Index <m>r</m> entspricht den räumlichen, der Index <m>z</m> den zeitlichen Komponenten.</fn>
+            <!-- Original: footnote 23 --><fn xml:id="bessel-hagen-1921-fn-23">Da v. Laue das Zeichen <m>[\mathfrak{r}, \mathfrak{p}]</m> schon für den Vektor mit der <m>x</m>-Komponente <m>x \mathfrak{p}_{xx} + y \mathfrak{p}_{xy} + z \mathfrak{p}_{xz}</m> verbraucht hat, habe ich mir erlaubt, hier das Zeichen <m>[\mathfrak{r} \times \mathfrak{p}]</m> für den Tensor <m>\begin{pmatrix} y \mathfrak{p}_{zx} - z \mathfrak{p}_{yx} \amp y \mathfrak{p}_{zy} - z \mathfrak{p}_{yy} \amp y \mathfrak{p}_{zz} - z \mathfrak{p}_{yz} \\ z \mathfrak{p}_{xx} - x \mathfrak{p}_{zx} \amp z \mathfrak{p}_{xy} - x \mathfrak{p}_{zy} \amp z \mathfrak{p}_{xz} - x \mathfrak{p}_{zz} \\ x \mathfrak{p}_{yx} - y \mathfrak{p}_{xx} \amp x \mathfrak{p}_{yy} - y \mathfrak{p}_{xy} \amp x \mathfrak{p}_{yz} - y \mathfrak{p}_{xz} \end{pmatrix}</m> zu benutzen. Übrigens gilt <m>[\mathfrak{r}, \mathop{\mathfrak{div}} \mathfrak{p}] = \mathop{\mathfrak{div}} [\mathfrak{r} \times \mathfrak{p}]</m>.<!-- The matrix is set on lines of its own in the footnote; a footnote holds no display in PreTeXt. --></fn>
+            Zu diesen Gleichungen tritt noch die aus
+            <xref ref="bessel-hagen-1921-eq-19" text="custom">(19)</xref> folgende
+            sogenannte Kontinuitätsgleichung der Elektrizität hinzu
+            <!-- Original: (26) -->
+            <md xml:id="bessel-hagen-1921-eq-26" number="yes">
+                \operatorname{div} (\varrho \mathfrak{q}) + \frac{\partial \varrho}{\partial t} = 0.
+            </md>
+        </p>
+
+        <p>
+            Die Gleichungen <xref ref="bessel-hagen-1921-eq-25" text="custom">(25)</xref> formt
+            man häufig aus der Differential- in eine Integralform um, indem man sie über ein
+            dreidimensionales Raumstück
+            <!-- page 275 (PDF 281) -->
+            integriert, wobei die Integrale über die Divergenzglieder zu
+            Oberflächenintegralen werden. Wir wollen annehmen, daß wir ein abgeschlossenes im
+            Endlichen gelegenes System von Massen und Ladungen vor uns haben, und daß die
+            Komponenten des Energie-Impulstensors nach außen so rasch abnehmen, daß wir für
+            ein hinreichend großes, Massen und Ladungen in seinem Innern enthaltendes
+            Integrationsgebiet <m>B</m> die Oberflächenintegrale gegenüber den
+            Raumintegralen vernachlässigen dürfen. Dann ergeben die Formeln
+            (<xref ref="bessel-hagen-1921-eq-25" text="custom">25<m>\mathrm{a}_r</m></xref>),
+            <m>\mathrm{a}_z</m>) und <m>\mathrm{b}_r</m>) die Erhaltung des Impulses, der
+            Energie und des Drehimpulses unseres gesamten Systems:
+            <!-- Original: (27) -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-27" number="yes">\mathrm{a}_r) \amp \quad \iiint\limits_B \mathfrak{g}\, d\tau = \mathfrak{G} = \text{konstanter Vektor},</mrow>
+                <mrow>\mathrm{a}_z) \amp \quad \iiint\limits_B W\, d\tau = E = \text{Konstante},</mrow>
+                <mrow>\mathrm{b}_r) \amp \quad \iiint\limits_B [\mathfrak{r}, \mathfrak{g}]\, d\tau = \mathfrak{L} = \text{konstanter Vektor}.</mrow>
+            </md>
+            Formel (<xref ref="bessel-hagen-1921-eq-25" text="custom">25<m>\mathrm{b}_z</m></xref>)
+            dagegen nimmt zunächst die Gestalt
+            <!-- Original: (28) -->
+            <md xml:id="bessel-hagen-1921-eq-28" number="yes">
+                \frac{\partial}{\partial t}\left\{\iiint\limits_B \mathfrak{r} \frac{W}{c^2}\, d\tau - t \iiint \mathfrak{g}\, d\tau\right\} = 0
+            </md>
+            an, deren ganz deutliche Analogie zum zweiten Schwerpunktssatz
+            <xref ref="bessel-hagen-1921-eq-12" text="custom">(12d)</xref> bei dem
+            <m>n</m>-Körperproblem wir sogleich erkennen werden. Vom Standpunkte der
+            Relativitätstheorie aus hat man ja Masse und Energie als identisch zu betrachten,
+            und zwar ist eine Masse <m>m</m> als Energie von der Größe <m>mc^2</m> anzusehen.
+            Umgekehrt wird es gestattet sein, jede Energie mit der Dichte <m>W</m> einer
+            Massendichte von der Größe <m>\frac{W}{c^2} = k</m> äquivalent zu setzen.
+            Hierdurch erhält auch das elektromagnetische Feld im freien Äther einen
+            <q>Schwerpunkt</q>, und
+            <md>
+                \iiint\limits_B \mathfrak{r} \frac{W}{c^2}\, d\tau = \iiint\limits_B \mathfrak{r} k\, d\tau
+            </md>
+            ist der mit der Gesamtmasse <m>\frac{E}{c^2}</m> multiplizierte Radiusvektor vom
+            Koordinatenanfangspunkt zu dem gemeinsamen Schwerpunkt von elektromagnetischem
+            Feld und ponderabler Materie, entspricht also völlig der in
+            <xref ref="bessel-hagen-1921-eq-12" text="custom">(12d)</xref> stehenden Größe
+            <m>\sum_i m_i x_{ik}</m>, während die mit <m>t</m> multiplizierten Glieder in
+            <xref ref="bessel-hagen-1921-eq-28" text="custom">(28)</xref> und
+            <xref ref="bessel-hagen-1921-eq-12" text="custom">(12d)</xref> beidemal den
+            Gesamtimpuls des Systems bedeuten. Aus Formel
+            <xref ref="bessel-hagen-1921-eq-28" text="custom">(28)</xref> in Verbindung mit
+            (<xref ref="bessel-hagen-1921-eq-27" text="custom">27<m>\mathrm{a}_r</m></xref>)
+            folgt dann
+            <!-- Original: (27 b_z) -->
+            <md xml:id="bessel-hagen-1921-eq-27bz">
+                \iiint\limits_B \mathfrak{r} \frac{W}{c^2}\, d\tau = \mathfrak{C}_1 + \mathfrak{G} t \qquad (\mathfrak{C}_1 = \text{konstanter Vektor}) \tag{27 b$_z$}
+            </md>
+            wieder in völliger Analogie zu
+            <xref ref="bessel-hagen-1921-eq-13" text="custom">(13)</xref>, d. h.
+        </p>
+
+        <!-- page 276 (PDF 282) -->
+        <!-- Original: unnumbered statement set in italics as a paragraph of its own, without a heading (PDF 282) -->
+        <theorem xml:id="bessel-hagen-1921-theorem-schwerpunkt">
+            <statement>
+                <p>
+                    Der gemeinsame Schwerpunkt des elektromagnetischen Feldes und der
+                    ponderablen Materie bewegt sich geradlinig gleichförmig.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die fünf übrigen Sätze haben wegen des Auftretens der Größe <m>K</m> nicht mehr
+            die Form reiner Erhaltungssätze
+            <m>\left(\frac{\partial}{\partial t} \text{ von Raumintegral} = \text{Oberflächenintegral}\right)</m>,
+            wenn bewegte Körper im Integrationsgebiet vorhanden sind; daher läßt sich die
+            Integration nach der Zeit nicht explizite durchführen. Trotzdem kommt den Sätzen
+            natürlich ein wohlbestimmter physikalischer Sinn zu. Um aber die Auffassung zu
+            erleichtern, wollen wir uns auf den Fall beschränken, daß wir es nur mit den
+            Erscheinungen im freien Äther zu tun haben, und daß keine ponderablen Massen
+            durch das Feld bewegt werden. Dann wird <m>K = 0</m> und wir haben wieder reine
+            Erhaltungssätze, die wir in der Form schreiben können
+            <!-- Original: (27) c), d_r), d_z), the label (27) printed a second time -->
+            <!-- As printed in d_z): the integrand is r W_e/c^2, with no square on the Fraktur r (zoomed at 600 dpi, PDF 282); compare r^2 in (25 d_z). -->
+            <md>
+                <mrow xml:id="bessel-hagen-1921-eq-27cd">\mathrm{c}) \amp \quad \iiint\limits_B (\mathfrak{r}\mathfrak{g}_e)\, d\tau = C_1 + E_e t, \tag{27}</mrow>
+                <mrow>\mathrm{d}_r) \amp \quad \iiint\limits_B \{\mathfrak{r}(\mathfrak{r}\mathfrak{g}_e) + [\mathfrak{r}, [\mathfrak{r}, \mathfrak{g}_e]]\}\, d\tau = \mathfrak{C}_2 + 2c^2 \mathfrak{C}_1 t + c^2 \mathfrak{G}_e t^2,</mrow>
+                <mrow>\mathrm{d}_z) \amp \quad \iiint\limits_B \mathfrak{r} \frac{W_e}{c^2}\, d\tau = C_2 + 2 C_1 t + E_e t^2</mrow>
+                <mrow>\amp \qquad C_1, C_2 = \text{Konstanten}, \qquad \mathfrak{C}_2 = \text{konstanter Vektor}.</mrow>
+            </md>
+            Am leichtesten verständlich von diesen Gleichungen ist <m>\mathrm{d}_z</m>). Nach
+            der Beziehung <m>\frac{W_e}{c^2} =</m> <q>Massendichte</q> des
+            elektromagnetischen Feldes bedeutet die linke Seite von <m>\mathrm{d}_z</m>) die
+            halbe Summe der Hauptträgheitsmomente der <q>elektromagnetischen Masse</q> des
+            Feldes in bezug auf den Koordinatenanfangspunkt, so daß wir sagen können:
+        </p>
+
+        <!-- Original: unnumbered statement set in italics as a paragraph of its own, without a heading (PDF 282) -->
+        <theorem xml:id="bessel-hagen-1921-theorem-traegheitsmomente">
+            <statement>
+                <p>
+                    Die Summe der elektromagnetischen Hauptträgheitsmomente des Feldes in
+                    bezug auf einen beliebigen festen Punkt ist eine quadratische Funktion der
+                    Zeit, und der Koeffizient des Zeitquadrates ist die doppelte Gesamtenergie
+                    des Feldes.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die Gleichungen
+            (<xref ref="bessel-hagen-1921-eq-27cd" text="custom">27 c</xref>) und
+            <m>\mathrm{d}_r</m>) scheinen mir dagegen kein unmittelbares Analogon in der
+            Mechanik zu haben. So wird man wohl die links stehenden Integranden als neue
+            Größen in die Physik einführen müssen. Die Dimension von
+            <m>(\mathfrak{r}\mathfrak{g}_e)</m> ist die der Dichte einer Wirkungsgröße und die
+            von <m>\{\mathfrak{r}(\mathfrak{r}\mathfrak{g}_e) + [\mathfrak{r}[\mathfrak{r}\mathfrak{g}_e]]\}</m>
+            die des Momentes einer Wirkungsdichte.
+        </p>
+
+        <p>
+            Ich möchte nicht schließen, ohne meine Dankbarkeit gegen Fräulein Emmy Noether
+            und Herrn Prof. Paul Hertz für ihr wohlwollendes Interesse, mit dem sie mich bei
+            der Durchführung unterstützten, zum Ausdruck zu bringen.
+        </p>
+
+        <!-- Date line as printed, set at the foot of the article: "(Eingegangen am 3. 3. 1921.)" -->
+        <p>
+            (Eingegangen am 3. 3. 1921.)
+        </p>
+    </section>
 </chapter>
