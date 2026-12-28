@@ -1,8 +1,392 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="doetsch-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Summabilität von Potenzreihen auf dem Rande des Borelschen Summabilitätspolygons</title>
+    <!-- Byline as printed: "Von Gustav Doetsch in Hannover." -->
     <author>Gustav Doetsch</author>
-    <p>
-        Not yet transcribed (printed pages 245-251).
-    </p>
+
+    <!-- page 245 (PDF 251) -->
+    <!-- Original: 1. -->
+    <section xml:id="doetsch-1921-article-1">
+        <title/>
+
+        <p>
+            Eine der von Herrn Borel<!-- Original: footnote 1 --><fn xml:id="doetsch-1921-fn-1">Borel, Fondements de la théorie des séries divergentes sommables. <pubtitle>Journal de mathématiques pures et appliquées</pubtitle> (5) 2 (1896), pp. 103<ndash/>122 (pp. 104, 105).</fn>
+            für den Summenwert <m>s</m> einer Reihe <m>a_0 + a_1 + \ldots</m> mit den
+            Partialsummen <m>s_0, s_1, \ldots</m> gegebenen Definitionen lautet:
+        </p>
+
+        <p>
+            Ist
+            <md>
+                s(x) = \sum_{n=0}^{\infty} s_n \frac{x^n}{n!}
+            </md>
+            eine ganze transzendente Funktion und existiert
+            <md>
+                \lim_{x=\infty} e^{-x} \sum_{n=0}^{\infty} s_n \frac{x^n}{n!},
+            </md>
+            so soll <m>s</m> gleich diesem Grenzwert sein. <mdash/> Die Reihe heiße dann
+            Borelsummabel<!-- Hyphenated at the line end as "Borel-/summabel"; joined as the entry prints the word mid-line on page 246 (PDF 252). -->
+            oder summabel <m>(B)</m> zur Summe <m>s</m>.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="doetsch-1921-article-2">
+        <title/>
+
+        <p>
+            Hieran habe ich eine <em>Verallgemeinerung</em><!-- Original: footnote 2 --><fn xml:id="doetsch-1921-fn-2">Doetsch, <pubtitle>Eine neue Verallgemeinerung der Borelschen Summabilitätstheorie der divergenten Reihen</pubtitle>. Inauguraldissertation, Göttingen 1920, 56 S.</fn>
+            angeschlossen, bei der dieselben Rechengesetze wie für konvergente Reihen gelten
+            (was bei der Borelschen Summabilität nicht der Fall ist), und die sich auf folgende
+            <em>Erweiterung des Grenzwertbegriffs</em><!-- Original: footnote 3 --><fn xml:id="doetsch-1921-fn-3">l. c. <xref ref="doetsch-1921-fn-2" text="custom">2)</xref><!-- The 2 is a superscript footnote mark as printed. -->, S. 12<ndash/>14; vgl. auch Doetsch, Über die Cesàrosche Summabilität bei Reihen und eine Erweiterung des Grenzwertbegriffs bei integrablen Funktionen. <pubtitle>Math. Zeitschr.</pubtitle> 11 (1921).</fn>
+            stützt:
+        </p>
+
+        <p>
+            Die reelle oder komplexe Funktion <m>f(x)</m> der reellen Variablen <m>x</m> sei
+            für <m>x \geqq 0</m> definiert und in jedem endlichen Intervall im Riemannschen
+            <!-- page 246 (PDF 252) -->
+            Sinne eigentlich integrabel. Ist <m>k</m> eine beliebige reelle Zahl <m>\gt 0</m>,
+            so setze man:
+            <md xml:id="doetsch-1921-sigma-k">
+                \sigma^{(k)}(x) = \frac{1}{\Gamma(k)} \int_0^x f(y)\,(x-y)^{k-1}\, dy \qquad \text{für } x \geqq 0.
+            </md>
+            Dann heiße die folgendermaßen definierte Funktion:
+            <md>
+                <mrow>\mu^{(k)}(x) \amp = \frac{\Gamma(k+1)\,\sigma^{(k)}(x)}{x^k} = k\, x^{-k} \int_0^x f(y)\,(x-y)^{k-1}\, dy \amp \amp \text{für } x \gt 0,</mrow>
+                <mrow>\mu^{(k)}(x) \amp = f(0) \amp \amp \text{für } x = 0</mrow>
+            </md>
+            das <em>Mittel <m>k</m>-ter Ordnung</em> oder <m>k</m>-te Mittel von <m>f(x)</m>.
+        </p>
+
+        <p>
+            Hat <m>\mu^{(k)}(x)</m> für <m>x \to \infty</m> bei festem <m>k</m> einen Grenzwert,
+            so heiße <m>f(x)</m> <em>mediabel <m>k</m>-ter Ordnung</em> und jener Grenzwert
+            sein <em>Mittelwert <m>k</m>-ter Ordnung</em> oder sein <m>k</m>-ter Mittelwert.
+            <mdash/> Hat <m>f(x)</m> selbst für <m>x \to \infty</m> einen Grenzwert, so heiße
+            es mediabel 0-ter Ordnung. Es sei dementsprechend
+            <md>
+                \sigma^{(0)}(x) = f(x), \qquad \mu^{(0)}(x) = f(x).
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="doetsch-1921-article-3">
+        <title/>
+
+        <p>
+            Nunmehr spreche ich folgende <em>Definition</em><!-- Letterspaced in the original. --><!-- Original: footnote 4 --><fn xml:id="doetsch-1921-fn-4">l. c. <xref ref="doetsch-1921-fn-2" text="custom">2)</xref><!-- The 2 is a superscript footnote mark as printed. -->, S. 18.</fn>
+            aus:
+        </p>
+
+        <!-- Original: unnumbered definition, set in italics without a heading, page 246 (PDF 252) -->
+        <definition xml:id="doetsch-1921-definition-summabel-b-k">
+            <statement>
+                <p>
+                    Die Reihe <m>a_0 + a_1 + \ldots</m> mit den Partialsummen
+                    <m>s_0, s_1, \ldots</m> heiße Borelsummabel <m>k</m>-ter Ordnung
+                    (<m>k \geqq 0</m>) oder summabel <m>(B, k)</m> zum Summenwerte <m>s</m>, wenn
+                    die Funktion
+                    <md xml:id="doetsch-1921-phi">
+                        \Phi(x) = e^{-x} \sum_{n=0}^{\infty} s_n \frac{x^n}{n!}
+                    </md>
+                    mediabel <m>k</m>-ter Ordnung ist und den Mittelwert <m>s</m> hat.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- In the original this sentence follows the definition on the same line, after a dash. -->
+        <p>
+            <mdash/> Die gewöhnliche Borelsche Summabilität <m>(B)</m> ist mit der
+            Summabilität <m>(B, 0)</m> identisch.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="doetsch-1921-article-4">
+        <title/>
+
+        <p>
+            Wir wollen uns nun mit der Bedeutung der <m>(B, k)</m>-Summabilität für die
+            <em>Potenzreihen</em> beschäftigen.
+        </p>
+
+        <p>
+            Die Reihe <m>\sum_{n=0}^{\infty} c_n y^n</m> habe einen von 0 verschiedenen
+            Konvergenzradius, definiere also ein Funktionselement <m>f(y)</m>. Ist dieses über
+            den Konvergenzkreis hinaus fortsetzbar, so ist, wie Herr Borel bewiesen hat, die
+            Reihe <m>\sum_0^{\infty} c_n y^n</m> summabel <m>(B)</m> in dem sog.
+            <em>Summabilitätspolygon</em>, das über den Konvergenzkreis hinweggreift, mit ihm
+            in gewissen Punkten zusammenhängt und folgendermaßen definiert ist:
+        </p>
+
+        <p>
+            Man verbinde alle singulären Punkte <m>A</m> der durch analytische Fortsetzung aus
+            <m>f(y)</m> entstehenden Funktion <m>F(y)</m> mit dem Nullpunkt <m>O</m> und
+            <!-- page 247 (PDF 253) -->
+            errichte in <m>A</m> auf <m>OA</m> das Lot. Die Gesamtheit der Punkte, die mit
+            <m>O</m> auf derselben Seite aller dieser Lote liegen, macht das
+            Summabilitätspolygon aus.
+        </p>
+
+        <p>
+            Damit ist folgende Definition äquivalent: Ein Punkt <m>J</m> gehört zum Innern des
+            Summabilitätspolygons, wenn <m>F(y)</m> in und auf dem Kreise über <m>OJ</m> als
+            Durchmesser regulär ist.
+        </p>
+
+        <p>
+            Ist <m>R</m> ein Randpunkt des Polygons, so geht der Kreis über <m>OR</m> als
+            Durchmesser notwendig durch mindestens einen singulären Punkt <m>A</m> hindurch.
+        </p>
+
+        <!-- Original: Fig. 1 (set beside the text on PDF 253; the caption prints only the label; not cited in the text) -->
+        <figure xml:id="doetsch-1921-figure-1">
+            <caption/>
+            <image source="doetsch-1921-figure-1" width="40%">
+                <description><p>
+                    Two circles meet at the point O on the left. The larger circle has the segment
+                    from O to J, on its right side, as a diameter; the smaller circle has the segment
+                    from O to R as a diameter, R lying above and to the right of O. A straight line,
+                    perpendicular to OR at R, runs from the upper left to the lower right; it meets
+                    the smaller circle again at A, near its top, and A is joined to O by a segment.
+                </p></description>
+            </image>
+        </figure>
+
+        <p>
+            Herr Borel bewies nur, daß die Reihe im <em>Innern</em> des Summabilitätspolygons
+            sicher summabel ist. Die Ergänzung hierzu lieferte Herr Phragmén<!-- Original: footnote 5 --><fn xml:id="doetsch-1921-fn-5">Phragmén, Sur le domaine de convergence de l'intégrale infinie <m>\int_0^{\infty} F(ax)\, e^{-a}\, da</m>. <pubtitle>Comptes rendus</pubtitle>, 10 juin 1901.</fn>,
+            indem er zeigte, daß die Reihe im <em>Äußeren</em> nicht summabel sein kann, daß
+            also das Summabilitätspolygon einen <em>Konvergenzstern</em> (im
+            Mittag-Lefflerschen Sinne) des Borelschen Ausdrucks darstellt. <em>Auf dem
+            Rande</em> bleibt die Frage der Summabilität unentschieden.
+        </p>
+
+        <p>
+            Im Folgenden wird nun gezeigt, daß in weitreichenden Fällen die Reihe <em>in den
+            Regularitätspunkten des Polygonrandes</em> nach der <em>verallgemeinerten</em>
+            Borelschen Methode summierbar ist.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="doetsch-1921-article-5">
+        <title/>
+
+        <p>
+            Ich beginne damit, daß ich das Summabilitätsgebiet der Reihe
+            <md>
+                \sum_{n=0}^{\infty} \binom{r+n-1}{n} y^n = 1 + \frac{r}{1!}\, y + \frac{r(r+1)}{2!}\, y^2 + \frac{r(r+1)(r+2)}{3!}\, y^3 + \ldots
+                <!-- The upper limit of the sum is worn and looks like a small x; read as the infinity sign of the other sums. -->
+            </md>
+            feststelle. Diese Reihe konvergiert für <m>|y| \lt 1</m> und stellt die Funktion
+            <m>f(y) = \frac{1}{(1-y)^r}</m> dar. Ist <m>r</m> positiv ganzzahlig, so hat
+            <m>f(y)</m> den Pol <m>y = 1</m> von der Ordnung <m>r</m> als einzige Singularität.
+            Das Borelsche Polygon besteht also aus der Halbebene <m>\Re y \lt 1</m>.
+        </p>
+
+        <p>
+            Ich behaupte:
+        </p>
+
+        <!-- Original: unnumbered claim, set in italics after "Ich behaupte:", without a heading, page 247 (PDF 253) -->
+        <claim xml:id="doetsch-1921-claim-grenzgerade">
+            <statement>
+                <p>
+                    Die Reihe ist in jedem Punkt der Grenzgeraden <m>\Re y = 1</m>, abgesehen von
+                    dem Pol <m>y = 1</m>, summabel <m>(B, r)</m>.
+                </p>
+            </statement>
+        </claim>
+
+        <!-- The argument that follows has no printed "Beweis" heading, so it is plain paragraphs. -->
+        <p>
+            Zum Beweise haben wir erst die Partialsummen <m>s_n</m> unserer Reihe zu bilden:
+            <md>
+                s_n = 1 + \frac{r}{1!}\, y + \ldots + \frac{r(r+1)\ldots(r+n-1)}{n!}\, y^n.
+            </md>
+            <!-- page 248 (PDF 254) -->
+            Ist zunächst <m>|y| \lt 1</m>, so erhalten wir:
+            <md>
+                s_n = \frac{1}{(1-y)^r} - \left\{\frac{r(r+1)\ldots(r+n)}{(n+1)!}\, y^{n+1} + \frac{r(r+1)\ldots(r+n+1)}{(n+2)!}\, y^{n+2} + \ldots\right\}.
+            </md>
+            Für <m>\alpha = 0, 1, \ldots</m> ist nun aber
+            <md>
+                \frac{r(r+1)\ldots(r+n+\alpha)}{(n+1+\alpha)!}\, y^{n+1+\alpha} = \frac{1}{(r-1)!}\, \frac{d^{r-1}}{dy^{r-1}}\, y^{n+r+\alpha}.
+            </md>
+            Denn der Ausdruck auf der rechten Seite ist für <m>r \gt 1</m> (für <m>r = 1</m> ist
+            nichts zu beweisen) gleich
+            <md>
+                <mrow>\amp \frac{(n+r+\alpha)(n+r+\alpha-1)\ldots(n+\alpha+2)}{(r-1)!}\, y^{n+\alpha+1}</mrow>
+                <mrow>\amp = \frac{r(r+1)\ldots(n+1+\alpha)}{r(r+1)\ldots(n+1+\alpha)}\, \frac{(n+2+\alpha)\ldots(r+n+\alpha-1)(r+n+\alpha)}{1 \cdot 2 \cdot \ldots \cdot (r-1)}\, y^{n+\alpha+1}</mrow>
+                <mrow>\amp = \frac{r(r+1)\ldots(r+n+\alpha)}{(n+1+\alpha)!}\, y^{n+\alpha+1}.</mrow>
+            </md>
+            Folglich ist
+            <md>
+                <mrow>s_n \amp = \frac{1}{(1-y)^r} - \frac{1}{(r-1)!}\, \frac{d^{r-1}}{dy^{r-1}} \{y^{n+r} + y^{n+r+1} + \ldots\}</mrow>
+                <mrow>\amp = \frac{1}{(1-y)^r} - \frac{1}{(r-1)!}\, \frac{d^{r-1}}{dy^{r-1}} \left\{\frac{y^{n+r}}{1-y}\right\}.</mrow>
+            </md>
+            Die rechte Seite hat nicht bloß für <m>|y| \lt 1</m>, sondern für alle
+            <m>y \neq 1</m> einen Sinn, sodaß wir damit eine Darstellung der Partialsummen für
+            alle <m>y \neq 1</m> gewonnen haben.
+            <!-- The page prints the old not-equal sign, = with a vertical stroke, here and wherever \neq is written in this entry. -->
+        </p>
+
+        <p>
+            Wir bilden nun
+            <md>
+                <mrow>\Phi(x) \amp = e^{-x} \sum_0^{\infty} s_n \frac{x^n}{n!}</mrow>
+                <mrow>\amp = \frac{1}{(1-y)^r} - \frac{1}{(r-1)!}\, e^{-x} \sum_0^{\infty} \frac{d^{r-1}}{dy^{r-1}} \left(\frac{y^{n+r}}{1-y}\right) \frac{x^n}{n!}</mrow>
+                <mrow>\amp = \frac{1}{(1-y)^r} - \frac{1}{(r-1)!}\, \frac{d^{r-1}}{dy^{r-1}} \left\{e^{-x} \frac{y^r}{1-y} \sum_0^{\infty} \frac{(xy)^n}{n!}\right\}</mrow>
+                <mrow>\amp = \frac{1}{(1-y)^r} - \frac{1}{(r-1)!}\, \frac{d^{r-1}}{dy^{r-1}} \left\{\frac{y^r}{1-y}\, e^{-x(1-y)}\right\}.</mrow>
+            </md>
+            Führt man die Differentiation nach <m>y</m> durch, so treten folgende Größen auf:
+            <md>
+                e^{-x(1-y)}, \qquad x\, e^{-x(1-y)}, \qquad x^2 e^{-x(1-y)}, \qquad \ldots, \qquad x^{r-1} e^{-x(1-y)},
+            </md>
+            die noch mit reinen Funktionen von <m>y</m> multipliziert und dann additiv
+            <!-- page 249 (PDF 255) -->
+            zusammengesetzt sind. Es ist nun leicht einzusehen, daß für <m>\Re y = 1</m>
+            (<m>y \neq 1</m>), d. h.
+            <md>
+                y = 1 + it \qquad (t \neq 0)
+            </md>
+            die Funktion
+            <md>
+                x^{\varrho} e^{-x(1-y)} = x^{\varrho} e^{itx} \qquad (\varrho \text{ ganzzahlig } \geqq 0)
+            </md>
+            in Bezug auf <m>x</m> den <m>\varrho + 1</m>-ten Mittelwert 0 besitzt. Denn durch
+            einmalige Integration findet man zunächst
+            <md>
+                <mrow>\int_0^x u^{\varrho} e^{itu}\, du \amp = \left[\frac{e^{itu}}{it}\, u^{\varrho}\right]_0^x - \int_0^x \frac{e^{itu}}{it}\, \varrho\, u^{\varrho-1}\, du</mrow>
+                <mrow>\amp = \frac{e^{itx} x^{\varrho}}{it} - \frac{\varrho}{it} \int_0^x u^{\varrho-1} e^{itu}\, du</mrow>
+                <mrow>\amp = \ldots \ldots \ldots \ldots</mrow>
+                <mrow>\amp = e^{itx} \{c_{\varrho}(t)\, x^{\varrho} + c_{\varrho-1}(t)\, x^{\varrho-1} + \ldots + c_0(t)\}.</mrow>
+            </md>
+            Abermalige Integration liefert wieder einen Ausdruck derselben Form, usw. Das
+            <m>\varrho + 1</m>-fache Integral hat also die Gestalt
+            <md>
+                e^{itx} \{K_{\varrho}(t)\, x^{\varrho} + K_{\varrho-1}(t)\, x^{\varrho-1} + \ldots + K_0(t)\}.
+            </md>
+            Dies ist aber die <xref ref="doetsch-1921-sigma-k" text="custom">S. 246</xref>
+            definierte Funktion <m>\sigma^{(\varrho+1)}(x)</m> für
+            <m>f(x) = x^{\varrho} e^{itx}</m>. Denn für ganzzahlige <m>k</m> ist nach einer
+            bekannten Identität <m>\sigma^{(k)}(x)</m> gleich dem <m>k</m>-fachen Integral
+            der<!-- The e of "der" is broken in the print ("d r"). --> Funktion <m>f(x)</m>.
+            Um <m>\mu^{(\varrho+1)}(x)</m> zu bilden, ist <m>\sigma^{(\varrho+1)}(x)</m> mit
+            <m>\Gamma(\varrho + 2)</m> zu multiplizieren und durch <m>x^{\varrho+1}</m> zu
+            dividieren, worauf <m>x</m> durch reelle Werte gegen <m>\infty</m> streben soll.
+            <m>e^{itx}</m> ist dauernd beschränkt, also ist
+            <md>
+                \mu^{(\varrho+1)}(x) = \Gamma(\varrho + 2)\, e^{itx}\, \frac{K_{\varrho}(t)\, x^{\varrho} + K_{\varrho-1}(t)\, x^{\varrho-1} + \ldots + K_0(t)}{x^{\varrho+1}} \to 0
+            </md>
+            für <m>x \to \infty</m>.
+        </p>
+
+        <p>
+            Demnach hat für reelles <m>t \neq 0</m>
+            <!-- The original repeats "bei", "den" and "Mittelwert" in the second and last rows by ditto marks, written here as ''. -->
+            <md>
+                <mrow>e^{-x(1-y)} \amp \quad \text{bei} \quad y = 1 + it \quad \text{den} \quad 1\text{-ten Mittelwert} \quad 0,</mrow>
+                <mrow>x\, e^{-x(1-y)} \amp \quad \text{''} \quad\;\; y = 1 + it \quad\; \text{''} \quad\;\; 2\text{-ten} \qquad\quad \text{''} \qquad\quad 0,</mrow>
+                <mrow>\amp \ldots \ldots \ldots \ldots \ldots \ldots \ldots \ldots</mrow>
+                <mrow>x^{r-1} e^{-x(1-y)} \amp \quad \text{''} \quad\;\; y = 1 + it \quad\; \text{''} \quad\;\; r\text{-ten} \qquad\quad \text{''} \qquad\quad 0;</mrow>
+            </md>
+            mithin jeder<!-- Original: footnote 6 --><fn xml:id="doetsch-1921-fn-6">l. c. <xref ref="doetsch-1921-fn-2" text="custom">2)</xref><!-- The 2 is a superscript footnote mark as printed. -->, S. 16.</fn>
+            dieser Ausdrücke den <m>r</m>-ten Mittelwert 0, folglich auch
+            <md>
+                \frac{1}{(r-1)!}\, \frac{d^{r-1}}{dy^{r-1}} \left\{y^r \frac{e^{-x(1-y)}}{1-y}\right\}.
+            </md>
+            <!-- page 250 (PDF 256) -->
+            Das erste Glied in dem Ausdruck für <m>\Phi</m>, nämlich <m>\frac{1}{(1-y)^r}</m>,
+            hat, da es in Bezug auf <m>x</m> konstant ist, den <m>r</m>-ten Mittelwert
+            <m>\frac{1}{(1-y)^r}</m>. Folglich hat <m>\Phi(x)</m> den <m>r</m>-ten Mittelwert
+            <m>\frac{1}{(1-y)^r}</m>, d. h. unsere Reihe ist für <m>y = 1 + it</m>
+            (<m>t \neq 0</m>) summabel <m>(B, r)</m> zur Summe <m>\frac{1}{(1-y)^r}</m>.
+        </p>
+
+        <p>
+            Analog ist die Potenzreihe (nach Potenzen von <m>y</m>) der Funktion
+            <m>\frac{1}{(a-y)^r}</m> summabel <m>(B, r)</m> für sämtliche Punkte auf dem Lote
+            zur Strecke <m>Oa</m> im Punkte <m>a</m>, den Punkt <m>a</m> selbst ausgenommen. An
+            Hand des obigen Beweises überzeugt man sich leicht, daß die Summabilität auf jedem
+            abgeschlossenen (endlichen oder unendlichen) Stück, das den Punkt <m>a</m> nicht
+            enthält, <em>gleichmäßig</em> ist.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="doetsch-1921-article-6">
+        <title/>
+
+        <p>
+            Wir können nun folgenden allgemeinen Satz aussprechen:
+        </p>
+
+        <!-- Original: unnumbered theorem, headed by a centred bold title, page 250 (PDF 256); statement in italics -->
+        <theorem xml:id="doetsch-1921-theorem-rand">
+            <title>Satz über die Summierbarkeit auf dem Rande des Borelschen Summabilitätspolygons</title>
+            <statement>
+                <p>
+                    Es sei <m>Q</m> ein Randpunkt des Summabilitätspolygons, der kein Eckpunkt
+                    ist, d. h. nicht auf zwei Polygonseiten zugleich liegt, und von dem auf der
+                    betreffenden Polygonseite liegenden singulären Punkt <m>A</m> verschieden ist.
+                    Ist letzterer ein Pol, so ist die Potenzreihe in <m>Q</m> summabel
+                    <m>(B, r)</m>, wo <m>r</m> die Ordnung des Pols ist.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Fig. 2 (set beside the proof on PDF 256; the caption prints only the label; not cited in the text) -->
+        <figure xml:id="doetsch-1921-figure-2">
+            <caption/>
+            <image source="doetsch-1921-figure-2" width="35%">
+                <description><p>
+                    A circle with the point O at its left end and the point Q on its right side; the
+                    diameter OQ is drawn dashed. A straight line, perpendicular to OQ at Q, runs from
+                    the top right down to the lower left and meets the circle again at A, below Q; a
+                    solid segment joins O to A. A dotted vertical line through the right of the
+                    circle meets it at A′, which is joined to O by a dotted segment.
+                </p></description>
+            </image>
+        </figure>
+
+        <!-- Original: "Beweis." (letterspaced) -->
+        <proof>
+            <p>
+                Im Innern des Kreises über <m>OQ</m> als Durchmesser ist die Funktion regulär.
+                Ich behaupte, daß sie auch auf dem Rande außer in <m>A</m> regulär ist. Denn läge
+                auf der Peripherie außer <m>A</m> noch ein singulärer Punkt <m>A'</m>, so müßte
+                die zu ihm gehörige Polygonseite durch <m>Q</m> hindurchgehen. <m>Q</m> wäre also
+                gegen die Voraussetzung ein Eckpunkt. Ich subtrahiere nun den zu <m>A</m>
+                gehörigen Hauptteil von der Funktion <m>F(y)</m>, d. h. ich bestimme Konstante
+                <m>A_r, A_{r-1}, \ldots, A_1</m> so, daß
+                <md>
+                    F(y) - \frac{A_r}{(a-y)^r} - \frac{A_{r-1}}{(a-y)^{r-1}} - \ldots - \frac{A_1}{a-y}
+                </md>
+                beim Punkte <m>A</m> (<m>y = a</m>) regulär ist. Die restierende Potenzreihe ist
+                regulär in und auf dem Kreise über <m>OQ</m> als Durchmesser, folglich in <m>Q</m>
+                im
+                <!-- page 251 (PDF 257) -->
+                gewöhnlichen Borelschen Sinne summabel, d. h. summabel <m>(B, 0)</m>. Die
+                Potenzreihen für
+                <m>\frac{A_r}{(a-y)^r}, \frac{A_{r-1}}{(a-y)^{r-1}}, \ldots, \frac{A_1}{a-y}</m>
+                sind aber nach dem oben Bewiesenen auf der ganzen Geraden <m>AQ</m> außer in
+                <m>A</m>, also speziell in <m>Q</m>, summabel <m>(B, r)</m><!-- Original: footnote 7 --><fn xml:id="doetsch-1921-fn-7">Siehe den Konsistenzsatz <em>C</em>, l. c. <xref ref="doetsch-1921-fn-2" text="custom">2)</xref><!-- The 2 is a superscript footnote mark as printed. -->, S. 21.</fn>.
+                Also ist die <m>F(y)</m> darstellende Reihe nach Potenzen von <m>y</m> in <m>Q</m>
+                sicher summabel <m>(B, r)</m>, womit unser Theorem bewiesen ist.
+            </p>
+        </proof>
+
+        <!-- Place and date as printed at the foot of the article: "Hannover, 4. Juli 1921." -->
+        <p>
+            Hannover, 4. Juli 1921.
+        </p>
+
+        <p>
+            (Eingegangen am 5. Juli 1921.)
+        </p>
+    </section>
 </chapter>
