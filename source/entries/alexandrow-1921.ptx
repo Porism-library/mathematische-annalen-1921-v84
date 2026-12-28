@@ -1,8 +1,268 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="alexandrow-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Ausdehnung eines Lemmas von Fejér auf die einfach unbestimmten Integrale</title>
+    <!-- Byline as printed: "Von W. Alexandrow in Zürich." -->
     <author>W. Alexandrow</author>
-    <p>
-        Not yet transcribed (printed pages 252-257).
-    </p>
+
+    <!-- page 252 (PDF 258) -->
+    <!-- Original: § 1 -->
+    <section xml:id="alexandrow-1921-section-1">
+        <title/>
+
+        <p>
+            In seiner klassisch gewordenen Arbeit<!-- Original: footnote 1 --><fn xml:id="alexandrow-1921-fn-1"><pubtitle>Math. Ann.</pubtitle> 58 (1904), S. 51.</fn>
+            hat Herr Fejér ein Lemma über die <q>einfach unbestimmten</q> Reihen bewiesen,
+            welches wichtige Anwendungen auf die Fourierschen Reihen gestattet.
+            Es ermöglichte namentlich, gestützt auf die Theorie der <q>Mittelwertsummierung</q>,
+            den ursprünglichen natürlichen Beweis des Satzes über das <q>Poissonsche Integral</q>
+            der Potentialtheorie (mit Hilfe des Abelschen Annäherungstheorems) aufrechtzuerhalten.
+        </p>
+
+        <p>
+            Hier soll nun die Ausdehnung des erwähnten Lemmas auf die <q>einfach unbestimmten</q>
+            Integrale mitgeteilt werden, welche gar nicht so naheliegend ist.
+            Sie lautet folgendermaßen:
+        </p>
+
+        <!-- Original: unnumbered lemma, set in italics without a heading, pages 252-253 (PDF 258-259) -->
+        <lemma xml:id="alexandrow-1921-lemma-fejer-integrals">
+            <statement>
+                <p>
+                    Es sei <m>\varphi(\nu)</m> eine im ganzen Intervalle <m>(0, \infty)</m> beschränkte,
+                    im Endlichen nach Riemann integrierbare Funktion, und es sei das Integral
+                    <md>
+                        <mrow>i_n = \int_0^n \varphi(\nu)\, d\nu</mrow>
+                    </md>
+                    <q>einfach unbestimmt</q>, d. h. es konvergiere mit <m>n \to \infty</m> der Integralmittelwert
+                    <md>
+                        <mrow>J_n = \frac{1}{n} \int_0^n d\mu \int_0^\mu \varphi(\nu)\, d\nu \to J .</mrow>
+                    </md>
+                    <!-- The footnote mark 2 is printed inside the display, after "J" and before the full stop. -->
+                    <!-- Original: footnote 2 --><fn xml:id="alexandrow-1921-fn-2">Dies läßt sich bekanntlich auch mit einfachem Integral so schreiben: <m>J_n = \int_0^n \left(1 - \frac{\nu}{n}\right) \varphi(\nu)\, d\nu</m>.<!-- Set on a line of its own in the footnote; a footnote holds no display in PreTeXt. --></fn>
+                </p>
+                <!-- page 253 (PDF 259) -->
+                <p>
+                    Es sei ferner <m>\psi(t)</m> eine in <m>(0, \infty)</m> definierte Funktion
+                    mit zwei integrierbaren Ableitungen, die den Bedingungen
+                    <md>
+                        <mrow>\psi(0) = 1, \quad \text{und mit} \quad t \to \infty\colon</mrow>
+                        <mrow>\psi(t) = O\left(\frac{1}{t^{1+\varrho}}\right), \quad \psi'(t) = O\left(\frac{1}{t^{1+\varrho}}\right), \quad \psi''(t) = O\left(\frac{1}{t^{2+\varrho}}\right)</mrow>
+                    </md>
+                    <!-- The footnote mark 3 is printed at the end of the display. -->
+                    <!-- Original: footnote 3 --><fn xml:id="alexandrow-1921-fn-3">Hier ist <m>O</m> die bekannte Landausche Bezeichnung; <m>y = O(x)</m> heißt: <m>\frac{y}{x}</m> beschränkt.</fn>
+                    (<m>\varrho > 0</m>) genügt. Dann konvergiert das Integral
+                    <md>
+                        <mrow>\int_0^\infty \varphi(\nu)\, \psi(\nu t)\, d\nu</mrow>
+                    </md>
+                    für jedes <m>t > 0</m>, und es strebt mit <m>t \to 0</m>
+                    <md>
+                        <mrow>\int_0^\infty \varphi(\nu)\, \psi(\nu t)\, d\nu \to J .</mrow>
+                    </md>
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            Der Beweis ergibt sich im wesentlichen durch partielle Integration,
+            so wie jenes Fejérsche Lemma die <q>partielle Summation</q> (Abelsche Transformation) benutzt.
+        </p>
+
+        <p>
+            Es folgt vor allem aus den Voraussetzungen, daß <m>\psi''(t)</m> im ganzen
+            Intervall <m>(0, \infty)</m> beschränkt, also etwa <m>|\psi''(t)| \leqq a</m> ist,
+            und daß etwa für <m>t \geqq 1</m> die Ungleichung <m>|\psi''(t)| \leqq \frac{b}{t^{2+\varrho}}</m> gilt,
+            wo <m>a</m> und <m>b</m> positive Konstanten sind.
+            Ferner ergibt sich durch partielle Integration unter Beachtung der Eigenschaften von <m>\psi(t)</m>
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="alexandrow-1921-eq-1" number="yes">\int_0^\infty \psi''(t)\, t\, dt = \bigl[t\, \psi'(t)\bigr]_0^\infty - \int_0^\infty \psi'(t)\, dt = \bigl[t\, \psi'(t)\bigr]_0^\infty - \bigl[\psi(t)\bigr]_0^\infty = 1 .</mrow>
+            </md>
+            Die Beschränktheit von <m>\varphi(\nu)</m> im Intervall <m>(0, \infty)</m> zieht infolge
+            <m>\psi(t) = O\left(\frac{1}{t^{1+\varrho}}\right)</m> die Konvergenz von
+            <m>\int_0^\infty \varphi(\nu)\, \psi(\nu t)\, d\nu</m> für alle <m>t > 0</m> nach sich,
+            und ferner die Beziehung
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="alexandrow-1921-eq-2" number="yes">\frac{d\,(n J_n)}{dn} = i_n = \int_0^n \varphi(\nu)\, d\nu = O(n);</mrow>
+            </md>
+            es gilt auch infolge von <m>J_n \to J</m>
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="alexandrow-1921-eq-3" number="yes">n J_n = O(n).</mrow>
+            </md>
+            Nun liefert die partielle Integration<!-- Original: footnote 4 --><fn xml:id="alexandrow-1921-fn-4">Diese ist hier nach dem bekannten Satze der Riemannschen Integraltheorie erlaubt (vgl. etwa Dini, <pubtitle>Grundlagen</pubtitle>, S. 501 (Auflage 1892)).</fn>:
+            <md>
+                <mrow>\int_0^n \varphi(\nu)\, \psi(\nu t)\, d\nu \amp = \psi(n t) \int_0^n \varphi(\nu)\, d\nu - t \int_0^n \frac{d\,(\nu J_\nu)}{d\nu}\, \psi'(\nu t)\, d\nu</mrow>
+                <mrow>\amp = \psi(n t)\, \frac{d\,(n J_n)}{dn} - t\, \psi'(n t)\, n J_n + t^2 \int_0^n \nu J_\nu\, \psi''(\nu t)\, d\nu,</mrow>
+            </md>
+        </p>
+
+        <!-- page 254 (PDF 260) -->
+        <p>
+            und auf Grund von <xref ref="alexandrow-1921-eq-2"/> und <xref ref="alexandrow-1921-eq-3"/>
+            durch Grenzübergang <m>n \to \infty</m>
+            <md>
+                <mrow>\int_0^\infty \varphi(\nu)\, \psi(\nu t)\, d\nu = t^2 \int_0^\infty \nu J_\nu\, \psi''(\nu t)\, d\nu .</mrow>
+            </md>
+            Setzen wir <m>J_\nu = J + \varepsilon_\nu</m>, wo mit <m>\nu \to \infty</m> <m>\varepsilon_\nu \to 0</m> strebt,
+            so wird infolge von <xref ref="alexandrow-1921-eq-1"/>
+            <md>
+                <mrow>\int_0^\infty \varphi(\nu)\, \psi(\nu t)\, d\nu = J + t^2 \int_0^\infty \varepsilon_\nu\, \nu\, \psi''(\nu t)\, d\nu,</mrow>
+            </md>
+            und es bleibt zu beweisen, daß das letzte Integral mit <m>t \to 0</m> gegen Null konvergiert.
+        </p>
+
+        <p>
+            Es sei bei vorgeschriebenem <m>\varepsilon > 0</m> die Zahl <m>p > 0</m> so bestimmt,
+            daß aus <m>\nu > p</m> <m>|\varepsilon_\nu| \lt \varepsilon</m> folgt; wir zerlegen dann
+            <md>
+                <mrow>t^2 \int_0^\infty \varepsilon_\nu\, \nu\, \psi''(\nu t)\, d\nu = t^2 \int_0^p \varepsilon_\nu\, \nu\, \psi''(\nu t)\, d\nu + t^2 \int_p^{\frac{1}{t}} + t^2 \int_{\frac{1}{t}}^\infty .</mrow>
+            </md>
+        </p>
+
+        <p>
+            Für die beiden letzten Integrale gelten nun folgende Abschätzungen:
+            wegen <m>|\psi''(t)| \leqq a</m> ist
+            <md>
+                <mrow>\left| t^2 \int_p^{\frac{1}{t}} \varepsilon_\nu\, \nu\, \psi''(\nu t)\, d\nu \right| \leqq \varepsilon a \int_0^{\frac{1}{t}} t^2 \nu\, d\nu = \varepsilon a \int_0^1 t\, dt = \frac{1}{2} a \varepsilon,</mrow>
+            </md>
+            und wegen <m>|\psi''(t)| \leqq \frac{b}{t^{2+\varrho}}</m> (für <m>t \geqq 1</m>)
+            <md>
+                <mrow>\left| t^2 \int_{\frac{1}{t}}^\infty \varepsilon_\nu\, \nu\, \psi''(\nu t)\, d\nu \right| \leqq \varepsilon b \int_{\frac{1}{t}}^\infty \frac{t^2 \nu\, d\nu}{\nu^{2+\varrho}\, t^{2+\varrho}} = \varepsilon b\, \frac{1}{t^\varrho} \int_{\frac{1}{t}}^\infty \frac{d\nu}{\nu^{1+\varrho}} = \frac{b}{\varrho}\, \varepsilon .</mrow>
+            </md>
+            Die beiden Integrale können also durch Wahl von <m>p</m>, für alle hinreichend kleinen <m>t</m>,
+            beliebig klein gemacht werden, worauf bei so gewähltem festem <m>p</m> das erste Integral
+            <m>t^2 \int_0^p \varepsilon_\nu\, \nu\, \psi''(\nu t)\, d\nu</m> mit <m>t</m> klein wird.
+            Damit ist die Behauptung bewiesen.
+            Es ergibt sich aber zugleich, wie man ohne weiteres aus dem Beweise erkennt, folgender
+        </p>
+
+        <!-- Original: unnumbered Zusatz, page 254 (PDF 260); statement in italics -->
+        <corollary xml:id="alexandrow-1921-zusatz">
+            <statement>
+                <p>
+                    Ist <m>\varphi(\nu)</m> eine Funktion <m>\varphi(\nu, x)</m> von <m>x</m> und konvergiert
+                    der Integralmittelwert <m>J_n(x)</m> gleichmäßig gegen eine im Endlichen beschränkte
+                    Funktion <m>J(x)</m>, so konvergiert auch mit <m>t \to 0</m>
+                    <md>
+                        <mrow>\int_0^\infty \varphi(\nu, x)\, \psi(\nu t)\, d\nu \quad \text{gleichmäßig} \quad \to J(x).</mrow>
+                    </md>
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Den für <m>\psi(t)</m> aufgestellten Bedingungen genügen zum Beispiel die
+            Funktionen <m>e^{-t}</m> und <m>e^{-t^2}</m>. Es konvergiert also mit <m>t \to 0</m>
+            <!-- page 255 (PDF 261) -->
+            <md>
+                <mrow>\int_0^\infty \varphi(\nu)\, e^{-\nu t}\, d\nu \to J,</mrow>
+                <!-- As printed: the exponent is -\nu^2 t; with \psi(t) = e^{-t^2} one would expect -\nu^2 t^2. It agrees with r^{\nu^2} below (r = e^{-t}). -->
+                <mrow>\int_0^\infty \varphi(\nu)\, e^{-\nu^2 t}\, d\nu \to J;</mrow>
+            </md>
+            oder wenn man <m>e^{-t} = r \lt 1</m> setzt, mit <m>r \to 1</m>:
+            <md>
+                <mrow>\int_0^\infty \varphi(\nu)\, r^\nu\, d\nu \to J,</mrow>
+                <mrow>\int_0^\infty \varphi(\nu)\, r^{\nu^2}\, d\nu \to J.</mrow>
+            </md>
+            Das erste Ergebnis ist den bekannten Hölderschen Sätzen über Potenzreihen<!-- Original: footnote 5 --><fn xml:id="alexandrow-1921-fn-5"><pubtitle>Math. Ann.</pubtitle> 20 (1882), S. 535.</fn>
+            analog, das zweite dem von Fejér l. c. für die Reihen bewiesenen Satze.
+        </p>
+    </section>
+
+    <!-- Original: § 2 -->
+    <section xml:id="alexandrow-1921-section-2">
+        <title/>
+
+        <p>
+            Das bewiesene Lemma erlaubt nun, wie das zitierte Lemma von Fejér, gewisse Ansätze
+            zu rechtfertigen, die man in den Elementen der mathematischen Physik (namentlich
+            mit Hilfe des Fourierschen Integrals) macht.
+        </p>
+
+        <p>
+            Existiert das Integral <m>\int_{-\infty}^{+\infty} |f(\alpha)|\, d\alpha</m>, so ist für <m>t > 0</m>
+            <md>
+                <mrow>u(x, t) = \frac{1}{\pi} \int_0^\infty e^{-\nu^2 t}\, d\nu \int_{-\infty}^{+\infty} f(\alpha) \cos \nu (x - \alpha)\, d\alpha</mrow>
+            </md>
+            bekanntlich eine Lösung der linearen Wärmeleitungsgleichung
+            <md>
+                <mrow>\frac{\partial u}{\partial t} = \frac{\partial^2 u}{\partial x^2} .</mrow>
+            </md>
+        </p>
+
+        <p>
+            Nimmt man noch an, daß <m>f(x)</m> den Darstellbarkeitsbedingungen durch das Fouriersche
+            Integral genügt, so folgt nach dem auf Integrale erweiterten Abelschen
+            <q>Annäherungstheorem</q><!-- Original: footnote 6 --><fn xml:id="alexandrow-1921-fn-6">Es sei (für <m>0 \lt r \lt 1</m>) <m>0 \lt a(\nu, r) \lt 1</m> bei festem <m>r</m> mit <m>\nu</m> abnehmend und <m>\lim_{r \to 1} a(\nu, r) = 1</m> gleichmäßig für endliche Variationsgrenzen von <m>\nu</m>. Ist dann <m>\int_h^\infty \varphi(\nu)\, d\nu</m> konvergent, so ist auch <m>\int_h^\infty a(\nu, r)\, \varphi(\nu)\, d\nu</m> konvergent, und es strebt mit <m>r \to 1</m> <m>\int_h^\infty a(\nu, r)\, \varphi(\nu)\, d\nu \to \int_h^\infty \varphi(\nu)\, d\nu</m>. Konvergiert ferner in irgendeinem Intervall <m>\int_h^\infty \varphi(\nu, x)\, d\nu</m> gleichmäßig in <m>x</m> und ist <m>\varphi(\nu, x)</m> für endliche <m>\nu</m> beschränkt, so konvergiert gleichmäßig <m>\int_h^\infty a(\nu, r)\, \varphi(\nu, x)\, d\nu \to \int_h^\infty \varphi(\nu, x)\, d\nu</m> mit <m>r \to 1</m>.<!-- The two formulas after "mit r → 1" and after "gleichmäßig" are set on lines of their own in the footnote; a footnote holds no display in PreTeXt. --></fn>,
+            daß mit <m>t \to 0</m> <m>u(x, t)</m> gegen
+            <!-- page 256 (PDF 262) -->
+            <m>f(x)</m> konvergiert, und dies gleichmäßig innerhalb eines Stetigkeitsintervalls
+            von <m>f(x)</m>, <em>sofern jene Darstellbarkeitsbedingungen erfüllt sind</em>.
+            Nun kann man aber in der obigen Formel die Reihenfolge der Integrationen umkehren,
+            und man erhält bekanntlich
+            <md>
+                <mrow>u(x, t) = \frac{1}{2 \sqrt{\pi t}} \int_{-\infty}^{+\infty} f(\alpha)\, e^{-\frac{(x - \alpha)^2}{4 t}}\, d\alpha,</mrow>
+            </md>
+            eine in der Wärmeleitungstheorie als die <q>Poissonsche Formel</q> bekannte Relation;
+            man beweist dann direkt, daß auch für jede <em>stetige</em> Funktion <m>f(x)</m>, sofern
+            <m>\int_{-\infty}^{+\infty} |f(\alpha)|\, d\alpha</m> existiert (<em>und unabhängig von jenen
+            Darstellbarkeitsbedingungen</em>) mit <m>t \to 0</m> <m>u(x, t) \to f(x)</m> konvergiert,
+            und dies gleichmäßig für endliche <m>x</m>.
+            Das ist wieder eine ganz analoge Sachlage, wie in der Potentialtheorie im Falle des
+            Satzes über das <q>Poissonsche Integral</q>.
+            Will man diesen Satz aus der ursprünglichen Reihenentwicklung beweisen, so ist man
+            an die Darstellbarkeitsbedingungen einer Funktion durch die Fouriersche Reihe gebunden,
+            und man hat deswegen früher nach H. A. Schwarz direkt verfahren müssen.
+            Fejér hat aber l. c. bewiesen, daß auf Grund seiner Sätze der Satz über das
+            Poissonsche Integral wirklich aus der ursprünglichen Reihenentwicklung folgt.
+        </p>
+
+        <p>
+            Analoges ergibt sich nun auch hier. Denn das Integral
+            <md>
+                <mrow>\varphi(\nu, x) = \frac{1}{\pi} \int_{-\infty}^{+\infty} f(\alpha) \cos \nu (x - \alpha)\, d\alpha</mrow>
+            </md>
+            ist infolge der Abschätzung <m>|\varphi(\nu, x)| \leqq \frac{1}{\pi} \int_{-\infty}^{+\infty} |f(\alpha)|\, d\alpha</m>
+            für alle <m>\nu</m>, <m>x</m> beschränkt.
+        </p>
+
+        <p>
+            Ferner gilt nach der auf Integrale erweiterten Theorie der <q>Mittelwertsummierung</q>
+            von Fejér<!-- Original: footnote 7 --><fn xml:id="alexandrow-1921-fn-7">Vgl. z. B. M. Plancherel, <pubtitle>Circ. Mat. Palermo</pubtitle> 30 (1910, 2. semestre), S. 44. Die Theorie läßt sich natürlich auch mit den elementaren Begriffen der Riemannschen Integraltheorie entwickeln.</fn>,
+            wenn <m>f(x)</m> <em>stetig</em> ist,
+            <md>
+                <mrow>J_n \amp = \frac{1}{n} \int_0^n d\mu \int_0^\mu \varphi(\nu, x)\, d\nu = \frac{1}{n \pi} \int_0^n d\mu \int_0^\mu d\nu \int_{-\infty}^{+\infty} f(\alpha) \cos \nu (x - \alpha)\, d\alpha</mrow>
+                <mrow>\amp = \frac{1}{\pi} \int_0^n d\nu \left(1 - \frac{\nu}{n}\right) \int_{-\infty}^{+\infty} f(\alpha) \cos \nu (x - \alpha)\, d\alpha \to f(x),</mrow>
+            </md>
+            <!-- page 257 (PDF 263) -->
+            und dies gleichmäßig für endliche <m>x</m>.
+            Es konvergiert somit nach dem <xref ref="alexandrow-1921-zusatz" text="custom">Zusatz</xref>
+            <xref ref="alexandrow-1921-section-1" text="custom">§ 1</xref>, wenn man
+            <m>\psi(t) = e^{-t^2}</m> annimmt, mit <m>t \to 0</m>
+            <md>
+                <mrow>\int_0^\infty \varphi(\nu, x)\, e^{-\nu^2 t}\, d\nu = \frac{1}{\pi} \int_0^\infty e^{-\nu^2 t}\, d\nu \int_{-\infty}^{+\infty} f(\alpha) \cos \nu (x - \alpha)\, d\alpha = u(x, t) \to f(x)</mrow>
+            </md>
+            gleichmäßig für endliche <m>x</m>.
+            Obschon also zunächst für <m>f(x)</m> die Darstellbarkeitsbedingungen durch das
+            Fouriersche Integral angenommen werden, liegt doch der wirkliche Grund für das
+            Verhalten von <m>u(x, t)</m> im Falle der Stetigkeit von <m>f(x)</m>
+            <em>ebenfalls in dem ursprünglichen Ansatz</em> für <m>u(x, t)</m> mit Hilfe des
+            Fourierschen Integrals, wenn man den Satz über den Mittelwert und den
+            <xref ref="alexandrow-1921-zusatz" text="custom">Zusatz</xref> des
+            <xref ref="alexandrow-1921-section-1" text="custom">§ 1</xref> benutzt.
+            Ebenso genügt z. B. für <m>y > 0</m>
+            <md>
+                <!-- As printed: "d y" after e^{-\nu y}; the integration variable is \nu, so d\nu is meant. -->
+                <mrow>u(x, y) = \frac{1}{\pi} \int_0^\infty e^{-\nu y}\, d y \int_{-\infty}^{+\infty} f(\alpha) \cos \nu (x - \alpha)\, d\alpha = \frac{1}{\pi} \int_{-\infty}^{+\infty} f(\alpha)\, d\left(\operatorname{arctg} \frac{\alpha - x}{y}\right)</mrow>
+            </md>
+            der Potentialgleichung und es konvergiert <m>u</m> mit <m>y \to 0</m> gegen <m>f(x)</m>
+            gleichmäßig <em>für jede stetige Funktion</em> <m>f(x)</m>.
+        </p>
+
+        <!-- Date line as printed, set at the foot of the article: "(Eingegangen am 28. 3. 1921.)" -->
+        <p>
+            (Eingegangen am 28. 3. 1921.)
+        </p>
+    </section>
 </chapter>
