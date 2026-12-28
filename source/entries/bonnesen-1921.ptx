@@ -1,8 +1,835 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="bonnesen-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über eine Verschärfung der isoperimetrischen Ungleichheit des Kreises in der Ebene und auf der Kugeloberfläche nebst einer Anwendung auf eine Minkowskische Ungleichheit für konvexe Körper</title>
+    <!-- Byline as printed: "Von T. Bonnesen in Kopenhagen." -->
     <author>T. Bonnesen</author>
-    <p>
-        Not yet transcribed (printed pages 216-227).
-    </p>
+
+    <introduction>
+        <!-- page 216 (PDF 222) -->
+        <p>
+            Ist <m>p</m> der Umfang, <m>f</m> der Flächeninhalt einer ebenen Kurve, so besteht
+            bekanntlich die Ungleichung
+            <md>
+                \frac{p^2}{4\pi} - f \geqq 0,
+            </md>
+            wobei das Gleichheitszeichen nur für den Kreis gilt. Bei dem Versuch, diese
+            Ungleichung mit elementargeometrischen Mitteln zu beweisen, gelangte ich zu folgender
+            verschärften Ungleichung
+            <md>
+                \frac{p^2}{4\pi} - f \geqq \frac{\pi}{4} (R - r)^2,
+            </md>
+            wo <m>R</m> den Radius des kleinsten die Kurve enthaltenden Kreises, <m>r</m> den
+            Radius des größten der Kurve einschreibbaren Kreises bedeutet, und wo das
+            Gleichheitszeichen wiederum nur für den Kreis gilt. Nach dem Beweise dieser
+            isoperimetrischen Ungleichheit wird die analoge Ungleichheit auf der Kugel abgeleitet,
+            und mit Hilfe der gewonnenen Resultate beweise ich dann die von Minkowski entdeckte
+            Ungleichheit für konvexe Körper
+            <md>
+                \frac{k^2}{4\pi} - o \geqq 0,
+            </md>
+            wo <m>o</m> die Oberfläche und <m>k</m> das unten näher bezeichnete Konturintegral des
+            Körpers bedeutet<!-- Original: footnote 1 --><fn xml:id="bonnesen-1921-fn-1"><pubtitle>Comptes rendus</pubtitle> 172 (1921), S. 1087<ndash/>89. <mdash/> <pubtitle>Matematisk Tidsskrift</pubtitle>, Köbenhavn, 1921, S. 1<ndash/>13, 48<ndash/>51.</fn>.
+        </p>
+    </introduction>
+
+    <!-- page 217 (PDF 223) -->
+    <!-- Original: I. (Roman numeral; PreTeXt numbers this section 1) -->
+    <section xml:id="bonnesen-1921-section-ebene">
+        <title>Die isoperimetrische Aufgabe in der Ebene</title>
+
+        <!-- Original: 1. -->
+        <subsection xml:id="bonnesen-1921-article-1">
+            <title/>
+
+            <p>
+                Wir gehen von einem konvexen Polygon <m>K</m> aus, dessen Umfang und
+                Flächeninhalt mit <m>p</m> und <m>f</m> bezeichnet werden, und konstruieren die
+                äußere Parallelkurve <m>K(\varrho)</m> von <m>K</m> im Abstande <m>\varrho</m>.
+                Diese Kurve ist aus den um die Strecke <m>\varrho</m> verschobenen Polygonseiten und
+                aus Kreisbogen mit Radius <m>\varrho</m> und Zentren in den Polygonecken
+                zusammengesetzt. Der Umfang <m>p(\varrho)</m> und der Flächeninhalt
+                <m>f(\varrho)</m> von <m>K(\varrho)</m> sind unmittelbar durch die folgenden
+                Formeln bestimmt
+                <!-- Original: (1) -->
+                <md xml:id="bonnesen-1921-equation-1" number="yes">
+                    p(\varrho) = 2\pi\varrho + p
+                </md>
+                <!-- Original: (2) -->
+                <md xml:id="bonnesen-1921-equation-2" number="yes">
+                    f(\varrho) = \pi\varrho^2 + \varrho p + f.
+                </md>
+                Diese Formeln lassen sich sofort auf eine beliebige konvexe Kurve übertragen. Aus
+                <xref ref="bonnesen-1921-equation-1" text="custom">(1)</xref> und
+                <xref ref="bonnesen-1921-equation-2" text="custom">(2)</xref> folgt
+                <md>
+                    M \equiv \frac{p(\varrho)^2}{4\pi} - f(\varrho) = \frac{p^2}{4\pi} - f.
+                </md>
+                Der Wert von <m>M</m> ist folglich von <m>\varrho</m> unabhängig. Für
+                <m>\varrho = -\frac{p}{2\pi}</m> nimmt die Funktion <m>f(\varrho)</m> ihren
+                Minimalwert, <m>-M</m>, an, während <m>p(\varrho) = 0</m> ist. Unsre Aufgabe ist,
+                zu zeigen, daß <m>M</m> positiv ist, oder daß der Minimalwert von <m>f(\varrho)</m>
+                negativ ist. Es wird genügen zu zeigen, daß die Funktion <m>f(\varrho)</m>, die für
+                positive Werte von <m>\varrho</m> positiv ist, überhaupt für einen negativen Wert
+                von <m>\varrho</m> negativ werden kann. Wenn in
+                <xref ref="bonnesen-1921-equation-2" text="custom">(2)</xref> <m>\varrho</m> durch
+                <m>-\varrho</m> ersetzt wird, kann die Aufgabe so formuliert werden:
+            </p>
+
+            <p>
+                Ist es möglich für ein beliebiges konvexes Polygon einen positiven Wert von
+                <m>\varrho</m> anzugeben, für welchen die Funktion
+                <!-- Original: (3) -->
+                <md xml:id="bonnesen-1921-equation-3" number="yes">
+                    \varphi(\varrho) = \varrho p - f - \pi\varrho^2
+                </md>
+                positiv ist?
+            </p>
+        </subsection>
+
+        <!-- Original: 2. -->
+        <subsection xml:id="bonnesen-1921-article-2">
+            <title/>
+
+            <p>
+                In dem speziellen Fall, wo das Polygon <m>K</m> einem Kreis mit dem Radius
+                <m>r</m> umbeschrieben ist, sieht man gleich ein, daß <m>\varphi(r) > 0</m>, weil
+                dann <m>rp = 2f</m> und <m>f > \pi r^2</m> ist. Es gilt aber allgemein der
+            </p>
+
+            <!-- Original: Satz 1 -->
+            <theorem xml:id="bonnesen-1921-theorem-1">
+                <statement>
+                    <p>
+                        Für ein beliebiges konvexes Polygon vom Umfang <m>p</m> und
+                        Flächeninhalt <m>f</m> ist
+                        <!-- Original: (4) -->
+                        <md xml:id="bonnesen-1921-equation-4" number="yes">
+                            \varphi(r) = rp - f - \pi r^2 > 0,
+                        </md>
+                        wenn <m>r</m> den Radius des größten im Polygon enthaltenen Kreises
+                        bedeutet.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Zur Bestimmung der Lage eines größten Innenkreises <m>C</m> kann man von einem
+                Innenkreis ausgehen, welcher mindestens zwei Seiten von <m>K</m> berührt. Sind
+                diese Seiten parallel, dann ist der größte Kreis schon gefunden. Zwischen den
+                Parallelen liegen zwei Reihen von Seiten, welche bis zur Berührung mit <m>C</m>
+                parallel verschoben werden können, ohne daß
+                <!-- page 218 (PDF 224) -->
+                der Wert von <m>\varphi(r)</m> dabei geändert wird. Denn sowohl <m>rp</m> als
+                <m>f</m> werden bei einer Verschiebung um die Strecke <m>a</m> um <m>2ra</m>
+                verkleinert. Der Kreis <m>C</m> wird von den Berührungspunkten mit dem neuen
+                Polygon in Bogen geteilt, welche kleiner als <m>180^\circ</m> sind. <mdash/> Wenn
+                aber ein Innenkreis zwei nicht parallele Seiten berührt, dann gibt es einen größeren
+                Kreis, der wenigstens noch eine Seite berührt, und die Kreisbogen zwischen den
+                Berührungspunkten sind kleiner als <m>180^\circ</m>. Der größte Innenkreis kann also
+                jedenfalls immer so angebracht werden, daß er drei Seiten des Polygons tangiert.
+            </p>
+
+            <p>
+                Es sei jetzt (<xref ref="bonnesen-1921-figure-1" text="custom">Fig. 1</xref>)
+                <m>ABCDEFGHA</m> das gegebene Polygon mit seinem größten Innenkreis. <m>ABC</m> sei
+                eine Reihe von Seiten, welche den Kreis nicht berühren, <m>L</m> der Schnittpunkt
+                der nächstliegenden berührenden Seiten, und <m>A_1 B_1 C_1</m> seien so konstruiert,
+                daß
+                <md>
+                    \frac{LA}{LA_1} = \frac{LB}{LB_1} = \frac{LC}{LC_1} = m \lt 1.
+                </md>
+            </p>
+
+            <!-- Original: Fig. 1 (the caption prints only the label) -->
+            <figure xml:id="bonnesen-1921-figure-1">
+                <caption/>
+                <image source="bonnesen-1921-figure-1" width="65%">
+                    <description><p>
+                        A triangle with vertices L at the top, N at the lower left and M at the
+                        lower right, with a circle inscribed in it, touching its three sides. A
+                        polygon ABCDEFGHA lies inside the triangle and around the circle: near the
+                        top vertex L the points A, B, C form a chain of two sides that does not
+                        touch the circle, and below it, on the segments from L through A, B and C,
+                        lie the points A₁, B₁, C₁, closer to the circle. The point B lies on the
+                        segment from L to B₁. Further sides run through D and E on the right, F and
+                        G on the base, and H on the left side.
+                    </p></description>
+                </image>
+            </figure>
+
+            <p>
+                Wir vergleichen die zwei Polygone <m>ABCDEFGHA</m> und <m>A_1 B_1 C_1 DEFGHA</m>
+                und setzen
+                <!-- A speck stands over the first phi; read as plain phi. -->
+                <md>
+                    <mrow>\varphi = rp - f - \pi r^2,</mrow>
+                    <mrow>\varphi_1 = rp_1 - f_1 - \pi r^2,</mrow>
+                    <mrow>\varphi - \varphi_1 = r(p - p_1) - (f - f_1).</mrow>
+                </md>
+                <!-- page 219 (PDF 225) -->
+                Mit den Bezeichnungen <m>LA = a</m>, <m>LC = c</m>, <m>AB + BC = k</m> und den
+                analogen für <m>A_1 B_1 C_1</m> ist
+                <md>
+                    <mrow>p - p_1 = (a_1 - a) + (c_1 - c) - (k_1 - k) = (1 - m)(a_1 + c_1 - k_1)</mrow>
+                    <mrow>f - f_1 = (1 - m^2) t_1,</mrow>
+                </md>
+                wo <m>t_1</m> den Flächeninhalt <m>A_1 B_1 C_1 L A_1</m> bedeutet, und somit
+                <md>
+                    \varphi - \varphi_1 = (1 - m) r (a_1 + c_1 - k_1) - (1 - m^2) t_1.
+                </md>
+                Mit Hilfe der Dreiecke, welche ihre gemeinsame Spitze im Zentrum des Innenkreises
+                haben und die Grundlinien <m>LA_1</m>, <m>LC_1</m>, <m>A_1 B_1</m>, <m>B_1 C_1</m>,
+                sieht man, daß
+                <!-- The plus sign is broken in the print (a speck above and below it); read as +. -->
+                <md>
+                    r(a_1 + c_1 - k_1) \geqq 2 t_1,
+                </md>
+                wo das Gleichheitszeichen nur gilt, wenn <m>A_1 B_1</m> und <m>B_1 C_1</m> den
+                Kreis berühren. Hieraus folgt
+                <md>
+                    \varphi - \varphi_1 \geqq (1 - m) \cdot 2 t_1 - (1 - m^2) t_1 = (1 - m)^2 t_1.
+                </md>
+                <!-- The m of "Wert von m" is broken in the print; read as m. -->
+                Wir wählen jetzt einen solchen Wert von <m>m</m>, daß eine oder mehrere von den
+                Seiten <m>A_1 B_1</m>, <m>B_1 C_1</m> den Kreis tangieren, während die übrigen
+                außerhalb des Kreises bleiben. Das gegebene Polygon ist dann durch ein neues ersetzt
+                worden, welches eine größere Anzahl von Berührungspunkten hat und einen kleineren
+                Wert von <m>\varphi(r)</m> gibt. Mit diesem neuen Polygon wird eine analoge
+                Transformation vorgenommen usw., bis man bei einem umschriebenen Polygon endet. Für
+                dieses ist, wie wir wissen, <m>\varphi(r)</m> positiv, und <m>\varphi(r)</m> muß
+                also auch für das ursprüngliche Polygon positiv sein. Der
+                <xref ref="bonnesen-1921-theorem-1" text="custom">Satz 1</xref> ist hiermit
+                bewiesen und somit auch die isoperimetrische Ungleichheit, <m>M > 0</m>, für konvexe
+                Polygone.
+            </p>
+        </subsection>
+
+        <!-- Original: 3. -->
+        <subsection xml:id="bonnesen-1921-article-3">
+            <title/>
+
+            <p>
+                Es ist nun möglich einen zweiten Wert von <m>\varrho</m> anzugeben, für welchen
+                <m>\varphi(\varrho)</m> positiv ist. Es gilt nämlich der
+            </p>
+
+            <!-- Original: Satz 2 -->
+            <theorem xml:id="bonnesen-1921-theorem-2">
+                <statement>
+                    <p>
+                        Für ein beliebiges konvexes Polygon ist
+                        <!-- Original: (5) -->
+                        <md xml:id="bonnesen-1921-equation-5" number="yes">
+                            \varphi(R) = Rp - f - \pi R^2 > 0
+                        </md>
+                        wo <m>R</m> der Radius des kleinsten Kreises ist, welcher das Polygon
+                        enthält.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Man sieht leicht ein, daß ein solcher kleinster Außenkreis <m>c</m> entweder eine
+                größte Seite (oder Diagonale) als Durchmesser hat oder durch drei Ecken gehen muß,
+                welche ein spitzwinkliges Dreieck bestimmen. Die Ecken, welche innerhalb des Kreises
+                liegen, sind also immer in Kreisabschnitten verteilt, deren Bögen höchstens
+                <m>180^\circ</m> sind.
+            </p>
+
+            <!-- Original: Fig. 2 (set beside the text at the foot of PDF 225; the caption prints only the label) -->
+            <figure xml:id="bonnesen-1921-figure-2">
+                <caption/>
+                <image source="bonnesen-1921-figure-2" width="32%">
+                    <description><p>
+                        A circle with a polygon inscribed in it, one of whose sides is a diameter.
+                        On each side of the polygon a rectangle is drawn outward, so that the side
+                        of the rectangle opposite the polygon's side is tangent to the circle: on
+                        the diameter a square-like rectangle below, and on the three shorter sides
+                        above it thin rectangles.
+                    </p></description>
+                </image>
+            </figure>
+
+            <!-- page 220 (PDF 226) -->
+            <p>
+                Wir betrachten zuerst den speziellen Fall, wo der kleinste Außenkreis dem Polygon
+                umschrieben ist (<xref ref="bonnesen-1921-figure-2" text="custom">Fig. 2</xref>).
+                Über jeder Seite wird ein Rechteck so konstruiert, daß die gegenüberliegende Seite
+                eine Tangente ist. Dann ist <m>Rp = 2f +</m> die Rechtecke, oder
+                <m>Rp - f = f +</m> die Rechtecke, und weil die letztgenannte Figur den Kreis
+                enthält, ist <m>Rp - f - \pi R^2 > 0</m>.
+            </p>
+
+            <p>
+                In dem allgemeinen Fall aber, wo das Polygon Ecken innerhalb des Kreises hat, wird
+                der Kreis nicht ganz in der Figur enthalten sein, welche von dem Polygon und den
+                Rechtecken zusammengesetzt ist. Es gibt dann eine Reihe von einem Kreisbogen und
+                zwei Rechteckseiten begrenzten Sektoren, welche außerhalb des Kreises liegen
+                (<xref ref="bonnesen-1921-figure-3" text="custom">Fig. 3</xref>). Soll auch in
+                diesem Fall <m>Rp - f - \pi R^2</m> als positiv nachgewiesen werden, so ist zu
+                zeigen, daß die Summe dieser Sektoren kleiner ist als die Summe derjenigen Teile der
+                Rechtecke, die außerhalb des Kreises liegen.
+            </p>
+
+            <!-- Original: Fig. 3 (the caption prints only the label) -->
+            <figure xml:id="bonnesen-1921-figure-3">
+                <caption/>
+                <image source="bonnesen-1921-figure-3" width="60%">
+                    <description><p>
+                        An arc of a circle over a horizontal chord A₁A₆, with a polygon
+                        A₁A₂A₃A₄A₅A₆ inscribed under the arc, its vertices A₂ to A₅ lying inside
+                        the circle. On each side of the polygon a rectangle reaches out to a
+                        tangent of the circle. Perpendiculars to A₁A₆ are drawn up from the
+                        vertices, ending at points P₁, P₂, P₂′, P₃, P₄, P₄′, P₅, P₆ on the
+                        rectangles' sides; further points B₁, B₂, C₁, C₂, D₃, D₄, E₄, E₅, F₅, F₆
+                        mark corners of the rectangles and small triangles between the
+                        perpendiculars and the rectangle sides, near the circle.
+                    </p></description>
+                </image>
+            </figure>
+
+            <p>
+                Es sei (<xref ref="bonnesen-1921-figure-3" text="custom">Fig. 3</xref>)
+                <m>A_1 A_2 A_3 A_4 A_5 A_6</m> ein Teil des Polygons, welcher in einem
+                Kreisabschnitt kleiner oder gleich <m>180^\circ</m> enthalten ist. Durch die Ecken
+                werden die Geraden <m>A_1 P_1</m>, <m>A_2 P_2' P_2</m>, <m>\ldots</m> senkrecht auf
+                <m>A_1 A_6</m> gezogen. Weil die Summe der Sektorwinkel <m>A_2</m>, <m>A_3</m>,
+                <m>\ldots</m> gleich <m>\angle B_1 A_1 P_1 + \angle P_6 A_6 F_6</m> ist, wird
+                entweder eine und nur eine der Geraden <m>AP</m> durch den entsprechenden Sektor
+                gehen (<m>A_3 P_3</m> in <xref ref="bonnesen-1921-figure-3" text="custom">Fig. 3</xref>),
+                oder zwei von diesen werden mit zwei Rechteckseiten zusammenfallen. Die übrigen
+                Geraden durchkreuzen die Rechtecke, und es ist in
+                <xref ref="bonnesen-1921-figure-3" text="custom">Fig. 3</xref> vorausgesetzt, daß
+                sie die Tangentenseiten selbst schneiden. Wir fangen mit dem Teil des Sektors
+                <m>A_3</m> an, welcher rechts von der Geraden <m>A_3 P_3</m> liegt. Dieser Teil ist
+                kleiner als <m>\triangle A_3 D_3 P_3</m>, welches in die Lage
+                <m>\triangle A_4 D_4 P_4</m> parallel verschoben werden kann. Ein Teil dieses
+                Dreiecks hat die gewünschte Lage innerhalb des Rechtecks und außerhalb des Kreises.
+                Was übrig ist, wird zum Sektor <m>A_4</m> addiert, und die Summe ist in dem Dreieck
+                <m>A_4 E_4 P_4'</m> enthalten, welches wiederum nach <m>\triangle A_5 E_5 P_5</m>
+                verschoben werden kann. Dieses wird in derselben Weise geteilt, wobei man mit
+                <m>\triangle A_6 F_6 P_6</m> endet,
+                <!-- page 221 (PDF 227) -->
+                welches außerhalb des Kreises und innerhalb des letzten Rechtecks liegt. In
+                analoger Weise behandelt man die Sektoren, welche links von <m>A_3 P_3</m> liegen.
+            </p>
+
+            <p>
+                Wenn (<xref ref="bonnesen-1921-figure-4" text="custom">Fig. 4</xref>) die Gerade
+                <m>A_4 P_4</m> nicht die Seite <m>D_3 D_4</m> sondern <m>A_3 D_3</m> schneidet, ist
+                der Doppelsektor <m>A_3</m> in einem Trapez <m>A_3 M_3 M_4 P_4</m> enthalten,
+            </p>
+
+            <!-- Original: Fig. 4 (the caption prints only the label) -->
+            <figure xml:id="bonnesen-1921-figure-4">
+                <caption/>
+                <image source="bonnesen-1921-figure-4" width="60%">
+                    <description><p>
+                        A circular arc over a horizontal line through A₁ and A₄, with the polygon
+                        A₁A₂A₃A₄ beneath it: A₂ lies low in the middle, A₃ close to A₄ on the
+                        right. Rectangles on the sides reach out to tangents of the arc, with
+                        corner points B₁, P₁ on the left, B₂, P₂, P₂′, C₂ above A₂, and on the
+                        right P₃, C₃, M₃, M₄, D₃, D₄ and P₄ near A₃ and A₄. Vertical lines rise
+                        from A₁, A₂, A₃ and A₄.
+                    </p></description>
+                </image>
+            </figure>
+
+            <p>
+                welches den nämlichen Flächeninhalt wie das Trapez <m>A_4 D_4 D_3 P_4</m> hat, und
+                dieses Trapez hat die gewünschte Lage. Die Ungleichheit
+                <md>
+                    \varphi(R) = Rp - f - \pi R^2 > 0
+                </md>
+                ist hiermit bewiesen.
+            </p>
+        </subsection>
+
+        <!-- Original: 4. -->
+        <subsection xml:id="bonnesen-1921-article-4">
+            <title/>
+
+            <p>
+                Aus dem gewonnenen Resultat, daß die Funktion
+                <m>\varphi(\varrho) = \varrho p - f - \pi\varrho^2</m> für <m>\varrho = r</m> und
+                <m>\varrho = R</m> positiv ist, kann man schließen, daß <m>R - r</m> kleiner ist als
+                die Differenz <m>2\sqrt{\frac{p^2}{4\pi^2} - \frac{f}{\pi}}</m> der Nullstellen von
+                <m>\varphi(\varrho)</m>, was uns den Satz liefert:
+            </p>
+
+            <!-- Original: Satz 3 -->
+            <theorem xml:id="bonnesen-1921-theorem-3">
+                <statement>
+                    <p>
+                        Zwischen dem Umfang <m>p</m> und dem Flächeninhalt <m>f</m> eines konvexen
+                        Polygons besteht die Ungleichheit
+                        <!-- Original: (6) -->
+                        <md xml:id="bonnesen-1921-equation-6" number="yes">
+                            \frac{p^2}{4\pi} - f > \pi \left( \frac{R - r}{2} \right)^2,
+                        </md>
+                        wo <m>R</m> den Radius des kleinsten Außenkreises und <m>r</m> den Radius
+                        des größten Innenkreises bedeuten.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Der Umfang <m>p</m>, der Flächeninhalt <m>f</m> und die Radien <m>R</m> und
+                <m>r</m> des Außen- und Innenkreises einer beliebigen konvexen Kurve können immer als
+                Grenzwerte der entsprechenden Größen eines umschriebenen Stützpolygons berechnet
+                werden, und es muß deshalb für alle konvexen Kurven die folgende Relation gelten:
+                <!-- Original: (7) -->
+                <md xml:id="bonnesen-1921-equation-7" number="yes">
+                    \frac{p^2}{4\pi} - f \geqq \pi \left( \frac{R - r}{2} \right)^2.
+                </md>
+            </p>
+
+            <p>
+                Also gilt nur wenn <m>R = r</m>, d. h. für den Kreis, die Gleichung
+                <md>
+                    \frac{p^2}{4\pi} - f = 0.
+                </md>
+                <!-- page 222 (PDF 228) -->
+                Die Relation <xref ref="bonnesen-1921-equation-7" text="custom">(7)</xref> gilt
+                auch für nicht-konvexe Kurven, welche einen bestimmten Umfang und Flächeninhalt
+                haben, wenn <m>R</m> und <m>r</m> für die konvexe Hülle berechnet werden.
+            </p>
+        </subsection>
+
+        <!-- Original: 5. -->
+        <subsection xml:id="bonnesen-1921-article-5">
+            <title/>
+
+            <p>
+                Aus der isoperimetrischen Maximaleigenschaft des Kreises kann man bekanntlich
+                leicht folgern, daß unter allen Figuren, welche von einer gegebenen Strecke und
+                einem Bogen von gegebener Länge begrenzt sind, der Kreisabschnitt den größten
+                Flächeninhalt hat. Diesen Satz werden wir benutzen, um zu zeigen, daß das
+                Gleichheitszeichen in <xref ref="bonnesen-1921-equation-7" text="custom">(7)</xref>
+                nur für den Kreis (<m>R = r</m>) gelten kann.
+            </p>
+
+            <p>
+                Aus den für konvexe Polygone geltenden Ungleichheiten
+                <xref ref="bonnesen-1921-equation-4" text="custom">(4)</xref> und
+                <xref ref="bonnesen-1921-equation-5" text="custom">(5)</xref> folgt für beliebige
+                konvexe Kurven, daß
+                <!-- Original: (8) -->
+                <md xml:id="bonnesen-1921-equation-8" number="yes">
+                    Rp \geqq \pi R^2 + f, \qquad rp \geqq \pi r^2 + f.
+                </md>
+                Und weil durch <xref ref="bonnesen-1921-equation-7" text="custom">(7)</xref>
+                ausgedrückt wird, daß <m>R - r</m> kleiner oder gleich der Differenz der Nullstellen
+                der Funktion <m>\varphi(\varrho)</m> ist, kann das Gleichheitszeichen in
+                <xref ref="bonnesen-1921-equation-7" text="custom">(7)</xref> nur gelten, wenn
+                <md>
+                    Rp = \pi R^2 + f, \qquad rp = \pi r^2 + f,
+                </md>
+                das sagt, wenn
+                <!-- Original: (9).  The second equals sign is broken in the print; read as =. -->
+                <md xml:id="bonnesen-1921-equation-9" number="yes">
+                    p = \pi(R + r), \qquad f = \pi Rr.
+                </md>
+            </p>
+
+            <p>
+                Wir werden jetzt voraussetzen, daß eine Kurve <m>K</m> von dieser Beschaffenheit
+                mit nicht zusammenfallendem Außenkreis <m>C</m> und Innenkreis <m>c</m> existiere.
+                Für eine andere Kurve <m>K_1</m> mit denselben <m>C</m> und <m>c</m> und mit
+                derselben Länge <m>p</m> des Umfangs ist der Flächeninhalt <m>f_1</m> durch die
+                Ungleichheit <m>Rp \geqq \pi R^2 + f_1</m> beschränkt, d. h. <m>f \geqq f_1</m>.
+            </p>
+
+            <p>
+                Es kann gezeigt werden, daß <m>K</m> aus Strecken und Kreisbogen zusammengesetzt
+                sein muß. Im entgegengesetzten Fall könnte man auf einem Bogen, welcher <m>C</m> und
+                <m>c</m> verbindet, einen inneren Punkt <m>Q</m> angeben, dessen Umgebung weder
+                gerade noch kreisförmig wäre, und weiter zwei von <m>Q</m> getrennte Punkte
+                <m>P</m> und <m>R</m> so dicht an <m>Q</m>, daß der Kreisbogen <m>PR</m>, welcher
+                dieselbe Länge wie der Bogen <m>PQR</m> hat, auch zwischen <m>C</m> und <m>c</m>
+                läge. Würde der Bogen <m>PQR</m> durch den Kreisbogen <m>PR</m> ersetzt, so erhielte
+                man statt <m>K</m> eine neue Kurve <m>K_1</m> mit demselben Umfang, aber mit einem
+                größeren Flächeninhalt, <m>f_1 > f</m>, und zu <m>K_1</m> gehörten dieselben
+                <m>C</m> und <m>c</m> wie zu <m>K</m>. Dann ist aber, wie oben nachgewiesen,
+                <m>f_1 \leqq f</m>, was mit <m>f_1 > f</m> im Widerspruch ist.
+            </p>
+
+            <p>
+                Es ist selbstverständlich, daß <m>K</m> den Kreis <m>c</m> berührt. Wir werden
+                zeigen, daß <m>K</m> auch <m>C</m> berühren muß. Man sieht leicht, daß eine äußere
+                Parallelkurve <m>K'</m> von <m>K</m> von derselben Art
+                <xref ref="bonnesen-1921-equation-9" text="custom">(9)</xref> wie <m>K</m> ist.
+                Denkt man sich, daß zwei Bögen von <m>K</m> in einem auf <m>C</m> gelegenen
+                Knickpunkt <m>M</m> zusammenstoßen, so würde der <m>M</m> entsprechende Kreisbogen
+                auf <m>K'</m> mit
+                <!-- page 223 (PDF 229) -->
+                einem anderen Kreisbogen innerhalb des Außenkreises von <m>K'</m> zusammenstoßen.
+                Das ist aber unmöglich, wie wir gesehen haben.
+            </p>
+
+            <p>
+                <m>K</m> muß also aus Kreisbögen bestehen, welche <m>C</m> und <m>c</m> berühren.
+                Die innere Parallelkurve von <m>K</m> im Abstand <m>r</m> zeigt aber, daß dann
+                <m>K</m> ein Vollkreis sein muß. Dieser fällt aber mit seinem Außenkreis und seinem
+                Innenkreis zusammen. Es gibt also keine andere konvexe Kurve als den Kreis, für
+                <!-- "welche" and the first equals sign of p = π(R + r) are broken in the print. -->
+                welche die Relationen <m>p = \pi(R + r)</m> und <m>f = \pi Rr</m> bestehen.
+            </p>
+        </subsection>
+
+        <!-- Original: 6. -->
+        <subsection xml:id="bonnesen-1921-article-6">
+            <title/>
+
+            <p>
+                Aus <xref ref="bonnesen-1921-equation-7" text="custom">(7)</xref> erhellt, daß,
+                wenn <m>p \leqq \pi(R + r)</m>, auch <m>f \lt \pi Rr</m> ist. Und wenn
+                <m>f \geqq \pi Rr</m>, ist <m>p > \pi(R + r)</m>.
+            </p>
+
+            <p>
+                Beispielsweise ist für eine Ellipse mit den Halbachsen <m>a</m> und <m>b</m>
+                <m>R = a</m>, <m>r = b</m>, <m>f = \pi ab</m>, und aus
+                <xref ref="bonnesen-1921-equation-7" text="custom">(7)</xref> folgt deshalb, daß
+                <m>p > \pi(a + b)</m>.
+            </p>
+
+            <p>
+                Als zweites Beispiel führen wir die Kurven konstanter Breite <m>b</m> an. Hier ist
+                <m>R + r = b</m> und <m>p = \pi b = \pi(R + r)</m>, also <m>f \lt \pi Rr</m>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: II. (Roman numeral; PreTeXt numbers this section 2) -->
+    <section xml:id="bonnesen-1921-section-kugel">
+        <title>Die isoperimetrische Aufgabe auf der Kugel</title>
+
+        <!-- Original: 7. -->
+        <subsection xml:id="bonnesen-1921-article-7">
+            <title/>
+
+            <p>
+                Es soll jetzt die isoperimetrische Eigenschaft des Kreises auf einer Kugelfläche
+                untersucht werden, indem wir denselben Weg einschlagen wie in der Ebene. Es wird
+                sich zeigen, daß die Verhältnisse hier viel einfacher sind. Die ganze Überlegung
+                bezüglich der Figuren <xref ref="bonnesen-1921-figure-1" text="custom">1</xref>,
+                <xref ref="bonnesen-1921-figure-3" text="custom">3</xref> und
+                <xref ref="bonnesen-1921-figure-4" text="custom">4</xref> fällt nämlich fort und es
+                wird nur von der Tatsache Gebrauch gemacht, daß der Großkreisbogen die kürzeste
+                Verbindungslinie zweier Punkte ist. Wird der Kugelradius gleich 1 gesetzt, so ist
+                der Umfang eines sphärischen Kreises vom Radius <m>\varrho</m> gleich
+                <m>2\pi \sin\varrho</m> und der Flächeninhalt <m>2\pi(1 - \cos\varrho)</m>. Die
+                Ungleichung
+                <!-- Original: (10) -->
+                <md xml:id="bonnesen-1921-equation-10" number="yes">
+                    M \equiv (2\pi - f)^2 + p^2 > (2\pi)^2
+                </md>
+                drückt die bekannte Isoperimetrie des Kreises auf der Kugel aus, d. h. die
+                Tatsache, daß der Kreis mit dem Umfang <m>p</m> einen größeren Flächeninhalt hat
+                als jede andere Kurve desselben Umfangs <m>p</m>; <m>f</m> bedeutet den
+                Flächeninhalt der Kurve. Bei der folgenden Untersuchung soll gezeigt werden, daß
+                sogar
+                <!-- Original: (11) -->
+                <md xml:id="bonnesen-1921-equation-11" number="yes">
+                    M \equiv (2\pi - f)^2 + p^2 > (2\pi)^2 \left( 1 + \operatorname{tg}^2 \frac{R - r}{2} \right),
+                </md>
+                wo <m>R</m> und <m>r</m> die sphärischen Radien des kleinsten Außenkreises und des
+                größten Innenkreises sind.
+            </p>
+
+            <p>
+                Wir gehen wieder von einem konvexen Polygon <m>K</m> aus, welches ja der
+                Konvexität zufolge ganz auf einer Halbkugel enthalten ist. Die äußere Parallelkurve
+                <m>K(\varrho)</m> im Abstand <m>\varrho</m> ist aus Kleinkreisbögen
+                zusammengesetzt, ist aber nicht konvex. Man braucht nur den Flächeninhalt <m>f</m>
+                durch die Winkelsumme auszudrücken, um die folgenden Formeln für den Umfang
+                <m>p(\varrho)</m> und den Flächeninhalt <m>f(\varrho)</m> von <m>K(\varrho)</m> zu
+                haben:
+                <!-- page 224 (PDF 230) -->
+                <!-- Original: (12) -->
+                <md xml:id="bonnesen-1921-equation-12" number="yes">
+                    2\pi - f(\varrho) = (2\pi - f) \cos\varrho - p \sin\varrho,
+                </md>
+                <!-- Original: (13) -->
+                <md xml:id="bonnesen-1921-equation-13" number="yes">
+                    p(\varrho) = (2\pi - f) \sin\varrho + p \cos\varrho.
+                </md>
+                Es ist dabei vorausgesetzt, daß <m>\varrho \lt \frac{\pi}{2}</m> ist, dann hat
+                <m>K(\varrho)</m> keine Doppelpunkte, und die Fläche ist nur einmal überdeckt. Die
+                Formeln <xref ref="bonnesen-1921-equation-12" text="custom">(12)</xref> und
+                <xref ref="bonnesen-1921-equation-13" text="custom">(13)</xref> übertragen sich
+                unmittelbar auf beliebige konvexe Kurven.
+            </p>
+
+            <p>
+                Die beiden Kreise <m>C</m> und <m>c</m> haben mit <m>K</m> mindestens zwei Punkte
+                gemein und werden von diesen in Bögen geteilt, welche höchstens <m>180^\circ</m>
+                sind. Der Außenkreis <m>C(\varrho)</m> und der Innenkreis <m>c(\varrho)</m> von
+                <m>K(\varrho)</m> sind mit <m>C</m> bzw. <m>c</m> konzentrisch und haben die Radien
+                <m>R + \varrho</m> und <m>r + \varrho</m>. Wenn erstens
+                <m>\varrho = \frac{\pi}{2} - R</m> und zweitens <m>\varrho = \frac{\pi}{2} - r</m>
+                gesetzt wird, werden <m>C(\varrho)</m> und <m>c(\varrho)</m> Großkreise, welche von
+                <m>K(\varrho)</m> in Bögen geteilt werden, die <m>\leqq \pi</m> sind. Der Umfang von
+                <m>K(\varrho)</m> ist deshalb in beiden Fällen größer als der Großkreis. Aus
+                <xref ref="bonnesen-1921-equation-13" text="custom">(13)</xref> geht also hervor,
+                daß
+                <md>
+                    <mrow>(2\pi - f) \cos R + p \sin R > 2\pi,</mrow>
+                    <mrow>(2\pi - f) \cos r + p \sin r > 2\pi.</mrow>
+                </md>
+                Weil <m>\sqrt{M}</m> das Maximum der Funktion <m>p(\varrho)</m> ist, sieht man also
+                erstens, daß <m>M > (2\pi)^2</m>, und zweitens schließt man, daß es zwei Werte
+                <m>\varrho = \varrho_1</m> und <m>\varrho = \varrho_2</m> gibt,
+                <md>
+                    0 \lt \varrho_1 \lt r \lt R \lt \varrho_2 \lt \pi,
+                </md>
+                für welche <m>p(\varrho_1) = p(\varrho_2) = 2\pi</m> ist. Wir setzen
+                <md>
+                    2\pi - f = \sqrt{M} \cos\varphi, \qquad p = \sqrt{M} \sin\varphi,
+                </md>
+                und <m>\varrho_1</m>, <m>\varrho_2</m> sind dann die Wurzeln der Gleichung
+                <md>
+                    \sqrt{M} \sin(\varrho + \varphi) = 2\pi.
+                </md>
+                Bezeichnen <m>\varrho_1 + \varphi = u</m>, <m>\varrho_2 + \varphi = \pi - u</m>
+                (<m>0 \lt u \lt \pi</m>) die Lösungen dieser Gleichung, so ist
+                <!-- The M in the denominator of the second line is broken in the print; read as M. -->
+                <md>
+                    <mrow>R - r \lt \varrho_2 - \varrho_1 = \pi - 2u,</mrow>
+                    <mrow>\cos(R - r) > \cos(\varrho_2 - \varrho_1) = -\cos 2u = \frac{2(2\pi)^2}{M} - 1,</mrow>
+                    <mrow>M > (2\pi)^2 \left( 1 + \operatorname{tg}^2 \frac{R - r}{2} \right).</mrow>
+                </md>
+            </p>
+
+            <p>
+                Die Ungleichheit <xref ref="bonnesen-1921-equation-11" text="custom">(11)</xref>
+                ist somit für konvexe Polygone bewiesen, und durch Grenzübergang erhält man für
+                beliebige konvexe Kurven
+                <!-- Original: (14) -->
+                <md xml:id="bonnesen-1921-equation-14" number="yes">
+                    (2\pi - f)^2 + p^2 \geqq (2\pi)^2 \left( 1 + \operatorname{tg}^2 \frac{R - r}{2} \right).
+                </md>
+            </p>
+
+            <p>
+                Für <em>konvexe</em> Kurven haben <m>2\pi - f</m> und <m>p</m> beide die obere
+                Grenze <m>2\pi</m>, und <m>M</m> also die obere Grenze <m>2(2\pi)^2</m>. Die rechte
+                Seite von <xref ref="bonnesen-1921-equation-14" text="custom">(14)</xref> hat auch
+                <m>2(2\pi)^2</m> als obere Grenze, und zwar für <m>R = \frac{\pi}{2}</m>,
+                <m>r = 0</m>. Wenn
+                <!-- page 225 (PDF 231) -->
+                <m>K</m> in ein sphärisches Zweieck ausartet, dessen Winkel 0 ist, nehmen sowohl
+                die rechte als die linke Seite von
+                <xref ref="bonnesen-1921-equation-14" text="custom">(14)</xref> den Wert
+                <m>2(2\pi)^2</m> an, und es gelten also für konvexe Kurven die Ungleichheiten
+                <!-- Original: (15) -->
+                <md xml:id="bonnesen-1921-equation-15" number="yes">
+                    2(2\pi)^2 \geqq (2\pi - f)^2 + p^2 \geqq (2\pi)^2 \left( 1 + \operatorname{tg}^2 \frac{R - r}{2} \right).
+                </md>
+            </p>
+
+            <p>
+                Es geht hieraus hervor, daß es keine Ungleichheit von der Form
+                <xref ref="bonnesen-1921-equation-15" text="custom">(15)</xref> gibt, wo das Glied
+                <m>\operatorname{tg}^2 \frac{R - r}{2}</m> einen größeren Koeffizienten als
+                <m>(2\pi)^2</m> hat.
+            </p>
+
+            <p>
+                Auf einer Kugelfläche mit Radius <m>a</m> nimmt
+                <xref ref="bonnesen-1921-equation-15" text="custom">(15)</xref> die Form
+                <!-- Original: (16).  The number (16) is printed twice: here and for Cauchy's integral on the next page. -->
+                <md xml:id="bonnesen-1921-equation-16" number="yes">
+                    2(2\pi)^2 \geqq \left( 2\pi - \frac{f}{a^2} \right)^2 + \left( \frac{p}{a} \right)^2 \geqq (2\pi)^2 \left( 1 + \operatorname{tg}^2 \frac{R - r}{2a} \right)
+                </md>
+                an, und man kann hieraus für <m>a \to \infty</m> die isoperimetrische Formel
+                <xref ref="bonnesen-1921-equation-7" text="custom">(7)</xref> in der Ebene folgern.
+            </p>
+
+            <p>
+                Herr Felix Bernstein hat in einer schönen Abhandlung <q>Über die isoperimetrische
+                Eigenschaft des Kreises auf der Kugeloberfläche und in der Ebene</q>
+                (<pubtitle>Math. Ann.</pubtitle> 60 (1905) S. 117<ndash/>136) eine Verschärfung der
+                isoperimetrischen Ungleichheit gefunden. Der Verfasser betrachtet auch die
+                Parallelkurve <m>K(\varrho)</m> auf der Kugelfläche, teilt aber <m>\varrho</m> einen
+                solchen Wert zu, daß <m>f = 2\pi</m> wird. Es wird gezeigt, daß dann
+                <m>p > 2\pi</m> ist, und hieraus folgt sofort die Ungleichheit
+                <xref ref="bonnesen-1921-equation-10" text="custom">(10)</xref>, weil <m>M</m> der
+                Transformation <xref ref="bonnesen-1921-equation-12" text="custom">(12)</xref>,
+                <xref ref="bonnesen-1921-equation-13" text="custom">(13)</xref> gegenüber invariant
+                ist. Herr Bernstein leitet dann durch Betrachtungen von ganz anderer Art eine neue
+                untere Grenze für <m>p(\varrho)</m> ab, und findet dadurch die neue Ungleichheit
+                <!-- The pi in 4(1 + 2 pi) is a small, blurred glyph; read as pi, the same letter as in the next display. -->
+                <md>
+                    M > (2\pi)^2 + 8\pi \sin^2 \frac{R - r}{4(1 + 2\pi)},
+                </md>
+                und diese gibt als Grenzfall für die Ebene
+                <md>
+                    \frac{p^2}{4\pi} - f \geqq \frac{1}{2(1 + 2\pi)^2} \cdot \left( \frac{R - r}{2} \right)^2.
+                </md>
+                Das Verhältnis der Koeffizienten von <m>\left( \frac{R - r}{2} \right)^2</m> in
+                <xref ref="bonnesen-1921-equation-7" text="custom">(7)</xref> und in dieser Formel
+                ist <m>320{,}6 : 1</m>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: III. (Roman numeral; PreTeXt numbers this section 3) -->
+    <section xml:id="bonnesen-1921-section-raum">
+        <title>Eine isoperimetrische Ungleichheit im Raume</title>
+
+        <!-- Original: 8. -->
+        <subsection xml:id="bonnesen-1921-article-8">
+            <title/>
+
+            <p>
+                Die für konvexe Kurven in der Ebene gewonnenen Resultate sollen jetzt auf einen
+                beliebigen konvexen Körper <m>K</m> angewandt werden. Dem Körper sei ein Zylinder
+                umschrieben, dessen Erzeugende eine willkürliche Richtung <m>M</m> im Raume haben.
+                Der Normalschnitt des Zylinders ist eine konvexe Figur mit Umfang <m>p</m> und
+                Flächeninhalt <m>f</m>. Ein Halbstrahl in der Richtung <m>M</m> schneide eine feste
+                <!-- The radius is printed as an italic letter l, not the upright digit 1 of "Kugelradius gleich 1" (PDF 229); the sphere is later called the Einheitskugel. -->
+                Kugelfläche vom Radius <m>l</m> in einem Punkt <m>m</m>, und das <m>m</m>
+                entsprechende Element der Kugelfläche sei mit <m>d\omega</m> bezeichnet.
+                <!-- page 226 (PDF 232) -->
+                Der Flächeninhalt <m>o</m> der Oberfläche von <m>K</m> kann durch das von
+                Cauchy<!-- Original: footnote 2 --><fn xml:id="bonnesen-1921-fn-2">A. Cauchy, Note sur divers théorèmes relatifs à la rectification des courbes et à la quadrature des surfaces. <pubtitle>Comptes rendus</pubtitle> 13 (1841), S. 1060<ndash/>65.</fn>
+                angegebene und leicht zu verifizierende Integral
+                <!-- Original: (16), the second equation of that number (see the first on PDF 231) -->
+                <md xml:id="bonnesen-1921-equation-16-cauchy">
+                    o = \frac{1}{2\pi} \int 2f \, d\omega \tag{16}
+                </md>
+                berechnet werden. Die Integration soll hier wie auch später überall über die ganze
+                Einheitskugel erstreckt werden.
+            </p>
+
+            <p>
+                Wir bilden die äußere Parallelfläche von <m>o</m> im Abstand <m>\varrho</m> und
+                projizieren diese auf dieselbe Ebene wie <m>o</m>. Die Projektion von <m>o</m> ist
+                ein konvexer Bereich, dessen Flächeninhalt
+                <!-- As printed: "Flächeninhalt (ϱ)", without the f; f(ϱ) is meant, as in the formula that follows. -->
+                <m>(\varrho)</m> durch die Formel
+                <md>
+                    f(\varrho) = \pi\varrho^2 + \varrho p + f
+                </md>
+                bestimmt ist. Der Inhalt <m>o(\varrho)</m> der Parallelfläche ist dann
+                <!-- Original: (17) -->
+                <md xml:id="bonnesen-1921-equation-17" number="yes">
+                    o(\varrho) = \frac{1}{2\pi} \int 2f(\varrho) \, d\omega = 4\pi\varrho^2 + 2\varrho k + o,
+                </md>
+                wo
+                <!-- Original: (18) -->
+                <md xml:id="bonnesen-1921-equation-18" number="yes">
+                    k = \frac{1}{2\pi} \int p \, d\omega.
+                </md>
+                Wir werden <m>k</m> als das <em>Konturintegral</em> des Körpers bezeichnen.
+            </p>
+
+            <p>
+                Unsere Aufgabe ist zu beweisen, daß <m>k^2 - 4\pi o \geqq 0</m>, wo das
+                Gleichheitszeichen nur für die Kugel gilt. Dieser Satz wird bewiesen sein, sobald
+                man einen negativen Wert von <m>\varrho</m> angeben kann, für welchen
+                <md>
+                    4\pi\varrho^2 + 2\varrho k + o \leqq 0,
+                </md>
+                oder ein positives <m>\varrho</m>, für welches
+                <md>
+                    2\varrho k - o - 4\pi\varrho^2 \geqq 0.
+                </md>
+            </p>
+
+            <p>
+                Wir wissen, daß die Ungleichheit
+                <!-- Original: (19) -->
+                <md xml:id="bonnesen-1921-equation-19" number="yes">
+                    \varrho p - f - \pi\varrho^2 \geqq 0
+                </md>
+                für jede Projektion von <m>o</m> gilt, wenn nur <m>r \leqq \varrho \leqq R</m>, wo
+                <m>R</m> und <m>r</m> dieselben Bedeutungen haben wie früher. Das
+                Gleichheitszeichen ist nur gültig, wenn <m>R = r</m> ist, d. h. wenn die Projektion
+                des Körpers ein Kreis ist. Wir werden zeigen, daß es einen für alle Projektionen von
+                <m>K</m> gemeinsamen Wert von <m>\varrho</m> gibt, für welchen
+                <xref ref="bonnesen-1921-equation-19" text="custom">(19)</xref> richtig ist.
+            </p>
+
+            <p>
+                <m>K</m> sei auf eine Ebene <m>A</m> projiziert in eine Figur mit dem Außenkreis
+                <m>C</m>, wo <m>C</m> auch selbst die Kontur von <m>K</m> sein kann. <m>K</m> wird
+                auf eine zweite Ebene <m>A_1</m> mittels eines Zylinders projiziert, dessen
+                Projektion auf <m>A</m> ein Parallelstreifen ist. Die Breite dieses Streifens kann
+                höchstens gleich dem Durchmesser <m>2R</m> von <m>C</m> sein, und hieraus folgt, daß
+                der Durchmesser <m>2r_1</m> des Innenkreises der Projektion auf <m>A_1</m> auch
+                höchstens <m>2R</m> sein kann.
+                <!-- page 227 (PDF 233) -->
+                Der Innenkreis einer beliebigen Projektion von <m>K</m> ist also kleiner oder
+                gleich dem Außenkreis einer beliebigen Projektion. Es sei <m>r_M</m> das Maximum der
+                Radien <m>r</m> der Innenkreise für sämtliche Projektionen, <m>R_m</m> das Minimum
+                der Radien <m>R</m> der Außenkreise, dann ist <m>r_M \leqq R_m</m>. Wird jetzt ein
+                solcher Wert von <m>\varrho</m> gewählt, daß <m>r_M \leqq \varrho \leqq R_m</m>,
+                dann ist für alle Projektionen
+                <md>
+                    \varrho p - f - \pi\varrho^2 \geqq 0.
+                </md>
+                Hieraus folgt
+                <md>
+                    \frac{1}{2\pi} \int 2(\varrho p - f - \pi\varrho^2) \, d\omega = 2\varrho k - o - 4\pi\varrho^2 \geqq 0.
+                </md>
+            </p>
+
+            <p>
+                Weil <m>p</m> und <m>f</m> stetige Funktionen des Punktes <m>m</m> sind, kann das
+                Integral nur dann 0 sein, wenn der Integrand für alle <m>m</m> verschwindet, d. h.
+                wenn jede Projektion von <m>K</m> ein Kreis ist. In diesem Fall aber ist <m>K</m>
+                eine Kugel. Dieselbe Überlegung, die uns zu der Ungleichheit
+                <xref ref="bonnesen-1921-equation-7" text="custom">(7)</xref> führte, gibt uns hier
+                die Ungleichheit
+                <!-- Original: (20) -->
+                <md xml:id="bonnesen-1921-equation-20" number="yes">
+                    \frac{k^2}{4\pi} - o \geqq \pi (R_m - r_M)^2.
+                </md>
+            </p>
+
+            <p>
+                Es ist zu bemerken, daß auch, wenn der Körper keine Kugel ist, <m>R_m = r_M</m> sein
+                kann, was z. B. bei einem Würfel und bei einem von einer Kreiszylinderfläche und zwei
+                Halbkugeln begrenzten Körper der Fall ist. Jedenfalls gilt aber das
+                Gleichheitszeichen in <m>\frac{k^2}{4\pi} - o \geqq 0</m> nur für die Kugel, und wir
+                haben also den Satz bewiesen:
+            </p>
+
+            <!-- Original: unnumbered statement set in italics without a heading, PDF 233 -->
+            <theorem xml:id="bonnesen-1921-theorem-minkowski">
+                <statement>
+                    <p>
+                        Unter allen konvexen Körpern von gleicher Oberfläche liefert die Kugel das
+                        Minimum des Konturintegrals.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Über die Bedeutung des Konturintegrals sei folgendes bemerkt. Schon Steiner hat die
+                Parallelfläche eines konvexen Körpers
+                untersucht<!-- Original: footnote 3 --><fn xml:id="bonnesen-1921-fn-3">Über parallele Flächen. <pubtitle>Sitzber. Ak. Berlin</pubtitle> 1840, S. 114<ndash/>118.</fn>.
+                Für ein Polyeder ist nach Steiner <m>2k</m> in der Formel
+                <xref ref="bonnesen-1921-equation-17" text="custom">(17)</xref> die Summe der
+                Produkte aus einer Kante und dem anliegenden äußeren Raumwinkel, was unmittelbar zu
+                sehen ist. Für Körper mit stetiger Krümmung zeigt Steiner, daß <m>k</m> das
+                Oberflächenintegral der mittleren Krümmung ist. In unserer Ableitung der Formel
+                <xref ref="bonnesen-1921-equation-20" text="custom">(20)</xref> sind keine
+                Voraussetzungen über Krümmungsverhältnisse gemacht. Minkowski hat zuerst den obigen
+                Satz ausgesprochen und zwar von dem Integral der mittleren
+                Krümmung<!-- Original: footnote 4 --><fn xml:id="bonnesen-1921-fn-4">H. Minkowski, Über die Begriffe Länge, Oberfläche und Volumen. <pubtitle>Jahresbericht der Deutschen Mathematikervereinigung</pubtitle> 9, S. 115<ndash/>121. <pubtitle>Ges. Abh.</pubtitle> 2, S. 122<ndash/>127. Volumen und Oberfläche. <pubtitle>Math. Ann.</pubtitle> 57. <pubtitle>Ges. Abh.</pubtitle> 2, S. 230<ndash/>276, besonders S. 259.</fn>.
+            </p>
+
+            <p>
+                Kopenhagen, den 10. Mai 1921.
+            </p>
+
+            <p>
+                (Eingegangen am 12. 5. 1921.)
+            </p>
+        </subsection>
+    </section>
 </chapter>
