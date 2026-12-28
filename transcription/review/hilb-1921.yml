@@ -1,0 +1,135 @@
+entry: hilb-1921
+decisions:
+  - pdf_page: 27
+    where: "footnote 5 (L. Schlesinger, Handbuch 1, § 62, 69 u. 78)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the sign is ambiguous, but it has no full stop after it, where 'S.' always does in these footnotes ('S. 66', 'S. 414 f.'). The worker's 600-dpi zoom read §. The transcription keeps §."
+  - pdf_page: 29
+    where: "Kap. I, § 2, display (49)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'f^{(l-1)}(z)'
+    corrected: 'f^{(l-1)}(x)'
+    prints: '$f^{(l-1)}(z)$'
+    means: '$f^{(l-1)}(x)$'
+    reason: 'The solution is the one of [[hilb-1921-eq-20]], whose terms are $f^{(l-1)}(x)$, and [[hilb-1921-eq-52]] differentiates it with respect to $x$ with the argument $x$.'
+    note: "the zoom clearly shows z (it matches the z of φ(z), not the x of (52)); z is the generating-function variable and f is a function of x"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 29
+    where: "Kap. I, § 2, display (53)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '+ z \varphi(z) \equiv'
+    corrected: '+ z \varphi_k(z) \equiv'
+    prints: '$z \varphi(z)$'
+    means: '$z \varphi_k(z)$'
+    reason: 'The coefficient of $z^{l-1}$ must be $\frac{d\varphi_{kl}}{dx} + \varphi_{k\,l-1}$ as in [[hilb-1921-eq-52]], which needs $z\varphi_k(z)$.'
+    note: "the zoom clearly shows φ without a subscript; the left side is φ_k(z), and only z φ_k(z) gives the series of (52)"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 29
+    where: "Kap. I, § 2, text after (47): 'vorderen Reziproken Ψ(x, y) und damit auch die von Φ(x, y)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The full-size photograph (zooms p29-psi-close2, p29-phi-close2) settles what is printed: the first letter is Ψ, a trident like the Ψ₁ in the first lines of this page (p29-psi1-examples) and the Ψ of (19) on PDF 25 (p25-phi-psi-19b). The second is Φ, a closed oval crossed by a vertical stroke like the Φ of (19). The text keeps Ψ … Φ on the evidence of the photograph. The doubt rests on the mathematics alone: In § 1, though, Ψ (14) is the hintere Reziproke and Φ (17) the vordere one, and the hintere follows from the vordere. So the letters look swapped. Swapping them would be a two-letter change and may be the author's own slip, so the text keeps the page. Decide whether this should be corrected to Φ … Ψ."
+    reading: 1
+    reader_note: 'The original speaks of the "vordere Reziproke" $\Psi(x, y)$ and then of $\Phi(x, y)$. In the first section $\Phi$ (17) is the vordere and $\Psi$ (14) the hintere Reziproke, and the existence of the hintere follows from that of the vordere, so the two letters appear to be interchanged. The text is left as printed.'
+  - pdf_page: 30
+    where: "Kap. I, § 2, display (56)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The full-size photograph (zooms p30-eq56c, p30-eq56-right) settles what is printed: d/dx z^k + z^{k+1} = z^{k+1}. The first exponent is a bare k. Both other exponents have a plus with a clear vertical stroke, unlike the short bar of the minus in z^{l-1} and the plus in χ_{k+1} of (53) (p29-eq53-exponent2). The text keeps the display on the evidence of the photograph. The doubt rests on the mathematics alone: By (23), L(φ_k) = z^{k-1}, so (53) and (55) give L(χ_{k+1}) = d/dx z^{k-1} + z^k = z^k, which is what identifying χ_{k+1} with φ_{k+1} needs. All three exponents are one too high, consistently, which looks like the author's slip in indexing rather than a printer's slip. Since three symbols would have to change, it is not corrected. Decide whether readers get this note or whether it should be treated as a mathematical slip."
+    reading: 2
+    reader_note: 'Display (56) is printed with the exponents $k$, $k+1$, $k+1$. By (23), $L(\varphi_k(z)) = z^{k-1}$, so the computation gives $L(\chi_{k+1}(z)) = \frac{d}{dx} z^{k-1} + z^k = z^k$, which is what the identification with $\varphi_{k+1}(z)$ requires. Every exponent appears to be one too high. The display is left as printed.'
+  - pdf_page: 32
+    where: "Kap. II, § 1, display (74)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\sum_{\lambda=1}^{p} E_{n+i\lambda}'
+    corrected: '\sum_{\lambda=1}^{n} E_{n+i\lambda}'
+    prints: '$\sum_{\lambda=1}^{p}$'
+    means: '$\sum_{\lambda=1}^{n}$'
+    reason: '[[hilb-1921-eq-69]] defines $E_{n+k\nu}$ only for $\nu = 1, \ldots, n$, and [[hilb-1921-eq-75]] and [[hilb-1921-eq-76]], which integrate this equation, sum to $n$.'
+    note: "the zoom shows the upper limit p with its descender, unlike the n in (75); only n fits (68), (69), (75), (76)"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 34
+    where: "Kap. II, § 1, display (85)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '\sum_{l+1}^{\infty}'
+    corrected: '\sum_{l=1}^{\infty}'
+    prints: '$\sum_{l+1}^{\infty}$'
+    means: '$\sum_{l=1}^{\infty}$'
+    reason: 'A lower limit must assign the index a value; the corresponding sums in [[hilb-1921-eq-70]] and [[hilb-1921-eq-20]] start at $l = 1$.'
+    note: "the zoom shows a clear plus sign where an equals sign belongs"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 35
+    where: "Kap. II, § 2, text after (90): 'die Differenz der Wert im Endpunkt'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'der Wert<!-- CORRECTED 5 -->'
+    corrected: 'der Werte<!-- CORRECTED 5 -->'
+    prints: '"der Wert"'
+    means: '"der Werte"'
+    note: "the zoom shows 'Wert' with no final e; the difference of the values needs the genitive plural, as the page itself prints in the matching phrase on PDF 36 ('die Differenz der Werte nach und vor dem Umlauf') Left as printed: the correction changes markup, not only what is printed."
+  - pdf_page: 35
+    where: "Kap. II, § 2, display (92)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\sum_{\nu=1}^{\infty} \alpha_{k\nu}'
+    corrected: '\sum_{k=1}^{\infty} \alpha_{k\nu}'
+    prints: '$\sum_{\nu=1}^{\infty}$'
+    means: '$\sum_{k=1}^{\infty}$'
+    reason: 'By (2) and (5), $h_\nu(z) = \sum_{k} \alpha_{k\nu} z^{k-1}$, so the sum runs over $k$, the index of the power $z^{k-1}$.'
+    note: "the zoom shows ν = 1 under the sum; the summand and the right side h_ν(z) force k = 1"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 35
+    where: "Kap. II, § 2, display (93)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '\sum_{k=1}^{p+1} (-1)^{\nu-1}'
+    corrected: '\sum_{\nu=1}^{p+1} (-1)^{\nu-1}'
+    prints: '$\sum_{k=1}^{p+1}$'
+    means: '$\sum_{\nu=1}^{p+1}$'
+    reason: 'After summing (91) over $k$ by (92), only the index $\nu$ of (91) remains, and the summand of (93) depends on $\nu$ alone.'
+    note: "the zoom shows k = 1 under the sum while the summand contains no k"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 36
+    where: "Kap. II, § 2, text after (96): 'eliminiert man die γ_ϱ'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '\gamma_\varrho'
+    corrected: '\gamma_\sigma'
+    prints: '$\gamma_\varrho$'
+    means: '$\gamma_\sigma$'
+    reason: 'The constants to be eliminated are the $\gamma_\sigma$ of [[hilb-1921-eq-94]] and [[hilb-1921-eq-96]]; $\varrho$ denotes the exponents $\varrho_\sigma$.'
+    note: "the zoom shows the curly ϱ as subscript; only γ_σ appears in (94) and (96) Left as printed: a second reviewer sees no misprint (The scan clearly prints gamma with subscript rho, which differs from the sigma printed just above it. The unknowns eliminated from (94) and (96) are gamma_sigma (sigma = 1..p), so the author may have meant gamma_sigma. But a different dummy letter in running text for 'the gammas' does not make the mathematics wrong. That is unusual notation, not a demonstrable misprint, so I leave it as printed)."
+    reading: 3
+    reader_note: The original prints $\gamma_\varrho$, perhaps a misprint for $\gamma_\sigma$. The constants to be eliminated are the $\gamma_\sigma$ of [[hilb-1921-eq-94]] and [[hilb-1921-eq-96]]; $\varrho$ denotes the exponents $\varrho_\sigma$.
+summary: "The reviewer found no transcription errors, and none turned up on checking. Footnote 5's § is kept. Eight clear slips of the original are marked for correction: (49), (53), (74), (85), (92), (93), 'der Wert' and γ_ϱ. Their 'As printed' comments are replaced by CORRECTED markers. Two possible slips stay as printed, as questions with reader notes: the Ψ/Φ swap on PDF 29 and the off-by-one exponents in (56). The full-size photographs confirm that the transcription matches the print in both places. What is left to decide is a question about the mathematics."

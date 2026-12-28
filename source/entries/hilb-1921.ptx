@@ -496,7 +496,7 @@
                 <m>z_\sigma</m> unendlich werdenden Größen wegheben. Es lassen sich daher die
                 Schlüsse von I S. 15, 16 bzw. 28<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, pages 15, 16 and 28, not in this book -->
                 übertragen, woraus wegen <xref ref="hilb-1921-eq-46" text="custom">(46)</xref> die
-                Existenz einer und nur einer beschränkten vorderen Reziproken
+                Existenz einer und nur einer beschränkten vorderen Reziproken<fn xml:id="hilb-1921-reading-1">The original speaks of the <q>vordere Reziproke</q> <m>\Psi(x, y)</m> and then of <m>\Phi(x, y)</m>. In the first section <m>\Phi</m> (17) is the vordere and <m>\Psi</m> (14) the hintere Reziproke, and the existence of the hintere follows from that of the vordere, so the two letters appear to be interchanged. The text is left as printed. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <m>\Psi(x, y)</m> und damit auch die von <m>\Phi(x, y)</m> folgt. Es folgt also
                 genau wie in I S. 13<!-- XREF: Hilb, 1. Mitteilung, Math. Ann. 82, page 13, not in this book -->:
                 Ist
@@ -504,11 +504,10 @@
                 <md xml:id="hilb-1921-eq-48" number="yes">
                     \varlimsup_{l \to \infty} \sqrt[l]{\left| \frac{d^l f(x)}{dx^l} \right|} \lt q,
                 </md>
-                so gibt es nur das Lösungssystem
+                so gibt es nur das Lösungssystem<fn xml:id="hilb-1921-corrected-1">The original prints <m>f^{(l-1)}(z)</m>, an apparent misprint. The solution is the one of <xref ref="hilb-1921-eq-20"/>, whose terms are <m>f^{(l-1)}(x)</m>, and <xref ref="hilb-1921-eq-52"/> differentiates it with respect to <m>x</m> with the argument <m>x</m>.</fn>
                 <!-- Original: (49) -->
-                <!-- As printed: the argument of f is z, where (20) has x (PDF 29). -->
                 <md xml:id="hilb-1921-eq-49" number="yes">
-                    \xi_k = \sum_{l=1}^{\infty} \varphi_{kl}\, f^{(l-1)}(z),
+                    \xi_k = \sum_{l=1}^{\infty} \varphi_{kl}\, f^{(l-1)}(x),
                 </md>
                 für das
                 <!-- Original: (50) -->
@@ -528,11 +527,10 @@
                 <md xml:id="hilb-1921-eq-52" number="yes">
                     \frac{d\xi_k}{dx} = \sum_{l=1}^{\infty} \left( \frac{d\varphi_{kl}}{dx} + \varphi_{k\,l-1} \right) f^{(l-1)}(x) = \sum_{l=1}^{\infty} \chi_{k+1\,l}\, f^{(l-1)}(x),
                 </md>
-                also <xref ref="hilb-1921-eq-51" text="custom">(51)</xref> sicher erfüllt, wenn
+                also <xref ref="hilb-1921-eq-51" text="custom">(51)</xref> sicher erfüllt, wenn<fn xml:id="hilb-1921-corrected-2">The original prints <m>z \varphi(z)</m>, an apparent misprint. The coefficient of <m>z^{l-1}</m> must be <m>\frac{d\varphi_{kl}}{dx} + \varphi_{k\,l-1}</m> as in <xref ref="hilb-1921-eq-52"/>, which needs <m>z\varphi_k(z)</m>.</fn>
                 <!-- Original: (53) -->
-                <!-- As printed: "z φ(z)" without the index k that the left-hand side has in φ_k(z) (PDF 29). -->
                 <md xml:id="hilb-1921-eq-53" number="yes">
-                    \frac{d\varphi_k(z)}{dx} + z \varphi(z) \equiv \sum_{l=1}^{\infty} \chi_{k+1\,l}\, z^{l-1} \equiv \chi_{k+1}(z) = \varphi_{k+1}(z)
+                    \frac{d\varphi_k(z)}{dx} + z \varphi_k(z) \equiv \sum_{l=1}^{\infty} \chi_{k+1\,l}\, z^{l-1} \equiv \chi_{k+1}(z) = \varphi_{k+1}(z)
                 </md>
                 ist. Nun ist aber nach <xref ref="hilb-1921-eq-26" text="custom">(26)</xref>
                 <!-- Original: (54) -->
@@ -546,7 +544,7 @@
                 <md xml:id="hilb-1921-eq-55" number="yes">
                     L\left[ \frac{d\varphi(z)}{dx} + z \varphi(z) \right] = \frac{d}{dx} [L(\varphi(z))] + z L(\varphi(z)).
                 </md>
-                Es ist daher
+                Es ist daher<fn xml:id="hilb-1921-reading-2">Display (56) is printed with the exponents <m>k</m>, <m>k+1</m>, <m>k+1</m>. By (23), <m>L(\varphi_k(z)) = z^{k-1}</m>, so the computation gives <m>L(\chi_{k+1}(z)) = \frac{d}{dx} z^{k-1} + z^k = z^k</m>, which is what the identification with <m>\varphi_{k+1}(z)</m> requires. Every exponent appears to be one too high. The display is left as printed. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn>
                 <!-- Original: (56) -->
                 <md xml:id="hilb-1921-eq-56" number="yes">
                     L(\chi_{k+1}(z)) = \frac{d}{dx} z^k + z^{k+1} = z^{k+1},
@@ -703,11 +701,10 @@
                     \sum_{k=1}^{\infty} \varphi_{n+ik}\, z^{k-1} = \varphi_{n+i}(z),
                 </md>
                 so genügt <m>\varphi_{n+i}(z)</m> wegen
-                <xref ref="hilb-1921-eq-69" text="custom">(69)</xref> der Differentialgleichung
+                <xref ref="hilb-1921-eq-69" text="custom">(69)</xref> der Differentialgleichung<fn xml:id="hilb-1921-corrected-3">The original prints <m>\sum_{\lambda=1}^{p}</m>, an apparent misprint. <xref ref="hilb-1921-eq-69"/> defines <m>E_{n+k\nu}</m> only for <m>\nu = 1, \ldots, n</m>, and <xref ref="hilb-1921-eq-75"/> and <xref ref="hilb-1921-eq-76"/>, which integrate this equation, sum to <m>n</m>.</fn>
                 <!-- Original: (74) -->
-                <!-- As printed: the upper limit of the sum is p, where (75), (76) and (78) have n (PDF 32). -->
                 <md xml:id="hilb-1921-eq-74" number="yes">
-                    L(\varphi_{n+i}(z)) = z^{n+i-1} + \sum_{\lambda=1}^{p} E_{n+i\lambda}\, z^{\lambda-1} \qquad (i = 1, 2, \ldots),
+                    L(\varphi_{n+i}(z)) = z^{n+i-1} + \sum_{\lambda=1}^{n} E_{n+i\lambda}\, z^{\lambda-1} \qquad (i = 1, 2, \ldots),
                 </md>
                 und es entsteht die Aufgabe, die von <m>x</m> abhängigen Funktionen
                 <m>E_{n+i\lambda}</m> so zu bestimmen, daß
@@ -834,11 +831,10 @@
                 definiert ist, statt <m>z_1</m> immer <m>z_1, z_2, \ldots, z_p</m> zu setzen ist,
                 zeigt man, daß das allgemeine Integral von
                 <xref ref="hilb-1921-eq-70" text="custom">(70)</xref> eine ganze transzendente
-                Funktion ist, die sich in der Form
+                Funktion ist, die sich in der Form<fn xml:id="hilb-1921-corrected-4">The original prints <m>\sum_{l+1}^{\infty}</m>, an apparent misprint. A lower limit must assign the index a value; the corresponding sums in <xref ref="hilb-1921-eq-70"/> and <xref ref="hilb-1921-eq-20"/> start at <m>l = 1</m>.</fn>
                 <!-- Original: (85) -->
-                <!-- As printed: the lower limit of the first sum is "l + 1", where l = 1 is meant (PDF 34). -->
                 <md xml:id="hilb-1921-eq-85" number="yes">
-                    y = \sum_{l+1}^{\infty} \varphi^*_{1l}\, f^{(l-1)}(x) + \sum_{j=1}^{n} c_j Y_j(x)
+                    y = \sum_{l=1}^{\infty} \varphi^*_{1l}\, f^{(l-1)}(x) + \sum_{j=1}^{n} c_j Y_j(x)
                 </md>
                 darstellen läßt, wobei die <m>c_j</m> Integrationskonstanten sind. Dabei kann man
                 die explizite Berechnung von <m>\varphi^*_1(z)</m> ab
@@ -925,17 +921,15 @@
                 <md xml:id="hilb-1921-eq-91" number="yes">
                     \sum_{k=1}^{\infty} \sum_{\nu=1}^{p+1} \alpha_{k\nu} (-1)^{\nu-1} \frac{d^{\nu-1}}{dz^{\nu-1}} \left( z^{k-1} \frac{\Psi(z)}{h_{p+1}(z)} \right) = 0
                 </md>
-                genügt. Nun ist aber nach <xref ref="hilb-1921-eq-5" text="custom">(5)</xref>
+                genügt. Nun ist aber nach <xref ref="hilb-1921-eq-5" text="custom">(5)</xref><fn xml:id="hilb-1921-corrected-5">The original prints <m>\sum_{\nu=1}^{\infty}</m>, an apparent misprint. By (2) and (5), <m>h_\nu(z) = \sum_{k} \alpha_{k\nu} z^{k-1}</m>, so the sum runs over <m>k</m>, the index of the power <m>z^{k-1}</m>.</fn>
                 <!-- Original: (92) -->
-                <!-- As printed: the summation index under the sum is ν (ν = 1), where the power z^{k-1} calls for k = 1 (PDF 35). -->
                 <md xml:id="hilb-1921-eq-92" number="yes">
-                    \sum_{\nu=1}^{\infty} \alpha_{k\nu}\, z^{k-1} = h_\nu(z),
+                    \sum_{k=1}^{\infty} \alpha_{k\nu}\, z^{k-1} = h_\nu(z),
                 </md>
-                also geht <xref ref="hilb-1921-eq-91" text="custom">(91)</xref> über in
+                also geht <xref ref="hilb-1921-eq-91" text="custom">(91)</xref> über in<fn xml:id="hilb-1921-corrected-6">The original prints <m>\sum_{k=1}^{p+1}</m>, an apparent misprint. After summing (91) over <m>k</m> by (92), only the index <m>\nu</m> of (91) remains, and the summand of (93) depends on <m>\nu</m> alone.</fn>
                 <!-- Original: (93) -->
-                <!-- As printed: the summation index under the sum is k (k = 1), where the summand calls for ν = 1 (PDF 35). -->
                 <md xml:id="hilb-1921-eq-93" number="yes">
-                    \sum_{k=1}^{p+1} (-1)^{\nu-1} \frac{d^{\nu-1}}{dz^{\nu-1}} \left( \frac{h_\nu(z)}{h_{p+1}(z)}\, \Psi(z) \right) = 0,
+                    \sum_{\nu=1}^{p+1} (-1)^{\nu-1} \frac{d^{\nu-1}}{dz^{\nu-1}} \left( \frac{h_\nu(z)}{h_{p+1}(z)}\, \Psi(z) \right) = 0,
                 </md>
                 also genau in <xref ref="hilb-1921-eq-33" text="custom">(33)</xref>. Um den
                 Beitrag der <m>[\;]</m> beim Einsetzen in
@@ -968,9 +962,8 @@
                 <md xml:id="hilb-1921-eq-96" number="yes">
                     \sum_{\sigma=1}^{p} \gamma_\sigma c^{(\sigma)}_{s1} + \gamma_{p+\kappa} c^{(p+\kappa)}_{s1} = 0 \qquad (s = 1, 2, \ldots, p).
                 </md>
-                <!-- As printed: "γ_ϱ" (subscript rho), where the γ_σ of (94) and (96) are meant (PDF 36). -->
                 Setzt man <m>\gamma_{p+\kappa} = 1</m> und eliminiert man die
-                <m>\gamma_\varrho</m> aus <xref ref="hilb-1921-eq-94" text="custom">(94)</xref>
+                <m>\gamma_\varrho</m><fn xml:id="hilb-1921-reading-3">The original prints <m>\gamma_\varrho</m>, perhaps a misprint for <m>\gamma_\sigma</m>. The constants to be eliminated are the <m>\gamma_\sigma</m> of <xref ref="hilb-1921-eq-94"/> and <xref ref="hilb-1921-eq-96"/>; <m>\varrho</m> denotes the exponents <m>\varrho_\sigma</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn> aus <xref ref="hilb-1921-eq-94" text="custom">(94)</xref>
                 und <xref ref="hilb-1921-eq-96" text="custom">(96)</xref>, so erhält man
                 <!-- Original: (97) -->
                 <!-- The determinant is printed with an empty row between its second and last rows, with no dots in it (PDF 36). -->
