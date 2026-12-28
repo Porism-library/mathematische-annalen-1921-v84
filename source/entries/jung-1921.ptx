@@ -111,7 +111,7 @@
             <m>R</m> in der Umgebung von <m>S</m>. Wenn dann <m>R(u,v)</m> das Polynom
             <m>P(u,v)</m> in der <m>\alpha</m>-ten Potenz enthält, sagen wir <m>R</m> enthält
             den Primteiler <m>P</m> in der <m>\alpha</m>-ten Potenz. Es gilt der Satz,
-            <em>daß sich jede Funktion aus <m>R</m><!-- As printed: "aus R"; the sense asks for "aus T". --> auf eine und nur eine Art in eine
+            <em>daß sich jede Funktion aus <m>R</m> auf eine und nur eine Art in eine
             endliche Zahl von Primteilern erster Art zerlegen läßt.</em>
         </p>
 
@@ -342,10 +342,10 @@
             </md>
             <!-- page 167 (PDF 173) -->
             und haben wegen <xref ref="jung-1921-eq-6" text="custom">(6)</xref> und
-            <xref ref="jung-1921-eq-7" text="custom">(7)</xref>
+            <xref ref="jung-1921-eq-7" text="custom">(7)</xref><fn xml:id="jung-1921-corrected-1">The original prints <m>v = (c_1 l_1 + d_1 + c_1 \mu)</m>, an apparent misprint. Substituting <m>u_1 = \lambda</m>, <m>v_1 = l_1 + \mu</m> from (7) into <m>v = c_1 u' + d_1 v'</m> of <xref ref="jung-1921-eq-6"/> gives the factor <m>\lambda</m>, as in the first equation of (8).</fn>
             <!-- Original: (8) -->
             <md xml:id="jung-1921-eq-8" number="yes">
-                u = (a_1 l_1 + b_1 + a_1 \mu) \lambda, \qquad v = (c_1 l_1 + d_1 + c_1 \mu).<!-- As printed: the second equation has no factor \lambda; (6) and (7) give v = (c_1 l_1 + d_1 + c_1 \mu)\lambda. -->
+                u = (a_1 l_1 + b_1 + a_1 \mu) \lambda, \qquad v = (c_1 l_1 + d_1 + c_1 \mu) \lambda.
             </md>
             Für kleine Werte von <m>\lambda, \mu</m> erhalten wir dann alle Stellen, die in der
             Umgebung von <m>S_1</m> liegen. Da die Funktionen aus <m>T</m> in der Umgebung von
@@ -664,7 +664,7 @@
             Art zerlegen. Die zweite Zerlegung geht aus der ersten durch die Transformation
             <xref ref="jung-1921-eq-17" text="custom">(17)</xref> hervor. Das Produkt
             irgendwelcher Primkurven, jede in einer ganzzahligen Potenz, nennen wir eine
-            <em>Kurve</em>. Wir rechnen zwei Kurven in dieselbe Klasse, wenn ihr Quotient eine
+            Kurve. Wir rechnen zwei Kurven in dieselbe Klasse, wenn ihr Quotient eine
             Funktion des Körpers <m>T</m> ist. Zwei derselben Klasse angehörende Kurven nennen
             <!-- page 172 (PDF 178) -->
             wir äquivalent (<m>\sim</m>). Unter den Klassen sind wieder hervorzuheben einmal die
@@ -760,7 +760,7 @@
                 <mrow>u = g_0 \lambda^{\beta_1''} + g_1 \lambda^{\beta_1'' + 1} + \cdots, \qquad v = a_1 u^{\alpha_1} + \cdots + a_\nu u^{\alpha_\nu} + \cdots</mrow>
                 <mrow>\alpha_\nu = \frac{\beta_1'}{\beta_1''},</mrow>
             </md>
-            also
+            also<fn xml:id="jung-1921-reading-1">The original prints <m>\alpha_\nu \frac{d a_\nu}{d\mu} u^{\alpha_\nu}</m>, perhaps a misprint for <m>\frac{d a_\nu}{d\mu} u^{\alpha_\nu}</m>. The factor is <m>\partial(u, v)/\partial(u, \mu) = \partial v/\partial\mu</m> at fixed <m>u</m>, which by <xref ref="jung-1921-eq-20"/> has leading term <m>(d a_\nu/d\mu) u^{\alpha_\nu}</m> with no factor <m>\alpha_\nu</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/22" visual="the question on GitHub">See the question on GitHub</url></fn>
             <md>
                 du\, dv = \frac{\partial(u, v)}{\partial(u, \mu)} \cdot \frac{\partial(u, \mu)}{\partial(\lambda, \mu)}\, d\lambda\, d\mu = \left\{\beta_1'' g_0 \lambda^{\beta_1'' - 1} + \cdots\right\} \left\{\alpha_\nu \frac{d a_\nu}{d\mu} u^{\alpha_\nu} + \cdots\right\} d\lambda\, d\mu,
             </md>
@@ -883,7 +883,7 @@
             <xref ref="jung-1921-eq-28" text="custom">(28)</xref> gegeben ist, eine Lösung von
             <m>P(u, v) = 0</m>. Wir bilden einen Divisor <m>\mathfrak{d}_P</m> des Körpers
             <m>P</m>, in den wir den durch <m>v_1</m> definierten Primteiler <m>\mathfrak{p}</m>
-            so oft auf<!-- As printed: "auf-" at the line end and "aufnehmen" on the next line, so the word reads "aufaufnehmen". -->aufnehmen, wie er in
+            so oft aufnehmen<fn xml:id="jung-1921-corrected-2">The original prints <q>aufaufnehmen</q>, an apparent typo.</fn>, wie er in
             <!-- Original: (32) -->
             <md xml:id="jung-1921-eq-32" number="yes">
                 \frac{1}{du} \frac{\partial P}{\partial v}
@@ -1295,7 +1295,7 @@
             </md>
             wenn wir das Einheitssystem kurz mit 1 bezeichnen. Ist
             <m>\mathfrak{P}_k(\tau_k)</m> der Primteiler, der der Primkurve <m>P_k(\tau_k)</m>
-            entspricht, so haben wir wegen <xref ref="jung-1921-eq-52" text="custom">(52)</xref>
+            entspricht<fn xml:id="jung-1921-reading-2">The original calls <m>\mathfrak{P}_k(\tau_k)</m> the Primteiler and <m>P_k(\tau_k)</m> the Primkurve. Elsewhere in the article, and in (57), the Fraktur letter is the Primkurve and the italic letter the Primteiler, so the two words appear to be interchanged. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/22" visual="the question on GitHub">See the question on GitHub</url></fn>, so haben wir wegen <xref ref="jung-1921-eq-52" text="custom">(52)</xref>
             <!-- Original: (57) -->
             <md xml:id="jung-1921-eq-57" number="yes">
                 P_k(\tau_k) = \mathfrak{B}_1^{a_{k1}} \mathfrak{B}_2^{a_{k2}} \ldots \mathfrak{B}_\varrho^{a_{k\varrho}} \mathfrak{P}_k(\tau_k).
@@ -2025,7 +2025,7 @@
             dem Einheitssystem dadurch hervorgeht, daß in der vorletzten Vertikalreihe dort die
             Nullen durch 1 ersetzt werden, wo in <m>b^{(1)}</m> die Zahl <m>-1</m> steht. Es sei
             <m>h_2</m> das zu <m>g_2</m> reziproke System. Es entsteht aus <m>g_2</m>, indem man
-            überall <m>+1</m> statt <m>-1</m> schreibt. Wir setzen
+            überall <m>+1</m> statt <m>-1</m> schreibt<fn xml:id="jung-1921-reading-3">The original says that <m>h_2</m> arises from <m>g_2</m> by writing <m>+1</m> instead of <m>-1</m>. Since <m>g_2</m> has entries <m>+1</m> off the diagonal and <m>h_2</m> is its reciprocal, the sense appears to be the reverse: <m>-1</m> instead of <m>+1</m>, as for <m>h_1</m> above. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/22" visual="the question on GitHub">See the question on GitHub</url></fn>. Wir setzen
             <!-- Original: (102) -->
             <md xml:id="jung-1921-eq-102" number="yes">
                 g_2 b^{(1)} \bar{g}_2 = b^{(2)}, \qquad \bar{h}_2 a^{(1)} h_2 = a^{(2)},
@@ -2131,7 +2131,7 @@
             <md xml:id="jung-1921-eq-115" number="yes">
                 b_{i1} - b_{i\varrho} b_{\varrho 1}, \quad b_{i2} - b_{i\varrho} b_{\varrho 2}, \quad \ldots, \quad b_{ii} - b_{i\varrho} b_{\varrho i}, \quad \ldots, \quad b_{i\varrho} - b_{i\varrho} b_{\varrho\varrho}.
             </md>
-            Ferner ist <xref ref="jung-1921-eq-113" text="custom">(113)</xref> auch die
+            Ferner ist <xref ref="jung-1921-eq-113" text="custom">(113)</xref><fn xml:id="jung-1921-reading-4">The original prints <q>(113)</q>, perhaps a misprint for <q>(114)</q>. The <m>i</m>-th column of <m>\bar{g}_1</m> is the <m>i</m>-th row <xref ref="jung-1921-eq-114"/> of <m>g_1</m>, and the next sentence multiplies the rows (114) and (115); (113) defines the <m>c^{(k)}</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/22" visual="the question on GitHub">See the question on GitHub</url></fn> auch die
             <m>i</m>-te Kolonne von <m>\bar{g}_1</m>. Wir erhalten also das <m>i</m>-te Element
             der <m>i</m>-ten Zeile von <m>g_1 b \bar{g}_1 = b^{(1)}</m>, also das Element
             <m>b_{ii}^{(1)}</m> durch Multiplikation der beiden Reihen
@@ -2233,7 +2233,7 @@
         <p>
             Es ist aber nach Definition die <m>k</m>-te Spalte von <m>h_{\varrho-k+1}</m> gleich
             der <m>k</m>-ten Spalte von <m>b^{(\varrho-k)}</m>. Es ist daher die
-            <m>k</m>-Spalte<!-- As printed: "k-Spalte", where "k-te Spalte" is meant. --> von
+            <m>k</m>-te Spalte<fn xml:id="jung-1921-corrected-3">The original prints <q><m>k</m>-Spalte</q>, an apparent misprint.</fn> von
             <m>h_{\varrho-k+1}</m> und nach dem eben Bewiesenen auch die von <m>h</m> gleich
             <md>
                 b_{1k}^{(\varrho-k)}, \quad b_{2k}^{(\varrho-k)}, \quad \ldots, \quad b_{k-1,k}^{(\varrho-k)}, \quad b_{k,k}^{(\varrho-k)}, \quad 0, \quad 0, \quad \ldots, \quad 0.
@@ -2315,10 +2315,10 @@
             <md xml:id="jung-1921-eq-130" number="yes">
                 \mathfrak{A} = l_1 \mathfrak{A}_1 + l_2 \mathfrak{A}_2 + \cdots + l_\sigma \mathfrak{A}_\sigma.
             </md>
-            Ferner sei
+            Ferner sei<fn xml:id="jung-1921-reading-5">The original prints <m>A' = l_1' A_1' + \cdots + l_\sigma' A_\sigma'</m>, perhaps a misprint for <m>A' = l_1' A_1 + \cdots + l_\sigma' A_\sigma</m>. <m>A'</m> is the member of the system <xref ref="jung-1921-eq-127"/> with parameters <m>l_i'</m> (as said again in § 12), and <m>A' = \mathfrak{A}' s A</m> beside it needs the same <m>A_i = \mathfrak{A}_i s A</m> of <xref ref="jung-1921-eq-129"/>; no <m>A_i'</m> is defined. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/22" visual="the question on GitHub">See the question on GitHub</url></fn>
             <!-- Original: (131) -->
             <md xml:id="jung-1921-eq-131" number="yes">
-                A' = l_1' A_1' + l_2' A_2' + \cdots + l_\sigma' A_\sigma', \qquad A' = \mathfrak{A}' s A.<!-- The A_i on the right of the first equation look primed on the page (see notes). -->
+                A' = l_1' A_1' + l_2' A_2' + \cdots + l_\sigma' A_\sigma', \qquad A' = \mathfrak{A}' s A.
             </md>
             Wie Herr M. Noether gezeigt hat, kann man die Substitution immer so wählen, daß ein
             mehrfacher Punkt, den ein Primteiler oder ein ganzer
@@ -2804,7 +2804,7 @@
                 2 \sigma_0(\mathfrak{Q}) = 0, \qquad (\mathfrak{P}, \mathfrak{Q})_0 = 0.
             </md>
             Nach <xref ref="jung-1921-eq-47" text="custom">(47)</xref>, Nr.
-            <xref ref="jung-1921-section-7" text="custom">7</xref><!-- As printed: "(47)"; the computation that follows is (45), Nr. 7. --> wird unter Benutzung von
+            <xref ref="jung-1921-section-7" text="custom">7</xref><fn xml:id="jung-1921-reading-6">The original prints <q>Nach (47), Nr. 7</q>, perhaps a misprint for <q>Nach (45), Nr. 7</q>. The formula that follows, <m>(P, Q)_0 = (\mathfrak{P}, \mathfrak{Q})_0 - (s P, s Q)</m>, is <xref ref="jung-1921-eq-45"/>; (47) concerns <m>\sigma_P</m> and was cited correctly a few lines earlier. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/22" visual="the question on GitHub">See the question on GitHub</url></fn> wird unter Benutzung von
             <xref ref="jung-1921-eq-157" text="custom">(157)</xref>,
             <xref ref="jung-1921-eq-158" text="custom">(158)</xref> und von
             <xref ref="jung-1921-eq-108" text="custom">(108)</xref>, Nr.
@@ -2877,7 +2877,7 @@
                     <md xml:id="jung-1921-eq-163" number="yes">
                         v_1 = a_1 u^{\alpha_1} + a_2 u^{\alpha_2} + \cdots + a_{\nu-1} u^{\alpha_{\nu-1}} + t_1 u^{\alpha_\nu}
                     </md>
-                    definierte Primteiler zweiter Stufe <m>\mathfrak{B}^{(1)}</m> ist unter den
+                    definierte Primteiler zweiter Stufe<fn xml:id="jung-1921-reading-7">The original calls the Primteiler defined by (163) one <q>zweiter Stufe</q>. The proof that follows treats it as a Primteiler <q>zweiter Art</q>, which seems to be meant; <q>zweiter Stufe</q> is the article's term for the primes of a curve. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/22" visual="the question on GitHub">See the question on GitHub</url></fn> <m>\mathfrak{B}^{(1)}</m> ist unter den
                     <m>\mathfrak{B}_i</m> <m>(i = 1, 2, \ldots, \varrho)</m> enthalten. Es steht
                     aber nicht immer umgekehrt jede Kurve <m>\mathfrak{B}_i</m> zu zwei Wurzeln von
                     <m>P(u, v) = 0</m> in der angegebenen Beziehung.
