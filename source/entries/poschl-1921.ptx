@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="poschl-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <!-- Title as printed, without its final period. The mark after "Bipotentiale" prints like a period; read as a comma whose tail is worn. -->
-    <title>Ebene Bipotentiale, die nur von einer Veränderlichen abhängen</title>
+    <!-- Title as printed, without its final period. The mark after "Bipotentiale" is a full stop at 300 dpi (no tail); a comma is meant, but slips of punctuation stay as printed. -->
+    <title>Ebene Bipotentiale. die nur von einer Veränderlichen abhängen</title>
     <!-- Byline as printed: "Von Theodor Pöschl in Prag." -->
     <author>Theodor Pöschl</author>
 
@@ -120,7 +120,7 @@
             Ausführung dieses Vorganges empfiehlt sich die Einführung von Minimalkoordinaten
             <!-- page 145 (PDF 151) -->
             an Stelle von <m>\xi</m> und <m>\eta</m>, indem wir wieder zur Variablen <m>\zeta</m>
-            zurückkehren; wir setzen hierzu
+            zurückkehren; wir setzen hierzu<fn xml:id="poschl-1921-corrected-1">The original prints <m>\bar{w}(\bar{\xi})</m>, an apparent misprint. The second line of <xref ref="poschl-1921-eq-9"/> is the complex conjugate of the first, <m>w(\zeta)</m>, and <xref ref="poschl-1921-eq-11"/> differentiates <m>\bar{w}</m> with respect to <m>\bar{\zeta}</m>.</fn>
             <!-- Original: (9) -->
             <md>
                 <mrow xml:id="poschl-1921-eq-9" number="yes">\left\{ \begin{aligned} u_\xi - i u_\eta \amp = w(\zeta), \\ u_\xi + i u_\eta \amp = \bar{w}(\bar{\zeta}), \end{aligned} \right.</mrow>
@@ -380,8 +380,7 @@
         </p>
 
         <p>
-            <!-- As printed: "p = q + 0", the middle sign a plain plus (checked at 600 dpi); the sense (Fall II with a double root different from zero) needs "p = q ≠ 0". -->
-            b) <m>p = q + 0</m>, <m>X = A_1 e^{2p\xi} + B_1 \xi e^{2p\xi}</m>
+            b)<fn xml:id="poschl-1921-reading-1">The original prints <m>p = q + 0</m>, perhaps a misprint for <m>p = q \neq 0</m>. Case b) is Fall II, a double root, which must differ from zero because case a) has already treated <m>p = q = 0</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/32" visual="the question on GitHub">See the question on GitHub</url></fn> <m>p = q + 0</m>, <m>X = A_1 e^{2p\xi} + B_1 \xi e^{2p\xi}</m>
             (Fall <xref ref="poschl-1921-case-II" text="custom">II</xref>). Wird darin <m>\xi = \log r</m>
             gesetzt, so folgen <m>r^2</m> und <m>r^2 \log r</m> als die eigentlichen Bipotentiale, die den
             Polarkoordinaten in der Ebene entsprechen.

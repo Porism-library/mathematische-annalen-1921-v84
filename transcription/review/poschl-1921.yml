@@ -1,0 +1,45 @@
+entry: poschl-1921
+decisions:
+  - pdf_page: 149
+    where: "article title, after \"Bipotentiale\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the mark is a round full stop on the baseline with no tail. The sense wants a comma, but conventions.md keeps slips of punctuation as printed, with a comment. The title now has the full stop, and the comment says so."
+  - pdf_page: 151
+    where: "§ 2, display (9), second line, argument of w̄"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the barred argument has the stacked shape of ξ (the same as ξ in φ(ξ) on the next line), not the single curl of ζ in w(ζ) just above it. The transcription had silently mended it to ζ̄. It now prints \\bar{\\xi}, as on the page, and the slip is handled as misprint 1 below."
+  - pdf_page: 151
+    where: "§ 2, display (9), second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\bar{w}(\bar{\xi})'
+    corrected: '\bar{w}(\bar{\zeta})'
+    prints: '$\bar{w}(\bar{\xi})$'
+    means: '$\bar{w}(\bar{\zeta})$'
+    reason: 'The second line of [[poschl-1921-eq-9]] is the complex conjugate of the first, $w(\zeta)$, and [[poschl-1921-eq-11]] differentiates $\bar{w}$ with respect to $\bar{\zeta}$.'
+    note: "the zoomed glyph is ξ with a bar. The conjugate of u_ξ − i u_η = w(ζ) is w̄(ζ̄), and ξ̄ = ξ is real, so it cannot be the argument. Only ζ̄ works."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 154
+    where: "§ 4, Sonderfall b)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: 'p = q + 0'
+    corrected: 'p = q \neq 0'
+    prints: '$p = q + 0$'
+    means: '$p = q \neq 0$'
+    reason: 'Case b) is Fall II, a double root, which must differ from zero because case a) has already treated $p = q = 0$.'
+    note: "the 300 dpi zoom shows a plain plus. 'p = q + 0' would just say p = q, which repeats Fall II and leaves case a) inside it. The ≠ reading is the only one that fits. The old 'As printed' comment has been removed. Left as printed: a second reviewer does not read the page so (The sign after q is not a plus. At 400 dpi it has two horizontal bars crossed by a vertical stroke, the old upright form of ≠. The real + in '+ B_1 ξ e^{2pξ}' on the same line has only one bar. So the page reads p = q ≠ 0: case II (double root) with p not zero, which keeps it apart from case a), p = q = 0. That is correct, so there is no misprint. The transcription should be changed to 'p = q \\neq 0'. That is a misreading of the scan, not a correction of the original)."
+    reading: 1
+    reader_note: The original prints $p = q + 0$, perhaps a misprint for $p = q \neq 0$. Case b) is Fall II, a double root, which must differ from zero because case a) has already treated $p = q = 0$.
+summary: "Checked all three findings on the scan. The title's full stop, which had been silently turned into a comma, is now as printed, with a comment. The argument in (9) prints ξ̄: the transcription now shows that, and the slip is passed on as misprint 1 (meaning ζ̄). The page's 'p = q + 0' in § 4 b) is passed on as misprint 2 (meaning p = q ≠ 0)."
