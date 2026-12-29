@@ -1,0 +1,49 @@
+entry: tschakaloff-1921
+decisions:
+  - pdf_page: 110
+    where: "§ 2, point 4, \"mit den entsprechenden Minimal- und Maximalwerte von\""
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Maximalwerte'
+    corrected: 'Maximalwerten'
+    prints: '"Maximalwerte"'
+    means: '"Maximalwerten"'
+    note: "the page clearly prints \"Maximalwerte\" at the line end; after \"mit den entsprechenden\" only the dative plural \"Maximalwerten\" works, so a final n has dropped"
+  - pdf_page: 114
+    where: "§ 4, first line of the display after \"Wird ferner N α_h = b_h gesetzt, so ist\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '(a^k \alpha_h - \alpha_i)(a^k \alpha_h - \alpha_i)'
+    corrected: '(a^k \alpha_h - \alpha_i)(a^k \alpha_h - a \alpha_i)'
+    prints: '$(a^k \alpha_h - \alpha_i)(a^k \alpha_h - \alpha_i) \ldots$'
+    means: '$(a^k \alpha_h - \alpha_i)(a^k \alpha_h - a \alpha_i) \ldots$'
+    reason: 'By the definition $\varphi_i(x) = \prod_{k=1}^{\mu}(x - a^{k-1}\alpha_i)$ the second factor is $(a^k\alpha_h - a\alpha_i)$, and the next line, which takes a factor $a$ out of it to give $(a^{k-1}\alpha_h - \alpha_i)$, needs it.'
+    note: "zoom at 300 dpi shows the first factor repeated with no a before α_i; the definition of φ_h (§ 2) and the second line of the chain both force a α_i. The old \"As printed\" comment is taken out"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 120
+    where: "§ 5, case 3, second line of the display, sign before \"rat. Zabl.\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "at 300 dpi (the largest zoom) the sign shows only a dash; the plus signs on this page have broken vertical strokes, and the transcriber saw a faint mark below the dash at 600 dpi. Either way it is a rational number added, so the sense does not change; + is kept, with the existing comment describing the page"
+  - pdf_page: 120
+    where: "§ 5, case 3, second line of the display, \"rat. Zabl.\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\text{rat. Zabl}'
+    corrected: '\text{rat. Zahl}'
+    prints: '"Zabl"'
+    means: '"Zahl"'
+    note: "the page prints \"Zabl\" (closed bowl, unlike the h of \"Zahl\" lower on the page); \"Zahl\" is meant, as in case 1 (\"rat. Zahl\"). The old \"As printed\" comment is taken out"
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "Of the three findings, two are slips of the original sent on as misprints (the repeated factor in the φ_i(a^kα_h) chain, which the definition of φ_i forces to (a^kα_h − aα_i), and \"Maximalwerte\" for \"Maximalwerten\"). The third, the sign before \"rat. Zabl.\" on the last page, was rejected because the sense is the same either way. I added \"Zabl\" for \"Zahl\" as a third misprint from the entry's own as-printed comment. The other items in notes.md (the missing comma, f(0), \"Summe (14)\") stay as printed."
