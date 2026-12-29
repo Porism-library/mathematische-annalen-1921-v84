@@ -352,7 +352,7 @@
             </md>
             <!-- Original: footnote 8 --><fn xml:id="perron-1921-2-fn-8">Für <m>p = 0</m> fallen
             die Gleichungen <xref ref="perron-1921-2-equation-9" text="custom">(9)</xref>
-            natürlich weg.</fn>
+            natürlich weg.</fn><fn xml:id="perron-1921-2-corrected-1">The original prints <q>Fur</q>, an apparent typo.</fn>
             <!-- page 36 (PDF 42) -->
             <!-- Original: (10) -->
             <md xml:id="perron-1921-2-equation-10" number="yes">
@@ -455,8 +455,8 @@
             Nun sind aber noch die <m>p</m> Gleichungen
             <xref ref="perron-1921-2-equation-9" text="custom">(9)</xref> zu
             befriedigen<!-- Original: footnote 11 --><fn xml:id="perron-1921-2-fn-11">Der Fall
-            <m>p = 0</m> erübrigt sich. Denn weil dann offenbar auch <m>s = 0</m> ist,
-            <!-- The mark after "ist" looks like a full stop on the page (PDF 43); read as a comma, which the sentence requires. -->
+            <m>p = 0</m> erübrigt sich. Denn weil dann offenbar auch <m>s = 0</m> ist.
+            <!-- As printed (PDF 43): a full stop after "ist", where the sentence needs a comma; a slip of punctuation, kept as printed. -->
             weil außerdem die Gleichungen
             <xref ref="perron-1921-2-equation-9" text="custom">(9)</xref> wegfallen, also keine
             Bedingungen mehr zu befriedigen sind, ist
@@ -782,7 +782,7 @@
         </p>
 
         <p>
-            Es gibt genau <m>n - p + s</m> Integrale <m>Y_1, \ldots, Y_{n-p+s}</m>, deren Stufe
+            Es gibt genau <m>n - p + s</m> Integrale <m>y_1, \ldots, y_{n-p+s}</m>, deren Stufe
             <m>\leqq q + 2|\sigma|</m> ist. Wenn eines darunter wäre, dessen Stufe
             <m>\gt q</m>, etwa gleich <m>q + \tau</m> ist, so würden weniger als
             <m>n - p + s</m> Integrale übrigbleiben, deren Stufe <m>\lt q + \tau</m> ist. In
