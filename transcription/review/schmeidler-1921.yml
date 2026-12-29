@@ -1,0 +1,150 @@
+entry: schmeidler-1921
+decisions:
+  - pdf_page: 314
+    where: "§ 1, display (20), second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: |-
+      [z_1^2 B'_* + k_1 z_1^2 B''_* - r z_1 B_* \bar{\bar{h}}] \bar{h}^r
+    corrected: |-
+      [z_1^2 B'_* + k_1 z_1^2 B''_* - r z_1 B_* \bar{\bar{h}}] \bar{\bar{h}}^r
+    prints: |-
+      $\bar{h}^r$
+    means: |-
+      $\bar{\bar{h}}^r$
+    reason: |-
+      Display (20) arises from the preceding congruence by division by $z_1^{r-2}$ and multiplication by $\bar{\bar{h}}^r$, which multiplies every term alike; the first and third lines carry $\bar{\bar{h}}^r$.
+    note: "the page image shows one bar over this h^r (the transcriber's 600-dpi zoom puts it at the height of the upper bar of a double bar); the derivation multiplies every term by the double-barred h^r, as lines 1 and 3 show. Nothing later relies on the single bar."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 314
+    where: "§ 1, sentence after (20): 'Analoge Gleichungen ergeben sich für G_1(h_1, k_1) usw.'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    note: "The full-size photograph (zoom p314-G1h1k1-c) clearly prints G_1(h_1, k_1). Its letters have the shapes of h_1 and k_1 in (21) on the same page (zoom p314-eq21-22): an h with an ascender and no descender, and a k with a loop and an arm. The f_1 and g_1 there both have descenders. So the print is not in doubt. The doubt is about the mathematics alone. G_1 is a function of (z_1, t_1), so substituting h_1, k_1 makes no sense, and the analogous relations (the right-hand columns of (15)-(17)) concern G_1(f_1, g_1). Probably a slip for G_1(f_1, g_1), but the author may only have meant 'and so on for the other side' loosely. A person should decide whether to correct it. The text keeps the printed form, on the evidence of the photograph."
+    reading: 1
+    reader_note: 'The original prints "Analoge Gleichungen ergeben sich für $G_1(h_1, k_1)$". Since $G_1$ is a function of $z_1, t_1$, the analogous equations presumably concern $G_1(f_1, g_1)$, as in the right-hand columns of (15) to (17). We keep the printed text.'
+  - pdf_page: 316
+    where: "§ 2, first unnumbered display after 'differentiieren wir (1)', second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: |-
+      \equiv A h_t \frac{\partial G}{\partial z}
+    corrected: |-
+      \equiv - A h_t \frac{\partial G}{\partial z}
+    prints: |-
+      $\equiv A h_t \frac{\partial G}{\partial z} + A h_z \frac{\partial G}{\partial t}$
+    means: |-
+      $\equiv - A h_t \frac{\partial G}{\partial z} + A h_z \frac{\partial G}{\partial t}$
+    reason: |-
+      Differentiating (1) gives $F_x h_z + F_y k_z \equiv A G_z$ and $F_x h_t + F_y k_t \equiv A G_t$, and solving for $F_y$ gives the minus sign, which the next display also has.
+    note: "the page prints no minus sign before A h_t (visible on the page image; the transcriber confirmed at 600 dpi). Solving the two differentiated congruences by Cramer's rule forces −A h_t G_z; the first line agrees with this computation, and the following display carries the minus."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 316
+    where: "§ 2, second unnumbered display ('daher gelten die Kongruenzen'), second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: |-
+      \equiv - A R k_t \frac{\partial G}{\partial z}
+    corrected: |-
+      \equiv - A R h_t \frac{\partial G}{\partial z}
+    prints: |-
+      $- A R k_t \frac{\partial G}{\partial z}$
+    means: |-
+      $- A R h_t \frac{\partial G}{\partial z}$
+    reason: |-
+      This line is the second line of the previous display multiplied by the reciprocal $R$ of the determinant, so the coefficient of $\frac{\partial G}{\partial z}$ is $-A R h_t$.
+    note: "the page prints k_t (transcriber's 600-dpi zoom; consistent with the 150-dpi image). Multiplying F_y·D ≡ −A h_t G_z + A h_z G_t by R gives h_t; k_t belongs to the F_x line."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 316
+    where: "§ 2, 'findet man ferner durch Differentation für die Determinante'"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: 'Differentation'
+    corrected: 'Differentiation'
+    prints: '"Differentation"'
+    means: '"Differentiation"'
+    note: "the page prints 'Differentation'; a misspelling of 'Differentiation' (the article writes 'differentiieren')."
+  - pdf_page: 319
+    where: "§ 3, 'von der unendlich fernen Geraden in n getrennten, also regulären Punkten getroffen wird'"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    note: "The full-size photograph (zoom p319-n-getrennten-c) clearly prints an italic n, with two arches. It is unlike the italic r on the same page, which has one stroke and a ball end, in '(r+1)-ten' (zoom p319-r-plus-1) and in 'y^{r-1}', 'x^r' (zoom p319-r-ordnung). So the print is settled. The doubt is about the mathematics alone. The curve F = y^r + H has degree r+1 and meets the line at infinity in r+1 distinct points; n is not defined in Abschnitt I. It may be a slip for r+1 or the author's loose use of n for the degree; the sense is clear either way. Kept as printed; a person may decide whether it deserves a note."
+  - pdf_page: 322
+    where: "Abschnitt II, 'Dann gilt für κ ≦ r − 1' before (15)'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: |-
+      \kappa \leqq r - 1
+    corrected: |-
+      \kappa \geqq r - 1
+    prints: |-
+      $\kappa \leqq r - 1$
+    means: |-
+      $\kappa \geqq r - 1$
+    reason: |-
+      The congruences (18)' and (19)' hold modulo $u_1^{\kappa - r + 1}\mathfrak{N}_1$, which needs $\kappa \geqq r - 1$, the condition stated for the same relations in Abschnitt I.
+    note: "≦ is clear on the page (transcriber's 600-dpi zoom); the modulus u_1^{κ−r+1} requires κ ≧ r − 1, as in the claim on PDF 313, and κ ≧ r + μ is chosen later anyway."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 322
+    where: "Abschnitt II, display (18)', fourth line, after (C'''_* - v_1 B'''_*)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: |-
+      (C'''_* - v_1 B'''_*) \bar{h}^{r-1}
+    corrected: |-
+      (C'''_* - v_1 B'''_*) \bar{\bar{h}}^{r-1}
+    prints: |-
+      $\bar{h}^{r-1}$
+    means: |-
+      $\bar{\bar{h}}^{r-1}$
+    reason: |-
+      Every term of (18)' is multiplied by $\bar{\bar{h}}^{r-1}$, as the other terms of the display and the corresponding term of [[schmeidler-1921-eq-18]] show.
+    note: "one bar is visible on the page image; every other h in (18)' and the corresponding term of (18) have the double bar, which the derivation requires."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 323
+    where: "Abschnitt II, last line of the page: 'und finden bis auf Glieder (μ − 1)-ter und höherer Dimension.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "the page prints a full stop after 'Dimension'; added."
+  - pdf_page: 324
+    where: "Abschnitt II, display 'R |…| ≡ 1 (𝔑, (μ−1))', middle row of the determinant"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: |-
+      h_v \amp h_v \amp h''_v
+    corrected: |-
+      h_v \amp h'_v \amp h''_v
+    prints: |-
+      $h_v \; h_v \; h''_v$
+    means: |-
+      $h_v \; h'_v \; h''_v$
+    reason: |-
+      The determinant is the functional determinant of $h, h', h''$, written in full in the three preceding congruences, whose middle column is $h'_u, h'_v, h'_w$.
+    note: "the page image shows h_v without a prime in the middle of the second row; the same determinant three times above has h'_v there."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "One transcription error fixed (a dropped full stop on PDF 323). Seven slips of the original marked for correction (a missing minus sign and k_t for h_t on PDF 316, two single bars for double bars in (20) and (18)', κ ≦ for ≧, a missing prime in a determinant, and 'Differentation'). Two suspected slips left as questions: G_1(h_1, k_1) on PDF 314 (with a reader note) and n for r+1 on PDF 319. Bash was unavailable at first, so the doubtful marks were checked on the 150-dpi page images, together with the transcriber's 600-dpi notes. Later, the archive's full-size photographs of PDF 314 and 319 confirmed what is printed at both questions. Both remain questions about the mathematics, not about the print."

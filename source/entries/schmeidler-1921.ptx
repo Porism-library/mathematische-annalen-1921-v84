@@ -312,16 +312,14 @@
                 <md>
                     \begin{aligned} h_1^r \frac{\partial F_1}{\partial x_1}(h_1, k_1) \equiv{} \amp - r h_1^{r-1} F_1(h_1, k_1) + k_1 h_1^{r-1} \frac{\partial F_1}{\partial y_1}(h_1, k_1) \\ \amp + (A'_* z_1 + r B'_*) z_1^{r-1} G_1 + z_1^r B'_* \frac{\partial G_1}{\partial z_1} + (C'_* - t_1 B'_*) z_1^{r-1} \frac{\partial G_1}{\partial t_1} \end{aligned} \quad (z_1^\kappa \mathfrak{N}_1),
                 </md>
-                also
+                also<fn xml:id="schmeidler-1921-corrected-1">The original prints <m>\bar{h}^r</m>, an apparent misprint. Display (20) arises from the preceding congruence by division by <m>z_1^{r-2}</m> and multiplication by <m>\bar{\bar{h}}^r</m>, which multiplies every term alike; the first and third lines carry <m>\bar{\bar{h}}^r</m>.</fn>
                 <!-- Original: (20) -->
-                <!-- In the second line the h after the bracket has a single bar where the first and third lines have the double bar (PDF 314, zoomed at 600 dpi): see the comment in the display. -->
                 <md xml:id="schmeidler-1921-eq-20" number="yes">
-                    \begin{aligned} z_1^2 \frac{\partial F_1}{\partial x_1}(h_1, k_1) \equiv{} \amp [(A'_* z_1^2 + r z_1 B'_*) + (k_1 z_1^2 A''_* + k_1 r z_1 B''_*) - (r A_* z_1 + r^2 B_*) \bar{\bar{h}}] \bar{\bar{h}}^r G_1 \\ \amp + [z_1^2 B'_* + k_1 z_1^2 B''_* - r z_1 B_* \bar{\bar{h}}] \bar{h}^r \frac{\partial G_1}{\partial z_1} \\ \amp + [(z_1 C'_* - z_1 t_1 B'_*) + (k_1 z_1 C''_* - k_1 t_1 z_1 B''_*) - (r C_* - r t_1 B_*) \bar{\bar{h}}] \bar{\bar{h}}^r \frac{\partial G_1}{\partial t_1} \end{aligned} \quad (z_1^{\kappa - r + 2} \mathfrak{N}_1)
-                    <!-- As printed: \bar{h}^r with one bar in the second line; the first and third lines have \bar{\bar{h}}^r. The one bar stands at the height of the upper bar of a double bar, so the lower bar may have failed to print; probably \bar{\bar{h}}^r. -->
+                    \begin{aligned} z_1^2 \frac{\partial F_1}{\partial x_1}(h_1, k_1) \equiv{} \amp [(A'_* z_1^2 + r z_1 B'_*) + (k_1 z_1^2 A''_* + k_1 r z_1 B''_*) - (r A_* z_1 + r^2 B_*) \bar{\bar{h}}] \bar{\bar{h}}^r G_1 \\ \amp + [z_1^2 B'_* + k_1 z_1^2 B''_* - r z_1 B_* \bar{\bar{h}}] \bar{\bar{h}}^r \frac{\partial G_1}{\partial z_1} \\ \amp + [(z_1 C'_* - z_1 t_1 B'_*) + (k_1 z_1 C''_* - k_1 t_1 z_1 B''_*) - (r C_* - r t_1 B_*) \bar{\bar{h}}] \bar{\bar{h}}^r \frac{\partial G_1}{\partial t_1} \end{aligned} \quad (z_1^{\kappa - r + 2} \mathfrak{N}_1)
                     <!-- The exponent of z_1 at the left, the 2 of z_1^2 inside the brackets and the 2 of the modulus are small figures that could be 2 or 3; read as 2, the same shape as the 2 of r^2 in the first line. -->
                 </md>
                 und damit die Behauptung <xref ref="schmeidler-1921-eq-17" text="custom">(17)</xref>.
-                <mdash/> Analoge Gleichungen ergeben sich für <m>G_1(h_1, k_1)</m> usw.<!-- The page prints "G_1(h_1, k_1)" clearly (PDF 314); by analogy with (16) one might expect G_1(f_1, g_1). Kept as printed; not marked as a misprint. -->
+                <mdash/> Analoge Gleichungen ergeben sich für <m>G_1(h_1, k_1)</m> usw.<fn xml:id="schmeidler-1921-reading-1">The original prints <q>Analoge Gleichungen ergeben sich für <m>G_1(h_1, k_1)</m></q>. Since <m>G_1</m> is a function of <m>z_1, t_1</m>, the analogous equations presumably concern <m>G_1(f_1, g_1)</m>, as in the right-hand columns of (15) to (17). We keep the printed text. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/36" visual="the question on GitHub">See the question on GitHub</url></fn><!-- The page prints "G_1(h_1, k_1)" clearly (PDF 314); by analogy with (15)-(17) one might expect G_1(f_1, g_1). Kept as printed. -->
             </p>
 
             <p>
@@ -458,20 +456,16 @@
                 <!-- page 310 (PDF 316) -->
                 Zum Beweise der obigen Relationen differentiieren wir
                 <xref ref="schmeidler-1921-eq-1" text="custom">(1)</xref> und finden mod <m>G</m>
-                bis auf Glieder <m>(\mu - 1)</m>-ter und höherer Dimension
+                bis auf Glieder <m>(\mu - 1)</m>-ter und höherer Dimension<fn xml:id="schmeidler-1921-corrected-2">The original prints <m>\equiv A h_t \frac{\partial G}{\partial z} + A h_z \frac{\partial G}{\partial t}</m>, an apparent misprint. Differentiating (1) gives <m>F_x h_z + F_y k_z \equiv A G_z</m> and <m>F_x h_t + F_y k_t \equiv A G_t</m>, and solving for <m>F_y</m> gives the minus sign, which the next display also has.</fn>
                 <md>
-                    \begin{aligned} \frac{\partial F}{\partial x}(h,k) \begin{vmatrix} h_z \amp k_z \\ h_t \amp k_t \end{vmatrix} \amp \equiv A k_t \frac{\partial G}{\partial z} - A k_z \frac{\partial G}{\partial t} \\ \frac{\partial F}{\partial y}(h,k) \begin{vmatrix} h_z \amp k_z \\ h_t \amp k_t \end{vmatrix} \amp \equiv A h_t \frac{\partial G}{\partial z} + A h_z \frac{\partial G}{\partial t} \end{aligned} \quad (G, (\mu - 1)).
-                    <!-- As printed: "\equiv A h_t ..." in the second line with no minus sign (PDF 316, zoomed at 600 dpi); differentiating (1) gives -A h_t \frac{\partial G}{\partial z} + A h_z \frac{\partial G}{\partial t}, as in the corresponding congruence below. -->
-                </md>
+                    \begin{aligned} \frac{\partial F}{\partial x}(h,k) \begin{vmatrix} h_z \amp k_z \\ h_t \amp k_t \end{vmatrix} \amp \equiv A k_t \frac{\partial G}{\partial z} - A k_z \frac{\partial G}{\partial t} \\ \frac{\partial F}{\partial y}(h,k) \begin{vmatrix} h_z \amp k_z \\ h_t \amp k_t \end{vmatrix} \amp \equiv - A h_t \frac{\partial G}{\partial z} + A h_z \frac{\partial G}{\partial t} \end{aligned} \quad (G, (\mu - 1)).                </md>
                 Aus den Kongruenzen <xref ref="schmeidler-1921-eq-4" text="custom">(4)</xref> findet
-                man ferner durch Differentation für die Determinante
+                man ferner durch Differentiation<fn xml:id="schmeidler-1921-corrected-3">The original prints <q>Differentation</q>, an apparent typo.</fn> für die Determinante
                 <m>\begin{vmatrix} h_z \amp k_z \\ h_t \amp k_t \end{vmatrix}</m> mod
                 <m>(\mathfrak{N}, (\mu - 1))</m> eine Reziproke <m>R</m> mit der Konstanten 1;
-                daher gelten die Kongruenzen
+                daher gelten die Kongruenzen<fn xml:id="schmeidler-1921-corrected-4">The original prints <m>- A R k_t \frac{\partial G}{\partial z}</m>, an apparent misprint. This line is the second line of the previous display multiplied by the reciprocal <m>R</m> of the determinant, so the coefficient of <m>\frac{\partial G}{\partial z}</m> is <m>-A R h_t</m>.</fn>
                 <md>
-                    \begin{aligned} \frac{\partial F}{\partial x}(h,k) \amp \equiv \phantom{-{}} A R k_t \frac{\partial G}{\partial z} - A R k_z \frac{\partial G}{\partial t} + \frac{\partial F}{\partial x}(h,k) N \\ \frac{\partial F}{\partial y}(h,k) \amp \equiv - A R k_t \frac{\partial G}{\partial z} + A R h_z \frac{\partial G}{\partial t} + \frac{\partial F}{\partial y}(h,k) N \end{aligned} \quad (G, (\mu - 1)),
-                    <!-- As printed: "- A R k_t" in the second line (PDF 316, zoomed at 600 dpi), where the computation gives - A R h_t. -->
-                </md>
+                    \begin{aligned} \frac{\partial F}{\partial x}(h,k) \amp \equiv \phantom{-{}} A R k_t \frac{\partial G}{\partial z} - A R k_z \frac{\partial G}{\partial t} + \frac{\partial F}{\partial x}(h,k) N \\ \frac{\partial F}{\partial y}(h,k) \amp \equiv - A R h_t \frac{\partial G}{\partial z} + A R h_z \frac{\partial G}{\partial t} + \frac{\partial F}{\partial y}(h,k) N \end{aligned} \quad (G, (\mu - 1)),                </md>
                 wobei <m>N \equiv 0 \; (\mathfrak{N})</m> ist. Ist nun <m>\mu</m> hinreichend groß,
                 so sind die Glieder <m>(\mu - 1)</m>-ter und höherer Dimension
                 <m>\equiv LQ \; (\mathfrak{N})</m>, wobei <m>(\mathfrak{N}, Q)</m> der zum
@@ -855,7 +849,7 @@
             <md xml:id="schmeidler-1921-eq-14p">
                 \left.\begin{aligned} \bar{h}' \amp \equiv h'_1 \bar{h} \\ \bar{h}'' \amp \equiv h''_1 \bar{h} \end{aligned}\right. (u_1^\kappa \mathfrak{N}_1), \qquad \mathfrak{N}_1 = \left(G_1, \frac{\partial G_1}{\partial u_1}, \frac{\partial G_1}{\partial v_1}, \frac{\partial G_1}{\partial w_1}\right). \tag*{(14)'}
             </md>
-            Dann gilt für <m>\kappa \leqq r - 1</m><!-- As printed: \leqq (PDF 322, zoomed at 600 dpi); the corresponding condition in Abschnitt I (PDF 313) is \kappa \geqq r - 1. -->
+            Dann gilt für <m>\kappa \geqq r - 1</m><fn xml:id="schmeidler-1921-corrected-5">The original prints <m>\kappa \leqq r - 1</m>, an apparent misprint. The congruences (18)' and (19)' hold modulo <m>u_1^{\kappa - r + 1}\mathfrak{N}_1</m>, which needs <m>\kappa \geqq r - 1</m>, the condition stated for the same relations in Abschnitt I.</fn>
             <!-- The original sets (15)'-(17)' as four lines (two for (15)') with one right brace before (𝔑₁) and another before (𝔐₁), each covering all four lines; the label (15)' stands between its two lines. Here each label has its own display, and the modulus is written on each line. -->
             <!-- Original: (15)' -->
             <md xml:id="schmeidler-1921-eq-15p">
@@ -869,12 +863,10 @@
             <md xml:id="schmeidler-1921-eq-17p">
                 u_1^2 \frac{\partial F_1}{\partial x_1}(h_1, h'_1, h''_1) \equiv 0 \quad (\mathfrak{N}_1), \qquad x_1^2 \frac{\partial G_1}{\partial u_1}(f_1, f'_1, f''_1) \equiv 0 \quad (\mathfrak{M}_1). \tag*{(17)'}
             </md>
-            Ausführlicher geschrieben findet man:
+            Ausführlicher geschrieben findet man:<fn xml:id="schmeidler-1921-corrected-6">The original prints <m>\bar{h}^{r-1}</m>, an apparent misprint. Every term of (18)' is multiplied by <m>\bar{\bar{h}}^{r-1}</m>, as the other terms of the display and the corresponding term of <xref ref="schmeidler-1921-eq-18"/> show.</fn>
             <!-- Original: (18)' -->
             <md xml:id="schmeidler-1921-eq-18p">
-                \left\{ \begin{aligned} \frac{\partial F_1}{\partial y_1}(h_1, h'_1, h''_1) \equiv{} \amp (A''_* u_1 + r B''_*) \bar{\bar{h}}^{r-1} G_1 + u_1 B''_* \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial u_1} \\ \amp + (C''_* - v_1 B''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial v_1} + (D''_* - w_1 B''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial w_1} \quad (u_1^{\kappa - r + 1} \mathfrak{N}_1), \\ \frac{\partial F_1}{\partial z_1}(h_1, h'_1, h''_1) \equiv{} \amp (A'''_* u_1 + r B'''_*) \bar{\bar{h}}^{r-1} G_1 + u_1 B'''_* \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial u_1} \\ \amp + (C'''_* - v_1 B'''_*) \bar{h}^{r-1} \frac{\partial G_1}{\partial v_1} + (D'''_* - w_1 B'''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial w_1} \quad (u_1^{\kappa - r + 1} \mathfrak{N}_1); \end{aligned} \right. \tag*{(18)'}
-                <!-- As printed: \bar{h}^{r-1} with one bar after (C'''_* - v_1 B'''_*) in the fourth line (PDF 322, zoomed at 600 dpi); every other h in the display has the double bar. Probably \bar{\bar{h}}^{r-1}, the lower bar not printed, as on PDF 314. -->
-            </md>
+                \left\{ \begin{aligned} \frac{\partial F_1}{\partial y_1}(h_1, h'_1, h''_1) \equiv{} \amp (A''_* u_1 + r B''_*) \bar{\bar{h}}^{r-1} G_1 + u_1 B''_* \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial u_1} \\ \amp + (C''_* - v_1 B''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial v_1} + (D''_* - w_1 B''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial w_1} \quad (u_1^{\kappa - r + 1} \mathfrak{N}_1), \\ \frac{\partial F_1}{\partial z_1}(h_1, h'_1, h''_1) \equiv{} \amp (A'''_* u_1 + r B'''_*) \bar{\bar{h}}^{r-1} G_1 + u_1 B'''_* \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial u_1} \\ \amp + (C'''_* - v_1 B'''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial v_1} + (D'''_* - w_1 B'''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial w_1} \quad (u_1^{\kappa - r + 1} \mathfrak{N}_1); \end{aligned} \right. \tag*{(18)'}            </md>
             <!-- Original: (19)' -->
             <md xml:id="schmeidler-1921-eq-19p">
                 \begin{aligned} u_1 F_1(h_1, h'_1, h''_1) \equiv{} \amp (A_* u_1 + r B_*) \bar{\bar{h}}^r G_1 + u_1 B_* \bar{\bar{h}}^r \frac{\partial G_1}{\partial u_1} \\ \amp + (C_* - v_1 B_*) \bar{\bar{h}}^r \frac{\partial G_1}{\partial v_1} + (D_* - w_1 B_*) \bar{\bar{h}}^r \frac{\partial G_1}{\partial w_1} \quad (u_1^{\kappa - r + 1} \mathfrak{N}_1). \end{aligned} \tag*{(19)'}
@@ -939,7 +931,7 @@
         <p>
             Zum Beweise der Behauptungen über die Konstanten differentiieren wir
             <xref ref="schmeidler-1921-eq-1p" text="custom">(1)</xref><!-- Printed "(1)" without the prime; it refers to (1)' of this Abschnitt. -->
-            und finden bis auf Glieder <m>(\mu - 1)</m>-ter und höherer Dimension
+            und finden bis auf Glieder <m>(\mu - 1)</m>-ter und höherer Dimension.
             <!-- page 318 (PDF 324) -->
             <md>
                 <mrow>\frac{\partial F}{\partial x}(h, h', h'') \begin{vmatrix} h_u \amp h'_u \amp h''_u \\ h_v \amp h'_v \amp h''_v \\ h_w \amp h'_w \amp h''_w \end{vmatrix} \amp \equiv A \begin{vmatrix} h'_v \amp h''_v \\ h'_w \amp h''_w \end{vmatrix} G_u + A \begin{vmatrix} h'_w \amp h''_w \\ h'_u \amp h''_u \end{vmatrix} G_v + A \begin{vmatrix} h'_u \amp h''_u \\ h'_v \amp h''_v \end{vmatrix} G_w</mrow>
@@ -947,11 +939,9 @@
                 <mrow>\frac{\partial F}{\partial z}(h, h', h'') \begin{vmatrix} h_u \amp h'_u \amp h''_u \\ h_v \amp h'_v \amp h''_v \\ h_w \amp h'_w \amp h''_w \end{vmatrix} \amp \equiv A \begin{vmatrix} h_v \amp h'_v \\ h_w \amp h'_w \end{vmatrix} G_u + A \begin{vmatrix} h_w \amp h'_w \\ h_u \amp h'_u \end{vmatrix} G_v + A \begin{vmatrix} h_u \amp h'_u \\ h_v \amp h'_v \end{vmatrix} G_w</mrow>
             </md>
             Aus <xref ref="schmeidler-1921-eq-4p" text="custom">(4)'</xref> folgt die Existenz
-            eines Polynoms <m>R</m>, so daß
+            eines Polynoms <m>R</m>, so daß<fn xml:id="schmeidler-1921-corrected-7">The original prints <m>h_v \; h_v \; h''_v</m>, an apparent misprint. The determinant is the functional determinant of <m>h, h', h''</m>, written in full in the three preceding congruences, whose middle column is <m>h'_u, h'_v, h'_w</m>.</fn>
             <md>
-                R \begin{vmatrix} h_u \amp h'_u \amp h''_u \\ h_v \amp h_v \amp h''_v \\ h_w \amp h'_w \amp h''_w \end{vmatrix} \equiv 1 \quad (\mathfrak{N}, (\mu - 1))
-                <!-- As printed: h_v without a prime in the middle of the second row (PDF 324, zoomed at 600 dpi), where the determinant has h'_v everywhere else. -->
-            </md>
+                R \begin{vmatrix} h_u \amp h'_u \amp h''_u \\ h_v \amp h'_v \amp h''_v \\ h_w \amp h'_w \amp h''_w \end{vmatrix} \equiv 1 \quad (\mathfrak{N}, (\mu - 1))            </md>
             ist, woraus sich die Konstante von <m>R</m> zu 1 bestimmt. Dann sieht man ebenso wie
             früher ein, daß man die obigen Gleichungen in der Form
             <xref ref="schmeidler-1921-eq-2p" text="custom">(2)'</xref>,
