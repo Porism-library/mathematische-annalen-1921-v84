@@ -1,0 +1,71 @@
+entry: siegel-1921
+decisions:
+  - pdf_page: 86
+    where: "footnote 1, journal title"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the letter is a complete b ('Matbematische'), not a broken h. The transcription had corrected it silently with only a comment. It now prints 'Matbematische' as the page does, and the slip is recorded as correction 1 below."
+  - pdf_page: 86
+    where: "footnote 1, journal title"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Matbematische'
+    corrected: 'Mathematische'
+    prints: '"Matbematische"'
+    means: '"Mathematische"'
+    note: "a b for h in the journal's name (Mathematische Zeitschrift). The marker follows the footnote."
+  - pdf_page: 91
+    where: "proof of Hilfssatz 2 (proof of (17)), second line of the bound for R after (3) and (14)"
+    reviewers: []
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)| \lt c_{10}^r \sum'
+    corrected: '|R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)| \lt c_{10}^r \sum'
+    prints: '$R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)|$'
+    means: '$|R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)|$'
+    reason: 'The closing bar and the inequality [[siegel-1921-eq-17]], which this line proves, require the absolute value.'
+    note: "Listed in notes.md under 'looks wrong in the original'. A 300 dpi zoom of the line start shows no opening bar. The 'As printed' comment is removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 94
+    where: "proof of Hilfssatz 4, 'Δ^[1] ist nicht identisch 0' and 'Es existieren t_{k-1}+1 Polynome'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "Both lines are indented on the page (zoomed). Each now opens a new p."
+  - pdf_page: 94
+    where: "proof of Hilfssatz 4, 'Von den (t_k+1)(m_{k-1}+r_{k-1})+1 Polynomen'"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "This line is also indented on PDF 94 (unlike its counterpart on PDF 93, which is flush). It now opens a new p."
+  - pdf_page: 94
+    where: "proof of Hilfssatz 4, 'Das Polynom Δ^[2] ist vom Grade'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "At 300 dpi the line is flush with 'gilt. Nach Hilfssatz 3' and the other run-on lines, so there is no paragraph break. Joined to the preceding p, with a comment. The counterpart on PDF 93 is indented and stays a new p."
+  - pdf_page: 105
+    where: "end of the proof of Satz 5, 'im Widerspruch zu Satz 4'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '<xref ref="siegel-1921-theorem-4" text="custom">Satz 4</xref>'
+    corrected: '<xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref>'
+    prints: '"Satz 4"'
+    means: '"Satz 3"'
+    reason: 'The argument gives infinitely many solutions of [[siegel-1921-eq-56]] with $\log Q_\sigma / \log Q_\varrho < n^{2m}$ between successive ones, which contradicts the $\varlimsup = \infty$ of Satz 3; Satz 4 concerns the equation $U(x, y) = V(x, y)$ and does not apply.'
+    note: "The zoom clearly shows 'Satz 4'. Only Satz 3 (same α, solutions of (56), lim sup of the log ratio = ∞) gives the contradiction. The reference is the xref target and its text together. Left as printed: the correction changes markup, not only what is printed."
+    reading: 1
+    reader_note: The original prints "Satz 4", perhaps a misprint for "Satz 3". The argument gives infinitely many solutions of [[siegel-1921-eq-56]] with $\log Q_\sigma / \log Q_\varrho < n^{2m}$ between successive ones, which contradicts the $\varlimsup = \infty$ of Satz 3; Satz 4 concerns the equation $U(x, y) = V(x, y)$ and does not apply.
+summary: "Fixed the paragraph breaks on PDF 94 to match the page: new paragraphs at 'Von den', 'Δ^[1] ist' and 'Es existieren', and 'Das Polynom Δ^[2]' joined. Restored the printed 'Matbematische' in footnote 1. Three slips of the original go to correction: 'Matbematische' (PDF 86), the missing opening bar of |R| (PDF 91) and 'Satz 4' for 'Satz 3' at the end of the proof of Satz 5 (PDF 105). No open questions."

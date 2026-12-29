@@ -7,7 +7,7 @@
     <introduction>
         <!-- page 80 (PDF 86) -->
         <p>
-            In meiner Dissertation<!-- Original: footnote 1 --><fn xml:id="siegel-1921-fn-1"><pubtitle>Approximation algebraischer Zahlen</pubtitle> (Göttingen 1920); (<pubtitle>Mathematische Zeitschrift</pubtitle> 10 (1921)). Dort findet sich ausführliche Angabe der Literatur.<!-- The h of "Mathematische" is broken on the page (PDF 86) and reads like "Matbematische"; read as "Mathematische". --></fn>
+            In meiner Dissertation<!-- Original: footnote 1 --><fn xml:id="siegel-1921-fn-1"><pubtitle>Approximation algebraischer Zahlen</pubtitle> (Göttingen 1920); (<pubtitle>Mathematische Zeitschrift</pubtitle> 10 (1921)). Dort findet sich ausführliche Angabe der Literatur.</fn><fn xml:id="siegel-1921-corrected-1">The original prints <q>Matbematische</q>, an apparent typo.</fn>
             bewies ich als Spezialfall allgemeinerer Sätze: Für jede algebraische Zahl
             <m>\xi</m> vom Grade <m>n \geqq 2</m> hat die Ungleichung
             <md>
@@ -327,12 +327,11 @@
                     ausgeübt und <xref ref="siegel-1921-eq-13" text="custom">(13)</xref>,
                     <xref ref="siegel-1921-eq-14" text="custom">(14)</xref> beachtet wird.
                     Ferner ist nach <xref ref="siegel-1921-eq-3" text="custom">(3)</xref> und
-                    <xref ref="siegel-1921-eq-14" text="custom">(14)</xref>
+                    <xref ref="siegel-1921-eq-14" text="custom">(14)</xref><fn xml:id="siegel-1921-corrected-2">The original prints <m>R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)|</m>, an apparent misprint. The closing bar and the inequality <xref ref="siegel-1921-eq-17"/>, which this line proves, require the absolute value.</fn>
                     <md>
                         <mrow>\siegelhouse{R_{\varrho_1 \ldots \varrho_k}} \lt c_1^r \prod_{\nu=1}^{k} \binom{m_\nu + r_\nu}{\varrho_\nu} \lt c_1^r 2^{\sum\limits_{\nu=1}^{k} (m_\nu + r_\nu)} \lt c_{10}^r,</mrow>
-                        <mrow>R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)| \lt c_{10}^r \sum_{\lambda_1=0}^{m_1+r_1} \cdots \sum_{\lambda_k=0}^{m_k+r_k} |x_1^{\lambda_1} \ldots x_k^{\lambda_k}| \leqq c_{10}^r \prod_{\mu=1}^{k} (1 + |x_\mu|)^{m_\mu + r_\mu}.</mrow>
+                        <mrow>|R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)| \lt c_{10}^r \sum_{\lambda_1=0}^{m_1+r_1} \cdots \sum_{\lambda_k=0}^{m_k+r_k} |x_1^{\lambda_1} \ldots x_k^{\lambda_k}| \leqq c_{10}^r \prod_{\mu=1}^{k} (1 + |x_\mu|)^{m_\mu + r_\mu}.</mrow>
                     </md>
-                    <!-- As printed: the second line has no opening bar before R (PDF 91); |R_{...}(x_1, ..., x_k)| is meant. -->
                     Endlich ist nach <xref ref="siegel-1921-eq-3" text="custom">(3)</xref> für
                     beliebiges <m>\lambda_\nu</m>
                     <md>
@@ -510,15 +509,24 @@
                     <md>
                         \Delta^{[1]}(x_1, \ldots, x_{k-1}) = \sum_{\nu=0}^{(t_k + 1)(m_{k-1} + r_{k-1})} S_\nu^{[2]}(x_1, \ldots, x_{k-2}) \cdot x_{k-1}^{\nu}.
                     </md>
+                </p>
+
+                <p>
                     Von den <m>(t_k + 1)(m_{k-1} + r_{k-1}) + 1</m> Polynomen
                     <m>S_\nu^{[2]}(x_1, \ldots x_{k-2})</m> seien <m>t_{k-1} + 1</m> linear
                     unabhängig, etwa <m>S_{\nu_0}^{[2]}, \ldots, S_{\nu_{t_{k-1}}}^{[2]}</m>.
+                </p>
+
+                <p>
                     <m>\Delta^{[1]}</m> ist nicht identisch 0; also gilt wegen
                     <xref ref="siegel-1921-eq-21" text="custom">(21)</xref>
                     <!-- Original: (24) -->
                     <md xml:id="siegel-1921-eq-24">
                         0 \leqq t_{k-1} \leqq (t_k + 1)(m_{k-1} + r_{k-1}) \leqq (m_k + r_k + 1)(m_{k-1} + r_{k-1}). \tag{24}
                     </md>
+                </p>
+
+                <p>
                     Es existieren <m>t_{k-1} + 1</m> Polynome
                     <m>\varphi_\lambda^{[2]}(x_{k-1})</m> mit Koeffizienten aus <m>K_0</m>, von
                     denen keines identisch 0 ist, so daß
@@ -541,9 +549,7 @@
                     <md>
                         \sum_{\mu=0}^{t_{k-1}} \Delta_\mu^{[2]} \frac{\partial^{\beta_1^{(\mu)} + \cdots + \beta_{k-2}^{(\mu)}} \Delta^{[1]}}{\beta_1^{(\mu)}! \ldots \beta_{k-2}^{(\mu)}! \, \partial x_1^{\beta_1^{(\mu)}} \ldots \partial x_{k-2}^{\beta_{k-2}^{(\mu)}}} = \Delta^{[2]}(x_1, \ldots, x_{k-2}) \varphi_0^{[2]}(x_{k-1}).
                     </md>
-                </p>
-
-                <p>
+                    <!-- "Das Polynom" starts flush left on the page (PDF 94), with no indent: no new paragraph. -->
                     Das Polynom <m>\Delta^{[2]}</m> ist vom Grade
                     <md>
                         (t_{k-1} + 1)(t_k + 1)(m_\nu + r_\nu) \leqq (m_{k-1} + r_{k-1} + 1)(m_k + r_k + 1)^2 (m_\nu + r_\nu)
@@ -1323,7 +1329,7 @@
                         1 \lt \frac{\log Q_\sigma}{\log Q_\varrho} \lt n^{2m}
                     </md>
                     im Widerspruch zu
-                    <xref ref="siegel-1921-theorem-4" text="custom">Satz 4</xref>.
+                    <xref ref="siegel-1921-theorem-4" text="custom">Satz 4</xref><fn xml:id="siegel-1921-reading-1">The original prints <q>Satz 4</q>, perhaps a misprint for <q>Satz 3</q>. The argument gives infinitely many solutions of <xref ref="siegel-1921-eq-56" text="custom">(56)</xref> with <m>\log Q_\sigma / \log Q_\varrho &lt; n^{2m}</m> between successive ones, which contradicts the <m>\varlimsup = \infty</m> of Satz 3; Satz 4 concerns the equation <m>U(x, y) = V(x, y)</m> and does not apply. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/38" visual="the question on GitHub">See the question on GitHub</url></fn>.
                 </p>
             </proof>
         </theorem>
