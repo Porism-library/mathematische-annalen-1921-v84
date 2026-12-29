@@ -143,7 +143,8 @@
             <!-- Original: Fig. 1 (the caption prints only the label) -->
             <figure xml:id="bonnesen-1921-figure-1">
                 <caption/>
-                <image source="bonnesen-1921-figure-1" width="65%">
+                <image width="65%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/bonnesen-1921-figure-1.pdf, which stays beside it. -->
                     <description><p>
                         A triangle with vertices L at the top, N at the lower left and M at the
                         lower right, with a circle inscribed in it, touching its three sides. A
@@ -154,6 +155,92 @@
                         segment from L to B₁. Further sides run through D and E on the right, F and
                         G on the base, and H on the left side.
                     </p></description>
+                    <prefigure xmlns="https://prefigure.org" label="bonnesen-1921-figure-1-diagram">
+                        <diagram dimensions="(975,846)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,975,846)">
+                            <definition>L=(459,808.5)</definition>
+                            <definition>N=(22,30)</definition>
+                            <definition>M=(919,33)</definition>
+                            <definition>A=(364,640.5)</definition>
+                            <definition>B=(459,671)</definition>
+                            <definition>C=(560,641)</definition>
+                            <definition>A1=(321.3,563.8)</definition>
+                            <definition>B1=(459,608.5)</definition>
+                            <definition>C1=(605,565)</definition>
+                            <definition>D=(802.3,229.5)</definition>
+                            <definition>E=(768,121)</definition>
+                            <definition>F=(601,31.8)</definition>
+                            <definition>G=(274,30.6)</definition>
+                            <definition>H=(128.8,221.5)</definition>
+
+                            <line at="side-LN" endpoints="(L,N)" thickness="5"/>
+                            <line at="side-LM" endpoints="(L,M)" thickness="5"/>
+                            <line at="side-NM" endpoints="(N,M)" thickness="5"/>
+                            <circle at="circle" center="(466,291)" radius="259" stroke="black" thickness="5"/>
+
+                            <polygon at="ABC" points="(A,B,C)" stroke="black" thickness="5"/>
+                            <polygon at="A1B1C1" points="(A1,B1,C1)" stroke="black" thickness="5"/>
+                            <line at="LB1" endpoints="(L,B1)" thickness="5"/>
+                            <line at="HG" endpoints="(H,G)" thickness="5"/>
+                            <polygon at="DEF" points="(D,E,F)" stroke="black" thickness="5"/>
+
+                            <label at="lab-L" anchor="(456,830)" alignment="c"><m>L</m></label>
+                            <label at="lab-N" anchor="(24,17)" alignment="c"><m>N</m></label>
+                            <label at="lab-M" anchor="(914,18.5)" alignment="c"><m>M</m></label>
+                            <label at="lab-A" anchor="(344,644)" alignment="c"><m>A</m></label>
+                            <label at="lab-B" anchor="(472.5,683)" alignment="c"><m>B</m></label>
+                            <label at="lab-C" anchor="(574.5,647)" alignment="c"><m>C</m></label>
+                            <label at="lab-A1" anchor="(302.5,563.6)" alignment="c"><m>A_1</m></label>
+                            <label at="lab-B1" anchor="(460.5,587)" alignment="c"><m>B_1</m></label>
+                            <label at="lab-C1" anchor="(622,561)" alignment="c"><m>C_1</m></label>
+                            <label at="lab-D" anchor="(818,230.5)" alignment="c"><m>D</m></label>
+                            <label at="lab-E" anchor="(777,115)" alignment="c"><m>E</m></label>
+                            <label at="lab-F" anchor="(606,20.5)" alignment="c"><m>F</m></label>
+                            <label at="lab-G" anchor="(274,17)" alignment="c"><m>G</m></label>
+                            <label at="lab-H" anchor="(119.5,227.5)" alignment="c"><m>H</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Figur 1: ein Dreieck L N M mit seinem Inkreis; darin das Polygon A B C D E F G H A, dessen Ecken A, B, C bei der Spitze L liegen, und die Hilfspunkte A eins, B eins, C eins näher am Kreis. Vier Teile.">
+                              <annotation ref="triangle" text="Das Dreieck L N M, dessen drei Seiten den Kreis berühren. Die Seiten L N und L M sind die dem Polygonzug A B C nächstliegenden berührenden Seiten, die sich in L schneiden.">
+                                <annotation ref="L" text="L, die obere Spitze, Schnittpunkt der Seiten L N und L M."><annotation ref="lab-L"/></annotation>
+                                <annotation ref="side-LN" text="Die linke Seite von L nach N. Auf ihr liegen, von L aus, A, A eins und H.">
+                                  <annotation ref="lab-N"/>
+                                </annotation>
+                                <annotation ref="side-LM" text="Die rechte Seite von L nach M. Auf ihr liegen, von L aus, C, C eins und D.">
+                                  <annotation ref="lab-M"/>
+                                </annotation>
+                                <annotation ref="side-NM" text="Die Grundseite von N nach M. Auf ihr liegen G und F; der Kreis berührt sie zwischen G und F."/>
+                              </annotation>
+                              <annotation ref="circle" text="Der größte Innenkreis des Polygons. Er berührt die drei Seiten des Dreiecks, also die Polygonseiten H A, C D und F G."/>
+                              <annotation ref="polygon" text="Das gegebene Polygon A B C D E F G H A, gezeichnet aus Stücken der Dreiecksseiten und eigenen Seiten.">
+                                <annotation ref="ABC" text="Die Reihe von Seiten A B und B C, die den Kreis nicht berühren.">
+                                  <annotation ref="A" text="A, auf der Seite L N."><annotation ref="lab-A"/></annotation>
+                                  <annotation ref="B" text="B, auf der Strecke von L nach B eins."><annotation ref="lab-B"/></annotation>
+                                  <annotation ref="C" text="C, auf der Seite L M."><annotation ref="lab-C"/></annotation>
+                                </annotation>
+                                <annotation ref="D" text="D, auf der Seite L M, unterhalb von C eins."><annotation ref="lab-D"/></annotation>
+                                <annotation ref="DEF" text="Die Seiten D E und E F, rechts unten zwischen Kreis und Seite L M.">
+                                  <annotation ref="E" text="E, innerhalb des Dreiecks."><annotation ref="lab-E"/></annotation>
+                                  <annotation ref="F" text="F, auf der Grundseite."><annotation ref="lab-F"/></annotation>
+                                </annotation>
+                                <annotation ref="HG" text="Die Seite G H, links unten, von G auf der Grundseite nach H auf der Seite L N.">
+                                  <annotation ref="G" text="G, auf der Grundseite."><annotation ref="lab-G"/></annotation>
+                                  <annotation ref="H" text="H, auf der Seite L N."><annotation ref="lab-H"/></annotation>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="construction" text="Die Konstruktion: A eins, B eins, C eins mit L A durch L A eins gleich L B durch L B eins gleich L C durch L C eins gleich m kleiner als 1, und der Zug A eins B eins C eins.">
+                                <annotation ref="LB1" text="Die Strecke von L nach B eins, durch B."/>
+                                <annotation ref="A1B1C1" text="Der Zug A eins, B eins, C eins, unterhalb von A B C und näher am Kreis.">
+                                  <annotation ref="A1" text="A eins, auf der Seite L N, weiter von L als A."><annotation ref="lab-A1"/></annotation>
+                                  <annotation ref="B1" text="B eins, auf der Verlängerung von L B über B hinaus."><annotation ref="lab-B1"/></annotation>
+                                  <annotation ref="C1" text="C eins, auf der Seite L M, weiter von L als C."><annotation ref="lab-C1"/></annotation>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
@@ -239,7 +326,8 @@
             <!-- Original: Fig. 2 (set beside the text at the foot of PDF 225; the caption prints only the label) -->
             <figure xml:id="bonnesen-1921-figure-2">
                 <caption/>
-                <image source="bonnesen-1921-figure-2" width="32%">
+                <image width="32%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/bonnesen-1921-figure-2.pdf, which stays beside it. -->
                     <description><p>
                         A circle with a polygon inscribed in it, one of whose sides is a diameter.
                         On each side of the polygon a rectangle is drawn outward, so that the side
@@ -247,6 +335,35 @@
                         the diameter a square-like rectangle below, and on the three shorter sides
                         above it thin rectangles.
                     </p></description>
+                    <prefigure xmlns="https://prefigure.org" label="bonnesen-1921-figure-2-diagram">
+                        <diagram dimensions="(442,438)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,442,438)">
+                            <definition>O=(230.5,206)</definition>
+                            <definition>A=(39.5,204.5)</definition>
+                            <definition>B=(134.4,372.5)</definition>
+                            <definition>C=(386.9,317.5)</definition>
+                            <definition>D=(421.5,209.5)</definition>
+                            <circle at="circle" center="O" radius="191.5" stroke="black" thickness="5"/>
+                            <polygon at="polygon" points="(A,B,C,D)" closed="yes" stroke="black" thickness="5"/>
+                            <polygon at="rect-AD" points="(A,(43,11.5),(424.5,15.5),D)" stroke="black" thickness="5"/>
+                            <polygon at="rect-AB" points="(A,(14.4,219.4),(108,385),B)" stroke="black" thickness="5"/>
+                            <polygon at="rect-BC" points="(B,(145,421.5),(398.8,366.3),C)" stroke="black" thickness="5"/>
+                            <polygon at="rect-CD" points="(C,(397,319.5),(430.6,213),D)" stroke="black" thickness="5"/>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Fig. 2: Ein konvexes Polygon, dem sein kleinster Außenkreis umschrieben ist; eine Seite ist ein Durchmesser. Über jeder Seite steht nach außen ein Rechteck, dessen gegenüberliegende Seite den Kreis berührt. Drei Teile folgen.">
+                              <annotation ref="circle" text="Der kleinste Außenkreis, Radius R. Alle vier Ecken des Polygons liegen auf ihm."/>
+                              <annotation ref="polygon" text="Das eingeschriebene Polygon, ein Viereck. Seine lange untere Seite ist ein Durchmesser des Kreises; die drei übrigen Seiten sind kürzere Sehnen in der oberen Kreishälfte."/>
+                              <annotation ref="rectangles" text="Die Rechtecke, eines über jeder Seite des Polygons, nach außen; die gegenüberliegende Seite jedes Rechtecks ist eine Tangente des Kreises. Vier Rechtecke.">
+                                <annotation ref="rect-AD" text="Das Rechteck über dem Durchmesser, unterhalb, doppelt so breit wie hoch (Breite 2R, Höhe R); seine untere Seite berührt den Kreis in dessen tiefstem Punkt."/>
+                                <annotation ref="rect-AB" text="Ein schmales Rechteck über der linken oberen Seite des Polygons; seine äußere Seite berührt den Kreis."/>
+                                <annotation ref="rect-BC" text="Ein schmales Rechteck über der oberen Seite des Polygons; seine äußere Seite berührt den Kreis."/>
+                                <annotation ref="rect-CD" text="Ein sehr schmales Rechteck über der kurzen rechten oberen Seite des Polygons; seine äußere Seite berührt den Kreis."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
@@ -274,7 +391,8 @@
             <!-- Original: Fig. 3 (the caption prints only the label) -->
             <figure xml:id="bonnesen-1921-figure-3">
                 <caption/>
-                <image source="bonnesen-1921-figure-3" width="60%">
+                <image width="60%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/bonnesen-1921-figure-3.pdf, which stays beside it. -->
                     <description><p>
                         An arc of a circle over a horizontal chord A₁A₆, with a polygon
                         A₁A₂A₃A₄A₅A₆ inscribed under the arc, its vertices A₂ to A₅ lying inside
@@ -285,6 +403,151 @@
                         mark corners of the rectangles and small triangles between the
                         perpendiculars and the rectangle sides, near the circle.
                     </p></description>
+                    <prefigure xmlns="https://prefigure.org" label="bonnesen-1921-figure-3-diagram">
+                        <diagram dimensions="(883,433)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,883,433)">
+                            <definition>A1=(68,57.2)</definition>
+                            <definition>A2=(184,221.5)</definition>
+                            <definition>A3=(359,294)</definition>
+                            <definition>A4=(626,269.2)</definition>
+                            <definition>A5=(748,162.8)</definition>
+                            <definition>A6=(813.5,55.5)</definition>
+                            <definition>B1=(39.3,84)</definition>
+                            <definition>B2=(150.5,242.5)</definition>
+                            <definition>C1=(159,288.5)</definition>
+                            <definition>C2=(333,361.5)</definition>
+                            <definition>D3=(367.1,382.7)</definition>
+                            <definition>D4=(634,356.3)</definition>
+                            <definition>E4=(658.1,305.8)</definition>
+                            <definition>E5=(779.7,198.9)</definition>
+                            <definition>F5=(775,179.3)</definition>
+                            <definition>F6=(837.4,70.1)</definition>
+                            <definition>P1=(68,124)</definition>
+                            <definition>P2=(184,299.4)</definition>
+                            <definition>P2p=(184,272.4)</definition>
+                            <definition>P3=(359,383.5)</definition>
+                            <definition>P4=(626,357.1)</definition>
+                            <definition>P4p=(626,327.9)</definition>
+                            <definition>P5=(748,226.8)</definition>
+                            <definition>P5p=(748,213)</definition>
+                            <definition>P6=(813.5,111.9)</definition>
+                            <definition>Q=(596.7,359.8)</definition>
+                            <definition>O=(440,-4.4)</definition>
+
+                            <arc at="circle" center="O" radius="377" range="(1.8,177.9)" degrees="yes" stroke="black" thickness="3.5"/>
+                            <line at="chord" endpoints="(A1,A6)" thickness="5.5"/>
+                            <polygon at="polygon" points="(A1,A2,A3,A4,A5,A6)" stroke="black" thickness="5.5"/>
+
+                            <polygon at="rect-B" points="(A1,B1,B2,A2)" stroke="black" thickness="5.5"/>
+                            <polygon at="rect-C" points="(A2,C1,C2,A3)" stroke="black" thickness="5.5"/>
+                            <polygon at="rect-D" points="(A3,D3,D4,A4)" stroke="black" thickness="5.5"/>
+                            <line at="ext-D" endpoints="(D3,P3)" thickness="5.5"/>
+                            <polygon at="rect-E" points="(A4,E4,E5,A5)" stroke="black" thickness="5.5"/>
+                            <line at="ext-E" endpoints="(E4,Q)" thickness="4.5"/>
+                            <polygon at="rect-F" points="(A5,F5,F6,A6)" stroke="black" thickness="5.5"/>
+                            <line at="ext-F" endpoints="(F5,P5)" thickness="4.5"/>
+
+                            <line at="perp-1" endpoints="(A1,P1)" thickness="4.5"/>
+                            <line at="perp-2" endpoints="(A2,P2)" thickness="4.5"/>
+                            <line at="perp-3" endpoints="(A3,P3)" thickness="4.5"/>
+                            <line at="perp-4" endpoints="(A4,P4)" thickness="4.5"/>
+                            <line at="perp-5" endpoints="(A5,P5)" thickness="4.5"/>
+                            <line at="perp-6" endpoints="(A6,P6)" thickness="4.5"/>
+
+                            <label at="lab-A1" anchor="(79,35)" alignment="c" scale="1.3"><m>A_1</m></label>
+                            <label at="lab-A2" anchor="(193,201)" alignment="c" scale="1.3"><m>A_2</m></label>
+                            <label at="lab-A3" anchor="(361,268)" alignment="c" scale="1.3"><m>A_3</m></label>
+                            <label at="lab-A4" anchor="(618,250)" alignment="c" scale="1.3"><m>A_4</m></label>
+                            <label at="lab-A5" anchor="(728,154)" alignment="c" scale="1.3"><m>A_5</m></label>
+                            <label at="lab-A6" anchor="(803,32)" alignment="c" scale="1.3"><m>A_6</m></label>
+                            <label at="lab-B1" anchor="(27,77)" alignment="c" scale="1.3"><m>B_1</m></label>
+                            <label at="lab-B2" anchor="(139,250)" alignment="c" scale="1.3"><m>B_2</m></label>
+                            <label at="lab-C1" anchor="(147,294)" alignment="c" scale="1.3"><m>C_1</m></label>
+                            <label at="lab-C2" anchor="(327,372)" alignment="c" scale="1.3"><m>C_2</m></label>
+                            <label at="lab-D3" anchor="(384,392)" alignment="c" scale="1.3"><m>D_3</m></label>
+                            <label at="lab-D4" anchor="(652,362)" alignment="c" scale="1.3"><m>D_4</m></label>
+                            <label at="lab-E4" anchor="(672,313)" alignment="c" scale="1.3"><m>E_4</m></label>
+                            <label at="lab-E5" anchor="(786,218)" alignment="c" scale="1.3"><m>E_5</m></label>
+                            <label at="lab-F5" anchor="(789,188)" alignment="c" scale="1.3"><m>F_5</m></label>
+                            <label at="lab-F6" anchor="(853,66)" alignment="c" scale="1.3"><m>F_6</m></label>
+                            <label at="lab-P1" anchor="(60,134)" alignment="c" scale="1.3"><m>P_1</m></label>
+                            <label at="lab-P2" anchor="(181,309)" alignment="c" scale="1.3"><m>P_2</m></label>
+                            <label at="lab-P2p" anchor="(199,277)" alignment="c" scale="1.3"><m>P_2'</m></label>
+                            <label at="lab-P3" anchor="(353,396)" alignment="c" scale="1.3"><m>P_3</m></label>
+                            <label at="lab-P4" anchor="(621,372)" alignment="c" scale="1.3"><m>P_4</m></label>
+                            <label at="lab-P4p" anchor="(603,330)" alignment="c" scale="1.3"><m>P_4'</m></label>
+                            <label at="lab-P5" anchor="(747,250)" alignment="c" scale="1.3"><m>P_5</m></label>
+                            <label at="lab-P5p" anchor="(732,205)" alignment="c" scale="1.3"><m>P_5'</m></label>
+                            <label at="lab-P6" anchor="(828,124)" alignment="c" scale="1.3"><m>P_6</m></label>
+                            <label at="lab-G" anchor="(348,336)" alignment="c" scale="1.3"><m>G</m></label>
+                          </coordinates>
+                          <annotations>
+                            <annotation ref="figure" text="Figure 3. A polygon A one to A six under an arc of a circle, A one A six a horizontal chord. On each of the five sides a rectangle reaches out to a tangent of the circle, and from each vertex a perpendicular to A one A six rises to a point P. Three parts.">
+                              <annotation ref="given" text="What is given: the circle and the part of the polygon in a segment of it.">
+                                <annotation ref="circle" text="The arc of the circle, through A one and A six, running a little below the chord at both ends."/>
+                                <annotation ref="chord" text="The chord A one A six, horizontal, at the bottom."/>
+                                <annotation ref="polygon" text="The polygon A one A two A three A four A five A six. A one and A six are on the circle; A two to A five lie inside it.">
+                                  <annotation ref="A1" text="A one, left end of the chord, on the circle."><annotation ref="lab-A1"/></annotation>
+                                  <annotation ref="A2" text="A two, inside the circle."><annotation ref="lab-A2"/></annotation>
+                                  <annotation ref="A3" text="A three, the highest vertex, inside the circle."><annotation ref="lab-A3"/></annotation>
+                                  <annotation ref="A4" text="A four, inside the circle."><annotation ref="lab-A4"/></annotation>
+                                  <annotation ref="A5" text="A five, inside the circle."><annotation ref="lab-A5"/></annotation>
+                                  <annotation ref="A6" text="A six, right end of the chord, on the circle."><annotation ref="lab-A6"/></annotation>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="rectangles" text="The rectangles on the sides, each with its far side tangent to the circle. Between neighbouring rectangles, at A two to A five, a sector bounded by the arc and two rectangle sides lies outside the circle.">
+                                <annotation ref="rect-B" text="Rectangle A one B one B two A two on side A one A two. B one B two touches the circle.">
+                                  <annotation ref="B1" text="B one, corner above A one."><annotation ref="lab-B1"/></annotation>
+                                  <annotation ref="B2" text="B two, corner beside A two."><annotation ref="lab-B2"/></annotation>
+                                </annotation>
+                                <annotation ref="rect-C" text="Rectangle A two C one C two A three on side A two A three. C one C two touches the circle.">
+                                  <annotation ref="C1" text="C one, corner above A two."><annotation ref="lab-C1"/></annotation>
+                                  <annotation ref="C2" text="C two, corner beside A three."><annotation ref="lab-C2"/></annotation>
+                                </annotation>
+                                <annotation ref="rect-D" text="Rectangle A three D three D four A four on side A three A four, the longest. D three D four touches the circle near its top; it is drawn on to the left past D three as far as P three.">
+                                  <annotation ref="ext-D" text="The side D four D three drawn on past D three to P three."/>
+                                  <annotation ref="D3" text="D three, corner above A three."><annotation ref="lab-D3"/></annotation>
+                                  <annotation ref="D4" text="D four, corner above A four."><annotation ref="lab-D4"/></annotation>
+                                </annotation>
+                                <annotation ref="rect-E" text="Rectangle A four E four E five A five on side A four A five. E four E five touches the circle; it is drawn on past E four up to the side D three D four.">
+                                  <annotation ref="ext-E" text="The side E five E four drawn on past E four until it meets D three D four."/>
+                                  <annotation ref="E4" text="E four, corner beside A four."><annotation ref="lab-E4"/></annotation>
+                                  <annotation ref="E5" text="E five, corner beside A five."><annotation ref="lab-E5"/></annotation>
+                                </annotation>
+                                <annotation ref="rect-F" text="Rectangle A five F five F six A six on side A five A six. F five F six touches the circle; it is drawn on past F five up to P five.">
+                                  <annotation ref="ext-F" text="The side F six F five drawn on past F five to P five on E four E five."/>
+                                  <annotation ref="F5" text="F five, corner beside A five."><annotation ref="lab-F5"/></annotation>
+                                  <annotation ref="F6" text="F six, corner beside A six."><annotation ref="lab-F6"/></annotation>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="perpendiculars" text="The lines A P, drawn from the vertices perpendicular to A one A six, in order from left to right.">
+                                <annotation ref="perp-1" text="A one P one, up to P one on the side B one B two.">
+                                  <annotation ref="P1" text="P one, on B one B two."><annotation ref="lab-P1"/></annotation>
+                                </annotation>
+                                <annotation ref="perp-2" text="A two P two prime P two: it crosses the circle at P two prime and ends at P two on C one C two.">
+                                  <annotation ref="P2p" text="P two prime, on the circle."><annotation ref="lab-P2p"/></annotation>
+                                  <annotation ref="P2" text="P two, on C one C two."><annotation ref="lab-P2"/></annotation>
+                                </annotation>
+                                <annotation ref="perp-3" text="A three P three, the one line that passes through its own sector, between C two and D three, up to P three on D four D three drawn on.">
+                                  <annotation ref="G" text="A small letter, read here as G, printed inside the narrow triangle between A three C two and A three P three; it is worn in the scan."><annotation ref="lab-G"/></annotation>
+                                  <annotation ref="P3" text="P three, at the top of the line."><annotation ref="lab-P3"/></annotation>
+                                </annotation>
+                                <annotation ref="perp-4" text="A four P four prime P four: it crosses the circle at P four prime and ends at P four on D three D four.">
+                                  <annotation ref="P4p" text="P four prime, on the circle."><annotation ref="lab-P4p"/></annotation>
+                                  <annotation ref="P4" text="P four, on D three D four."><annotation ref="lab-P4"/></annotation>
+                                </annotation>
+                                <annotation ref="perp-5" text="A five P five prime P five: it crosses the circle at P five prime and ends at P five on E four E five.">
+                                  <annotation ref="P5p" text="P five prime, on the circle."><annotation ref="lab-P5p"/></annotation>
+                                  <annotation ref="P5" text="P five, on E four E five, where F six F five drawn on also ends."><annotation ref="lab-P5"/></annotation>
+                                </annotation>
+                                <annotation ref="perp-6" text="A six P six, up to P six on the side F five F six.">
+                                  <annotation ref="P6" text="P six, on F five F six."><annotation ref="lab-P6"/></annotation>
+                                </annotation>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 
@@ -323,7 +586,8 @@
             <!-- Original: Fig. 4 (the caption prints only the label) -->
             <figure xml:id="bonnesen-1921-figure-4">
                 <caption/>
-                <image source="bonnesen-1921-figure-4" width="60%">
+                <image width="60%">
+                    <!-- Redrawn in PreFigure from the scan's crop, assets/bonnesen-1921-figure-4.pdf, which stays beside it. -->
                     <description><p>
                         A circular arc over a horizontal line through A₁ and A₄, with the polygon
                         A₁A₂A₃A₄ beneath it: A₂ lies low in the middle, A₃ close to A₄ on the
@@ -332,6 +596,135 @@
                         right P₃, C₃, M₃, M₄, D₃, D₄ and P₄ near A₃ and A₄. Vertical lines rise
                         from A₁, A₂, A₃ and A₄.
                     </p></description>
+                    <prefigure xmlns="https://prefigure.org" label="bonnesen-1921-figure-4-diagram">
+                        <diagram dimensions="(896,375)" margins="(0,0,0,0)">
+                          <coordinates bbox="(0,0,896,375)">
+                            <definition>A1=(103.5,30.5)</definition>
+                            <definition>A2=(322,113)</definition>
+                            <definition>A3=(747,49.5)</definition>
+                            <definition>A4=(788,30.5)</definition>
+                            <definition>B1=(45,188)</definition>
+                            <definition>B2=(262.5,268)</definition>
+                            <definition>P1=(103.2,209.6)</definition>
+                            <definition>P2=(321.5,338.3)</definition>
+                            <definition>P2p=(321.5,289.8)</definition>
+                            <definition>C2=(355.5,333)</definition>
+                            <definition>P3=(745.5,272.4)</definition>
+                            <definition>C3=(779.5,267.1)</definition>
+                            <definition>T=(580,287.2)</definition>
+                            <definition>M3=(745.5,216)</definition>
+                            <definition>M4=(787.8,197.9)</definition>
+                            <definition>D3=(807.3,189.5)</definition>
+                            <definition>D4=(848,171.9)</definition>
+                            <definition>P4=(787.8,144.7)</definition>
+
+                            <line at="base" endpoints="((27,30.4),(856,30.4))" thickness="5"/>
+                            <arc at="arc" center="(446.3,-37.2)" radius="349.8" range="(11.2,168.8)" degrees="yes" stroke="black" thickness="5"/>
+
+                            <line at="A1A2" endpoints="(A1,A2)" thickness="5"/>
+                            <line at="A2A3" endpoints="(A2,A3)" thickness="5"/>
+                            <line at="A3A4" endpoints="(A3,A4)" thickness="5"/>
+
+                            <line at="A1B1" endpoints="(A1,B1)" thickness="5"/>
+                            <line at="B1B2" endpoints="(B1,B2)" thickness="5"/>
+                            <line at="B2A2" endpoints="(B2,A2)" thickness="5"/>
+
+                            <line at="A2C2" endpoints="(A2,C2)" thickness="5"/>
+                            <line at="C-line" endpoints="(P2,C3)" thickness="5"/>
+                            <line at="C3A3" endpoints="(C3,A3)" thickness="5"/>
+
+                            <line at="A3D3" endpoints="(A3,D3)" thickness="5"/>
+                            <line at="D-line" endpoints="(T,D4)" thickness="5"/>
+                            <line at="D4A4" endpoints="(D4,A4)" thickness="5"/>
+
+                            <line at="A1P1" endpoints="(A1,P1)" thickness="5"/>
+                            <line at="A2P2" endpoints="(A2,P2)" thickness="5"/>
+                            <line at="A3P3" endpoints="((745.5,52.5),P3)" thickness="5"/>
+                            <line at="A4P4" endpoints="(A4,M4)" thickness="5"/>
+
+                            <polygon at="trap-M" points="(A3,M3,M4,P4)" closed="yes" stroke="none"/>
+                            <polygon at="trap-D" points="(A4,D4,D3,P4)" closed="yes" stroke="none"/>
+
+                            <label at="lab-A1" anchor="(97,15)" alignment="c"><m>A_1</m></label>
+                            <label at="lab-A2" anchor="(318,97)" alignment="c"><m>A_2</m></label>
+                            <label at="lab-A3" anchor="(734,63)" alignment="c"><m>A_3</m></label>
+                            <label at="lab-A4" anchor="(787,13)" alignment="c"><m>A_4</m></label>
+                            <label at="lab-B1" anchor="(30,185)" alignment="c"><m>B_1</m></label>
+                            <label at="lab-B2" anchor="(248,277)" alignment="c"><m>B_2</m></label>
+                            <label at="lab-P1" anchor="(95,223)" alignment="c"><m>P_1</m></label>
+                            <label at="lab-P2p" anchor="(302,300)" alignment="c"><m>P_2'</m></label>
+                            <label at="lab-P2" anchor="(308,348)" alignment="c"><m>P_2</m></label>
+                            <label at="lab-C2" anchor="(364,347)" alignment="c"><m>C_2</m></label>
+                            <label at="lab-P3" anchor="(742,288)" alignment="c"><m>P_3</m></label>
+                            <label at="lab-C3" anchor="(786,279)" alignment="c"><m>C_3</m></label>
+                            <label at="lab-M3" anchor="(730,205)" alignment="c"><m>M_3</m></label>
+                            <label at="lab-M4" anchor="(793,213)" alignment="c"><m>M_4</m></label>
+                            <label at="lab-D3" anchor="(820,200)" alignment="c"><m>D_3</m></label>
+                            <label at="lab-D4" anchor="(862,168)" alignment="c"><m>D_4</m></label>
+                            <label at="lab-P4" anchor="(800,130)" alignment="c"><m>P_4</m></label>
+                          </coordinates>
+
+                          <annotations>
+                            <annotation ref="figure" text="Figure 4. A circular arc over a horizontal line through A one and A four, with the convex polygon A one A two A three A four beneath it, rectangles on its sides reaching out to tangents of the arc, perpendiculars to A one A four through the vertices, and two trapezoids at A three and A four. Six parts.">
+                              <annotation ref="base" text="The horizontal line A one A four, the base. The perpendiculars below are drawn at right angles to it."/>
+                              <annotation ref="arc" text="The circular arc, less than a semicircle, from A one rising over the polygon and down to A four. It passes through P two prime and touches the tangent sides of the rectangles."/>
+                              <annotation ref="polygon" text="The polygon A one A two A three A four: A two lies low in the middle, A three close to A four on the right, as drawn.">
+                                <annotation ref="A1" text="A one, the left end of the base, where the arc begins."><annotation ref="lab-A1"/></annotation>
+                                <annotation ref="A1A2" text="Side A one A two, rising to the right."/>
+                                <annotation ref="A2" text="A two, the middle vertex."><annotation ref="lab-A2"/></annotation>
+                                <annotation ref="A2A3" text="Side A two A three, the long side falling gently to the right."/>
+                                <annotation ref="A3" text="A three, the vertex close to A four."><annotation ref="lab-A3"/></annotation>
+                                <annotation ref="A3A4" text="Side A three A four, short, falling to A four."/>
+                                <annotation ref="A4" text="A four, the right end of the base, where the arc ends."><annotation ref="lab-A4"/></annotation>
+                              </annotation>
+                              <annotation ref="rectangles" text="The rectangles on the three sides, each reaching from its side out to a tangent of the arc.">
+                                <annotation ref="rect-B" text="The rectangle A one A two B two B one on side A one A two.">
+                                  <annotation ref="A1B1" text="Side A one B one, rising up and to the left from A one."/>
+                                  <annotation ref="B1" text="B one, the outer corner above A one."><annotation ref="lab-B1"/></annotation>
+                                  <annotation ref="B1B2" text="Side B one B two, the tangent side. It passes through P one."/>
+                                  <annotation ref="B2" text="B two, the outer corner above A two, on the arc as drawn."><annotation ref="lab-B2"/></annotation>
+                                  <annotation ref="B2A2" text="Side B two A two, falling to A two."/>
+                                </annotation>
+                                <annotation ref="rect-C" text="The rectangle A two A three C three C two on side A two A three.">
+                                  <annotation ref="A2C2" text="Side A two C two, rising steeply from A two."/>
+                                  <annotation ref="C2" text="C two, the outer corner above A two."><annotation ref="lab-C2"/></annotation>
+                                  <annotation ref="C-line" text="The tangent side C two C three, touching the arc near its top. It is drawn on to the left past C two as far as P two, and carries P three near C three."/>
+                                  <annotation ref="C3" text="C three, the outer corner above A three."><annotation ref="lab-C3"/></annotation>
+                                  <annotation ref="C3A3" text="Side C three A three, falling to A three. It crosses the tangent through D three and D four between M three and M four, as drawn."/>
+                                </annotation>
+                                <annotation ref="rect-D" text="The rectangle A three A four D four D three on side A three A four.">
+                                  <annotation ref="A3D3" text="Side A three D three, rising to the right from A three. It crosses the arc and the line A four P four at P four."/>
+                                  <annotation ref="D3" text="D three, the outer corner above A three."><annotation ref="lab-D3"/></annotation>
+                                  <annotation ref="D-line" text="The tangent side D three D four, drawn from where it leaves the arc down to D four. Along it lie M three, M four, D three and D four."/>
+                                  <annotation ref="D4" text="D four, the outer corner above A four."><annotation ref="lab-D4"/></annotation>
+                                  <annotation ref="D4A4" text="Side D four A four, falling to A four."/>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="perpendiculars" text="The lines through the vertices perpendicular to A one A four, vertical in the figure.">
+                                <annotation ref="A1P1" text="The line A one P one, from A one up to P one on the tangent side B one B two.">
+                                  <annotation ref="P1" text="P one, on the side B one B two."><annotation ref="lab-P1"/></annotation>
+                                </annotation>
+                                <annotation ref="A2P2" text="The line A two P two prime P two, from A two up through P two prime on the arc to P two.">
+                                  <annotation ref="P2p" text="P two prime, where the line meets the arc."><annotation ref="lab-P2p"/></annotation>
+                                  <annotation ref="P2" text="P two, the top, on the line C three C two drawn on past C two."><annotation ref="lab-P2"/></annotation>
+                                </annotation>
+                                <annotation ref="A3P3" text="The line A three P three, from A three up through M three to P three on the side C two C three.">
+                                  <annotation ref="M3" text="M three, where the line meets the tangent through D three and D four."><annotation ref="lab-M3"/></annotation>
+                                  <annotation ref="P3" text="P three, on the side C two C three."><annotation ref="lab-P3"/></annotation>
+                                </annotation>
+                                <annotation ref="A4P4" text="The line A four P four, from A four up through P four to M four. It meets the side A three D three, not the side D three D four.">
+                                  <annotation ref="P4" text="P four, where the line meets the side A three D three."><annotation ref="lab-P4"/></annotation>
+                                  <annotation ref="M4" text="M four, the top, on the tangent through D three and D four."><annotation ref="lab-M4"/></annotation>
+                                </annotation>
+                              </annotation>
+                              <annotation ref="trapezoids" text="The two trapezoids of the text, at A three and A four; no lines of their own are drawn for them.">
+                                <annotation ref="trap-M" text="The trapezoid A three M three M four P four, containing the double sector at A three. Its parallel sides lie on A three P three and A four P four."/>
+                                <annotation ref="trap-D" text="The trapezoid A four D four D three P four, inside the rectangle on A three A four and, as drawn, outside the arc. The text says it has the same area as A three M three M four P four."/>
+                              </annotation>
+                            </annotation>
+                          </annotations>
+                        </diagram>
+                    </prefigure>
                 </image>
             </figure>
 

@@ -1,0 +1,15 @@
+figure: bonnesen-1921-figure-4
+findings:
+  - kind: style
+    severity: minor
+    where: "left end of the tangent D3 D4, near x = 580, y = 287"
+    scan_shows: "The line D3 D4 comes smoothly out of the arc. Up to about x = 634, y = 264 it runs merged with the arc, and its left end can't be seen anywhere."
+    redraw_shows: "The line starts at T = (580, 287.2), which is about 1 unit off true tangency. Its butt end shows as a small stub beside the arc stroke at x ≈ 580, a visible line end the scan doesn't have. Starting it a little further right (≈ 600–630), or exactly at the tangent point, would hide it."
+    confidence: medium
+  - kind: label
+    severity: minor
+    where: "lower label on the line A2 P2, near x = 300, y = 300"
+    scan_shows: "The print shows 'P' with subscript 2, and no prime can be seen in the scan (it may have been lost in printing). The text names the point P2′ (A_2 P_2' P_2)."
+    redraw_shows: "P_2′, with a prime. This agrees with the text and the description, so it is probably right. I note it only because the printed label shows no prime."
+    confidence: low
+summary: "The redraw is faithful. Every line, vertex, crossing and label is in place: M3 and M4 lie on D3D4, the line A4 P4 meets A3 D3 at P4, C3A3 crosses D3D4 between M3 and M4, and the arc crosses A3D3 where the scan shows it. The annotations are correct and complete for the text. There are only two minor points: a small visible start of the D3D4 tangent at the arc, and a prime on P2′ that the text supports but the print doesn't clearly show."

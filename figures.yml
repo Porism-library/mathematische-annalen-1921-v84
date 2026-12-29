@@ -1,0 +1,190 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 9
+settled: 9
+figures:
+  bonnesen-1921-figure-1:
+    entry: bonnesen-1921
+    original: Fig. 1 (the caption prints only the label)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.73
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.956
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. Every line, the incircle, all fourteen labels and every incidence (A, A1, H on L N; C, C1, D on L M; G, F on N M; B on L B1; the circle touching all three sides) match the scan, and the annotation tree is correct and covers what the text uses. The only difference is a slight leftward shift of F on the base.
+  bonnesen-1921-figure-2:
+    entry: bonnesen-1921
+    original: Fig. 2 (set beside the text at the foot of PDF 225; the caption prints only the label)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.1
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation rect-AD (the rectangle below the diameter, x 43-424.5, y 11.5-209.5)
+          what: "scan shows: The rectangle on the diameter is about 382 units wide and 195 high, roughly 2:1. It has to be: its width is the diameter 2R and its height is R, because the opposite side is tangent to the circle. redraw shows: The drawing has the right 2:1 proportions, but the annotation calls it 'fast ein Quadrat' (almost a square). That is false, and a listener would picture the wrong shape. Somethi"
+    match:
+      scan_ink_matched: 0.999
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Circle, inscribed quadrilateral with the diameter as one side, and the four outward rectangles all match the scan in position (corners within about 1-2 units), and each rectangle's outer side touches the circle as printed. The annotations correctly describe the figure in the text's terms. The only differences are a heavier stroke than the print and an annotation group with no element behind it.
+  bonnesen-1921-figure-3:
+    entry: bonnesen-1921
+    original: Fig. 3 (the caption prints only the label)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 2.34
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.911
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: Every line, corner, perpendicular, extension (D4D3 to P3, E5E4 to D3D4 at Q, F6F5 to P5) and label of the scan is present and in place, and the incidences hold (P2', P4', P5' on the arc, P points on the tangent sides, B1B2 tangent). The annotations agree with the text. The only doubts are the stroke weight of the perpendiculars and the worn letter read as G.
+  bonnesen-1921-figure-4:
+    entry: bonnesen-1921
+    original: Fig. 4 (the caption prints only the label)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 1.38
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.929
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "The redraw is faithful. Every line, vertex, crossing and label is in place: M3 and M4 lie on D3D4, the line A4 P4 meets A3 D3 at P4, C3A3 crosses D3D4 between M3 and M4, and the arc crosses A3D3 where the scan shows it. The annotations are correct and complete for the text. There are only two minor points: a small visible start of the D3D4 tangent at the arc, and a prime on P2′ that the text supports but the print doesn't clearly show."
+  doetsch-1921-figure-1:
+    entry: doetsch-1921
+    original: Fig. 1 (set beside the text on PDF 253; the caption prints only the label; not cited in the text)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.73
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.978
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Faithful. Both circles, the three segments from O, the heavy perpendicular through A and R, and the labels O, A, R and J match the scan in place, ends, crossings and relative stroke weight. The annotations follow the text (the line through A and R is the perpendicular to OA at A). The one small item: A sits slightly off the smaller circle's centre line. Separately, and not a fault of the redraw: the transcription's description wrongly calls the line perpendicular to OR at R."
+  doetsch-1921-figure-2:
+    entry: doetsch-1921
+    original: Fig. 2 (set beside the proof on PDF 256; the caption prints only the label; not cited in the text)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.71
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.96
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: "Faithful: circle, dashed diameter OQ, solid polygon side through Q and A, solid OA, dotted side through A′ and Q and dotted OA′ all match the scan in place, style and incidence (checked by zoom at O, Q, A, A′), labels O, Q, A, A′ are correct and on the correct sides, and the annotation tree states the incidences the text uses (OQ diameter, A and A′ on the circle, A′'s side through Q). Separately, and not part of the redraw: the transcription's prose description says the solid line is 'perpendicu"
+  van-der-corput-1921-figure-1:
+    entry: van-der-corput-1921
+    original: Fig. 1 and Fig. 2, set side by side with no caption beyond the label (PDF 83)
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.65
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.982
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: Axes, the three sides of G, the curve (its steep top, its passage through both divider ends, and its tangent merge into the base near x = 452), the two dividers and the four labels G', G'', G''', G^IV all match the scan within a line's width, with the same incidences. The annotations describe the region and its parts correctly in the text's terms.
+  van-der-corput-1921-figure-2:
+    entry: van-der-corput-1921
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.6
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.904
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: 'The redraw matches the scan closely: the boundary BCDE, the curve, the four verticals, the three horizontal rectangle tops, every crossing and corner, and all fifteen labels with the right subscripts and sides. The annotations are correct and complete against the text. The only point is a doubtful annotation ref that names no drawn element.'
+  van-der-corput-1921-figure-3:
+    entry: van-der-corput-1921
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.69
+    review:
+      findings: 3
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.882
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: The redraw is faithful. It has the base, a slightly tilted left side, a short right side, the convex falling curve, five cuts meeting the curve at the scan's points, and the labels H_n, H_{n-1}, H_2, H_1 in the right strips. The annotations are correct and complete for the text. Only small differences in the curve's shape at its two ends, and one probable speck, were found.
