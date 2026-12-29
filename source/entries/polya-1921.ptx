@@ -1,8 +1,766 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="polya-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz</title>
+    <!-- Byline as printed: "Von Georg Pólya in Zürich." -->
     <author>Georg Pólya</author>
-    <p>
-        Not yet transcribed (printed pages 149-160).
-    </p>
+
+    <!-- page 149 (PDF 155) -->
+    <!-- Original: 1. -->
+    <section xml:id="polya-1921-article-1">
+        <title/>
+
+        <p>
+            Ich beziehe den <m>d</m>-dimensionalen Raum auf ein rechtwinkliges
+            Koordinatensystem. Ich betrachte diejenigen Punkte, deren Koordinaten
+            <m>x_1, x_2, \ldots, x_d</m> sämtlich ganzzahlig sind, und solche Verbindungsgeraden
+            dieser Punkte, die einer der <m>d</m> Koordinatenaxen parallel sind. Die Gesamtheit
+            dieser Geraden bildet das <m>d</m>-dimensionale <em>Geradennetz</em>, und die
+            Punkte mit ganzzahligen Koordinaten, die man gewöhnlich als Gitterpunkte
+            bezeichnet, sollen die <em>Knotenpunkte</em> des Netzes heißen. In jedem
+            Knotenpunkte kreuzen sich <m>d</m> zueinander rechtwinklige Geraden des Netzes, und
+            jede Gerade wird durch die daraufliegenden Knotenpunkte in gleiche Stücke von der
+            Länge 1 geteilt. Auf dem Geradennetz soll ein Punkt aufs Geratewohl herumfahren.
+            D. h. an jeden neuen Knotenpunkt des Netzes angelangt, soll er sich mit der
+            Wahrscheinlichkeit <m>\frac{1}{2d}</m> für eine der möglichen <m>2d</m> Richtungen
+            entscheiden. Der Bestimmtheit halber wollen wir uns vorstellen, daß der
+            herumwandernde Punkt zur Zeit <m>t = 0</m> im Anfangspunkt des
+            Koordinatensystems seine Irrfahrt beginnt, und daß er sich mit der
+            Geschwindigkeit 1 bewegt. In der Zeit <m>t</m> beschreibt er einen Zickzackweg von
+            der Länge <m>t</m>, in jedem ganzzahligen Zeitpunkt <m>t = 0, 1, 2, 3, \ldots</m>
+            passiert er einen Knotenpunkt und fällt eine vom Zufall geleitete Entscheidung
+            unter <m>2d</m> gleichmöglichen Richtungen.
+        </p>
+
+        <p>
+            Für <m>d = 1</m> haben wir eine, in gleiche Segmente geteilte, unbegrenzte Gerade
+            und die geometrische Darstellung des <q>Wappen-oder-Schrift</q>-Spiels vor uns.
+            Die Wappenseite einer Münze soll einem Spieler eine Geldeinheit Gewinn einbringen,
+            die Schriftseite einen ebenso großen Verlust; der jeweilige Stand von Gewinn und
+            Verlust soll als positiver bzw. negativer Abstand an einer Geraden von einem festen
+            Ausgangspunkte aus durch eine bewegliche Marke registriert werden. Nach jedem Wurf
+            verschiebt
+            <!-- page 150 (PDF 156) -->
+            sich die Marke um eine Einheit nach rechts oder nach links; die Hin- und
+            Herpendelung der Marke bei fortgesetztem Spiel ist gerade der eindimensionale Fall
+            der beschriebenen Irrfahrt. Für <m>d = 2</m> haben wir die Irrfahrt eines
+            Spaziergängers in einem regulären quadratischen Straßennetz, für <m>d = 3</m> das
+            angenäherte Bild der Irrfahrt eines Moleküls, das in einem Kristall des regulären
+            Systems diffundiert.
+        </p>
+
+        <p>
+            Von den klassischen Aufgaben der Wahrscheinlichkeitsrechnung über Wappen und
+            Schrift, die mit Hilfe des beschriebenen Bildes mehrdimensional verallgemeinert
+            werden können, betrachte ich hauptsächlich diejenige über den <q>Ruin des
+            Spielers</q><!-- Original: footnote 1 --><fn xml:id="polya-1921-fn-1">Vgl. z. B. Markoff, <pubtitle>Wahrscheinlichkeitsrechnung</pubtitle> (Leipzig und Berlin 1912), S. 116<ndash/>129.</fn>.
+            Besitzt der Spieler <m>Q</m> Geldeinheiten, so handelt es sich um die
+            Wahrscheinlichkeit, daß er in höchstens <m>n</m> Spielen seinen ganzen Besitz
+            verspielt, oder auf die eindimensionale Irrfahrt bezogen, um die
+            Wahrscheinlichkeit, daß der vom Ausgangspunkt zur Zeit <m>t = 0</m> aufbrechende,
+            auf der Geraden aufs Geratewohl hin- und hergehende Punkt bis zur Zeit
+            <m>t = n</m> mindestens einmal die Stelle mit der Abszisse <m>-Q</m> erreicht. Ich
+            betrachte jetzt die Irrfahrt im <m>d</m>-dimensionalen Geradennetz; es sei gegeben
+            ein Knotenpunkt mit den Koordinaten <m>a_1, a_2, \ldots, a_d</m>; es handelt sich
+            jetzt um die Wahrscheinlichkeit, daß der herumirrende Punkt in der Zeitspanne
+            <m>0 \lt t \leqq n</m> mindestens einmal den gegebenen Knotenpunkt
+            <m>a_1, a_2, \ldots, a_d</m> passiert. Die Wahrscheinlichkeit wächst offenbar mit
+            zunehmendem <m>n</m>. Es erhebt sich die Frage: strebt sie gegen die Sicherheit,
+            wenn <m>n</m> unbegrenzt wächst?
+        </p>
+
+        <p>
+            <em>Ja</em>, wenn <m>d = 1</m> oder <m>d = 2</m>, <em>nein</em>, wenn
+            <m>d \geqq 3</m>. Diese Antwort will ich im folgenden begründen. Die Frage ist
+            übrigens nur wenig verschieden von der folgenden: Es brechen zur Zeit <m>t = 0</m>
+            <em>zwei</em> Punkte auf, von zwei gegebenen Knotenpunkten; sie irren auf die
+            beschriebene Weise, mit der gleichen Geschwindigkeit 1, aber voneinander unabhängig
+            im <m>d</m>-dimensionalen Geradennetz herum. Es handelt sich um die
+            Wahrscheinlichkeit, daß die beiden sich innerhalb der Zeitspanne
+            <m>0 \lt t \leqq n</m> begegnen; wird diese Wahrscheinlichkeit mit wachsendem
+            <m>n</m> gegen 1 streben? <em>Ja</em> für <m>d = 1, 2</m>, <em>nein</em> für
+            <m>d = 3, 4, 5, \ldots</m>. Für <m>d = 1</m> war dies Resultat, wie gesagt,
+            implizite bekannt. Daß die Punkte in höheren Dimensionen <q>mehr Platz</q> haben,
+            um aneinander vorbeizulaufen, ist plausibel. Aber daß der wesentliche Unterschied
+            sich beim Übergang von der Ebene zu dem dreidimensionalen Raum einstellt, schien
+            mir der Mitteilung wert zu sein.
+        </p>
+
+        <p>
+            Sämtliche klassischen Aufgaben über wiederholtes Werfen mit einer Münze lassen sich
+            als Aufgaben über den eindimensionalen Fall der beschriebenen Irrfahrt
+            interpretieren und viele darunter gewinnen sehr an
+            <!-- page 151 (PDF 157) -->
+            Anschaulichkeit und Verallgemeinerungsfähigkeit bei dieser Interpretation. Ich
+            begnüge mich heute mit der Bearbeitung der erläuterten Fragestellung. Natürlich
+            können sämtliche Aufgaben der Wahrscheinlichkeitsrechnung kinematisch interpretiert
+            und als Aufgaben über irgendeine Art von Irrfahrt gelesen werden. Bei den meisten
+            Problemen, klassischen und modernen, wird die Erfassung der Zusammenhänge, die
+            pädagogische Eindringlichkeit des Vortrages, der Übergang zu den Anwendungen sehr
+            durch die kinematische Auffassung gefördert, soweit ich nach meinen Erfahrungen
+            urteilen kann<!-- Original: footnote 2 --><fn xml:id="polya-1921-fn-2">G. Pólya, 1. Anschauliche und elementare Darstellung der Lexisschen Dispersionstheorie, <pubtitle>Zeitschrift für schweizerische Statistik und Volkswirtschaft</pubtitle> 55 (1919), S. 121<ndash/>140; 2. Wahrscheinlichkeitstheoretisches über die <q>Irrfahrt</q>, <pubtitle>Mitteilungen der Physikalischen Gesellschaft Zürich</pubtitle> 19 (1919), S. 75<ndash/>86; 3. Anschaulich-experimentelle Herleitung der Gaußschen Fehlerkurve, <pubtitle>Zeitschrift f. math. u. naturw. Unterr.</pubtitle> 52 (1921), S. 57<ndash/>65.<!-- The volume numbers 55, 19, 52 are bold in the original. --></fn>.
+        </p>
+    </section>
+
+    <!-- Original: 2. -->
+    <section xml:id="polya-1921-article-2">
+        <title/>
+
+        <p>
+            Ich betrachte einen Punkt, der zur Zeit <m>t = 0</m> vom Koordinatenanfangspunkt
+            aufbrechend auf die eingangs beschriebene Weise im <m>d</m>-dimensionalen Netz
+            herumirrt. Im Zeitpunkt <m>t = m</m> befindet er sich in einem Knotenpunkt
+            <m>(m = 0, 1, 2, \ldots)</m>. Die Wahrscheinlichkeit dafür, daß dieser Knotenpunkt
+            die Koordinaten <m>x_1, x_2, \ldots, x_d</m> haben soll, sei mit
+            <m>P_m(x_1, x_2, \ldots, x_d)</m> bezeichnet. Es ist <m>P_0(0, 0, \ldots, 0) = 1</m>
+            und <m>P_0(x_1, x_2, \ldots, x_d) = 0</m> für jeden von dem Anfangspunkt
+            verschiedenen Knotenpunkt <m>x_1, x_2, \ldots, x_d</m>. Bei jedem festen <m>m</m>
+            ist <m>P_m(x_1, x_2, \ldots, x_d)</m> nur für eine endliche Anzahl Knotenpunkte
+            <m>x_1, x_2, \ldots, x_d</m> von Null verschieden. Ich bemerke, daß
+            notwendigerweise
+            <!-- Original: (1) -->
+            <md xml:id="polya-1921-equation-1" number="yes">
+                x_1 + x_2 + \ldots + x_d \equiv m \pmod{2}, \qquad \text{wenn} \quad P_m(x_1, x_2, \ldots, x_d) \gt 0.
+            </md>
+            Die Summe der <m>d</m> Koordinaten des Knotenpunktes, den der wandernde Punkt
+            passiert, ändert sich nämlich von jedem ganzzahligen Zeitpunkt zum nächstfolgenden
+            um <m>+1</m> oder um <m>-1</m>, also, mod. 2 gerechnet, um <m>+1</m>, ebenso wie
+            <m>m</m>; für <m>m = 0</m> ist diese Summe <m>= 0</m>; daher ist
+            <xref ref="polya-1921-equation-1" text="custom">(1)</xref> richtig. <mdash/>
+            <m>P_m(x_1, x_2, \ldots, x_d)</m> ist eine gerade, symmetrische Funktion der
+            <m>d</m> ganzzahligen Variabeln <m>x_1, x_2, \ldots, x_d</m>.
+        </p>
+
+        <p>
+            Unter mehreren sich darbietenden Methoden<!-- Original: footnote 3 --><fn xml:id="polya-1921-fn-3"><m>(2d)^m P_m(x_1, x_2, \ldots, x_d)</m> ist die Anzahl sämtlicher Zickzackwege im Netz, die aus <m>m</m> Stücken von der Länge 1 zusammengesetzt vom Punkt <m>0, 0, \ldots, 0</m> zum Punkt <m>x_1, x_2, \ldots, x_d</m> führen. Daher ist <!-- Displayed on its own line in the original; PreTeXt allows no md inside fn, so it is inline here. --><m>\displaystyle (2d)^m P_m(x_1, x_2, \ldots, x_d) = \sum (2d)^{m-1} P_{m-1}(y_1, y_2, \ldots, y_d)</m> die Summe über die <m>2d</m> zu <m>x_1, x_2, \ldots, x_d</m> nächstliegenden Knotenpunkte <m>y_1, y_2, \ldots, y_d</m> erstreckt. Aus dieser Rekursionsformel läßt sich über die relative Größe der Wahr<!-- footnote continued on page 152 (PDF 158) -->scheinlichkeiten <m>P_m(x_1, x_2, \ldots, x_d)</m> viel mehr ableiten, als in den nachfolgenden Formeln <xref ref="polya-1921-equation-8" text="custom">(8)</xref> bis <xref ref="polya-1921-equation-11p" text="custom">(11')</xref> enthalten ist. Aus der Rekursionsformel sind die folgenden numerischen Werte von <m>4^m P_m(x_1, x_2)</m> auf ersichtliche Weise abgeleitet: <!-- The four arrays are displayed side by side below the footnote text in the original, each centred on the row of the origin (the cells of the lattice that are not printed are left empty). PreTeXt allows no md inside fn, so they are inline here. --><m>\begin{array}{c} 1, \end{array} \qquad \begin{array}{ccc} \amp 1 \amp \\ 1 \amp \amp 1, \\ \amp 1 \amp \end{array} \qquad \begin{array}{ccccc} \amp \amp 1 \amp \amp \\ \amp 2 \amp \amp 2 \amp \\ 1 \amp \amp 4 \amp \amp 1, \\ \amp 2 \amp \amp 2 \amp \\ \amp \amp 1 \amp \amp \end{array} \qquad \begin{array}{ccccccc} \amp \amp \amp 1 \amp \amp \amp \\ \amp \amp 3 \amp \amp 3 \amp \amp \\ \amp 3 \amp \amp 9 \amp \amp 3 \amp \\ 1 \amp \amp 9 \amp \amp 9 \amp \amp 1. \\ \amp 3 \amp \amp 9 \amp \amp 3 \amp \\ \amp \amp 3 \amp \amp 3 \amp \amp \\ \amp \amp \amp 1 \amp \amp \amp \end{array}</m><!-- The page also prints a stray dot below the right end of the third array (PDF 158); not transcribed. --></fn>
+            zur Untersuchung von
+            <!-- page 152 (PDF 158) -->
+            <m>P_m(x_1, x_2, \ldots, x_d)</m> wähle ich die klassische, die diese
+            Wahrscheinlichkeiten als Koeffizienten einer erzeugenden Funktion darstellt.
+            <m>P_m(x_1, x_2, \ldots, x_d)</m> ist eindeutig bestimmt durch die in den <m>d</m>
+            Unbestimmten <m>u_1, u_2, \ldots, u_d</m> identische Gleichung
+            <!-- Original: (2) -->
+            <md>
+                <mrow xml:id="polya-1921-equation-2" number="yes">\left(\frac{e^{u_1} + e^{-u_1} + e^{u_2} + e^{-u_2} + \ldots + e^{u_d} + e^{-u_d}}{2d}\right)^m</mrow>
+                <mrow>= \sum_{x_1=-\infty}^{+\infty} \sum_{x_2=-\infty}^{+\infty} \cdots \sum_{x_d=-\infty}^{+\infty} P_m(x_1, x_2, \ldots, x_d)\, e^{x_1 u_1 + x_2 u_2 + \ldots + x_d u_d}.</mrow>
+            </md>
+            Man kann, nach der Polynomialformel, die Größen
+            <m>(2d)^m P_m(x_1, x_2, \ldots, x_d)</m> als Summen über Polynomialkoeffizienten
+            aus <xref ref="polya-1921-equation-2" text="custom">(2)</xref> ausdrücken. Im
+            einfachsten Fall <m>d = 1</m> kommt nur die Binomialformel zur Anwendung; das
+            geläufige Resultat sieht in der jetzigen Bezeichnung so aus:
+            <!-- Original: (3) -->
+            <md xml:id="polya-1921-equation-3" number="yes">
+                2^m P_m(x) = \frac{m!}{\frac{m+x}{2}!\, \frac{m-x}{2}!}.
+            </md>
+            Ich bemerke noch die einfache Formel
+            <!-- Original: (4) -->
+            <!-- "2n!" and "n-\nu!" without brackets, as printed. -->
+            <md xml:id="polya-1921-equation-4" number="yes">
+                4^{2n} P_{2n}(0, 0) = \sum_{\nu=0}^{n} \frac{2n!}{\nu!\, \nu!\, n-\nu!\, n-\nu!} = \binom{2n}{n}^2.
+            </md>
+        </p>
+
+        <p>
+            Man setze in <xref ref="polya-1921-equation-2" text="custom">(2)</xref>
+            <m>u_1 = i\varphi_1, u_2 = i\varphi_2, \ldots, u_d = i\varphi_d</m> und drücke die
+            Koeffizienten <m>P_m(x_1, x_2, \ldots, x_d)</m> auf die übliche Weise durch ein
+            <m>d</m>-faches Integral aus. Ich schreibe die Formeln für gerades und ungerades
+            <m>m</m> getrennt hin:
+            <md>
+                \text{für } x_1 + x_2 + \ldots + x_d \equiv 0 \pmod{2}
+            </md>
+            <!-- Original: (5) -->
+            <!-- The opening bracket of "(2\pi)^d" is lost in the inner margin (PDF 158); supplied. The closing mark after d\varphi_d is faint; read as a comma. -->
+            <md>
+                <mrow xml:id="polya-1921-equation-5" number="yes">P_{2n}(x_1, x_2, \ldots, x_d) =</mrow>
+                <mrow>\frac{1}{(2\pi)^d} \int\!\!\int \cdots \int \left(\frac{\cos\varphi_1 + \cos\varphi_2 + \ldots + \cos\varphi_d}{d}\right)^{2n} e^{-ix_1\varphi_1 - ix_2\varphi_2 - \ldots - ix_d\varphi_d}\, d\varphi_1\, d\varphi_2 \ldots d\varphi_d,</mrow>
+            </md>
+            <!-- page 153 (PDF 159) -->
+            <md>
+                \text{für } x_1 + x_2 + \ldots + x_d \equiv 1 \pmod{2}
+            </md>
+            <!-- Original: (6) -->
+            <!-- UNREADABLE: PDF page 159, end of (6): the last differential is cut off at the right margin after "d\varphi"; its subscript d is supplied from (5), and any punctuation after it is lost. The opening bracket of "(2\pi)^d" is also lost in the margin; supplied. -->
+            <md>
+                <mrow xml:id="polya-1921-equation-6" number="yes">P_{2n-1}(x_1, x_2, \ldots, x_d) =</mrow>
+                <mrow>\frac{1}{(2\pi)^d} \int\!\!\int \cdots \int \left(\frac{\cos\varphi_1 + \cos\varphi_2 + \ldots + \cos\varphi_d}{d}\right)^{2n-1} e^{-ix_1\varphi_1 - ix_2\varphi_2 - \ldots - ix_d\varphi_d}\, d\varphi_1\, d\varphi_2 \ldots d\varphi_d</mrow>
+            </md>
+            Die Integrale sind erstreckt über den <m>d</m>-dimensionalen Würfel
+            <!-- Original: (7) -->
+            <md xml:id="polya-1921-equation-7" number="yes">
+                -\frac{\pi}{2} \leqq \varphi_1 \leqq \frac{3\pi}{2}, \quad -\frac{\pi}{2} \leqq \varphi_2 \leqq \frac{3\pi}{2}, \quad \ldots, \quad -\frac{\pi}{2} \leqq \varphi_d \leqq \frac{3\pi}{2}.
+            </md>
+            Man könnte auch irgendeinen andern gleich großen und gleich orientierten Würfel als
+            Integrationsgebiet wählen.
+        </p>
+
+        <p>
+            Zerlegt man den Integranden passend in 2 Faktoren, von denen der eine positiv ist,
+            und der andere den absoluten Betrag 1 bzw. <m>\leqq 1</m> hat, so ergeben
+            <xref ref="polya-1921-equation-5" text="custom">(5)</xref> und
+            <xref ref="polya-1921-equation-6" text="custom">(6)</xref> bzw.
+            <!-- Original: (8) -->
+            <md xml:id="polya-1921-equation-8" number="yes">
+                P_{2n}(x_1, x_2, \ldots, x_d) \leqq P_{2n}(0, 0, \ldots, 0),
+            </md>
+            <!-- Original: (9) -->
+            <!-- The relation of (9) is printed as a plain < (zoomed at 600 dpi on PDF 159), although (8) has \leqq. -->
+            <md xml:id="polya-1921-equation-9" number="yes">
+                P_{2n-1}(x_1, x_2, \ldots, x_d) \lt P_{2n-2}(0, 0, \ldots, 0).
+            </md>
+        </p>
+
+        <p>
+            Die <m>2d</m> Größen <m>P_{2n-1}(1, 0, \ldots, 0)</m>,
+            <m>P_{2n-1}(-1, 0, \ldots, 0)</m>, <m>P_{2n-1}(0, 1, 0, \ldots, 0)</m>,
+            <m>\ldots</m>, <m>P_{2n-1}(0, \ldots, 0, -1)</m> haben denselben Wert, erscheinen
+            jedoch durch <xref ref="polya-1921-equation-6" text="custom">(6)</xref> etwas
+            verschieden ausgedrückt. Durch Addieren der <m>2d</m> Ausdrücke und Division durch
+            <m>2d</m> erhält man gemäß <xref ref="polya-1921-equation-5" text="custom">(5)</xref>
+            <!-- Original: (10) -->
+            <md xml:id="polya-1921-equation-10" number="yes">
+                P_{2n-1}(1, 0, 0, \ldots, 0) = P_{2n}(0, 0, 0, \ldots, 0).
+            </md>
+            <xref ref="polya-1921-equation-10" text="custom">(10)</xref> mit
+            <xref ref="polya-1921-equation-9" text="custom">(9)</xref>, bzw. mit
+            <xref ref="polya-1921-equation-8" text="custom">(8)</xref> und
+            <xref ref="polya-1921-equation-9" text="custom">(9)</xref> kombiniert ergibt
+            <!-- Original: (11) -->
+            <md xml:id="polya-1921-equation-11" number="yes">
+                P_{2n+1}(x_1, x_2, \ldots, x_d) \lt P_{2n}(0, 0, \ldots, 0) = P_{2n-1}(1, 0, 0, \ldots, 0),
+            </md>
+            <!-- Original: (11') -->
+            <md xml:id="polya-1921-equation-11p">
+                P_{2n+2}(x_1, x_2, \ldots, x_d) \lt P_{2n}(0, 0, \ldots, 0). \tag{11'}
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: 3. -->
+    <section xml:id="polya-1921-article-3">
+        <title/>
+
+        <p>
+            Es ist bei festen <m>x_1, x_2, \ldots, x_d</m>
+            <!-- Original: (12), one label on a brace enclosing two lines; its opening bracket is lost in the inner margin (PDF 159) -->
+            <md xml:id="polya-1921-equation-12" number="yes">
+                \left\{\begin{aligned}
+                \amp \lim_{n=\infty} n^{\frac{d}{2}} P_{2n}(x_1, x_2, \ldots, x_d) = 2\left(\frac{d}{4\pi}\right)^{\frac{d}{2}}, \quad \text{wenn } x_1 + x_2 + \ldots + x_d \equiv 0 \pmod{2}\\
+                \amp \lim_{n=\infty} n^{\frac{d}{2}} P_{2n-1}(x_1, x_2, \ldots, x_d) = 2\left(\frac{d}{4\pi}\right)^{\frac{d}{2}}, \quad \text{wenn } x_1 + x_2 + \ldots + x_d \equiv 1 \pmod{2}
+                \end{aligned}\right.
+            </md>
+        </p>
+
+        <p>
+            Ich will nur die Hauptzüge des Beweises andeuten. In dem durch
+            <xref ref="polya-1921-equation-7" text="custom">(7)</xref> abgegrenzten
+            Integrationsgebiete der Integrale
+            <xref ref="polya-1921-equation-5" text="custom">(5)</xref>,
+            <xref ref="polya-1921-equation-6" text="custom">(6)</xref> gibt es nur zwei Punkte,
+            nämlich
+            <md>
+                \varphi_1 = 0,\ \varphi_2 = 0,\ \ldots,\ \varphi_d = 0 \quad \text{und} \quad \varphi_1 = \pi,\ \varphi_2 = \pi,\ \ldots,\ \varphi_d = \pi,
+            </md>
+            wo der absolute Wert des Integranden <m>= 1</m> ist.
+        </p>
+
+        <p>
+            Man betrachte zwei <m>d</m>-dimensionale Würfel von der Kantenlänge <m>2\alpha</m>,
+            der eine soll den Mittelpunkt <m>0, 0, \ldots, 0</m>, der andere den Mittelpunkt
+            <!-- page 154 (PDF 160) -->
+            <m>\pi, \pi, \ldots, \pi</m> haben; sie seien mit <m>\mathfrak{W}_0</m> und
+            <m>\mathfrak{W}_\pi</m> bezeichnet. Aus dem Integrationsgebiet
+            <xref ref="polya-1921-equation-7" text="custom">(7)</xref> bleibt nach Wegnahme des
+            Innern der beiden Würfel <m>\mathfrak{W}_0</m> und <m>\mathfrak{W}_\pi</m> ein
+            abgeschlossenes Gebiet übrig. In diesem Gebiet hat
+            <md>
+                \left|\frac{\cos\varphi_1 + \cos\varphi_2 + \ldots + \cos\varphi_d}{d}\right|
+            </md>
+            ein bestimmtes Maximum <m>\varrho</m>, <m>\varrho \lt 1</m>, und der von diesem
+            Gebiet herrührende Teil der Integrale
+            <xref ref="polya-1921-equation-5" text="custom">(5)</xref>,
+            <xref ref="polya-1921-equation-6" text="custom">(6)</xref> ist
+            <m>\lt \varrho^{2n}</m> bzw. <m>\lt \varrho^{2n-1}</m>. Ich betrachte nun den über
+            <m>\mathfrak{W}_0</m> erstreckten Teil des Integrals
+            <xref ref="polya-1921-equation-5" text="custom">(5)</xref>. Es ist
+            <!-- The limits of each multiple integral are printed above and below the dots between the integral signs. -->
+            <md>
+                <mrow>n^{\frac{d}{2}} \int\!\!\int \overset{+\alpha}{\underset{-\alpha}{\cdots}} \int \left(\frac{\cos\varphi_1 + \ldots + \cos\varphi_d}{d}\right)^{2n} e^{-ix_1\varphi_1 - \ldots - ix_d\varphi_d}\, d\varphi_1 \ldots d\varphi_d</mrow>
+                <mrow>= \int\!\!\int \overset{+\alpha\sqrt{n}}{\underset{-\alpha\sqrt{n}}{\cdots}} \int \left(\frac{\cos\frac{t_1}{\sqrt{n}} + \ldots + \cos\frac{t_d}{\sqrt{n}}}{d}\right)^{2n} e^{-\frac{ix_1t_1 + \ldots + ix_dt_d}{\sqrt{n}}}\, dt_1 \ldots dt_d</mrow>
+                <mrow>= \int\!\!\int \overset{+\alpha\sqrt{n}}{\underset{-\alpha\sqrt{n}}{\cdots}} \int \left(1 - \frac{t_1^2 + \ldots + t_d^2}{2dn} + \ldots\right)^{2n} \left(1 - \frac{ix_1t_1 + \ldots + ix_dt_d}{\sqrt{n}} + \ldots\right) dt_1 \ldots dt_d</mrow>
+                <mrow>\sim \int\!\!\int \overset{+\infty}{\underset{-\infty}{\cdots}} \int e^{-\frac{t_1^2 + t_2^2 + \ldots + t_d^2}{d}}\, dt_1\, dt_2 \ldots dt_d = (d\pi)^{\frac{d}{2}}.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Daraus folgt <xref ref="polya-1921-equation-12" text="custom">(12)</xref> durch
+            einfaches Einsetzen, wenn man <m>\lim_{n=\infty} n^{\frac{d}{2}} \varrho^n = 0</m>
+            beachtet. Die in der Rechnung gelassene Lücke läßt sich durch geläufige
+            Überlegungen ausfüllen<!-- Original: footnote 4 --><fn xml:id="polya-1921-fn-4">Vgl. z. B. G. Pólya, Berechnung eines bestimmten Integrals, <pubtitle>Math. Ann.</pubtitle> 74, S. 204<ndash/>212, insbesondere S. 211<ndash/>212.</fn>.
+            Übrigens folgt <xref ref="polya-1921-equation-12" text="custom">(12)</xref> in den
+            Fällen <m>d = 1, 2</m> gemäß
+            <xref ref="polya-1921-equation-3" text="custom">(3)</xref>,
+            <xref ref="polya-1921-equation-4" text="custom">(4)</xref> einfach aus der
+            Wallisschen Produktformel.
+        </p>
+    </section>
+
+    <!-- Original: 4. -->
+    <section xml:id="polya-1921-article-4">
+        <title/>
+
+        <p>
+            Der in dem Anfangspunkte zur Zeit <m>t = 0</m> aufbrechende Punkt kann den
+            gegebenen Knotenpunkt <m>a_1, a_2, \ldots, a_d</m> nur in einem der Zeitpunkte
+            <m>t = 2, 4, 6, \ldots</m> passieren, falls <m>a_1 + a_2 + \ldots + a_d</m> gerade
+            ist, bzw. nur in den Zeitpunkten <m>t = 1, 3, 5, \ldots</m>, wenn
+            <m>a_1 + a_2 + \ldots + a_d</m> ungerade. Ich berücksichtige beide Fälle
+            gleichzeitig bei den folgenden Festsetzungen.
+        </p>
+
+        <p>
+            <m>p_n</m> heißt die Wahrscheinlichkeit dafür, daß der herumirrende Punkt während
+            der Zeitspanne <m>2n - 2 \lt t \leqq 2n</m> den Knotenpunkt
+            <m>a_1, a_2, \ldots, a_d</m> passiert.
+        </p>
+
+        <p>
+            <m>w_n</m> heißt die Wahrscheinlichkeit dafür, daß der herumirrende Punkt während
+            der Zeitspanne <m>2n - 2 \lt t \leqq 2n</m> den Knotenpunkt
+            <m>a_1, a_2, \ldots, a_d</m> passiert, <em>ohne ihn in der Zeitspanne
+            <m>0 \lt t \leqq 2n - 2</m> passiert zu haben</em>.
+        </p>
+
+        <p>
+            <!-- page 155 (PDF 161) -->
+            <m>W_n</m> heißt die Wahrscheinlichkeit dafür, daß der herumirrende Punkt den
+            Knotenpunkt <m>a_1, a_2, \ldots, a_d</m> innerhalb der Zeitspanne
+            <m>0 \lt t \leqq 2n</m> passiert.
+        </p>
+
+        <p>
+            Die Ereignisse, deren Wahrscheinlichkeiten <m>w_m</m> und <m>w_n</m> sind,
+            <m>m \lt n</m>,<!-- The mark after "m < n" looks like a period on PDF 161; read as a comma, as in the next sentence. -->
+            schließen einander aus. Die Ereignisse, deren Wahrscheinlichkeiten <m>p_m</m> und
+            <m>p_n</m> sind, <m>m \lt n</m>, schließen einander nicht aus.
+        </p>
+
+        <p>
+            Ich füge hinzu, daß ich diese Bezeichnungen nur im Falle anwende, wo
+            <m>|a_1| + |a_2| + \ldots + |a_d| \geqq 1</m> ist. Ist der Ausgangspunkt selber der
+            zu passierende Punkt, so gebrauche ich die Buchstaben
+            <md>
+                \pi_n, \quad \omega_n, \quad \Omega_n
+            </md>
+            für dieselben Wahrscheinlichkeiten, die ich für einen vom Ausgangspunkt
+            verschiedenen Punkt mit
+            <md>
+                p_n, \quad w_n, \quad W_n
+            </md>
+            bezeichnet habe.
+        </p>
+
+        <p>
+            Es ist mit den unter <xref ref="polya-1921-article-1" text="custom">1</xref>
+            erklärten Bezeichnungen
+            <!-- Original: (13_0); the opening brackets of (13_0) and (13_2) are lost in the inner margin (PDF 161). The subscripts 0, 2 (and 1, 3 on PDF 165) are the cases 0) to 3) of 6. -->
+            <md xml:id="polya-1921-equation-13-0">
+                \pi_n = P_{2n}(0, 0, \ldots, 0), \tag{$13_0$}
+            </md>
+            <!-- Original: (13_2); the closing bracket of "(mod 2)" is lost at the outer margin; supplied. -->
+            <!-- The relation before the brace {0, 1} is worn on PDF 161 (its middle bar barely shows); read as \equiv, as in (1), (18) and cases 2), 3). -->
+            <md xml:id="polya-1921-equation-13-2">
+                p_n = \left\{\begin{matrix} P_{2n}(a_1, a_2, \ldots, a_d) \\ P_{2n-1}(a_1, a_2, \ldots, a_d) \end{matrix}\right\}, \quad \text{je nachdem} \quad a_1 + a_2 + \ldots + a_d \equiv \left\{\begin{matrix} 0 \\ 1 \end{matrix}\right. \pmod{2} \tag{$13_2$}
+            </md>
+        </p>
+
+        <p>
+            Es ist <m>p_1 = w_1</m> nach Definition. Für genügend große Werte von <m>n</m> ist
+            aber offenbar <m>p_n \gt w_n</m>, nämlich sobald Zickzackwege aus <m>2n</m> (bzw.
+            <m>2n - 1</m>) Stücken von der Länge 1 im Netz möglich sind, die den Knotenpunkt
+            <m>a_1, a_2, \ldots, a_d</m> sowohl als Endpunkt, wie auch als Zwischenpunkt
+            enthalten. Nach den Sätzen über Addition und Multiplikation der
+            Wahrscheinlichkeiten oder aus der geometrischen Anschauung ergibt sich
+            <!-- The end of the line "p_2 = ..." carries a faint mark, read as a comma (PDF 161). The last line is a row of dots, as printed. -->
+            <md>
+                <mrow>\pi_1 \amp = \omega_1, \amp p_1 \amp = w_1,</mrow>
+                <mrow>\pi_2 \amp = \omega_1^2 + \omega_2, \amp p_2 \amp = w_1\omega_1 + w_2,</mrow>
+                <mrow>\pi_3 \amp = \omega_1^3 + 2\omega_1\omega_2 + \omega_3, \amp p_3 \amp = w_1\omega_1^2 + w_1\omega_2 + w_2\omega_1 + w_3.</mrow>
+                <mrow>\cdots \amp \cdots\cdots\cdots\cdots \amp \cdots \amp \cdots\cdots\cdots\cdots\cdots\cdots</mrow>
+            </md>
+        </p>
+
+        <p>
+            Mit Hilfe einer Unbestimmten <m>z</m> lassen sich die Spezialfälle in eine einzige
+            Formel konzentrieren
+            <md>
+                <mrow>1 + \pi_1 z + \pi_2 z^2 + \pi_3 z^3 + \ldots \amp = 1 + \omega_1 z + \omega_2 z^2 + \omega_3 z^3 + \ldots</mrow>
+                <mrow>\amp \phantom{{}={}} + (\omega_1 z + \omega_2 z^2 + \omega_3 z^3 + \ldots)^2</mrow>
+                <mrow>\amp \phantom{{}={}} + (\omega_1 z + \omega_2 z^2 + \omega_3 z^3 + \ldots)^3</mrow>
+                <mrow>\amp \phantom{{}={}} + \ldots,</mrow>
+                <mrow>p_1 z + p_2 z^2 + p_3 z^3 + \ldots \amp = w_1 z + w_2 z^2 + w_3 z^3 + \ldots</mrow>
+                <mrow>\amp \phantom{{}={}} + (w_1 z + w_2 z^2 + \ldots)(\omega_1 z + \omega_2 z^2 + \ldots)</mrow>
+                <mrow>\amp \phantom{{}={}} + (w_1 z + w_2 z^2 + \ldots)(\omega_1 z + \omega_2 z^2 + \ldots)^2</mrow>
+                <mrow>\amp \phantom{{}={}} + \ldots\,.</mrow>
+            </md>
+            <!-- page 156 (PDF 162) -->
+            Der Koeffizient von <m>z^n</m> in der 1ten, 2ten, 3ten, <m>\ldots</m> Zeile rechts
+            gibt die Wahrscheinlichkeit dafür an, daß der herumirrende Punkt in der
+            Zeitstrecke <m>2n - 2 \lt t \leqq 2n</m> den Knotenpunkt
+            <m>a_1, a_2, \ldots, a_d</m> das 1te, 2te, 3te, <m>\ldots</m> Mal passiert. Die
+            rechten Seiten dieser Formeln lassen sich noch etwas anders schreiben<fn xml:id="polya-1921-corrected-1">The original prints <m>1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 + \ldots</m>, an apparent misprint. Summing the geometric series in the <m>\omega_k z^k</m> gives the same denominator as in the line above, which ends in a minus sign, as does <xref ref="polya-1921-equation-14-0" text="custom">(<m>14_0</m>)</xref>.</fn>
+            <md>
+                <mrow>1 + \pi_1 z + \pi_2 z^2 + \pi_3 z^3 + \ldots \amp = \frac{1}{1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 - \ldots},</mrow>
+                <mrow>p_1 z + p_2 z^2 + p_3 z^3 + \ldots \amp = \frac{w_1 z + w_2 z^2 + w_3 z^3 + \ldots}{1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 - \ldots}.</mrow>
+            </md>
+            Ich schreibe diese Formeln noch in der Form
+            <!-- Original: (14_0) -->
+            <md xml:id="polya-1921-equation-14-0">
+                1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 - \ldots = \frac{1}{1 + \pi_1 z + \pi_2 z^2 + \pi_3 z^3 + \ldots}, \tag{$14_0$}
+            </md>
+            <!-- Original: (14_2) -->
+            <md xml:id="polya-1921-equation-14-2">
+                w_1 z + w_2 z^2 + w_3 z^3 + \ldots = \frac{p_1 z + p_2 z^2 + p_3 z^3 + \ldots}{1 + \pi_1 z + \pi_2 z^2 + \pi_3 z^3 + \ldots}. \tag{$14_2$}
+            </md>
+        </p>
+
+        <p>
+            Die Kette, die <m>P_n(x_1, x_2, \ldots, x_d)</m> mit <m>W_n</m> verbindet, wird
+            geschlossen durch die Formeln
+            <!-- Original: (15_0) -->
+            <md xml:id="polya-1921-equation-15-0">
+                \Omega_n = \omega_1 + \omega_2 + \ldots + \omega_n, \tag{$15_0$}
+            </md>
+            <!-- Original: (15_2) -->
+            <md xml:id="polya-1921-equation-15-2">
+                W_n = w_1 + w_2 + \ldots + w_n, \tag{$15_2$}
+            </md>
+            die unmittelbar aus der Definition der darin auftretenden Größen folgen.
+        </p>
+
+        <p>
+            Ich will noch die Ungleichung
+            <!-- Original: (16) -->
+            <md xml:id="polya-1921-equation-16">
+                p_{n+1} \lt \pi_n \tag{16}
+            </md>
+            anführen, die aus <xref ref="polya-1921-equation-13-0" text="custom"><m>(13_0)</m></xref>,
+            <xref ref="polya-1921-equation-13-2" text="custom"><m>(13_2)</m></xref>,
+            <xref ref="polya-1921-equation-11" text="custom">(11)</xref>,
+            <xref ref="polya-1921-equation-11p" text="custom">(11')</xref> folgt, und die
+            Grenzgleichungen
+            <!-- Original: (17) -->
+            <md xml:id="polya-1921-equation-17">
+                \lim_{n=\infty} n^{\frac{d}{2}} \pi_n = \lim_{n=\infty} n^{\frac{d}{2}} p_n = 2\left(\frac{d}{4\pi}\right)^{\frac{d}{2}}, \tag{17}
+            </md>
+            die sich aus <xref ref="polya-1921-equation-13-0" text="custom"><m>(13_0)</m></xref>,
+            <xref ref="polya-1921-equation-13-2" text="custom"><m>(13_2)</m></xref> und
+            <xref ref="polya-1921-equation-12" text="custom">(12)</xref> ergeben.
+        </p>
+    </section>
+
+    <!-- Original: 5. -->
+    <section xml:id="polya-1921-article-5">
+        <title/>
+
+        <p>
+            Gemäß <xref ref="polya-1921-equation-17" text="custom">(17)</xref> sind die drei
+            Reihen
+            <md>
+                \sum_{n=1}^{\infty} \pi_n, \qquad \sum_{n=1}^{\infty} p_n, \qquad \sum_{n=1}^{\infty} \frac{1}{n^{\frac{d}{2}}}
+            </md>
+            entweder alle drei konvergent oder alle drei divergent. Nun ist die letzte Reihe
+            divergent für <m>d = 1, 2</m> und konvergent für <m>d = 3, 4, 5, \ldots</m>. Es
+            folgt somit aus <xref ref="polya-1921-equation-14-0" text="custom"><m>(14_0)</m></xref>
+            <md>
+                <mrow>1 - \omega_1 - \omega_2 - \omega_3 - \ldots \amp = 0 \amp \amp \text{für } d = 1, 2</mrow>
+                <mrow>1 - \omega_1 - \omega_2 - \omega_3 - \ldots \amp = \frac{1}{1 + \pi_1 + \pi_2 + \ldots} \gt 0 \amp \amp \text{für } d = 3, 4, 5, \ldots</mrow>
+            </md>
+            nach dem Abelschen Stetigkeitssatz der Potenzreihen. Das besagt nach
+            <xref ref="polya-1921-equation-15-0" text="custom"><m>(15_0)</m></xref>
+            <md>
+                \lim_{n=\infty} \Omega_n = \omega_1 + \omega_2 + \omega_3 + \ldots = 1 \text{ für } d = 1, 2; \quad \lt 1 \text{ für } d = 3, 4. 5, \ldots.
+            </md>
+            <!-- "3, 4. 5, ...." with a full stop after 4, as printed (PDF 162). -->
+            <!-- page 157 (PDF 163) -->
+            Aus <xref ref="polya-1921-equation-14-2" text="custom"><m>(14_2)</m></xref>,
+            <xref ref="polya-1921-equation-15-2" text="custom"><m>(15_2)</m></xref> ergibt
+            sich im Falle der Divergenz, d. h. für <m>d = 1, 2</m>
+            <md>
+                \lim_{n=\infty} W_n = w_1 + w_2 + w_3 + \ldots = \lim_{z=1} \frac{p_1 z + p_2 z^2 + p_3 z^3 + \ldots}{1 + \pi_1 z + \pi_2 z^2 + \pi_3 z^3 + \ldots} = \lim_{n=\infty} \frac{p_n}{\pi_n} = 1
+            </md>
+            mit Benutzung von <xref ref="polya-1921-equation-17" text="custom">(17)</xref>, nach
+            einem Satz von Cesàro<!-- Original: footnote 5 --><fn xml:id="polya-1921-fn-5">Cesàro, <pubtitle>Elementares Lehrbuch der algebraischen Analysis</pubtitle>. Deutsch von G. Kowalewski (Leipzig 1904), S. 279<ndash/>280.</fn>.
+            Im Falle der Konvergenz (<m>d = 3, 4, 5, \ldots</m>) ist
+            <md>
+                \lim_{n=\infty} W_n = w_1 + w_2 + w_3 + \ldots = \frac{p_1 + p_2 + p_3 + \ldots}{1 + \pi_1 + \pi_2 + \ldots} \lt 1,
+            </md>
+            mit Berücksichtigung von <xref ref="polya-1921-equation-16" text="custom">(16)</xref>.
+            Damit ist die erste eingangs ausgesprochene Behauptung voll bewiesen.
+        </p>
+    </section>
+
+    <!-- Original: 6. -->
+    <section xml:id="polya-1921-article-6">
+        <title/>
+
+        <p>
+            Es bleibt noch die Aufgabe über die Begegnung von zwei herumirrenden Punkten zu
+            behandeln. Der eine Punkt soll im Koordinatenanfangspunkt <m>0, 0, \ldots, 0</m>,
+            der andere im Knotenpunkt <m>a_1, a_2, \ldots, a_d</m> seine Irrfahrt im Moment
+            <m>t = 0</m> beginnen. Um die Umstände zu präzisieren, unter welchen sich die
+            beiden treffen können, unterscheide ich vier Fälle:
+            <dl width="narrow">
+                <li xml:id="polya-1921-case-0">
+                    <title>0)</title>
+                    <p><m>|a_1| + |a_2| + \ldots + |a_d| = 0</m>, die Ausgangspunkte identisch.</p>
+                </li>
+                <li xml:id="polya-1921-case-1">
+                    <title>1)</title>
+                    <p><m>|a_1| + |a_2| + \ldots + |a_d| = 1</m>, die Ausgangspunkte benachbart.</p>
+                </li>
+                <li xml:id="polya-1921-case-2">
+                    <title>2)</title>
+                    <p><m>a_1 + a_2 + \ldots + a_d \equiv 0 \pmod{2}</m>, <m>|a_1| + |a_2| + \ldots + |a_d| \geqq 2</m>.</p>
+                </li>
+                <li xml:id="polya-1921-case-3">
+                    <title>3)</title>
+                    <p><m>a_1 + a_2 + \ldots + a_d \equiv 1 \pmod{2}</m>, <m>|a_1| + |a_2| + \ldots + |a_d| \geqq 3</m>.</p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Ich bezeichne die Zeitspanne <m>n - 1 \lt t \leqq n</m> kurz als die
+            <q><m>n</m>-te Zeitspanne</q>. Die Koordinaten der beiden herumirrenden Punkte im
+            Moment <m>t = n - 1</m>, zu Anfang der <m>n</m>-ten Zeitspanne, seien
+            <m>x_1', x_2', \ldots, x_d'</m> bzw. <m>x_1'', x_2'', \ldots, x_d''</m>. Nach der
+            Begründung von Formel <xref ref="polya-1921-equation-1" text="custom">(1)</xref> ist
+            <!-- Original: (18) -->
+            <md xml:id="polya-1921-equation-18">
+                \begin{aligned}
+                \amp x_1' + x_2' + \ldots + x_d' - x_1'' - x_2'' - \ldots - x_d''\\
+                \amp \qquad\qquad \equiv \left\{\begin{matrix} 0 \\ 1 \end{matrix}\right. \pmod{2} \text{ in den Fällen } \left\{\begin{matrix} 0)\ 2) \\ 1)\ 3) \end{matrix}\right..
+                \end{aligned} \tag{18}
+            </md>
+        </p>
+
+        <p>
+            Wie können die beiden herumirrenden Punkte sich in der <m>n</m>-ten Zeitspanne
+            begegnen? (Begegnen heißt mindestens in einem Zeitpunkt denselben Raumpunkt
+            einnehmen.) In den Fällen <xref ref="polya-1921-case-1" text="custom">1)</xref>,
+            <xref ref="polya-1921-case-3" text="custom">3)</xref> muß die Differenz an der
+            linken Seite von <xref ref="polya-1921-equation-18" text="custom">(18)</xref>
+            <m>= \pm 1</m> sein, d. h. die beweglichen Punkte müssen sich in benachbarten
+            Knotenpunkten befinden; sie begegnen sich dann in der Mitte der dazwischen
+            liegenden Strecke von der Länge 1, sich kreuzend, im Moment
+            <m>t = n - \frac{1}{2}</m>. In den Fällen
+            <xref ref="polya-1921-case-0" text="custom">0)</xref>,
+            <xref ref="polya-1921-case-2" text="custom">2)</xref> können die beiden wandernden
+            Punkte, gemäß <xref ref="polya-1921-equation-18" text="custom">(18)</xref>, im
+            Moment <m>t = n - 1</m> sich <em>nicht</em> in benachbarten Knotenpunkten
+            befinden; sie befinden sich also entweder in demselben
+            Knotenpunkt<!-- The letters "pu" of "Knotenpunkt" are broken in the print (PDF 163). -->
+            und reisen von dort zusammen weiter, dies
+            <!-- page 158 (PDF 164) -->
+            ist eine Art von Begegnung; oder sie treffen sich erst am Ende der Zeitspanne, zur
+            Zeit <m>t = n</m>, und diese ist die andere mögliche Art von Begegnung. Haben sich
+            die beiden Punkte in der <m>n</m>-ten Zeitspanne begegnet, in welcher gegenseitigen
+            Lage befinden sie sich im Zeitpunkt <m>t = n</m>? Entweder in benachbarten
+            Knotenpunkten, in den Fällen <xref ref="polya-1921-case-1" text="custom">1)</xref>
+            und <xref ref="polya-1921-case-3" text="custom">3)</xref>, oder in demselben
+            Knotenpunkt,<!-- The mark after "Knotenpunkt" is faint, perhaps a period; read as a comma (PDF 164). -->
+            in den Fällen <xref ref="polya-1921-case-0" text="custom">0)</xref> und
+            <xref ref="polya-1921-case-2" text="custom">2)</xref>. In den Fällen
+            <xref ref="polya-1921-case-0" text="custom">0)</xref> und
+            <xref ref="polya-1921-case-1" text="custom">1)</xref> stellen also die wandernden
+            Punkte am Ende jeder Zeitspanne, worin sie sich begegneten, ihre ursprüngliche
+            gegenseitige Lage her, die sie zur Zeit <m>t = 0</m> innehatten.
+        </p>
+
+        <p>
+            Ich betrachte folgende Wahrscheinlichkeiten:
+        </p>
+
+        <p>
+            die Wahrscheinlichkeit, daß die beiden herumirrenden Punkte sich in der
+            <m>n</m>-ten Zeitspanne begegnen; diese Wahrscheinlichkeit sei bezeichnet mit
+            <md>
+                \pi_n, \ \bar{\pi}_n, \ p_n \quad \text{oder} \quad \bar{p}_n,
+            </md>
+            je nachdem der Fall <xref ref="polya-1921-case-0" text="custom">0)</xref>,
+            <xref ref="polya-1921-case-1" text="custom">1)</xref>,
+            <xref ref="polya-1921-case-2" text="custom">2)</xref> oder
+            <xref ref="polya-1921-case-3" text="custom">3)</xref> vorliegt;
+        </p>
+
+        <p>
+            die Wahrscheinlichkeit, daß die beiden herumfahrenden Punkte sich in der
+            <m>n</m>-ten Zeitspanne begegnen, <em>ohne sich in irgendeiner der vorangehenden
+            <m>n - 1</m> Zeitspannen begegnet zu haben</em>. Diese Wahrscheinlichkeit sei
+            bezeichnet mit
+            <md>
+                \omega_n, \ \bar{\omega}_n, \ w_n \quad \text{oder} \quad \bar{w}_n,
+            </md>
+            je nachdem der Fall <xref ref="polya-1921-case-0" text="custom">0)</xref>,
+            <xref ref="polya-1921-case-1" text="custom">1)</xref>,
+            <xref ref="polya-1921-case-2" text="custom">2)</xref> oder
+            <xref ref="polya-1921-case-3" text="custom">3)</xref> vorliegt;
+        </p>
+
+        <p>
+            die Wahrscheinlichkeit, daß sich die beiden innerhalb der <m>n</m> ersten
+            Zeitspannen begegnen; diese Wahrscheinlichkeit sei bezeichnet mit
+            <md>
+                \Omega_n, \ \overline{\Omega}_n, \ W_n, \ \overline{W}_n,
+            </md>
+            je nach Fall <xref ref="polya-1921-case-0" text="custom">0)</xref>,
+            <xref ref="polya-1921-case-1" text="custom">1)</xref>,
+            <xref ref="polya-1921-case-2" text="custom">2)</xref>,
+            <xref ref="polya-1921-case-3" text="custom">3)</xref>.
+        </p>
+
+        <p>
+            Die Wahrscheinlichkeit <m>p_n</m> ist ein Bruch; sein Nenner ist die Anzahl der
+            Kombinationen von je zwei Zickzackwegen von der Länge <m>n</m>, der eine von
+            <m>0, 0, \ldots, 0</m>, der andere von <m>a_1, a_2, \ldots, a_d</m> ausgehend, d. h.
+            der Nenner ist <m>(2d)^n \cdot (2d)^n = (2d)^{2n}</m>. Der Zähler ist die Anzahl
+            sämtlicher Zickzackwege von der Länge <m>2n</m>, die die beiden Punkte
+            <m>0, 0, \ldots, 0</m> und <m>a_1, a_2, \ldots, a_d</m> verbinden. Also ist
+            <md>
+                p_n = P_{2n}(a_1, a_2, \ldots, a_d),
+            </md>
+            d. h. hat genau dieselbe Bedeutung, wie vorher in der Formel
+            <xref ref="polya-1921-equation-13-2" text="custom"><m>(13_2)</m></xref>, im
+            Falle, wo <m>a_1 + a_2 + \ldots + a_d</m> gerade ist, der hier allein in Betracht
+            kommt. Überhaupt, die Bezeichnungen <m>\pi_n, \omega_n, \Omega_n, p_n, w_n, W_n</m>
+            bezeichnen dieselben Wahrscheinlichkeitsbrüche, wie vorher, und damit ist in den
+            Fällen <xref ref="polya-1921-case-0" text="custom">0)</xref> und
+            <xref ref="polya-1921-case-2" text="custom">2)</xref> die Frage erledigt.
+        </p>
+
+        <p>
+            Ich kann mir wohl bei Behandlung der Fälle
+            <xref ref="polya-1921-case-1" text="custom">1)</xref>,
+            <xref ref="polya-1921-case-3" text="custom">3)</xref> die Einzelheiten der
+            Begründung ersparen und mich auf die Angabe der wesentlichen
+            <!-- page 159 (PDF 165) -->
+            Formeln beschränken, deren Analogie mit den vorangehenden auch in der Numerierung
+            hervorgehoben ist.
+            <!-- Original: (13_1) -->
+            <md xml:id="polya-1921-equation-13-1">
+                \bar{\pi}_n = \frac{1}{2d} P_{2n-1}(1, 0, 0, \ldots, 0) \tag{$13_1$}
+            </md>
+            <!-- Original: (13_3) -->
+            <md xml:id="polya-1921-equation-13-3">
+                \bar{p}_n = \frac{1}{2d} P_{2n-1}(a_1, a_2, a_3, \ldots, a_d) \tag{$13_3$}
+            </md>
+            <!-- Original: (14_1) -->
+            <md xml:id="polya-1921-equation-14-1">
+                1 - \bar{\omega}_1 z - \bar{\omega}_2 z^2 - \bar{\omega}_3 z^3 - \ldots = \frac{1}{1 + \bar{\pi}_1 z + \bar{\pi}_2 z^2 + \ldots} \tag{$14_1$}
+            </md>
+            <!-- Original: (14_3) -->
+            <md xml:id="polya-1921-equation-14-3">
+                \bar{w}_1 z + \bar{w}_2 z^2 + \bar{w}_3 z^3 + \ldots = \frac{\bar{p}_1 z + \bar{p}_2 z^2 + \ldots}{1 + \bar{\pi}_1 z + \bar{\pi}_2 z^2 + \ldots} \tag{$14_3$}
+            </md>
+            <!-- Original: (15_1) -->
+            <md xml:id="polya-1921-equation-15-1">
+                \overline{\Omega}_n = \bar{\omega}_1 + \bar{\omega}_2 + \ldots + \bar{\omega}_n \tag{$15_1$}
+            </md>
+            <!-- Original: (15_3) -->
+            <md xml:id="polya-1921-equation-15-3">
+                \overline{W}_n = \bar{w}_1 + \bar{w}_2 + \ldots + \bar{w}_n \tag{$15_3$}
+            </md>
+            <!-- Original: (16') -->
+            <md xml:id="polya-1921-equation-16p">
+                \bar{p}_{n+1} \lt \bar{\pi}_n \tag{16'}
+            </md>
+            <!-- Original: (17') -->
+            <md xml:id="polya-1921-equation-17p">
+                \lim_{n=\infty} n^{\frac{d}{2}} \bar{\pi}_n = \lim_{n=\infty} n^{\frac{d}{2}} \bar{p}_n = \frac{1}{d}\left(\frac{d}{4\pi}\right)^{\frac{d}{2}}. \tag{17'}
+            </md>
+        </p>
+
+        <p>
+            Aus diesen Formeln kommt man, wie unter
+            <xref ref="polya-1921-article-5" text="custom">5</xref>, zu dem Resultat, daß
+            <md>
+                <mrow>\lim_{n=\infty} \overline{\Omega}_n \amp = 1, \amp \lim_{n=\infty} \overline{W}_n \amp = 1 \amp \amp \text{für } d = 1, 2</mrow>
+                <mrow>\lim_{n=\infty} \overline{\Omega}_n \amp \lt 1, \amp \lim_{n=\infty} \overline{W}_n \amp \lt 1 \amp \amp \text{für } d = 3, 4, 5, \ldots</mrow>
+            </md>
+            <!-- "w. z. b. w." is set at the left margin, level with the second line of the display. -->
+            w. z. b. w.
+        </p>
+    </section>
+
+    <!-- Original: 7. -->
+    <section xml:id="polya-1921-article-7">
+        <title/>
+
+        <p>
+            Der eingeschlagene Weg eignet sich auch zur numerischen Berechnung der betrachteten
+            Wahrscheinlichkeiten. Ich behandle einen Fall, wo das Resultat besonders einfach
+            ausfällt.<!-- The letters "li" of "Wahrscheinlichkeiten" and "au" of "ausfällt" are broken in the print (PDF 165). -->
+        </p>
+
+        <p>
+            Man kann <xref ref="polya-1921-equation-15-0" text="custom"><m>(15_0)</m></xref>
+            auch so schreiben
+            <md>
+                1 + (1 - \Omega_1) z + (1 - \Omega_2) z^2 + (1 - \Omega_3) z^3 + \ldots = \frac{1 - \omega_1 z - \omega_2 z^2 - \ldots}{1 - z},
+            </md>
+            woraus nach <xref ref="polya-1921-equation-14-0" text="custom"><m>(14_0)</m></xref>
+            <!-- Original: (19) -->
+            <md xml:id="polya-1921-equation-19">
+                1 + (1 - \Omega_1) z + (1 - \Omega_2) z^2 + \ldots = \frac{1}{(1 - z)(1 + \pi_1 z + \pi_2 z^2 + \ldots)} \tag{19}
+            </md>
+            folgt. Nun ist im Falle <m>d = 1</m> nach
+            <xref ref="polya-1921-equation-3" text="custom">(3)</xref>,
+            <xref ref="polya-1921-equation-13-0" text="custom"><m>(13_0)</m></xref>
+            <md>
+                \pi_n = \frac{1}{2^{2n}} \binom{2n}{n} = \frac{1 \cdot 3 \cdot 5 \ldots 2n-1}{2 \cdot 4 \cdot 6 \ldots 2n} \qquad (d = 1),
+            </md>
+            also
+            <md>
+                1 + \pi_1 z + \pi_2 z^2 + \ldots = \frac{1}{\sqrt{1 - z}} \qquad (d = 1),
+            </md>
+            woraus nach <xref ref="polya-1921-equation-19" text="custom">(19)</xref>
+            <md>
+                1 + (1 - \Omega_1) z + (1 - \Omega_2) z^2 + \ldots = \frac{1}{\sqrt{1 - z}}
+            </md>
+            folgt. Kurzum, es ergibt sich im Falle <m>d = 1</m> zusammengefaßt
+            <md>
+                1 - \Omega_n = \pi_n = \frac{1 \cdot 3 \cdot 5 \ldots 2n-1}{2 \cdot 4 \cdot 6 \ldots 2n} \sim \frac{1}{\sqrt{\pi n}} \qquad (d = 1).
+            </md>
+        </p>
+
+        <p>
+            <!-- page 160 (PDF 166) -->
+            Dies Resultat läßt sich, gemäß der Interpretation unter
+            <xref ref="polya-1921-article-1" text="custom">1</xref>, so lesen: Wenn <m>2n</m>
+            Würfe mit einer Münze <m>n</m>-Mal Wappen und <m>n</m>-Mal Schrift ergeben, so sagt
+            man, daß das Spiel sich mit dem <m>2n</m>-ten Wurf <q>ausgleicht</q>. Daß das Spiel
+            mit dem <m>2n</m>-ten Wurf sich ausgleicht, ist ebenso wahrscheinlich (oder
+            unwahrscheinlich), wie das Vorkommnis, daß das Spiel sich während <m>2n</m> Würfen
+            überhaupt nie ausgleicht (weder mit dem 2-ten, noch mit dem 4-ten, <m>\ldots</m>
+            noch mit dem <m>2n</m>-ten Wurf).
+        </p>
+
+        <p>
+            Im Falle <m>d = 2</m> ergibt sich aus
+            <xref ref="polya-1921-equation-4" text="custom">(4)</xref>,
+            <xref ref="polya-1921-equation-13-0" text="custom"><m>(13_0)</m></xref>,
+            <xref ref="polya-1921-equation-14-0" text="custom"><m>(14_0)</m></xref>
+            <md>
+                1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 - \ldots = \left(\frac{2}{\pi} \int_0^1 \frac{du}{\sqrt{(1 - u^2)(1 - z u^2)}}\right)^{-1}
+            </md>
+            Daß die Koeffizienten <m>\omega_1, \omega_2, \omega_3, \ldots</m> in dieser
+            Entwicklung positiv sind, wäre direkt zu beweisen, und es wäre zu entscheiden, ob
+            sie mit wachsendem <m>n</m> stets abnehmen.
+        </p>
+
+        <p>
+            (Eingegangen am 12. 1. 1921.)
+        </p>
+    </section>
 </chapter>
