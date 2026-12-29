@@ -1,8 +1,934 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="szego-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Randwerte einer analytischen Funktion</title>
+    <!-- Title as printed: "Über die Randwerte einer analytischen Funktion*)." The footnote *) on the title is hung on the first words of the text, since a title holds no footnote. -->
+    <!-- Byline as printed: "Von G. Szegö in Berlin." -->
     <author>G. Szegö</author>
-    <p>
-        Not yet transcribed (printed pages 232-244).
-    </p>
+
+    <!-- Theta in this article is the closed theta with a crossbar (zoomed on PDF 238, 240): \theta. -->
+
+    <introduction>
+        <!-- page 232 (PDF 238) -->
+        <p>
+            Im Laufe<!-- Original: footnote *) on the title --><fn xml:id="szego-1921-fn-title">Vgl.
+            die vorläufige Mitteilung in den <pubtitle>Sitzungsberichten der Berliner Math.
+            Ges.</pubtitle> 20 (1921), S. 20<ndash/>22; ferner F. Riesz und G. Szegö,
+            Analytikus függvények kerületi értékeiröl<!-- The accent on the o of "értékeiröl" is worn; it reads as the two dots of ö rather than the Hungarian ő (PDF 238). -->.
+            Vorgelegt der ungarischen Akademie der Wissenschaften am 19. April 1920.</fn>
+            meiner Untersuchungen über Toeplitzsche Formen<!-- Original: footnote 1 --><fn xml:id="szego-1921-fn-1">Vgl.
+            G. Szegö, Beiträge zur Theorie der Toeplitzschen Formen. (Erste Mitteilung.)
+            <pubtitle>Math. Zeitschr.</pubtitle> 6 (1920), S. 167<ndash/>202.</fn> gelangte
+            ich zu einem Theorem, welches, mit einem wohlbekannten und vielfach gebrauchten
+            Fatouschen Satze verbunden, einen neuen Beitrag liefert zum Verhalten der im Innern
+            des Einheitskreises regulären analytischen Funktionen am Rande des
+            Einheitskreises.
+        </p>
+
+        <p>
+            Fatou hat im Jahre 1906 folgenden Satz
+            bewiesen<!-- Original: footnote 2 --><fn xml:id="szego-1921-fn-2">P. Fatou, Séries
+            trigonométriques et séries de Taylor. <pubtitle>Acta Mathematica</pubtitle> 30
+            (1906), S. 335<ndash/>400. Vgl. insbesondere S. 377<ndash/>379.</fn>:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, without a heading (Fatou's theorem), PDF 238-239 -->
+        <theorem xml:id="szego-1921-theorem-fatou">
+            <statement>
+                <p>
+                    Es sei
+                    <md>
+                        f(z) = a_0 + a_1 z + \ldots + a_n z^n + \ldots
+                    </md>
+                    eine Potenzreihe, für welche
+                    <!-- The left bar before a_0 is faint in the print (PDF 238). -->
+                    <md>
+                        |a_0|^2 + |a_1|^2 + \ldots + |a_n|^2 + \ldots
+                    </md>
+                    konvergiert, die also für <m>|z| \lt 1</m> eine reguläre analytische
+                    Funktion darstellt. Dann existiert mit eventueller Ausnahme einer
+                    <m>0</m>-Menge<!-- Original: footnote 3 --><fn xml:id="szego-1921-fn-3">D. h.
+                    mit Ausnahme einer Menge, deren Lebesguesches Maß gleich 0 ist.</fn> der
+                    Grenzwert
+                    <md>
+                        \lim_{r=1} f(re^{i\theta}) = f(e^{i\theta}),
+                    </md>
+                    und die Funktion <m>|f(e^{i\theta})|^2</m> ist
+                    <m>(L)</m><!-- Original: footnote 4 --><fn xml:id="szego-1921-fn-4">D. h. im
+                    Lebesgueschen Sinne.</fn> integrabel. Es gelten ferner die Formeln
+                    <md>
+                        a_n = \frac{1}{2\pi} \int_0^{2\pi} f(e^{i\theta}) e^{-in\theta}\, d\theta \qquad (n = 0, 1, 2, \ldots)
+                    </md>
+                    <!-- page 233 (PDF 239) -->
+                    und
+                    <md>
+                        \frac{1}{2\pi} \int_0^{2\pi} |f(e^{i\theta})|^2\, d\theta = |a_0|^2 + |a_1|^2 + \ldots + |a_n|^2 + \ldots
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Die Natur der Randfunktion <m>f(e^{i\theta})</m> wurde seitdem von mehreren
+            Autoren untersucht<!-- Original: footnote 5 --><fn xml:id="szego-1921-fn-5">Fatou
+            hat bewiesen (a. a. O. <xref ref="szego-1921-fn-2" text="custom">2)</xref><!-- The 2 is a superscript footnote mark as printed. -->,
+            S. 394<ndash/>395), daß, wenn <m>f(z)</m> für <m>|z| \lt 1</m> beschränkt und
+            nicht identisch gleich 0 ist, die Randfunktion
+            <m>\lim_{r=1} f(re^{i\theta}) = f(e^{i\theta})</m> nicht auf einem ganzen Bogen
+            <m>\theta_1 \leqq \theta \leqq \theta_2</m>
+            <m>(0 \leqq \theta_1 \lt \theta_2 \leqq 2\pi)</m> oder gar auf einer maßgleichen
+            Teilmenge desselben verschwinden kann; es ist sogar nicht möglich, daß sie
+            daselbst nur endlich viele verschiedene Werte annehme. <mdash/> Carathéodory hat
+            mit anderen Mitteln bewiesen, daß <m>f(e^{i\theta})</m> auf jedem Bogen des
+            Einheitskreises <em>drei</em> verschiedene Werte annimmt. Vgl. Zur
+            Ränderzuordnung bei konformer Abbildung (<pubtitle>Nachrichten von der Königlichen
+            Gesellschaft der Wissenschaften zu Göttingen, math.-phys. Klasse</pubtitle> 1913,
+            S. 509<ndash/>518) S. 517. <mdash/> Vgl. noch W. Groß, Über die Singularitäten
+            analytischer Funktionen (<pubtitle>Monatsh. für Mathematik u. Physik</pubtitle> 29
+            (1918), S. 3<ndash/>47) S. 41.</fn>. Ich erwähne hier nur den folgenden Satz der
+            Herren F. und M. Riesz<!-- Original: footnote 6 --><fn xml:id="szego-1921-fn-6">F. u.
+            M. Riesz, Über die Randwerte einer analytischen Funktion. (<pubtitle>Quatrième
+            congrès des mathématiciens scandinaves à Stockholm</pubtitle> 1916,
+            S. 27<ndash/>44.)</fn>:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, without a heading (theorem of F. and M. Riesz), PDF 239 -->
+        <theorem xml:id="szego-1921-theorem-riesz">
+            <statement>
+                <p>
+                    Die Randfunktion <m>f(e^{i\theta})</m> nimmt jeden komplexen Wert nur auf
+                    einer <m>0</m>-Menge an (natürlich abgesehen vom Fall
+                    <m>f(z) \equiv \text{konst.}</m>).
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Der Inhalt dieses Satzes ist vollständig äquivalent damit, daß (abgesehen vom Fall
+            <m>f(z) \equiv 0</m>) die Randfunktion <m>f(e^{i\theta})</m> nur auf einer
+            <m>0</m>-Menge verschwindet.
+        </p>
+
+        <p>
+            In der vorliegenden Arbeit beweise ich nun das folgende Theorem:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, without a heading (the article's Theorem), PDF 239 -->
+        <theorem xml:id="szego-1921-theorem-main">
+            <statement>
+                <p>
+                    Es sei
+                    <md>
+                        f(z) = a_0 + a_1 z + \ldots + a_n z^n + \ldots
+                    </md>
+                    eine nicht identisch verschwindende Potenzreihe, für welche
+                    <!-- The left bar before a_1 is not printed (broken type, PDF 239); supplied. -->
+                    <md>
+                        |a_0|^2 + |a_1|^2 + \ldots + |a_n|^2 + \ldots
+                    </md>
+                    konvergiert. Die nach dem Satz von Fatou notwendig existierende (bis auf
+                    eine <m>0</m>-Menge bestimmte) Randfunktion <m>f(e^{i\theta})</m> besitzt
+                    dann die Eigenschaft, daß die Funktion
+                    <md>
+                        \log |f(e^{i\theta})|
+                    </md>
+                    <m>(L)</m> integrabel ist.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Daraus folgt natürlich unmittelbar der Satz von F. und M. Riesz.
+        </p>
+
+        <p>
+            In <xref ref="szego-1921-section-1" text="custom">§ 1</xref> beweise ich einen
+            Satz, der als naturgemäße Erweiterung eines Fejérschen Satzes über trigonometrische
+            Polynome zu betrachten ist. Darauf folgt als Anwendung in
+            <xref ref="szego-1921-section-2" text="custom">§ 2</xref> der Beweis des eben
+            ausgesprochenen Theorems. <xref ref="szego-1921-section-3" text="custom">§ 3</xref>
+            enthält einige Bemerkungen zu den vorangehenden Untersuchungen.
+        </p>
+    </introduction>
+
+    <!-- page 234 (PDF 240) -->
+    <!-- Original: § 1. -->
+    <section xml:id="szego-1921-section-1">
+        <title>Über die positive Darstellung einer Klasse reeller Funktionen</title>
+
+        <introduction>
+            <p>
+                Herr Fejér hat folgendes Theorem bewiesen:
+            </p>
+
+            <!-- Original: unnumbered statement in italics, without a heading (Fejér's theorem), PDF 240 -->
+            <theorem xml:id="szego-1921-theorem-fejer">
+                <statement>
+                    <p>
+                        Jedes nichtnegative trigonometrische Polynom <m>n</m>-ter Ordnung
+                        <md>
+                            \varphi(\theta) = a_0 + 2 \sum_{\nu=1}^{n} (a_\nu \cos \nu\theta + b_\nu \sin \nu\theta)
+                        </md>
+                        läßt sich in der folgenden Form darstellen:
+                        <md>
+                            \varphi(\theta) = |g_0 + g_1 z + \ldots + g_n z^n|_{z=e^{i\theta}}^2
+                        </md>
+                        <!-- The footnote mark 7) and the colon are printed inside the display, after the formula (PDF 240). -->
+                        <!-- Original: footnote 7 --><fn xml:id="szego-1921-fn-7">L. Fejér, Über
+                        trigonometrische Polynome. <pubtitle>Journal für die reine und angewandte
+                        Mathematik</pubtitle> 146 (1916), S. 53<ndash/>82. Vgl.
+                        S. 54<ndash/>62.</fn>:
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Man kann diesen Satz auch in der folgenden Form aussprechen:
+                <md>
+                    <mrow>a_\nu + i b_\nu = \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) e^{i\nu\theta}\, d\theta = g_0 \bar{g}_\nu + g_1 \bar{g}_{\nu+1} + \ldots + g_{n-\nu} \bar{g}_n</mrow>
+                    <mrow>(\nu = 0, 1, \ldots, n;\ b_0 = 0)</mrow>
+                </md>
+                <!-- The footnote mark 8) and the comma are printed inside the display, after the bracket (PDF 240). -->
+                <!-- Original: footnote 8 --><fn xml:id="szego-1921-fn-8"><m>\bar{g}</m>
+                bezeichnet die zu <m>g</m> konjugiert komplexe Größe.</fn>, und dann liefert er
+                eine Parameterdarstellung für die Koeffizienten sämtlicher nichtnegativer
+                trigonometrischer Polynome.
+            </p>
+
+            <p>
+                Ich will jetzt eine sich natürlich aufdrängende Erweiterung dieses Satzes
+                behandeln. Zu diesem Zwecke führe ich folgende Ausdrucksweise ein:
+            </p>
+
+            <!-- Original: unnumbered definition in italics, without a heading, PDF 240 -->
+            <definition xml:id="szego-1921-definition-positiv">
+                <statement>
+                    <p>
+                        Ich sage, daß eine im Intervalle <m>0 \leqq \theta \leqq 2\pi</m>
+                        definierte <m>(L)</m> integrable Funktion <m>\varphi(\theta)</m> positiv
+                        dargestellt ist, wenn es eine Potenzreihe
+                        <md>
+                            f(z) = a_0 + a_1 z + \ldots + a_n z^n + \ldots
+                        </md>
+                        gibt, für welche
+                        <md>
+                            |a_0|^2 + |a_1|^2 + \ldots + |a_n|^2 \ldots
+                        </md>
+                        <!-- As printed: no "+" before the final dots of the series (PDF 240). -->
+                        konvergiert und
+                        <!-- Original: (1).  The upper limit's 2 is broken in the print (PDF 240); read 2\pi, as in every other integral of the article. -->
+                        <md>
+                            <mrow xml:id="szego-1921-eq-1" number="yes">\frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) e^{i\nu\theta}\, d\theta = a_0 \bar{a}_\nu + a_1 \bar{a}_{\nu+1} + \ldots + a_n \bar{a}_{\nu+n} + \ldots</mrow>
+                            <mrow>(\nu = 0, 1, 2, \ldots)</mrow>
+                        </md>
+                        ist. In Zeichen:
+                        <md>
+                            \varphi(\theta) \sim |a_0 + a_1 z + \ldots + a_n z^n + \ldots|_{z=e^{i\theta}}^2.
+                        </md>
+                    </p>
+                </statement>
+            </definition>
+
+            <p>
+                (Diese Schreibweise ist berechtigt, denn im Falle, wo <m>f(z)</m> für
+                <m>|z| \leqq 1</m> regulär und <m>\varphi(\theta) = |f(e^{i\theta})|^2</m> ist,
+                werden die Gleichungen <xref ref="szego-1921-eq-1" text="custom">(1)</xref>
+                tatsächlich erfüllt.)
+            </p>
+
+            <!-- page 235 (PDF 241) -->
+            <p>
+                Nun frage ich folgendes:
+            </p>
+
+            <p>
+                <em>Was ist die notwendige und hinreichende Bedingung dafür, daß eine für</em>
+                <m>0 \leqq \theta \leqq 2\pi</m> <em>definierte</em> <m>(L)</m>
+                <em>integrable Funktion</em> <m>\varphi(\theta)</m> <em>im Sinne der
+                Gleichungen</em> <xref ref="szego-1921-eq-1" text="custom">(1)</xref>
+                <em>positiv darstellbar sei?</em>
+            </p>
+
+            <p>
+                Bevor ich die obige Fragestellung allgemein beantworte, schicke ich die folgende
+                Definition voraus:
+            </p>
+
+            <!-- Original: unnumbered definition in italics, without a heading, PDF 241 -->
+            <definition xml:id="szego-1921-definition-klasse-k">
+                <statement>
+                    <p>
+                        Ich verstehe unter der Klasse <m>(K)</m> der im Intervalle
+                        <m>0 \leqq \theta \leqq 2\pi</m> definierten <m>(L)</m> integrablen
+                        Funktionen diejenigen <m>\varphi(\theta)</m>, welche
+                        <ol marker="a)">
+                            <li>
+                                fast überall<!-- Original: footnote 9 --><fn xml:id="szego-1921-fn-9">D. h.
+                                mit Ausnahme einer <m>0</m>-Menge.</fn> positiv sind,
+                            </li>
+                            <li>
+                                für welche <m>\log \varphi(\theta)</m> <m>(L)</m> integrabel ist.
+                            </li>
+                        </ol>
+                    </p>
+                </statement>
+            </definition>
+
+            <p>
+                Mit Hilfe dieser Benennung kann ich das folgende Theorem aussprechen:
+            </p>
+
+            <!-- Original: unnumbered statement in italics, without a heading (the Theorem of § 1), PDF 241 -->
+            <theorem xml:id="szego-1921-theorem-darstellbar">
+                <statement>
+                    <p>
+                        <!-- "identisch": the t is broken in the print (PDF 241). -->
+                        Damit die im Intervalle <m>0 \leqq \theta \leqq 2\pi</m> definierte nicht
+                        identisch verschwindende Funktion <m>\varphi(\theta)</m> positiv darstellbar
+                        sei, ist notwendig und hinreichend, daß <m>\varphi(\theta)</m> zur Klasse
+                        <m>(K)</m> gehöre.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Die Gleichungen <xref ref="szego-1921-eq-1" text="custom">(1)</xref> liefern somit
+                für die Fourierschen Konstanten der Funktionen der Klasse <m>(K)</m> ähnliche
+                Parameterdarstellungen, wie Herr Fejér für trigonometrische Polynome gegeben
+                hat<!-- Original: footnote 10 --><fn xml:id="szego-1921-fn-10">A. a. O.
+                <xref ref="szego-1921-fn-7" text="custom">7)</xref><!-- The 7 is a superscript footnote mark as printed. -->,
+                S. 62<ndash/>64.</fn>.
+            </p>
+
+            <p>
+                Ich bemerke, daß, wenn <m>\varphi(\theta)</m> fast überall gleich 0 ist,
+                <m>f(z) \equiv 0</m> sein muß, weil ja in diesem Falle
+                <md>
+                    0 = |a_0|^2 + |a_1|^2 + \ldots + |a_n|^2 + \ldots
+                </md>
+                ist. (Andererseits liefert dann <m>f(z) \equiv 0</m> in der Tat eine positive
+                Darstellung.) Diesen Fall können wir somit a priori ausschließen.
+            </p>
+        </introduction>
+
+        <!-- Original: 1. (run-in italic heading "Die Bedingung ist notwendig."; PreTeXt numbers this subsection 1.1) -->
+        <subsection xml:id="szego-1921-section-1-part-1">
+            <title>Die Bedingung ist notwendig</title>
+
+            <p>
+                Es sei
+                <md>
+                    \varphi(\theta) \sim |a_0 + a_1 z + \ldots + a_n z^n + \ldots|_{z=e^{i\theta}}^2;
+                </md>
+                <!-- The old not-equal sign (a plus-like sign with a heavy bar, PDF 241, zoomed at 1000 dpi) is written \neq, as in the other entries of the book. -->
+                man kann, ohne die Allgemeinheit einzuschränken, voraussetzen, daß
+                <m>a_0 \neq 0</m> ist. Wäre nämlich <m>a_\nu</m> der erste nicht verschwindende
+                Koeffizient, so hätte man offenbar
+                <md>
+                    \varphi(\theta) \sim |a_\nu + a_{\nu+1} z + \ldots + a_{\nu+n} z^n + \ldots|_{z=e^{i\theta}}^2.
+                </md>
+                Man sieht nun leicht ein, daß für alle Werte der Variablen
+                <m>x_0, x_1, x_2, \ldots</m> die Gleichung gilt:
+                <!-- Original: (2).  In the first line the third dot of "+ . . . +" looks like a comma (a worn period, PDF 241). -->
+                <md>
+                    <mrow xml:id="szego-1921-eq-2" number="yes">\frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) |x_0 + x_1 z + \ldots + x_n z^n|^2\, d\theta</mrow>
+                    <mrow>\qquad = \sum_{\nu=0}^{\infty} |a_\nu x_0 + a_{\nu-1} x_1 + \ldots + a_{\nu-n} x_n|^2</mrow>
+                    <mrow>(z = e^{i\theta};\ a_{-n} = 0;\ n = 1, 2, 3, \ldots).</mrow>
+                </md>
+                <!-- page 236 (PDF 242) -->
+                (Der Koeffizient von <m>x_p \bar{x}_q</m> ist nämlich auf der linken Seite gleich
+                <md>
+                    \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) e^{i(p-q)\theta}\, d\theta
+                </md>
+                und auf der rechten Seite
+                <md>
+                    \sum_{\nu=0}^{\infty} a_{\nu-p} \bar{a}_{\nu-q}).
+                </md>
+                Die Hermiteschen Formen auf der linken Seite sind offenbar mit den zu
+                <m>\varphi(\theta)</m> gehörigen Toeplitzschen Formen
+                identisch<!-- Original: footnote 11 --><fn xml:id="szego-1921-fn-11">Vgl. etwa
+                a. a. O. <xref ref="szego-1921-fn-1" text="custom">1)</xref><!-- The 1 is a superscript footnote mark as printed. -->,
+                § 6.</fn>; man hat ersichtlich
+                <md>
+                    \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) |x_0 + x_1 z + \ldots + x_n z^n|^2\, d\theta \geqq 0 \qquad (z = e^{i\theta})
+                </md>
+                (sogar <m>\gt 0</m>, wenn die Variablen <m>x_0, x_1, \ldots, x_n</m> nicht
+                durchweg verschwinden); die Funktion <m>\varphi(\theta)</m> ist somit laut eines
+                wohlbekannten und in der Theorie dieser Formen grundlegenden
+                Satzes<!-- Original: footnote 12 --><fn xml:id="szego-1921-fn-12">O. Toeplitz, Zur
+                Theorie der quadratischen Formen von unendlich vielen Veränderlichen.
+                <pubtitle>Nachrichten von der Königlichen Gesellschaft der Wissenschaften zu
+                Göttingen, math.-phys. Klasse</pubtitle> 1910, S. 489<ndash/>506, vgl.
+                S. 504.</fn> fast überall nichtnegativ.
+            </p>
+
+            <p>
+                <!-- "ganz": the z is broken in the print (PDF 242). -->
+                Ich mache weiter von einem anderen Satze über Toeplitzsche Formen Gebrauch, den
+                ich ganz allgemein zuerst in meiner Arbeit <q>Beiträge zur Theorie der
+                Toeplitzschen Formen</q><!-- Original: footnote 13 --><fn xml:id="szego-1921-fn-13">A.
+                a. O. <xref ref="szego-1921-fn-1" text="custom">1)</xref><!-- The 1 is a superscript footnote mark as printed. -->,
+                § 5.</fn> bewiesen habe:
+            </p>
+
+            <!-- Original: unnumbered statement in italics, without a heading (the minimum of the Toeplitz forms), PDF 242 -->
+            <theorem xml:id="szego-1921-theorem-minimum">
+                <statement>
+                    <p>
+                        Es sei <m>\varphi(\theta)</m> für <m>0 \leqq \theta \leqq 2\pi</m>
+                        nichtnegativ und <m>(L)</m> integrabel; ich bezeichne mit <m>\mu_n</m> das
+                        Minimum der <m>n</m>-ten Toeplitzschen Form
+                        <md>
+                            \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) |x_0 + x_1 z + \ldots + x_n z^n|^2\, d\theta \qquad (z = e^{i\theta})
+                        </md>
+                        unter der Nebenbedingung <m>x_0 = 1</m>. Dann existiert
+                        <m>\lim_{n=\infty} \mu_n = \mu \geqq 0</m>, und zwar hat man
+                        <md>
+                            \mu = \begin{cases} e^{\frac{1}{2\pi} \int_0^{2\pi} \log \varphi(\theta)\, d\theta}, \amp \text{wenn } \varphi(\theta) \text{ zur Klasse } (K) \text{ gehört,} \\ 0, \amp \text{im entgegengesetzten Falle.} \end{cases}
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Wir brauchen also nichts anderes zu beweisen, als daß, sobald die Gleichungen
+                <xref ref="szego-1921-eq-2" text="custom">(2)</xref> bestehen, der Grenzwert
+                <m>\mu</m> positiv sein muß. Nun folgt aus
+                <xref ref="szego-1921-eq-2" text="custom">(2)</xref>
+                <md>
+                    \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) |x_0 + x_1 z + \ldots + x_n z^n|^2\, d\theta \geqq |a_0 x_0|^2 \qquad (z = e^{i\theta}),
+                </md>
+                <!-- page 237 (PDF 243) -->
+                also
+                <md>
+                    \mu_n \geqq |a_0|^2
+                </md>
+                und
+                <md>
+                    \mu \geqq |a_0|^2 \gt 0.
+                </md>
+                Daraus folgt, daß <m>\varphi(\theta)</m> zur Klasse <m>(K)</m> gehört, w. z. b. w.
+            </p>
+        </subsection>
+
+        <!-- Original: 2. (run-in italic heading "Die Bedingung ist hinreichend."; PreTeXt numbers this subsection 1.2) -->
+        <subsection xml:id="szego-1921-section-1-part-2">
+            <title>Die Bedingung ist hinreichend</title>
+
+            <p>
+                Es sei <m>\varphi(\theta)</m> eine Funktion der Klasse <m>(K)</m>; dann ist die
+                harmonische Funktion
+                <md>
+                    g(\theta, r) = \frac{1}{2\pi} \int_0^{2\pi} \log \varphi(x) \frac{1 - r^2}{1 - 2r \cos(x - \theta) + r^2}\, dx
+                </md>
+                für <m>r \lt 1</m> regulär und man hat nach einem Satz von
+                Fatou<!-- Original: footnote 14 --><fn xml:id="szego-1921-fn-14">A. a. O.
+                <xref ref="szego-1921-fn-2" text="custom">2)</xref><!-- The superscript is blurred in the scan; read 2 (Fatou's paper), as in footnote 17, whose page numbers fit only that paper (PDF 243). -->.</fn>
+                fast überall
+                <md>
+                    \lim_{r=1} g(\theta, r) = \log \varphi(\theta).
+                </md>
+                Es sei <m>g(z)</m> diejenige analytische Funktion, für welche <m>g(0)</m> reell und
+                <md>
+                    \Re\, g(re^{i\theta}) = g(\theta, r)
+                </md>
+                <!-- The footnote mark 15) is printed inside the display, after the formula (PDF 243). -->
+                <!-- Original: footnote 15 --><fn xml:id="szego-1921-fn-15"><m>\Re\, a</m>
+                bezeichnet den reellen Teil von <m>a</m>.</fn> ist; es sei ferner
+                <md>
+                    D(z) = e^{\frac{g(z)}{2}} = a_0 + a_1 z + \ldots + a_n z^n + \ldots,
+                </md>
+                d. h.
+                <md>
+                    D(z) = e^{\frac{1}{4\pi} \int_0^{2\pi} \log \varphi(x) \frac{1 + z e^{-ix}}{1 - z e^{-ix}}\, dx}.
+                </md>
+                Letztere Funktion ist für <m>|z| \lt 1</m> regulär und von 0 verschieden, ferner
+                ist <m>D(0)</m> reell und positiv. Man hat weiter
+                <md>
+                    |D(re^{i\theta})|^2 = e^{g(\theta, r)},
+                </md>
+                also ist fast überall
+                <!-- Original: (3) -->
+                <md>
+                    <mrow xml:id="szego-1921-eq-3" number="yes">\lim_{r=1} |D(re^{i\theta})|^2 = \varphi(\theta).</mrow>
+                </md>
+                Ich behaupte nun, daß
+                <md>
+                    \varphi(\theta) \sim |D(z)|_{z=e^{i\theta}}^2
+                </md>
+                ist.
+            </p>
+
+            <p>
+                Zu diesem Zwecke beweise ich zunächst die Konvergenz von
+                <m>\sum_{n=0}^{\infty} |a_n|^2</m> oder, was damit gleichbedeutend ist, die
+                Beschränktheit von
+                <md>
+                    \sum_{n=0}^{\infty} |a_n|^2 r^{2n} = \frac{1}{2\pi} \int_0^{2\pi} |D(re^{i\theta})|^2\, d\theta
+                </md>
+                <!-- page 238 (PDF 244) -->
+                für <m>r \lt 1</m>. Man hat nach einer bekannten Ungleichung von
+                Jensen<!-- Original: footnote 16 --><fn xml:id="szego-1921-fn-16">J. L. W. V. Jensen,
+                Sur les fonctions convexes et les inégalités entre les valeurs moyennes.
+                <pubtitle>Acta Mathematica</pubtitle> 30 (1906), S. 175<ndash/>193. Vgl.
+                S. 187.</fn>
+                <!-- Printed on one line; set here on two lines so that it fits the page. -->
+                <md>
+                    <mrow>|D(re^{i\theta})|^2 \amp = e^{\frac{1}{2\pi} \int_0^{2\pi} \log \varphi(x) \frac{1 - r^2}{1 - 2r \cos(x - \theta) + r^2}\, dx}</mrow>
+                    <mrow>\amp \leqq \frac{1}{2\pi} \int_0^{2\pi} \varphi(x) \frac{1 - r^2}{1 - 2r \cos(x - \theta) + r^2}\, dx,</mrow>
+                </md>
+                also
+                <md>
+                    \frac{1}{2\pi} \int_0^{2\pi} |D(re^{i\theta})|^2\, d\theta \leqq \frac{1}{2\pi} \int_0^{2\pi} \varphi(x)\, dx.
+                </md>
+            </p>
+
+            <p>
+                Es gilt andererseits mit Rücksicht auf
+                <xref ref="szego-1921-eq-3" text="custom">(3)</xref> und auf einen
+                wohlbekannten Hilfssatz von Fatou<!-- Original: footnote 17 --><fn xml:id="szego-1921-fn-17">A.
+                a. O. <xref ref="szego-1921-fn-2" text="custom">2)</xref><!-- The superscript is blurred in the scan; read 2, since S. 375-376 lie within Fatou's paper (S. 335-400) and not within Jensen's (PDF 244). -->,
+                S. 375<ndash/>376.</fn> die Ungleichung
+                <md>
+                    \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta)\, d\theta \leqq \liminf_{r=1} \frac{1}{2\pi} \int_0^{2\pi} |D(re^{i\theta})|^2\, d\theta,
+                </md>
+                d. h.
+                <md>
+                    \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta)\, d\theta = \lim_{r=1} \frac{1}{2\pi} \int_0^{2\pi} |D(re^{i\theta})|^2\, d\theta = \sum_{n=0}^{\infty} |a_n|^2.
+                </md>
+            </p>
+
+            <p>
+                Ich wende dieses Resultat auf die Funktion
+                <md>
+                    \varphi^*(\theta) = \varphi(\theta) |1 + \lambda z^\nu|_{z=e^{i\theta}}^2
+                </md>
+                an, wo <m>|\lambda| \leqq 1</m>, sonst aber beliebig, und <m>\nu \gt 0</m> ist.
+                Man erhält
+                <!-- The 2 of a_{-2} is broken in the print (PDF 244). -->
+                <md>
+                    <mrow>\frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) |1 + \lambda z^\nu|^2\, d\theta = \sum_{n=0}^{\infty} |a_n + \lambda a_{n-\nu}|^2</mrow>
+                    <mrow>(z = e^{i\theta},\ a_{-1} = a_{-2} = \ldots = a_{-\nu} = 0),</mrow>
+                </md>
+                woraus
+                <md>
+                    \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) e^{i\nu\theta}\, d\theta = \sum_{n=0}^{\infty} a_n \bar{a}_{\nu+n}
+                </md>
+                folgt<!-- Original: footnote 18 --><fn xml:id="szego-1921-fn-18">Ist nämlich
+                <m>\Re\, \bar{\lambda} a = 0</m> für alle <m>|\lambda| \leqq 1</m>, dann ist
+                offenbar <m>a = 0</m>.</fn>, w. z. b. w. <mdash/> Damit ist unser Theorem
+                bewiesen.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="szego-1921-section-2">
+        <title>Ein Satz über die Randwerte einer analytischen Funktion</title>
+
+        <p>
+            Es sei
+            <md>
+                f(z) = a_0 + a_1 z + \ldots + a_n z^n + \ldots
+            </md>
+            <!-- page 239 (PDF 245) -->
+            eine Potenzreihe, für welche
+            <md>
+                |a_0|^2 + |a_1|^2 + \ldots + |a_n|^2 \ldots
+            </md>
+            <!-- As printed: no "+" before the final dots of the series (PDF 245). -->
+            konvergent ist. Dann existiert nach Fatou fast überall
+            <md>
+                \lim_{r=1} f(re^{i\theta}) = f(e^{i\theta}),
+            </md>
+            und die Funktion <m>|f(e^{i\theta})|^2</m> ist <m>(L)</m> integrabel. Man hat
+            ferner nach der Parsevalschen Formel
+            <!-- As printed: the integrand lacks the factor e^{i\nu\theta}; compare (1), PDF 240, and the last display of § 1, PDF 244 (PDF 245, zoomed). -->
+            <md>
+                <mrow>\frac{1}{2\pi} \int_0^{2\pi} |f(e^{i\theta})|^2\, d\theta = a_0 \bar{a}_\nu + a_1 \bar{a}_{\nu+1} + \ldots + a_n \bar{a}_{\nu+n} + \ldots</mrow>
+                <mrow>(\nu = 0, 1, 2, \ldots)</mrow>
+            </md>
+            <!-- The footnote mark 19) and the full stop are printed inside the display, after the bracket (PDF 245). -->
+            <!-- Original: footnote 19 --><fn xml:id="szego-1921-fn-19">A. a. O.
+            <xref ref="szego-1921-fn-2" text="custom">2)</xref><!-- The superscript is blurred in the scan; read 2 (Fatou's paper), as in footnotes 14 and 17 (PDF 245). -->.
+            Die Fouriersche Reihe von <m>f(e^{i\theta})</m> stimmt nämlich mit der überein,
+            die aus der Potenzreihe <m>f(z)</m> durch die Substitution <m>z = e^{i\theta}</m>
+            formal entsteht.</fn>. Mit Hilfe der oben eingeführten Bezeichnung können wir
+            aber dies auch in der folgenden Form schreiben:
+            <md>
+                |f(e^{i\theta})|^2 \sim |a_0 + a_1 z + \ldots + a_n z^n + \ldots|_{z=e^{i\theta}}^2.
+            </md>
+            Im Sinne unseres obigen Resultates haben wir somit die Sätze:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, without a heading, PDF 245 ("d. h." upright in the original) -->
+        <theorem xml:id="szego-1921-theorem-randwerte-1">
+            <statement>
+                <p>
+                    Abgesehen vom Falle <m>f(z) \equiv 0</m> ist die Funktion
+                    <m>|f(e^{i\theta})|^2</m> fast überall positiv und
+                    <m>\log |f(e^{i\theta})|</m> <m>(L)</m> integrabel, d. h.
+                    <m>|f(e^{i\theta})|^2</m> gehört zur Klasse <m>(K)</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Ferner:
+        </p>
+
+        <!-- Original: unnumbered statement in italics, without a heading, PDF 245 -->
+        <theorem xml:id="szego-1921-theorem-randwerte-2">
+            <statement>
+                <p>
+                    <!-- The closing bar after "- c" in the logarithm is faint in the print (PDF 245). -->
+                    Abgesehen vom Falle <m>f(z) \equiv \text{konst.}</m> ist die Funktion
+                    <m>|f(e^{i\theta}) - c|^2</m> fast überall positiv und
+                    <m>\log |f(e^{i\theta}) - c|</m> <m>(L)</m> integrabel, falls <m>c</m> eine
+                    beliebige Konstante bezeichnet.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Daraus folgt unter anderem, daß <em>die Randfunktion</em> <m>f(e^{i\theta})</m>
+            <em>einen gegebenen Wert</em> <m>c</m> <em>nur auf einer</em> <m>0</m><em>-Menge
+            annehmen kann, insbesondere kann sie nur auf einer</em> <m>0</m><em>-Menge
+            verschwinden</em>, das ist der Satz der Herren F. und M. Riesz.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="szego-1921-section-3">
+        <title>Bemerkungen</title>
+
+        <introduction>
+            <p>
+                Das in <xref ref="szego-1921-section-1" text="custom">§ 1</xref> untersuchte
+                Problem möchte ich noch durch einige Bemerkungen über die
+                <em>Eindeutigkeit</em> der positiven Darstellung einer Funktion
+                <m>\varphi(\theta)</m> der Klasse <m>(K)</m> ergänzen.
+            </p>
+        </introduction>
+
+        <!-- Original: 1. (no heading; PreTeXt numbers this subsection 3.1) -->
+        <subsection xml:id="szego-1921-section-3-part-1">
+            <title/>
+
+            <p>
+                Es sei mit den früheren Bezeichnungen
+                <md>
+                    \varphi(\theta) \sim |a_0 + a_1 z + \ldots + a_n z^n + \ldots|_{z=e^{i\theta}}^2.
+                </md>
+                <!-- page 240 (PDF 246) -->
+                Dann existiert nach Fatou fast überall
+                <md>
+                    \lim_{r=1} \sum_{n=0}^{\infty} a_n r^n e^{in\theta} = F(\theta),
+                </md>
+                und es ist
+                <md>
+                    |F(\theta)|^2 \sim |a_0 + a_1 z + \ldots + a_n z^n + \ldots|^2.
+                </md>
+                D. h. man hat für alle <m>n</m>
+                <md>
+                    \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) e^{in\theta}\, d\theta = \frac{1}{2\pi} \int_0^{2\pi} |F(\theta)|^2 e^{in\theta}\, d\theta,
+                </md>
+                woraus bekanntlich (mit Ausnahme einer <m>0</m>-Menge)
+                <m>\varphi(\theta) = |F(\theta)|^2</m> folgt. Daraus geht hervor, daß <em>die
+                Äquivalenz</em>
+                <md>
+                    \varphi(\theta) \sim |a_0 + a_1 z + \ldots + a_n z^n + \ldots|_{z=e^{i\theta}}^2
+                </md>
+                <em>damit völlig gleichwertig ist, daß die Reihensumme</em>
+                <m>\sum_{n=0}^{\infty} |a_n|^2</m> <em>konvergiert, und fast überall die
+                Gleichung</em>
+                <!-- As printed: the limit is taken as "n = \infty" although the expression depends on r; "r = 1", as in the first display of this subsection, seems meant (PDF 246, zoomed at 750 dpi). The upper limit of the sum is blurred and looks like an x; read \infty, as in the other sums. -->
+                <md>
+                    \lim_{n=\infty} \left| \sum_{n=0}^{\infty} a_n r^n e^{in\theta} \right|^2 = \varphi(\theta)
+                </md>
+                <em>besteht</em>.
+            </p>
+        </subsection>
+
+        <!-- Original: 2. (no heading; PreTeXt numbers this subsection 3.2) -->
+        <subsection xml:id="szego-1921-section-3-part-2">
+            <title/>
+
+            <p>
+                Ich habe in <xref ref="szego-1921-section-1" text="custom">§ 1</xref> gezeigt,
+                wie man zu einer gegebenen Funktion <m>\varphi(\theta)</m> der Klasse
+                <m>(K)</m> eine analytische Funktion <m>D(z)</m> konstruiert, für welche
+                <md>
+                    \varphi(\theta) \sim |D(z)|_{z=e^{i\theta}}^2
+                </md>
+                ist. Ich frage nun: <em>Durch was für eine Eigenschaft ist die dort definierte
+                Funktion</em> <m>D(z)</m> <em>unter allen analytischen Funktionen</em>
+                <m>f(z)</m> <em>ausgezeichnet, für welche</em>
+                <md>
+                    \varphi(\theta) \sim |f(z)|_{z=e^{i\theta}}^2
+                </md>
+                <em>ist</em>.
+            </p>
+
+            <p>
+                Es ist a priori klar, daß solche analytische Funktionen <m>f(z)</m> (die überdies
+                nicht von der Form <m>c D(z)</m> sind, wo <m>|c| = 1</m> ist) wirklich existieren;
+                in der Tat ist z. B.
+                <md>
+                    f(z) = \frac{z - z_0}{1 - \bar{z}_0 z} D(z) \qquad (|z_0| \lt 1)
+                </md>
+                eine solche, da ja
+                <md>
+                    \left| \frac{z - z_0}{1 - \bar{z}_0 z} \right| = 1 \qquad (|z| = 1)
+                </md>
+                ist. (Daraus folgt nämlich einerseits die Beschränktheit von
+                <md>
+                    \frac{1}{2\pi} \int_0^{2\pi} |f(re^{i\theta})|^2\, d\theta \lt \frac{1}{2\pi} \int_0^{2\pi} |D(re^{i\theta})|^2\, d\theta,
+                </md>
+                <!-- page 241 (PDF 247) -->
+                andererseits die fast überall geltende Gleichung
+                <md>
+                    \lim_{r=1} |f(re^{i\theta})|^2 = \varphi(\theta),
+                </md>
+                <!-- "obigen": the o is damaged in the print (PDF 247). -->
+                was nach den obigen mit
+                <md>
+                    \varphi(\theta) \sim |f(z)|_{z=e^{i\theta}}^2
+                </md>
+                gleichwertig ist.) Die Antwort auf die eben gestellte Frage lautet nun
+                folgendermaßen:
+            </p>
+
+            <!-- Original: unnumbered statement in italics, without a heading, PDF 247; it contains (4) -->
+            <theorem xml:id="szego-1921-theorem-extremal">
+                <statement>
+                    <p>
+                        Die in <xref ref="szego-1921-section-1" text="custom">§ 1</xref>
+                        definierte analytische Funktion <m>D(z)</m> liefert die dem absoluten
+                        Betrage nach größte analytische Funktion von der verlangten Eigenschaft,
+                        d. h. wenn
+                        <md>
+                            \varphi(\theta) \sim |f(z)|_{z=e^{i\theta}}^2
+                        </md>
+                        ist, dann hat man für <m>|z| \lt 1</m>
+                        <!-- Original: (4) -->
+                        <md>
+                            <mrow xml:id="szego-1921-eq-4" number="yes">|f(z)| \leqq |D(z)|.</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                In <xref ref="szego-1921-section-1-part-1" text="custom">Abschnitt 1</xref> von
+                <xref ref="szego-1921-section-1" text="custom">§ 1</xref> habe ich nämlich
+                bewiesen, daß, wenn
+                <md>
+                    \varphi(\theta) \sim |f(z)|_{z=e^{i\theta}}^2 \equiv |a_0 + a_1 z + \ldots + a_n z^n + \ldots|_{z=e^{i\theta}}^2
+                </md>
+                ist, mit den dort gebrauchten Bezeichnungen die Ungleichung
+                <md>
+                    \mu_n \geqq |a_0|^2
+                </md>
+                besteht, also
+                <md>
+                    \lim_{n=\infty} \mu_n = e^{\frac{1}{2\pi} \int_0^{2\pi} \log \varphi(\theta)\, d\theta} \geqq |a_0|^2.
+                </md>
+                Nun ist nach <xref ref="szego-1921-section-1-part-2" text="custom">Abschnitt 2</xref>
+                von <xref ref="szego-1921-section-1" text="custom">§ 1</xref>
+                <md>
+                    |D(re^{i\theta})|^2 = e^{\frac{1}{2\pi} \int_0^{2\pi} \log \varphi(u) \frac{1 - r^2}{1 - 2r \cos(u - \theta) + r^2}\, du};
+                </md>
+                man hat somit
+                <md>
+                    |D(0)|^2 = e^{\frac{1}{2\pi} \int_0^{2\pi} \log \varphi(u)\, du},
+                </md>
+                d. h.
+                <md>
+                    |D(0)| \geqq |f(0)|.
+                </md>
+            </p>
+
+            <p>
+                Es sei nun <m>\alpha = re^{i\theta_0}</m> eine beliebige, aber feste Stelle im
+                Innern des Einheitskreises, d. h. <m>|\alpha| = r \lt 1</m>. Ich benütze die
+                folgende allgemeinere Form des in
+                <xref ref="szego-1921-section-1-part-1" text="custom">Abschnitt 1</xref> des
+                <xref ref="szego-1921-section-1" text="custom">§ 1</xref> angeführten
+                Hilfssatzes:
+            </p>
+
+            <!-- Original: unnumbered statement in italics, without a heading (general form of the Hilfssatz of PDF 242), PDF 247-248 -->
+            <theorem xml:id="szego-1921-theorem-minimum-alpha">
+                <statement>
+                    <p>
+                        Es sei <m>\varphi(\theta)</m> <m>(L)</m> integrabel für
+                        <m>0 \leqq \theta \leqq 2\pi</m> und <m>\mu_n(\alpha)</m> bezeichne das
+                        Minimum der <m>n</m>-ten Toeplitzschen Form
+                        <md>
+                            \frac{1}{2\pi} \int_0^{2\pi} \varphi(\theta) |x_0 + x_1 z + \ldots + x_n z^n|^2\, d\theta \qquad (z = e^{i\theta})
+                        </md>
+                        <!-- page 242 (PDF 248) -->
+                        unter der Nebenbedingung <m>x_0 + x_1 \alpha + \ldots + x_n \alpha^n = 1</m>;
+                        dann existiert <m>\lim_{n=\infty} \mu_n(\alpha) = \mu(\alpha) \geqq 0</m> und
+                        es ist
+                        <!-- The letter before (\alpha) on the left of this display is broken in the print and looks like an iota (PDF 248, zoomed at 800 dpi); the sentence just before defines \mu(\alpha), so it is read \mu. -->
+                        <!-- As printed: "gehör" (the t of "gehört" is missing at the end of the line, PDF 248). -->
+                        <md>
+                            \mu(\alpha) = \begin{cases} (1 - r^2)\, e^{\frac{1}{2\pi} \int_0^{2\pi} \log \varphi(\theta) \frac{1 - r^2}{1 - 2r \cos(\theta - \theta_0) + r^2}\, d\theta}, \amp \text{wenn } \varphi(\theta) \text{ zur Klasse } (K) \text{ gehör} \\ 0, \amp \text{im entgegengesetzten Falle} \end{cases}
+                        </md>
+                        <!-- The footnote mark 20) and the comma are printed inside the display, after "Falle" (PDF 248). -->
+                        <!-- Original: footnote 20 --><fn xml:id="szego-1921-fn-20">A. a. O.
+                        <xref ref="szego-1921-fn-1" text="custom">1)</xref><!-- The 1 is a superscript footnote mark as printed. -->
+                        § 5.</fn>,
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Ich setze der Kürze halber bei festen, die Bedingung
+                <m>x_0 + x_1 \alpha + \ldots + x_n \alpha^n = 1</m> erfüllenden
+                <m>x_0, x_1, \ldots, x_n</m>
+                <md>
+                    <mrow>F(z) \amp = f(z)(x_0 + x_1 z + \ldots + x_n z^n)</mrow>
+                    <mrow>\amp = \sum_{\nu=0}^{\infty} b_\nu z^\nu = \sum_{\nu=0}^{\infty} (a_\nu x_0 + a_{\nu-1} x_1 + \ldots + a_{\nu-n} x_n) z^\nu</mrow>
+                    <mrow>\amp \qquad (a_{-1} = a_{-2} = \ldots = a_{-n} = 0),</mrow>
+                </md>
+                dann ist
+                <!-- The = of the second summation index "\nu = 0" is not printed (PDF 248); supplied. -->
+                <md>
+                    <mrow>|F(\alpha)|^2 \amp = |f(\alpha)|^2 \leqq \sum_{\nu=0}^{\infty} |b_\nu|^2 \sum_{\nu=0}^{\infty} |\alpha|^{2\nu}</mrow>
+                    <mrow>\amp = \frac{1}{1 - r^2} \sum_{\nu=0}^{\infty} |a_\nu x_0 + a_{\nu-1} x_1 + \ldots + a_{\nu-n} x_n|^2,</mrow>
+                </md>
+                woraus nach Formel <xref ref="szego-1921-eq-2" text="custom">(2)</xref> des
+                <xref ref="szego-1921-section-1" text="custom">§ 1</xref>
+                <md>
+                    \mu_n(\alpha) \geqq (1 - r^2) |f(\alpha)|^2
+                </md>
+                folgt. D. h.
+                <!-- The bars around f(\alpha) are faint in the print (PDF 248). -->
+                <md>
+                    \mu(\alpha) \geqq (1 - r^2) |f(\alpha)|^2
+                </md>
+                und also
+                <md>
+                    |D(\alpha)| \geqq |f(\alpha)|.
+                </md>
+                Damit ist die Ungleichung <xref ref="szego-1921-eq-4" text="custom">(4)</xref>
+                bewiesen.
+            </p>
+
+            <p>
+                Wann kann in <xref ref="szego-1921-eq-4" text="custom">(4)</xref> für irgendein
+                <m>z = \alpha</m> <m>(|\alpha| \lt 1)</m> das Gleichheitszeichen gelten? Die
+                Funktion
+                <md>
+                    E(z) = \frac{f(z)}{D(z)}
+                </md>
+                ist offenbar regulär und dem absoluten Betrage nach kleiner als 1, wenn
+                <m>|z| \lt 1</m> ist. Man hat ferner fast überall
+                <md>
+                    \lim_{r=1} |E(re^{i\theta})| = 1.
+                </md>
+                Es gilt also dasselbe von der Funktion
+                <md>
+                    E^*(z) = E\left(\frac{z + \alpha}{1 + \bar{\alpha} z}\right),
+                </md>
+                <!-- page 243 (PDF 249) -->
+                da ja die Abbildung
+                <md>
+                    z' = \frac{z + \alpha}{1 + \bar{\alpha} z}
+                </md>
+                den Einheitskreis in sich überführt. Besteht also in der Ungleichung
+                <xref ref="szego-1921-eq-4" text="custom">(4)</xref> für <m>z = \alpha</m> das
+                Gleichheitszeichen, so ist
+                <md>
+                    E^*(z) = e_0 + e_1 z + \ldots + e_n z^n + \ldots
+                </md>
+                beschränkt für <m>|z| \lt 1</m>, ferner <m>|e_0| = 1</m> und man hat mit
+                Ausnahme einer <m>0</m>-Menge
+                <md>
+                    \lim_{r=1} |E^*(re^{i\theta})| = 1.
+                </md>
+                Daraus folgt aber nach dem Parsevalschen Satze, daß
+                <md>
+                    1 = |e_0|^2 + |e_1|^2 + \ldots + |e_n|^2 + \ldots,
+                </md>
+                d. h. <m>e_n = 0</m> ist <m>(n = 1, 2, 3, \ldots)</m>. Daraus ergibt sich, daß
+                <md>
+                    E^*(z) = \text{konst.} \qquad \text{und folglich} \qquad E(z) = \text{konst.}
+                </md>
+                sein muß, d. h. <m>f(z) = c D(z)</m> <m>(|c| = 1)</m>. Schließen wir somit diesen
+                Fall aus, so gilt in <xref ref="szego-1921-eq-4" text="custom">(4)</xref> für
+                <m>|z| \lt 1</m> immer das Zeichen <m>\lt</m>, d. h.
+                <!-- Original: (4') -->
+                <md>
+                    <mrow xml:id="szego-1921-eq-4prime">|f(z)| \lt |D(z)|. \tag{4'}</mrow>
+                </md>
+            </p>
+
+            <p>
+                Besonders bemerkenswert ist der Spezialfall <m>\varphi(\theta) = 1</m>. Dann lautet
+                dieses Theorem folgendermaßen:
+            </p>
+
+            <!-- Original: unnumbered statement in italics, without a heading (the special case, proved by I. Schur), PDF 249 -->
+            <theorem xml:id="szego-1921-theorem-schur">
+                <statement>
+                    <p>
+                        Es sei die analytische Funktion <m>f(z)</m> regulär für <m>|z| \lt 1</m> und
+                        das Integral
+                        <md>
+                            \frac{1}{2\pi} \int_0^{2\pi} |f(re^{i\theta})|^2\, d\theta
+                        </md>
+                        sei beschränkt für <m>r \lt 1</m>; ferner sei fast überall
+                        <md>
+                            \lim_{r=1} |f(re^{i\theta})| = 1.
+                        </md>
+                        Dann ist <m>|f(z)| \leqq 1</m> im Innern des Einheitskreises und die
+                        Gleichheit kann hier nur dann bestehen, wenn <m>f(z) = c</m>
+                        <m>(|c| = 1)</m> ist.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Dieser Satz wurde von Herrn I. Schur in seiner inhaltsreichen Arbeit bewiesen:
+                Über Potenzreihen, die im Innern des Einheitskreises beschränkt sind
+                (Fortsetzung), (<pubtitle>Journal für die reine und angewandte
+                Mathematik</pubtitle> 148 (1918), S. 122<ndash/>145), S. 131<ndash/>133.
+            </p>
+        </subsection>
+
+        <!-- Original: 3. (no heading; PreTeXt numbers this subsection 3.3) -->
+        <subsection xml:id="szego-1921-section-3-part-3">
+            <title/>
+
+            <p>
+                Nachdem ich die Ergebnisse meiner Untersuchungen Herrn F. Riesz mitgeteilt habe,
+                fügte er einige Bemerkungen und Ergänzungen hinzu, die ich hier mit seiner
+                gütigen Erlaubnis kurz erwähnen will.
+            </p>
+
+            <p>
+                Zunächst gab er einen äußerst einfachen Beweis meines Theorems über die
+                <m>(L)</m> Integrierbarkeit der Funktion <m>\log |f(e^{i\theta})|</m>, der völlig
+                <!-- page 244 (PDF 250) -->
+                unabhängig ist von der Theorie der Toeplitzschen Formen und nur von gewissen
+                elementaren Sätzen der Funktionentheorie und der Lebesgueschen Integraltheorie
+                Gebrauch macht. Ferner zeigte er, daß ähnliche Sätze auch für die allgemeineren
+                Funktionenklassen gelten, die sich durch die Beschränktheit der Integrale
+                <md>
+                    \int_0^{2\pi} |f(re^{i\theta})|^p\, d\theta \qquad (r \lt 1),
+                </md>
+                wo <m>p \gt 0</m> ist, charakterisieren lassen. Endlich gab er mit Benützung meiner
+                Ungleichung <xref ref="szego-1921-eq-4" text="custom">(4)</xref>
+                <em>sämtliche</em> analytische Funktionen an, die eine positive Darstellung für
+                eine Funktion <m>\varphi(\theta)</m> der Klasse <m>(K)</m> liefern.
+            </p>
+
+            <p>
+                (Eingegangen am 1. 2. 1921.)
+            </p>
+        </subsection>
+    </section>
 </chapter>
