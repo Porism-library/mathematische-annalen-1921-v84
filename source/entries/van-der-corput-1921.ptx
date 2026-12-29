@@ -1,8 +1,1805 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="van-der-corput-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zahlentheoretische Abschätzungen</title>
+    <!-- Title as printed: "Zahlentheoretische Abschätzungen." -->
+    <!-- Byline as printed: "Von J. G. van der Corput in Utrecht." -->
     <author>J. G. van der Corput</author>
-    <p>
-        Not yet transcribed (printed pages 53-79).
-    </p>
+
+    <!-- page 53 (PDF 59) -->
+    <!-- Original: Einleitung. -->
+    <section xml:id="van-der-corput-1921-einleitung">
+        <title>Einleitung</title>
+
+        <p>
+            In dieser Arbeit wird eine neue zahlentheoretische Abschätzungsmethode
+            entwickelt. Sie stützt sich auf die aus der Eulerschen Summenformel abgeleitete
+            Ungleichung
+            <!-- Original: (1) -->
+            <md xml:id="van-der-corput-1921-eq-1" number="yes">
+                \left| \sum_{\alpha \leqq n \leqq \beta} e^{2\pi i F(n)} - \int_\alpha^\beta e^{2\pi i F(u)}\, du \right| \lt \frac{9}{4},
+            </md>
+            wo <m>\alpha \lt \beta</m>, <m>F(u)</m> im Intervalle
+            <m>\alpha \leqq u \leqq \beta</m> definiert, reell und
+            differentiierbar<!-- Original: footnote 1 --><fn xml:id="van-der-corput-1921-fn-1">In den Endpunkten eventuell nur einseitig.</fn>,
+            <m>F'(u)</m> monoton<!-- Original: footnote 2 --><fn xml:id="van-der-corput-1921-fn-2">D. h. falls <m>\alpha \leqq u_1 \lt u_2 \leqq \beta</m> ist, ist <m>F'(u_2)</m> stets <m>\geqq</m> oder stets <m>\leqq F'(u_1)</m>.<!-- The lower bar of the first sign (alpha leqq u_1) is faint in the print (PDF 59); read as leqq, like the one before beta. --></fn>
+            und <m>|F'(u)| \leqq \frac{1}{2}</m> vorausgesetzt ist. Unter diesen
+            Voraussetzungen kann also die in <xref ref="van-der-corput-1921-eq-1" text="custom">(1)</xref>
+            vorkommende Summe approximativ durch das entsprechende Integral ersetzt werden.
+        </p>
+
+        <p>
+            Als erste Anwendung wird eine Funktionalungleichung abgeleitet für die Funktion
+            <!-- Original: (2) -->
+            <md xml:id="van-der-corput-1921-eq-2" number="yes">
+                g(a, b) = \sqrt{a} \sum_{\frac{\alpha - b}{a} \leqq n \leqq \frac{\beta - b}{a}} e^{\pi i (a^2 n^2 + 4abn + 2b^2 - \frac{1}{8})},
+            </md>
+            <!-- The small fraction 1/8 in the exponent of (2) and the exponents 3/2 and 1/2 in (3) are too small in the scan to read by shape (PDF 59); they are read from the same quantities where the page prints them larger: (27) and the factor e^{-2 pi i b^2 - pi i/8} on PDF 67, and the application to the Gauss sums there. -->
+            wo <m>a \gt 0</m>, <m>b</m> reell und <m>\alpha \lt \beta</m> ist. Diese
+            Ungleichung, welche bei hinreichend großem <m>\beta - \alpha</m> für sehr großes
+            oder sehr kleines <m>a</m> ein sehr scharfes Resultat gibt, lautet
+            <!-- Original: (3) -->
+            <md xml:id="van-der-corput-1921-eq-3" number="yes">
+                \left| g(a, b) - \bar{g}\left(\frac{1}{a}, -b\right) \right| \lt \frac{17}{4} (\beta - \alpha) \operatorname{Min}(a^{\frac{3}{2}}, a^{-\frac{3}{2}}) + 6 (a^{\frac{1}{2}} + a^{-\frac{1}{2}}),
+            </md>
+            wenn <m>\bar{g}</m> die konjugiert komplexe Funktion von <m>g</m> bezeichnet.
+            Mittels dieser Ungleichung ergibt sich eine neue Berechnung der Gaußschen Summen
+            <md>
+                \sum_{n=1}^{q} e^{2\pi i \frac{n^2}{q}} \quad (q \text{ ganz}, \gt 0).
+            </md>
+        </p>
+
+        <!-- page 54 (PDF 60) -->
+        <p>
+            Ferner wird aus <xref ref="van-der-corput-1921-eq-1" text="custom">(1)</xref> eine
+            obere Schranke abgeleitet für
+            <m>\left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i f(n)} \right|</m> unter folgender
+            Voraussetzung:
+            <!-- Original: Voraussetzung A, printed as the label "A." in the margin beside a brace that encloses the statement. A narrow dl, so that it takes no number from the theorem counter (the Saetze keep their printed numbers). -->
+            <dl width="narrow">
+                <li xml:id="van-der-corput-1921-voraussetzung-a">
+                    <title>A</title>
+                <p>
+                    Es sei <m>\alpha - \frac{1}{2}</m> und <m>\beta - \frac{1}{2}</m> ganz,
+                    <m>\alpha \lt \beta</m>, <m>f(u)</m> im Intervall
+                    <m>\alpha \leqq u \leqq \beta</m> reell,
+                    differentiierbar<xref ref="van-der-corput-1921-fn-1" text="custom">1)</xref><!-- A superscript footnote mark 1) as printed, referring again to footnote 1 (PDF 59). -->,
+                    <m>f'(u)</m> beständig wachsend oder beständig abnehmend. Es sei für
+                    <m>\alpha \leqq u_1 \lt u_2 \leqq \beta</m>
+                    <!-- Original: (4) -->
+                    <md xml:id="van-der-corput-1921-eq-4" number="yes">
+                        \frac{f'(u_2) - f'(u_1)}{u_2 - u_1} \quad \text{stets} \geqq \varrho, \text{ bzw. stets} \leqq -\varrho,
+                    </md>
+                    wo <m>\varrho</m> eine von <m>u_1</m> und <m>u_2</m> unabhängige positive
+                    Konstante <m>\leqq 1</m>
+                    bezeichnet<!-- Original: footnote 3 --><fn xml:id="van-der-corput-1921-fn-3"><xref ref="van-der-corput-1921-eq-4" text="custom">(4)</xref> ist z. B. erfüllt, wenn <m>f''(u)</m> vorhanden und beständig <m>\geqq \varrho</m>, bzw. beständig <m>\leqq -\varrho</m> ist; denn dann ist <!-- Displayed on its own line in the original; PreTeXt allows no md inside fn, so it is inline here. --><m>f'(u_2) - f'(u_1) = (u_2 - u_1) f''(\xi) \geqq \varrho (u_2 - u_1), \text{ bzw. } \leqq -\varrho (u_2 - u_1) \quad (u_1 \lt \xi \lt u_2).</m></fn>.
+                </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Aus dieser Voraussetzung wird abgeleitet
+            <!-- Original: (5) -->
+            <md xml:id="van-der-corput-1921-eq-5" number="yes">
+                \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i f(n)} \right| \lt 4 \frac{|f'(\beta) - f'(\alpha)| + 1}{\sqrt{\varrho}}
+            </md>
+            und aus der ferneren Voraussetzung <m>0 \lt f'(\alpha) \lt f'(\beta)</m>
+            <!-- Original: (6) -->
+            <md xml:id="van-der-corput-1921-eq-6" number="yes">
+                \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i f(n)} \right| \lt \frac{19}{2} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} + \frac{1}{f'(\alpha)}.
+            </md>
+        </p>
+
+        <p>
+            Es sei hier ein für allemal bemerkt, daß wir keinen großen Wert darauf legen die
+            in unseren Ungleichungen vorkommenden numerischen Faktoren zu verkleinern, daß es
+            uns vielmehr in erster Linie auf die Größenordnung in <m>\varrho</m> ankommt, da
+            die Abschätzungen namentlich in den Fällen von Bedeutung sind, wo <m>\varrho</m>
+            klein ist. Nach <xref ref="van-der-corput-1921-eq-4" text="custom">(4)</xref> würde
+            die triviale Abschätzung in <xref ref="van-der-corput-1921-eq-5" text="custom">(5)</xref>
+            bzw. <xref ref="van-der-corput-1921-eq-6" text="custom">(6)</xref>
+            <!-- Original: (7) -->
+            <md xml:id="van-der-corput-1921-eq-7" number="yes">
+                \beta - \alpha \quad \text{sein, was} \quad \leqq \frac{|f'(\beta) - f'(\alpha)|}{\varrho}, \quad \text{bzw.} \quad \leqq \frac{f'(\beta)}{\varrho}
+            </md>
+            ist.
+        </p>
+
+        <p>
+            Es ist klar, daß man unter gewissen Bedingungen aus
+            <xref ref="van-der-corput-1921-eq-5" text="custom">(5)</xref> und
+            <xref ref="van-der-corput-1921-eq-6" text="custom">(6)</xref> eine obere Schranke
+            ableiten kann für
+            <!-- Original: (8) -->
+            <md xml:id="van-der-corput-1921-eq-8" number="yes">
+                \left| \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \right|,
+            </md>
+            wenn <m>\psi(v)</m> in eine Fouriersche Reihe
+            <!-- Original: (9) -->
+            <md xml:id="van-der-corput-1921-eq-9" number="yes">
+                \psi(v) = \sum_{-\infty}^{\infty} a_m e^{2m\pi i v} \qquad \text{mit } a_0 = 0
+            </md>
+            entwickelbar ist, indem man in <xref ref="van-der-corput-1921-eq-8" text="custom">(8)</xref>
+            <m>\psi(f(n))</m> in eine Fouriersche Reihe entwickelt und dann
+            <xref ref="van-der-corput-1921-eq-5" text="custom">(5)</xref> bzw.
+            <xref ref="van-der-corput-1921-eq-6" text="custom">(6)</xref> mit
+            <m>|m| f(u)</m> statt <m>f(u)</m> anwendet auf jedes Glied dieser Entwicklung,
+            worin <m>|m| \varrho \leqq 1</m> ist.
+        </p>
+
+        <!-- page 55 (PDF 61) -->
+        <p>
+            Dies ist sehr einfach, wenn <m>\sum_{-\infty}^{\infty} |a_m| \sqrt{|m|}</m>
+            konvergiert; unter Voraussetzung
+            <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> finden wir
+            z. B.
+            <!-- Original: (10) -->
+            <!-- PDF page 61, display (10): the coefficient before |f'(beta) - f'(alpha)| is a tiny stacked fraction; the archive's full-size photograph shows 3 over 2. -->
+            <md xml:id="van-der-corput-1921-eq-10" number="yes">
+                \left| \sum_{\alpha \lt n \lt \beta} \left( f(n) - [f(n)] - \frac{1}{2} \right)^2 - \frac{\beta - \alpha}{12} \right| \lt \frac{\frac{3}{2} |f'(\beta) - f'(\alpha)| + 1}{\sqrt{\varrho}}
+            </md>
+            und wenn außerdem <m>0 \lt f'(\alpha) \lt f'(\beta)</m> ist,
+            <!-- Original: (11) -->
+            <md xml:id="van-der-corput-1921-eq-11" number="yes">
+                \left| \sum_{\alpha \lt n \lt \beta} \left( f(n) - [f(n)] - \frac{1}{2} \right)^2 - \frac{\beta - \alpha}{12} \right| \lt \frac{7}{2} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} + \frac{1}{8} \cdot \frac{1}{f'(\alpha)};
+            </md>
+            wie man sofort übersieht, sind die linken Seiten von
+            <xref ref="van-der-corput-1921-eq-10" text="custom">(10)</xref> und
+            <xref ref="van-der-corput-1921-eq-11" text="custom">(11)</xref> höchstens
+            <m>\frac{1}{6}(\beta - \alpha)</m>, so daß nach
+            <xref ref="van-der-corput-1921-eq-7" text="custom">(7)</xref> die triviale
+            Abschätzung <m>\frac{1}{6} \cdot \frac{|f'(\beta) - f'(\alpha)|}{\varrho}</m> bzw.
+            <m>\frac{1}{6} \cdot \frac{f'(\beta)}{\varrho}</m> ist.
+        </p>
+
+        <p>
+            Unter gewissen zusätzlichen Einschränkungen leiten wir aus Voraussetzung
+            <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> eine obere
+            Schranke von <xref ref="van-der-corput-1921-eq-8" text="custom">(8)</xref> ab,
+            wobei in <xref ref="van-der-corput-1921-eq-9" text="custom">(9)</xref> nicht die
+            Konvergenz von <m>\sum_{-\infty}^{\infty} |a_m| \sqrt{|m|}</m>, sondern nur von
+            <m>\sum_{-\infty}^{\infty} \frac{|a_m|}{\sqrt{|m|}}</m> vorausgesetzt wird (das
+            Glied mit <m>m = 0</m> kommt wegen <m>a_0 = 0</m> nicht in Betracht), z. B.
+            <!-- Original: (12) -->
+            <md xml:id="van-der-corput-1921-eq-12" number="yes">
+                \left| \sum_{\alpha \lt n \lt \beta} \left( f(n) - [f(n)] - \frac{1}{2} \right) \right| \lt 5 \cdot \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{6}{\sqrt{\varrho}}
+            </md>
+            und unter der weiteren Voraussetzung <m>0 \lt f'(\alpha) \lt f'(\beta)</m>
+            <!-- Original: (13) -->
+            <md xml:id="van-der-corput-1921-eq-13" number="yes">
+                \left| \sum_{\alpha \lt n \lt \beta} \left( f(n) - [f(n)] - \frac{1}{2} \right) \right| \lt 9 \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{1}{f'(\alpha)};
+            </md>
+            die triviale Abschätzung würde <m>\frac{1}{2}(\beta - \alpha)</m>, nach
+            <xref ref="van-der-corput-1921-eq-7" text="custom">(7)</xref> also
+            <m>\frac{1}{2} \cdot \frac{|f'(\beta) - f'(\alpha)|}{\varrho}</m> bzw.
+            <m>\frac{1}{2} \cdot \frac{f'(\beta)}{\varrho}</m> sein.
+        </p>
+
+        <p>
+            Wir finden eine Verallgemeinerung der Abschätzungen
+            <xref ref="van-der-corput-1921-eq-12" text="custom">(12)</xref> und
+            <xref ref="van-der-corput-1921-eq-13" text="custom">(13)</xref>, indem wir eine
+            reelle Funktion <m>\psi(v)</m> betrachten, welche folgender Voraussetzung genügt:
+            <!-- Original: Voraussetzung B, printed as the label "B." in the margin beside a brace that encloses the statement; a narrow dl, like A. -->
+            <dl width="narrow">
+                <li xml:id="van-der-corput-1921-voraussetzung-b">
+                    <title>B</title>
+                    <p>
+                        Es habe die reelle Funktion <m>\psi(v)</m> die Periode 1; es sei
+                        <m>\psi(v)</m> absolut <m>\leqq 1</m>, im Intervall <m>0 \lt v \lt 1</m>
+                        monoton und es sei
+                        <md>
+                            \int_0^1 \psi(v)\, dv = 0.
+                        </md>
+                    </p>
+                </li>
+            </dl>
+        </p>
+
+        <p>
+            Aus den Voraussetzungen
+            <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> und
+            <xref ref="van-der-corput-1921-voraussetzung-b" text="custom">B</xref> folgt
+            nämlich
+            <!-- Original: (14) -->
+            <md xml:id="van-der-corput-1921-eq-14" number="yes">
+                \left| \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \right| \lt 31 \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{45}{\sqrt{\varrho}},
+            </md>
+            <!-- page 56 (PDF 62) -->
+            und wenn außerdem <m>0 \lt f'(\alpha) \lt f'(\beta)</m> ist,
+            <!-- Original: (15) -->
+            <md xml:id="van-der-corput-1921-eq-15" number="yes">
+                \left| \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \right| \lt 53 \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{9}{2} \frac{1}{f'(\alpha)};
+            </md>
+            in den trivialen Abschätzungen würde man rechts <m>\beta - \alpha</m>, nach
+            <xref ref="van-der-corput-1921-eq-7" text="custom">(7)</xref> also
+            <m>\frac{|f'(\beta) - f'(\alpha)|}{\varrho}</m> und
+            <m>\frac{f'(\beta)}{\varrho}</m> finden. Wenn man den Wert der gleichgültigen
+            numerischen Faktoren außer Betracht läßt, folgen
+            <xref ref="van-der-corput-1921-eq-12" text="custom">(12)</xref> und
+            <xref ref="van-der-corput-1921-eq-13" text="custom">(13)</xref> unmittelbar aus den
+            letzten zwei Ungleichungen, falls<!-- The a of "falls" is broken in the print (PDF 62). --> darin z. B.
+            <m>\psi(v) = 2(v - [v] - \frac{1}{2})</m> gesetzt wird.
+        </p>
+
+        <p>
+            Die vier letzten Abschätzungen sind bekannt, aber
+            <xref ref="van-der-corput-1921-eq-1" text="custom">(1)</xref>,
+            <xref ref="van-der-corput-1921-eq-3" text="custom">(3)</xref>,
+            <xref ref="van-der-corput-1921-eq-5" text="custom">(5)</xref>,
+            <xref ref="van-der-corput-1921-eq-6" text="custom">(6)</xref>,
+            <xref ref="van-der-corput-1921-eq-10" text="custom">(10)</xref> und
+            <xref ref="van-der-corput-1921-eq-11" text="custom">(11)</xref> nicht;
+            <xref ref="van-der-corput-1921-eq-12" text="custom">(12)</xref> und
+            <xref ref="van-der-corput-1921-eq-13" text="custom">(13)</xref> sind äquivalent mit
+            dem Hauptsatz meiner Dissertation<!-- Original: footnote 4 --><fn xml:id="van-der-corput-1921-fn-4">J. G. van der Corput, <pubtitle>Over roosterpunten in het platte vlak (De beteekenis van de methoden van Voronoï en Pfeiffer)</pubtitle>, 128 S. (Noordhoff, Groningen), 1919. Der Beweis des in dieser Dissertation abgeleiteten Hauptsatzes mittels der Voronoïschen Methode ist auch veröffentlicht in meiner Abhandlung: <articletitle>Über Gitterpunkte in der Ebene</articletitle> [<pubtitle>Mathematische Annalen</pubtitle> 81 (1920), S. 1<ndash/>20]. Einen vereinfachten Beweis, sowohl mittels der Pfeifferschen als auch mittels der Voronoïschen Methode findet der Leser in der Arbeit:<!-- A new indented line begins here in the original. --> E. Landau und J. G. van der Corput, <articletitle>Über Gitterpunkte in ebenen Bereichen</articletitle> [<pubtitle>Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, mathematisch-physikalische Klasse</pubtitle>, 1920, S. 135<ndash/>171].</fn>,
+            der dort sowohl mittels der Voronoïschen als mittels der Pfeifferschen Methode
+            bewiesen ist; <xref ref="van-der-corput-1921-eq-14" text="custom">(14)</xref> und
+            <xref ref="van-der-corput-1921-eq-15" text="custom">(15)</xref> sind äquivalent mit
+            dem Endergebnis meiner Arbeit über die Piltzsche
+            Abschätzungsmethode<!-- Original: footnote 5 --><fn xml:id="van-der-corput-1921-fn-5">J. G. van der Corput, <articletitle>Zahlentheoretische Abschätzungen mit der Piltzschen Methode</articletitle> [<pubtitle>Mathematische Zeitschrift</pubtitle> 10 (1921), S. 105<ndash/>120].</fn>.
+            Die gegenwärtige Methode gibt nicht nur alle bis jetzt mit jenen drei andern
+            Methoden gefundenen Abschätzungen, sondern sie ist allgemeiner und bisweilen
+            schärfer. Z. B. geben die Voronoïsche und die Pfeiffersche Methode in ihrer
+            jetzigen Form keine Abschätzung für die in
+            <xref ref="van-der-corput-1921-eq-5" text="custom">(5)</xref>,
+            <xref ref="van-der-corput-1921-eq-6" text="custom">(6)</xref>,
+            <xref ref="van-der-corput-1921-eq-10" text="custom">(10)</xref> und
+            <xref ref="van-der-corput-1921-eq-11" text="custom">(11)</xref> erwähnten Summen,
+            und die Piltzsche Methode hat zwar diese Summen abgeschätzt, aber (abgesehen von
+            den numerischen Faktoren) nur als Spezialfall von
+            <xref ref="van-der-corput-1921-eq-14" text="custom">(14)</xref> und
+            <xref ref="van-der-corput-1921-eq-15" text="custom">(15)</xref>, also weniger
+            scharf als die in dieser Note entwickelte Methode. Im Gegensatz zu jenen drei
+            anderen ist unsere neue Methode nicht nur anwendbar, um die Anzahl der
+            Gitterpunkte<!-- Original: footnote 6 --><fn xml:id="van-der-corput-1921-fn-6">Gitterpunkte sind Punkte mit ganzzahligen Koordinaten.</fn>
+            mit Gewicht 1 in gewissen ebenen Bereichen approximativ zu berechnen, sondern man
+            kann mittels derselben auch die Anzahl der Gitterpunkte bei komplexen Gewichten
+            abschätzen, d. h. falls jeder Gitterpunkt mit Koordinaten <m>u, v</m> in Anschlag
+            gebracht wird mit dem <q>Gewicht</q> <m>e^{2\pi i (\lambda u + \mu v)}</m>, wo
+            <m>\lambda</m> und <m>\mu</m> beliebige feste reelle Zahlen sind. Bis jetzt war
+            <!-- page 57 (PDF 63) -->
+            es nur in speziellen Fällen gelungen, Gitterpunktanzahlen bei komplexen
+            Gewichten abzuschätzen; und zwar durch Herrn
+            Landau<!-- Original: footnote 7 --><fn xml:id="van-der-corput-1921-fn-7">Vgl. insbesondere E. Landau, <articletitle>Über die Anzahl der<!-- The d of "der" is partly covered by a white flaw in the scan (PDF 63). --> Gitterpunkte in gewissen Bereichen (Zweite Abhandlung)</articletitle> [<pubtitle>Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, mathematisch-physikalische Klasse</pubtitle>, 1915, S. 209<ndash/>243].</fn>
+            mit einer komplex-analytischen Methode bei denjenigen <m>n</m>-dimensionalen
+            Bereichen, für welche u. a. die dem Problem zugehörige Dirichletsche Reihe einer
+            Funktionalgleichung vom Typus der Riemannschen bei der Zetafunktion genügt. Die
+            gegenwärtige Methode setzt uns in den Stand, die Anzahl der Gitterpunkte mit
+            komplexen Gewichten abzuschätzen (und zwar mit derselben Größenordnung des
+            Fehlers) in fast allen den ebenen Bereichen, bei denen jetzt schon die Anzahl der
+            Gitterpunkte mit Gewicht 1 approximativ bekannt ist; denn
+            <xref ref="van-der-corput-1921-satz-6" text="custom">Satz 6</xref> dieser
+            Abhandlung ist die Verallgemeinerung des Hauptsatzes meiner Dissertation für
+            komplexe Gewichte statt Gewicht 1, und auf dieselbe Art, wie ich in meiner
+            Dissertation aus diesem Hauptsatze fast alle bis jetzt bekannten Abschätzungen für
+            Gitterpunkte mit Gewicht 1 in ebenen Bereichen abgeleitet habe, kann man mit
+            <xref ref="van-der-corput-1921-satz-6" text="custom">Satz 6</xref> die
+            entsprechenden Ergebnisse für Gitterpunkte mit komplexen Gewichten finden. Da dies
+            keine Schwierigkeiten bietet, betrachte ich nur ein einziges Beispiel: Es seien
+            <m>\lambda</m>, <m>\mu</m>, <m>f</m>, <m>h</m>, <m>p</m> und <m>q</m> reelle Zahlen
+            mit den Eigenschaften <m>\lambda</m> und <m>\mu</m> nicht ganz, <m>f \gt 0</m>,
+            <m>h \gt 0</m>, <m>h \gt fq - hp \gt -f</m>. Elementar ergibt sich dann, daß die
+            das Produkt
+            <md>
+                \sum_{m=1}^{\infty} \frac{e^{2\pi i \lambda m}}{m^{fs - p}} \cdot \sum_{n=1}^{\infty} \frac{e^{2\pi i \mu n}}{n^{hs - q}}
+            </md>
+            darstellende Dirichletsche Reihe konvergiert für
+            <m>\Re(s) \gt \frac{1 + p + q}{f + h}</m>, aber mit
+            <xref ref="van-der-corput-1921-satz-6" text="custom">Satz 6</xref> wird die
+            Konvergenz schon bewiesen, falls
+            <md>
+                \Re(s) \gt \operatorname{Max}\left( \frac{1 + p + 2q}{f + 2h}, \quad \frac{1 + 2p + q}{2f + h} \right)
+            </md>
+            ist. Von diesem Satze war bis jetzt nur der Spezialfall
+            <m>f - 1 = h - 1 = p = q = 0</m> von Herrn
+            Landau<!-- Original: footnote 8 --><fn xml:id="van-der-corput-1921-fn-8">Vgl. § 5 der in Anm. <xref ref="van-der-corput-1921-fn-7" text="custom">7)</xref><!-- The 7 is a superscript footnote mark as printed. --> genannten Abhandlung.</fn>,
+            der Spezialfall <m>\lambda</m> und <m>\mu</m> rational von
+            mir<!-- Original: footnote 9 --><fn xml:id="van-der-corput-1921-fn-9">Dissertation (Vgl. <xref ref="van-der-corput-1921-fn-4" text="custom">Fußnote 4</xref>), S. 12 und 114<ndash/>116 (§ 131).</fn>
+            bekannt.
+        </p>
+
+        <p>
+            Schließlich möchte ich noch bemerken, daß die überaus lehrreichen Besprechungen
+            von Gitterpunktproblemen mit Herrn Professor E. Landau, zu denen ich während
+            meines Aufenthalts in Göttingen Gelegenheit hatte, mir bei der Abfassung dieser
+            Abhandlung eine wesentliche Anregung waren.
+        </p>
+    </section>
+
+    <!-- page 58 (PDF 64) -->
+    <!-- Original: Hauptteil. -->
+    <section xml:id="van-der-corput-1921-hauptteil">
+        <title>Hauptteil</title>
+
+        <!-- Original: Satz 1. (statement in italics) -->
+        <theorem xml:id="van-der-corput-1921-satz-1">
+            <statement>
+                <p>
+                    Falls <m>\alpha \lt \beta</m>, <m>F(u)</m> im Intervall
+                    <m>\alpha \leqq u \leqq \beta</m> reell und
+                    differentiierbar<xref ref="van-der-corput-1921-fn-1" text="custom">1)</xref><!-- A superscript footnote mark 1) as printed, referring again to footnote 1 (PDF 59). -->,
+                    <m>F'(u)</m> monoton und <m>|F'(u)| \leqq \frac{1}{2}</m> ist, ist
+                    <!-- Original: (16) -->
+                    <md xml:id="van-der-corput-1921-eq-16" number="yes">
+                        \left| {\sum_{\alpha \leqq n \leqq \beta}}' e^{2\pi i F(n)} - \int_\alpha^\beta e^{2\pi i F(u)}\, du \right| \lt \frac{9}{4},
+                    </md>
+                    wo der Strich bedeutet, daß ein Glied mit <m>n = \alpha</m> bzw.
+                    <m>n = \beta</m> gegebenen Falls nach Belieben mitgezählt wird oder nicht.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Wenn für <m>m</m> ganz, <m>\gt 0</m>
+                    <md>
+                        \chi_m(u) = -\frac{1}{\pi} \sum_{h=1}^{m} \frac{\sin 2h\pi u}{h}
+                    </md>
+                    gesetzt wird, ist
+                    <!-- Original: (17), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-17" number="yes">
+                        \begin{aligned}
+                        \amp -2\pi i \int_\alpha^\beta \chi_m(u)\, e^{2\pi i F(u)} F'(u)\, du = \sum_{h=1}^{m} \frac{1}{h} \int_\alpha^\beta 2i \sin 2h\pi u \cdot e^{2\pi i F(u)} F'(u)\, du \\
+                        \amp = \frac{1}{2\pi i} \sum_{h=1}^{m} \frac{1}{h} \int_\alpha^\beta \left( \frac{F'(u)}{F'(u) + h}\, d e^{2\pi i (F(u) + hu)} - \frac{F'(u)}{F'(u) - h}\, d e^{2\pi i (F(u) - hu)} \right).
+                        \end{aligned}
+                    </md>
+                    Wegen <m>|F'(u)| \leqq \frac{1}{2}</m> und der Monotonie von
+                    <m>\frac{F'(u)}{F'(u) \pm h}</m> ist nach dem zweiten Mittelwertsatz der
+                    Ausdruck <xref ref="van-der-corput-1921-eq-17" text="custom">(17)</xref> absolut
+                    genommen höchstens
+                    <!-- Original: (18), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-18" number="yes">
+                        \begin{aligned}
+                        \frac{1}{2\pi} \sum_{h=1}^{\infty} \frac{1}{h} \left( \frac{\frac{1}{2}}{h - \frac{1}{2}} \cdot 2\sqrt{2} + \frac{\frac{1}{2}}{h - \frac{1}{2}} \cdot 2\sqrt{2} \right) \amp = \frac{\sqrt{2}}{\pi} \sum_{h=1}^{\infty} \frac{1}{h (h - \frac{1}{2})} \\
+                        \amp = \frac{4\sqrt{2}}{\pi} \sum_{h=1}^{\infty} \left( \frac{1}{2h - 1} - \frac{1}{2h} \right) = \frac{4\sqrt{2} \log 2}{\pi}.
+                        \end{aligned}
+                    </md>
+                </p>
+
+                <p>
+                    Nach der Eulerschen Summenformel ist nun
+                    <!-- Original: (19), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-19" number="yes">
+                        \begin{aligned}
+                        {\sum_{\alpha \leqq n \leqq \beta}}' e^{2\pi i F(n)} = \amp \int_\alpha^\beta e^{2\pi i F(u)}\, du + \bar{\chi}(-\beta)\, e^{2\pi i F(\beta)} \\
+                        \amp + \bar{\bar{\chi}}(\alpha)\, e^{2\pi i F(\alpha)} + 2\pi i \int_\alpha^\beta \chi(u)\, e^{2\pi i F(u)} F'(u)\, du.
+                        \end{aligned}
+                    </md>
+                    Hierin ist <m>\chi(u) = \bar{\chi}(u) = \bar{\bar{\chi}}(u) = u - [u] - \frac{1}{2}</m>,
+                    wenn <m>u</m> nicht ganz ist; falls <m>u</m> ganz ist, ist <m>\chi(u) = 0</m>,
+                    und <m>\bar{\chi}(u)</m> bzw. <m>\bar{\bar{\chi}}(u)</m> hat den Wert
+                    <m>\frac{1}{2}</m> oder <m>-\frac{1}{2}</m>, je nachdem das eventuelle Glied
+                    mit <m>n = \beta</m> bzw. <m>n = \alpha</m> mitgezählt
+                    <!-- page 59 (PDF 65) -->
+                    wird oder nicht. Da
+                    bekanntlich<!-- Original: footnote 10 --><fn xml:id="van-der-corput-1921-fn-10">Vgl. z. B. E. Landau, <articletitle>Die Bedeutung der Pfeifferschen Methode für die analytische Zahlentheorie</articletitle> [<pubtitle>Sitzungsberichte der Akademie der Wissenschaften in Wien, mathematisch-naturwissenschaftliche Klasse</pubtitle> 71, Abt. IIa (1912), S. 2195<ndash/>2332], S. 2209 (Hilfssatz 4) und S. 2207 (Hilfssatz 1). In diesen Hilfssätzen ist <!-- Displayed on its own line in the original; PreTeXt allows no md inside fn, so it is inline here. --><m>\varphi_m(u) = 1 - \chi_m'(u)</m> gesetzt.</fn>
+                    <m>\chi(u)</m> und <m>\chi_m(u)</m> beschränkt sind, und falls <m>u</m>
+                    nicht ganz ist, der Beziehung
+                    <md>
+                        \operatorname*{Lim}_{m = \infty} \chi_m(u) = \chi(u)
+                    </md>
+                    genügen, ergibt sich aus
+                    <xref ref="van-der-corput-1921-eq-17" text="custom">(17)</xref> und
+                    <xref ref="van-der-corput-1921-eq-18" text="custom">(18)</xref>, daß das letzte
+                    Glied in <xref ref="van-der-corput-1921-eq-19" text="custom">(19)</xref> absolut
+                    <m>\leqq \frac{4\sqrt{2} \log 2}{\pi} \lt \frac{5}{4}</m> ist, so daß
+                    <xref ref="van-der-corput-1921-eq-16" text="custom">(16)</xref> aus
+                    <xref ref="van-der-corput-1921-eq-19" text="custom">(19)</xref> folgt wegen
+                    <m>|\bar{\chi}(-\beta)| \leqq \frac{1}{2}</m> und
+                    <m>|\bar{\bar{\chi}}(\alpha)| \leqq \frac{1}{2}</m>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: run-in heading "Anwendung." in bold -->
+        <paragraphs xml:id="van-der-corput-1921-anwendung-satz-1">
+            <title>Anwendung</title>
+            <p>
+                Wir werden jetzt aus diesem Satz die Ungleichung
+                <xref ref="van-der-corput-1921-eq-3" text="custom">(3)</xref> ableiten und dabei
+                vorläufig <m>a \leqq 1</m> voraussetzen.
+            </p>
+
+            <p>
+                Es sei zu diesem Zweck zunächst <m>h</m> ganz und es werde
+                <md>
+                    u_1 = \frac{h - 2ab - \frac{1}{2}}{a^2}, \quad u_2 = \frac{h - 2ab + \frac{1}{2}}{a^2}, \quad F(u) = \frac{1}{2}(au + 2b)^2 - hu
+                </md>
+                gesetzt. Für <m>u_1 \leqq u \leqq u_2</m> ist dann
+                <md>
+                    |F'(u)| = |a(au + 2b) - h| \leqq \tfrac{1}{2},
+                </md>
+                also nach <xref ref="van-der-corput-1921-eq-16" text="custom">(16)</xref>
+                <!-- Original: (20) -->
+                <md xml:id="van-der-corput-1921-eq-20" number="yes">
+                    \left| {\sum_{u_1 \leqq n \leqq u_2}}' e^{2\pi i F(n)} - \int_{u_1}^{u_2} e^{2\pi i F(u)}\, du \right| \lt \frac{9}{4}.
+                </md>
+                Hierin ist, wenn <m>\left| au + 2b - \frac{h}{a} \right| = \sqrt{v}</m> gesetzt
+                wird,
+                <!-- Original: (21) -->
+                <md xml:id="van-der-corput-1921-eq-21" number="yes">
+                    \int_{u_1}^{u_2} e^{2\pi i F(u)}\, du = \frac{1}{a} e^{-\pi i \frac{h^2 - 4abh}{a^2}} \int_0^{\frac{1}{4a^2}} e^{\pi i v} \frac{dv}{\sqrt{v}}.
+                </md>
+                Es ist
+                <!-- Original: (22) -->
+                <md xml:id="van-der-corput-1921-eq-22" number="yes">
+                    \int_0^{\frac{1}{4a^2}} e^{\pi i v} \frac{dv}{\sqrt{v}} = e^{\frac{\pi i}{4}} - \int_{\frac{1}{4a^2}}^{\infty} e^{\pi i v} \frac{dv}{\sqrt{v}}.
+                </md>
+            </p>
+
+            <p>
+                Nach dem zweiten Mittelwertsatz ist hierin das Schlußglied absolut
+                <m>\leqq \sqrt{4a^2} \cdot \frac{2\sqrt{2}}{\pi} \lt 2a</m>, so daß aus
+                <xref ref="van-der-corput-1921-eq-20" text="custom">(20)</xref>,
+                <xref ref="van-der-corput-1921-eq-21" text="custom">(21)</xref> und
+                <xref ref="van-der-corput-1921-eq-22" text="custom">(22)</xref> folgt
+                <!-- Original: (23) -->
+                <md xml:id="van-der-corput-1921-eq-23" number="yes">
+                    \left| {\sum_{u_1 \leqq n \leqq u_2}}' e^{\pi i (an + 2b)^2} - \frac{1}{a} e^{-\pi i \left( \frac{h^2 - 4abh}{a^2} - \frac{1}{4} \right)} \right| \lt \frac{9}{4} + 2 = \frac{17}{4}.
+                </md>
+            </p>
+            <!-- page 60 (PDF 66) -->
+            <p>
+                Falls <m>0 \leqq \gamma \lt \frac{1}{2}</m> vorausgesetzt und dann im Obigen
+                eine der Zahlen <m>u_1</m> und <m>u_2</m> abgeändert wird, nämlich <m>u_1</m> zu
+                <m>\frac{h - 2ab + \gamma}{a^2}</m> oder <m>u_2</m> zu
+                <m>\frac{h - 2ab - \gamma}{a^2}</m>, bleibt
+                <xref ref="van-der-corput-1921-eq-20" text="custom">(20)</xref> gelten, aber statt
+                <xref ref="van-der-corput-1921-eq-21" text="custom">(21)</xref> bekommen wir
+                <!-- Original: (24) -->
+                <md xml:id="van-der-corput-1921-eq-24" number="yes">
+                    \int_{u_1}^{u_2} e^{2\pi i F(u)}\, du = \frac{1}{2a} e^{-\pi i \frac{h^2 - 4abh}{a^2}} \int_{\frac{\gamma^2}{a^2}}^{\frac{1}{4a^2}} e^{\pi i v} \frac{dv}{\sqrt{v}}.
+                </md>
+                Nun ist für <m>0 \leqq v_1 \lt v_2</m>
+                <!-- Original: (25) -->
+                <md xml:id="van-der-corput-1921-eq-25" number="yes">
+                    \left| \int_{v_1}^{v_2} e^{\pi i v} \frac{dv}{\sqrt{v}} \right|
+                </md>
+                kleiner als 3; denn wenn <m>v_2 \leqq \frac{1}{2}</m> ist, ist
+                <xref ref="van-der-corput-1921-eq-25" text="custom">(25)</xref> nach dem ersten
+                Mittelwertsatz <m>\leqq 2\sqrt{v_2} \lt \frac{3}{2}</m>, wenn
+                <m>\frac{1}{2} \leqq v_1</m> ist, ist
+                <xref ref="van-der-corput-1921-eq-25" text="custom">(25)</xref> nach dem zweiten
+                Mittelwertsatz
+                <m>\leqq \frac{1}{\sqrt{v_1}} \cdot \frac{2\sqrt{2}}{\pi} \lt \frac{3}{2}</m> und
+                wenn <m>v_1 \lt \frac{1}{2} \lt v_2</m> ist, zerfällt
+                <xref ref="van-der-corput-1921-eq-25" text="custom">(25)</xref> in zwei Teile,
+                deren jeder <m>\lt \frac{3}{2}</m> ist. Statt
+                <xref ref="van-der-corput-1921-eq-23" text="custom">(23)</xref> finden wir also
+                jetzt, mit Rücksicht auf
+                <xref ref="van-der-corput-1921-eq-20" text="custom">(20)</xref> und
+                <xref ref="van-der-corput-1921-eq-24" text="custom">(24)</xref>,
+                <!-- Original: (26) -->
+                <md xml:id="van-der-corput-1921-eq-26" number="yes">
+                    \left| \sum_{u_1 \leqq n \leqq u_2} e^{\pi i (an + 2b)^2} \right| \lt \frac{9}{4} + \frac{3}{2a}.
+                </md>
+            </p>
+
+            <p>
+                Weiterhin ist jetzt das Intervall
+                <m>\frac{\alpha - b}{a} \leqq u \leqq \frac{\beta - b}{a}</m> die Summe der
+                Intervalle
+                <m>\frac{h - 2ab - \frac{1}{2}}{a^2} \leqq u \leqq \frac{h - 2ab + \frac{1}{2}}{a^2}</m>,
+                wo <m>h</m> die Reihe der ganzen Zahlen <m>\geqq a(\alpha + b)</m> und
+                <m>\leqq a(\beta + b)</m> durchläuft, eventuell vermehrt oder vermindert um ein
+                oder zwei Intervalle der Gestalt
+                <m>\frac{h - 2ab - \frac{1}{2}}{a^2} \leqq u \leqq \frac{h - 2ab - \gamma}{a^2}</m>
+                oder
+                <m>\frac{h - 2ab + \gamma}{a^2} \leqq u \leqq \frac{h - 2ab + \frac{1}{2}}{a^2}</m>,
+                wo <m>0 \leqq \gamma \lt \frac{1}{2}</m> ist. Falls auf die zuerst bzw. zuletzt
+                genannten Teilintervalle
+                <xref ref="van-der-corput-1921-eq-23" text="custom">(23)</xref> bzw.
+                <xref ref="van-der-corput-1921-eq-26" text="custom">(26)</xref> angewendet wird,
+                findet man
+                <md>
+                    <mrow>\left| \sum_{\frac{\alpha - b}{a} \leqq n \leqq \frac{\beta - b}{a}} e^{\pi i (an + 2b)^2} - \frac{1}{a} \sum_{a(\alpha + b) \leqq h \leqq a(\beta + b)} e^{-\pi i \left( \frac{h^2 - 4abh}{a^2} - \frac{1}{4} \right)} \right|</mrow>
+                    <mrow>\amp \lt \frac{17}{4} ((\beta - \alpha) a + 1) + 2 \left( \frac{9}{4} + \frac{3}{2a} \right)</mrow>
+                    <mrow>\amp \lt \frac{17}{4} (\beta - \alpha) a + 9 + \frac{3}{a}</mrow>
+                    <mrow>\amp \leqq \frac{17}{4} (\beta - \alpha) a + 6 \left( 1 + \frac{1}{a} \right)</mrow>
+                </md>
+                wegen <m>a \leqq 1</m>, und hieraus ergibt sich, nach Multiplikation der beiden
+                <!-- page 61 (PDF 67) -->
+                Seiten mit <m>\sqrt{a}\, e^{-2\pi i b^2 - \frac{\pi i}{8}}</m>, mit Rücksicht auf
+                die Definition <xref ref="van-der-corput-1921-eq-2" text="custom">(2)</xref> der
+                Funktion <m>g(a, b)</m>
+                <!-- Original: (27) -->
+                <md xml:id="van-der-corput-1921-eq-27" number="yes">
+                    \left| g(a, b) - \bar{g}\left(\frac{1}{a}, -b\right) \right| \lt \frac{17}{4} (\beta - \alpha) a^{\frac{3}{2}} + 6 (a^{\frac{1}{2}} + a^{-\frac{1}{2}}).
+                </md>
+            </p>
+
+            <p>
+                Hiermit ist aber <xref ref="van-der-corput-1921-eq-3" text="custom">(3)</xref>
+                bewiesen, falls <m>a \leqq 1</m>, also auch falls <m>a \gt 1</m> ist, da in
+                obenstehender Ungleichung <m>a</m> durch <m>\frac{1}{a}</m>, <m>b</m> durch
+                <m>-b</m> und <m>i</m> durch <m>-i</m> ersetzt werden kann und die linke Seite
+                dadurch nicht geändert wird.
+            </p>
+
+            <p>
+                Um nunmehr mit <xref ref="van-der-corput-1921-eq-3" text="custom">(3)</xref> die
+                Gaußsche Summe <m>S = \sum_{n=1}^{q} e^{2\pi i \frac{n^2}{q}}</m>
+                (<m>q</m> ganz <m>\gt 0</m>) zu berechnen, setzen wir
+                <m>a = \sqrt{\frac{2}{q}}</m>, <m>b = 0</m>,
+                <m>\alpha = \sqrt{\frac{1}{2q}}</m> und <m>\beta = s\sqrt{2q}</m>, wo <m>s</m>
+                eine beliebige positive ganze Zahl ist. Dann ist
+                <md>
+                    g\left(\sqrt{\frac{2}{q}}, 0\right) = \sqrt[4]{\frac{2}{q}} \sum_{n=1}^{sq} e^{\pi i \left( \frac{2n^2}{q} - \frac{1}{8} \right)} = s\, e^{-\frac{\pi i}{8}} \sqrt[4]{\frac{2}{q}}\, S
+                </md>
+                und
+                <!-- The q of sqrt(q/2) in the argument of g-bar is worn to a trace in the print (PDF 67); read as q, as in the fourth root that follows. -->
+                <md>
+                    <mrow>\bar{g}\left(\sqrt{\frac{q}{2}}, 0\right) = \sqrt[4]{\frac{q}{2}} \sum_{n=1}^{2s} e^{-\pi i \left( \frac{qn^2}{2} - \frac{1}{8} \right)} \amp = s\, e^{-\frac{\pi i}{8}} \sqrt[4]{\frac{q}{2}} \left( e^{-\pi i \left( \frac{q}{2} - \frac{1}{4} \right)} + e^{\frac{\pi i}{4}} \right)</mrow>
+                    <mrow>\amp = s\, e^{-\frac{\pi i}{8}} \sqrt[4]{\frac{q}{2}}\, Q \sqrt{2},</mrow>
+                </md>
+                wo <m>Q</m> den Wert <m>1 + i</m>, 1, 0 oder <m>i</m> hat, je nachdem
+                <m>q \equiv 0</m>, 1, 2 oder 3 (<m>\operatorname{mod} 4</m>) ist. Aus
+                <xref ref="van-der-corput-1921-eq-3" text="custom">(3)</xref> folgt also
+                <md>
+                    s \left| \sqrt[4]{\frac{2}{q}}\, S - \sqrt[4]{\frac{q}{2}}\, Q \sqrt{2} \right| \lt \frac{17}{4} s \sqrt{2q} \sqrt[4]{\left( \frac{2}{q} \right)^3} + 6 \left( \sqrt[4]{\frac{q}{2}} + \sqrt[4]{\frac{2}{q}} \right),
+                </md>
+                und da diese Ungleichung für jedes positive ganze <m>s</m> gelten muß,
+                <!-- Original: (28) -->
+                <md xml:id="van-der-corput-1921-eq-28" number="yes">
+                    \left| S - Q\sqrt{q} \right| \leqq \sqrt[4]{\frac{q}{2}} \cdot \frac{17}{4} \sqrt{2q} \sqrt[4]{\left( \frac{2}{q} \right)^3} = \frac{17}{2}.
+                </md>
+                Elementar beweist man <m>S = \pm Q\sqrt{q}</m>; es ist also <m>S = 0</m>, wenn
+                <m>q \equiv 2 \pmod{4}</m> ist. Falls <m>q \not\equiv 2 \pmod{4}</m> und
+                <m>q \geqq 19</m> ist, ist nicht <m>S = -Q\sqrt{q}</m>; denn dann würde die linke
+                Seite von <xref ref="van-der-corput-1921-eq-28" text="custom">(28)</xref>
+                <md>
+                    2 |Q| \sqrt{q} \geqq 2\sqrt{q} \geqq 2\sqrt{19} \gt \frac{17}{2}
+                </md>
+                sein. Um zu zeigen, daß stets <m>S = Q\sqrt{q}</m> ist, braucht man diese
+                Beziehung also nur noch zu prüfen in den Fällen, wo
+                <m>q \not\equiv 2 \pmod{4}</m> und <m>q \leqq 17</m> ist.
+            </p>
+
+            <p>
+                Wenn man obige Betrachtungen nicht erst auf <m>g(a, b)</m>, sondern unmittelbar
+                auf die Gaußsche Summe <m>S</m> anwendet, und etwas weniger verschwenderisch mit
+                den numerischen Faktoren umgeht, findet man
+                <xref ref="van-der-corput-1921-eq-28" text="custom">(28)</xref>
+                <!-- page 62 (PDF 68) -->
+                mit einer kleineren Konstante rechts, z. B. 5 statt <m>\frac{17}{2}</m>, und dann
+                braucht man die Beziehung <m>S = Q\sqrt{q}</m> nur noch zu prüfen für
+                <m>q = 1, 3, 4</m> und 5.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Hilfssatz 1. (statement in italics) -->
+        <lemma xml:id="van-der-corput-1921-hilfssatz-1">
+            <statement>
+                <p>
+                    Unter Voraussetzung
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref>, wo
+                    jedoch <m>\alpha - \frac{1}{2}</m> und <m>\beta - \frac{1}{2}</m> nicht ganz zu
+                    sein brauchen, ist, falls <m>f'(u)</m> stets <m>\geqq 0</m> oder stets
+                    <m>\leqq 0</m> ist,
+                    <md>
+                        \left| \int_\alpha^\beta e^{2\pi i f(u)}\, du \right| \lt \frac{11}{8\sqrt{\varrho}}.
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Ist die Weglänge
+                    <m>\beta - \alpha \leqq \frac{\sqrt[4]{2}}{\sqrt{\pi}\sqrt{\varrho}}</m>, so ist
+                    die Behauptung trivial, da das Integral dann absolut
+                    <m>\leqq \frac{\sqrt[4]{2}}{\sqrt{\pi}\sqrt{\varrho}} \lt \frac{11}{8\sqrt{\varrho}}</m>
+                    ist.
+                </p>
+
+                <p>
+                    Anderenfalls schneiden wir von dem Ende, wo <m>|f'(u)|</m> am kleinsten ist,
+                    ein Stück der Länge <m>\frac{\sqrt[4]{2}}{\sqrt{\pi}\sqrt{\varrho}}</m> ab;
+                    dessen Beitrag zum Integral ist absolut
+                    <m>\leqq \frac{\sqrt[4]{2}}{\sqrt{\pi}\sqrt{\varrho}}</m>. Auf der verbleibenden
+                    Strecke ist <m>f'(u)</m> beständig zu- oder abnehmend, von festem Vorzeichen
+                    und nach <xref ref="van-der-corput-1921-eq-4" text="custom">(4)</xref> absolut
+                    <m>\geqq \frac{\sqrt[4]{2}}{\sqrt{\pi}\sqrt{\varrho}} \cdot \varrho = \frac{\sqrt[4]{2}}{\sqrt{\pi}} \sqrt{\varrho}</m>.
+                    Nach dem zweiten Mittelwertsatz ist also, wegen
+                    <md>
+                        \int e^{2\pi i f(u)}\, du = \frac{1}{2\pi i} \int \frac{d e^{2\pi i f(u)}}{f'(u)},
+                    </md>
+                    <md>
+                        \left| \int_\alpha^\beta e^{2\pi i f(u)}\, du \right| \leqq \frac{\sqrt[4]{2}}{\sqrt{\pi}\sqrt{\varrho}} + \frac{2\sqrt{2}}{2\pi \cdot \frac{\sqrt[4]{2}}{\sqrt{\pi}} \sqrt{\varrho}} = \frac{2\sqrt[4]{2}}{\sqrt{\pi}\sqrt{\varrho}} \lt \frac{11}{8\sqrt{\varrho}}.
+                    </md>
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Hilfssatz 2. (statement in italics) -->
+        <lemma xml:id="van-der-corput-1921-hilfssatz-2">
+            <statement>
+                <p>
+                    Unter Voraussetzung
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref>, wo
+                    jedoch <m>\alpha - \frac{1}{2}</m> und <m>\beta - \frac{1}{2}</m> nicht ganz zu
+                    sein brauchen, ist
+                    <md>
+                        \left| \int_\alpha^\beta e^{2\pi i f(u)}\, du \right| \lt \frac{11}{4\sqrt{\varrho}}.
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Da <m>f'(u)</m> beständig zu- oder abnimmt, zerfällt der Weg in zwei
+                    Teilstrecken, auf deren jeder <m>f'(u)</m> stets <m>\geqq 0</m> oder stets
+                    <m>\leqq 0</m> ist, und
+                    <xref ref="van-der-corput-1921-hilfssatz-1" text="custom">Hilfssatz 1</xref>
+                    ist auf jede derselben anzuwenden.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Satz 2. (statement in italics) -->
+        <theorem xml:id="van-der-corput-1921-satz-2">
+            <statement>
+                <p>
+                    Unter Voraussetzung
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> ist
+                    <!-- Original: (29) -->
+                    <md xml:id="van-der-corput-1921-eq-29" number="yes">
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i f(n)} \right| \lt 4 \frac{|f'(\beta) - f'(\alpha)| + 1}{\sqrt{\varrho}},
+                    </md>
+                    <!-- page 63 (PDF 69) -->
+                    und wenn außerdem <m>0 \lt f'(\alpha) \lt f'(\beta)</m> ist,
+                    <!-- Original: (30) -->
+                    <md xml:id="van-der-corput-1921-eq-30" number="yes">
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i f(n)} \right| \lt \frac{19}{2} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} + \frac{1}{f'(\alpha)}.
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Es sei <m>h</m> ganz, <m>\alpha \leqq \gamma \lt \delta \leqq \beta</m> und im
+                    Intervall <m>\gamma \leqq u \leqq \delta</m> entweder
+                    <m>h - \frac{1}{2} \leqq f'(u) \leqq h</m> oder
+                    <m>h \leqq f'(u) \leqq h + \frac{1}{2}</m>. Nach
+                    <xref ref="van-der-corput-1921-satz-1" text="custom">Satz 1</xref> und
+                    <xref ref="van-der-corput-1921-hilfssatz-1" text="custom">Hilfssatz 1</xref> ist
+                    <!-- Original: (31), one label for both lines -->
+                    <md xml:id="van-der-corput-1921-eq-31" number="yes">
+                        \begin{aligned}
+                        \left| {\sum_{\gamma \leqq n \leqq \delta}}' e^{2\pi i f(n)} \right| \amp = \left| {\sum_{\gamma \leqq n \leqq \delta}}' e^{2\pi i (f(n) - hn)} \right| \\
+                        \amp \leqq \left| \int_\gamma^\delta e^{2\pi i (f(u) - hu)}\, du \right| + \frac{9}{4} \lt \frac{11}{8\sqrt{\varrho}} + \frac{9}{4}.
+                        \end{aligned}
+                    </md>
+                </p>
+
+                <p>
+                    Es sei <m>k</m> ganz, <m>\alpha \leqq \varepsilon \lt \zeta \leqq \beta</m> und im
+                    Intervall <m>\varepsilon \leqq u \leqq \zeta</m> stets
+                    <m>k - \frac{1}{2} \leqq f'(u) \leqq k + \frac{1}{2}</m>. Nach
+                    <xref ref="van-der-corput-1921-satz-1" text="custom">Satz 1</xref> und
+                    <xref ref="van-der-corput-1921-hilfssatz-2" text="custom">Hilfssatz 2</xref> ist
+                    <!-- Original: (32) -->
+                    <md xml:id="van-der-corput-1921-eq-32" number="yes">
+                        \left| {\sum_{\varepsilon \leqq n \leqq \zeta}}' e^{2\pi i f(n)} \right| \leqq \left| \int_\varepsilon^\zeta e^{2\pi i (f(u) - ku)}\, du \right| + \frac{9}{4} \lt \frac{11}{4\sqrt{\varrho}} + \frac{9}{4}.
+                    </md>
+                </p>
+
+                <p>
+                    Da<!-- As printed: "Da Summe (29)"; "Da die Summe (29)" is probably meant (PDF 69). --> Summe
+                    <xref ref="van-der-corput-1921-eq-29" text="custom">(29)</xref> zerlegbar ist,
+                    entweder in höchstens <m>|f'(\beta) - f'(\alpha)|</m> Summen
+                    <xref ref="van-der-corput-1921-eq-32" text="custom">(32)</xref> und zwei Summen
+                    <xref ref="van-der-corput-1921-eq-31" text="custom">(31)</xref>, oder in
+                    höchstens <m>|f'(\beta) - f'(\alpha)| + \frac{1}{2}</m> Summen
+                    <xref ref="van-der-corput-1921-eq-32" text="custom">(32)</xref> und eine Summe
+                    <xref ref="van-der-corput-1921-eq-31" text="custom">(31)</xref> oder in
+                    höchstens <m>|f'(\beta) - f'(\alpha)| + 1</m> Summen
+                    <xref ref="van-der-corput-1921-eq-32" text="custom">(32)</xref>, ist also
+                    <!-- Original: (33) -->
+                    <md xml:id="van-der-corput-1921-eq-33" number="yes">
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i f(n)} \right| \lt \left( \frac{11}{4\sqrt{\varrho}} + \frac{9}{4} \right) \cdot (|f'(\beta) - f'(\alpha)| + 1) + \frac{9}{4}.
+                    </md>
+                </p>
+
+                <p>
+                    Nun ist die erste Behauptung unseres Satzes trivial im Falle
+                    <m>\sqrt{\varrho} \geqq \frac{1}{4}</m>, da die linke Seite nach
+                    <xref ref="van-der-corput-1921-eq-7" text="custom">(7)</xref> höchstens
+                    <m>\beta - \alpha \lt \frac{|f'(\beta) - f'(\alpha)| + 1}{\varrho}</m> ist; wenn
+                    <m>\sqrt{\varrho} \lt \frac{1}{4}</m> ist, folgt die erste Behauptung unmittelbar
+                    aus der letzten Ungleichung; denn dann ist
+                    <md>
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i f(n)} \right| \lt \left( \frac{11}{4\sqrt{\varrho}} + \frac{9}{2} \right) \cdot (|f'(\beta) - f'(\alpha)| + 1) \lt 4 \frac{|f'(\beta) - f'(\alpha)| + 1}{\sqrt{\varrho}}
+                    </md>
+                    wegen
+                    <md>
+                        \frac{11}{4\sqrt{\varrho}} + \frac{9}{2} \lt \frac{1}{\sqrt{\varrho}} \left( \frac{11}{4} + \frac{9}{8} \right) \lt \frac{4}{\sqrt{\varrho}}.
+                    </md>
+                </p>
+
+                <p>
+                    Da die zweite Behauptung trivial ist, wenn
+                    <m>\sqrt{\varrho} \geqq \frac{2}{19}</m> ist, setzen wir weiter
+                    <m>\sqrt{\varrho} \lt \frac{2}{19}</m>, also
+                    <md>
+                        \frac{11}{4\sqrt{\varrho}} + \frac{9}{4} \lt \frac{1}{\sqrt{\varrho}} \left( \frac{11}{4} + \frac{1}{4} \right) = \frac{3}{\sqrt{\varrho}}
+                    </md>
+                    <!-- page 64 (PDF 70) -->
+                    voraus. Wenn dann <m>f'(\beta) \geqq \frac{1}{2}</m> ist, ist nach
+                    <xref ref="van-der-corput-1921-eq-33" text="custom">(33)</xref>
+                    <md>
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i f(n)} \right| \lt \frac{3}{\sqrt{\varrho}} \cdot 3 f'(\beta) + \frac{9}{4} \cdot \frac{1}{9\sqrt{\varrho}} \cdot 2 f'(\beta) = \frac{19}{2} \frac{f'(\beta)}{\sqrt{\varrho}};
+                    </md>
+                    falls dagegen <m>0 \lt f'(\alpha) \lt f'(\beta) \lt \frac{1}{2}</m> ist, folgt aus
+                    <xref ref="van-der-corput-1921-satz-1" text="custom">Satz 1</xref> und dem
+                    zweiten Mittelwertsatz wegen der Monotonie von <m>f'(u)</m>
+                    <md>
+                        <mrow>\left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i f(n)} \right| \amp \lt \frac{9}{4} + \frac{1}{2\pi} \left| \int_\alpha^\beta \frac{d e^{2\pi i f(u)}}{f'(u)} \right| \leqq \frac{9}{4} + \frac{1}{2\pi} \cdot \frac{1}{f'(\alpha)} \cdot 2\sqrt{2}</mrow>
+                        <mrow>\amp \lt \left( \frac{81}{32} f'(\alpha) + \frac{1}{2 f'(\alpha)} \right) + \frac{1}{2 f'(\alpha)} \lt \frac{19}{2} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} + \frac{1}{f'(\alpha)}.</mrow>
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Satz 3. (statement in italics) -->
+        <theorem xml:id="van-der-corput-1921-satz-3">
+            <statement>
+                <p>
+                    Wenn <m>-\frac{1}{2} \leqq \lambda \leqq \frac{1}{2}</m>,
+                    <m>-\frac{1}{2} \leqq \mu \leqq \frac{1}{2}</m> ist,
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> und
+                    <xref ref="van-der-corput-1921-eq-9" text="custom">(9)</xref> erfüllt sind und
+                    <m>\sum_{-\infty}^{\infty} |a_m| \sqrt{|m|}</m> konvergiert, ist
+                    <!-- Original: (34), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-34" number="yes">
+                        \begin{aligned}
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \psi(f(n)) \right| \leqq \amp\ 5 \frac{|f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} |a_m| \sqrt{|m|} \\
+                        \amp + \frac{17}{3} \cdot \frac{1}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} \frac{|a_m|}{\sqrt{|m|}};
+                        \end{aligned}
+                    </md>
+                    unter der ferneren Voraussetzung
+                    <m>|\lambda + \mu f'(\alpha)| \lt f'(\alpha) \lt f'(\beta)</m> ist<fn xml:id="van-der-corput-1921-corrected-1">The original prints <m>\frac{|a_m|}{m}</m>, an apparent misprint. The sum runs over negative <m>m</m> as well and bounds a modulus. The last display of the proof, from which (35) is read off, and <xref ref="van-der-corput-1921-eq-41"/> both have <m>\frac{|a_m|}{|m|}</m>.</fn>
+                    <!-- Original: (35), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-35" number="yes">
+                        \begin{aligned}
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \psi(f(n)) \right| \leqq \amp\ \frac{47}{4} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} |a_m| \sqrt{|m|} \\
+                        \amp + \frac{27}{2} \cdot \frac{|\lambda|}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} \frac{|a_m|}{\sqrt{|m|}} + \frac{1}{f'(\alpha) - |\lambda + \mu f'(\alpha)|} \sum_{-\infty}^{\infty} \frac{|a_m|}{|m|}.
+                        \end{aligned}
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Nach <xref ref="van-der-corput-1921-eq-9" text="custom">(9)</xref> ist
+                    <!-- Original: (36), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-36" number="yes">
+                        \begin{aligned}
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \psi(f(n)) \right| \leqq \amp \sum_{|m + \mu| \leqq \frac{1}{\varrho}} |a_m| \cdot \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + (m + \mu) f(n))} \right| \\
+                        \amp + \sum_{|m + \mu| \gt \frac{1}{\varrho}} |a_m| \cdot (\beta - \alpha)
+                        \end{aligned}
+                    </md>
+                    und hierin nach <xref ref="van-der-corput-1921-eq-7" text="custom">(7)</xref>
+                    <!-- Original: (37), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-37" number="yes">
+                        \begin{aligned}
+                        \sum_{|m + \mu| \gt \frac{1}{\varrho}} |a_m| \cdot (\beta - \alpha) \amp \leqq \sum_{|m + \mu| \gt \frac{1}{\varrho}} |a_m| \cdot \frac{|f'(\beta) - f'(\alpha)|}{\varrho} \\
+                        \amp \leqq \frac{|f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \sum_{|m + \mu| \gt \frac{1}{\varrho}} |a_m| \sqrt{|m + \mu|}.
+                        \end{aligned}
+                    </md>
+                </p>
+
+                <!-- page 65 (PDF 71) -->
+                <p>
+                    Auf die Summe <m>\sum_{\alpha \lt n \lt \beta}</m> rechts in
+                    <xref ref="van-der-corput-1921-eq-36" text="custom">(36)</xref> wird der erste
+                    Teil des vorigen Satzes mit <m>\lambda u + (m + \mu) f(u)</m> statt <m>f(u)</m>
+                    angewendet; <m>\varrho</m> ist dann durch <m>|m + \mu| \varrho</m> und
+                    <m>|f'(\beta) - f'(\alpha)|</m> durch
+                    <m>|m + \mu| \cdot |f'(\beta) - f'(\alpha)|</m> zu ersetzen. Hieraus folgt, mit
+                    Rücksicht auf <xref ref="van-der-corput-1921-eq-37" text="custom">(37)</xref>,
+                    daß die linke Seite von
+                    <xref ref="van-der-corput-1921-eq-34" text="custom">(34)</xref> höchstens<fn xml:id="van-der-corput-1921-corrected-2">The original prints <m>\frac{a_m}{\sqrt{|m + \mu|}}</m>, an apparent misprint. Each term comes from <m>|a_m|</m> times the bound of Satz 2 in <xref ref="van-der-corput-1921-eq-36"/>, and the line it is estimated by has <m>\frac{|a_m|}{\sqrt{|m|}}</m>. The <m>a_m</m> may be complex, so without the bars the inequality has no meaning.</fn>
+                    <md>
+                        <mrow>\amp 4 \frac{|f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} |a_m| \sqrt{|m + \mu|} + \frac{4}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} \frac{|a_m|}{\sqrt{|m + \mu|}}</mrow>
+                        <mrow>\amp + \frac{|f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \sum_{|m + \mu| \gt \frac{1}{\varrho}} |a_m| \sqrt{|m + \mu|}</mrow>
+                        <mrow>\amp \leqq 5 \frac{|f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} |a_m| \sqrt{|m|} + \frac{17}{3} \cdot \frac{1}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} \frac{|a_m|}{\sqrt{|m|}}</mrow>
+                    </md>
+                    ist, letzteres wegen der für <m>m \neq 0</m> gültigen Abschätzungen
+                    <md>
+                        4 \sqrt{|m + \mu|} \leqq 4 \sqrt{\frac{3}{2}} \sqrt{|m|} \lt 5 \sqrt{|m|}
+                    </md>
+                    und
+                    <md>
+                        \frac{4}{\sqrt{|m + \mu|}} \leqq \frac{4\sqrt{2}}{\sqrt{|m|}} \lt \frac{17}{3} \cdot \frac{1}{\sqrt{|m|}}.
+                    </md>
+                </p>
+
+                <p>
+                    Hiermit ist die erste Behauptung bewiesen. Um die zweite zu
+                    beweisen,<!-- The end of "beweisen" is partly covered by a white flaw in the scan (PDF 71). --> wenden
+                    wir den zweiten Teil des vorigen Satzes an mit
+                    <m>\pm (\lambda u + (m + \mu) f(u))</m> statt <m>f(u)</m>; wir benutzen dabei
+                    das Zeichen <m>+</m> oder <m>-</m>, je nachdem <m>m</m> positiv oder negativ
+                    ist. Dann wird <m>f'(\beta)</m> ersetzt durch
+                    <m>|\lambda + (m + \mu) f'(\beta)| \leqq |\lambda| + |m + \mu| f'(\beta)</m>, und
+                    <m>f'(\alpha)</m> durch
+                    <m>|\lambda + (m + \mu) f'(\alpha)| \geqq |m| \{ f'(\alpha) - |\lambda + \mu f'(\alpha)| \}</m>,
+                    so daß wir mit Rücksicht auf
+                    <xref ref="van-der-corput-1921-eq-36" text="custom">(36)</xref> und
+                    <xref ref="van-der-corput-1921-eq-37" text="custom">(37)</xref> wegen
+                    <m>\frac{19}{2} \sqrt{\frac{3}{2}} \lt \frac{47}{4}</m> und
+                    <m>\frac{19}{2} \sqrt{2} \lt \frac{27}{2}</m> finden, daß die linke Seite von
+                    <xref ref="van-der-corput-1921-eq-35" text="custom">(35)</xref> höchstens den
+                    Wert hat<fn xml:id="van-der-corput-1921-corrected-3">The original prints <m>\frac{\sqrt{|m|}}{|a_m|}</m>, an apparent misprint. The line above has <m>\frac{|a_m|}{\sqrt{|m + \mu|}}</m> in this place, and the result is <xref ref="van-der-corput-1921-eq-35"/>, which has <m>\frac{|a_m|}{\sqrt{|m|}}</m>.</fn>
+                    <md>
+                        <mrow>\amp \frac{19}{2} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} |a_m| \sqrt{|m + \mu|} + \frac{19}{2} \cdot \frac{|\lambda|}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} \frac{|a_m|}{\sqrt{|m + \mu|}}</mrow>
+                        <mrow>\amp + \frac{1}{f'(\alpha) - |\lambda + \mu f'(\alpha)|} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} \frac{|a_m|}{|m|} + \frac{f'(\beta)}{\sqrt{\varrho}} \sum_{|m + \mu| \gt \frac{1}{\varrho}} |a_m| \sqrt{|m + \mu|}</mrow>
+                        <mrow>\amp \lt \frac{47}{4} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} |a_m| \sqrt{|m|} + \frac{27}{2} \cdot \frac{|\lambda|}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} \frac{|a_m|}{\sqrt{|m|}}</mrow>
+                        <mrow>\amp + \frac{1}{f'(\alpha) - |\lambda + \mu f'(\alpha)|} \sum_{-\infty}^{\infty} \frac{|a_m|}{|m|}.</mrow>
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 66 (PDF 72) -->
+        <!-- Original: run-in heading "Bemerkung." in bold, unnumbered -->
+        <paragraphs xml:id="van-der-corput-1921-bemerkung-satz-3">
+            <title>Bemerkung</title>
+            <p>
+                Man findet <xref ref="van-der-corput-1921-eq-10" text="custom">(10)</xref> und
+                <xref ref="van-der-corput-1921-eq-11" text="custom">(11)</xref>, wenn man in den
+                Behauptungen des vorstehenden Satzes <m>\lambda = \mu = 0</m> und
+                <m>a_m = \frac{1}{2\pi^2} \frac{1}{m^2}</m> (<m>m \gtrless 0</m>) setzt, und die
+                Ungleichungen
+                <!-- Original: (38) -->
+                <!-- The 3 of 3 sqrt(3) and the 3s below cannot be told from 8 by shape at the scan's resolution (PDF 72, where even the label (38) shows two near-identical digits); read as 3, the terms m = 3 of the sums. -->
+                <md xml:id="van-der-corput-1921-eq-38" number="yes">
+                    \sum_{m=1}^{\infty} \frac{1}{m\sqrt{m}} \lt 1 + \frac{1}{2\sqrt{2}} + \frac{1}{3\sqrt{3}} + \int_3^\infty \frac{du}{u\sqrt{u}} \lt 1 + 0{,}4 + 0{,}2 + 1{,}2 = 2{,}8
+                </md>
+                und
+                <md>
+                    \sum_{m=1}^{\infty} \frac{1}{m^3} \lt 1 + \frac{1}{2^3} + \frac{1}{3^3} + \int_3^\infty \frac{du}{u^3} = 1 + \frac{1}{8} + \frac{1}{27} + \frac{1}{18} \lt \frac{\pi^2}{8}
+                </md>
+                anwendet.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Satz 4. (statement in italics) -->
+        <theorem xml:id="van-der-corput-1921-satz-4">
+            <statement>
+                <p>
+                    Wenn <m>-\frac{1}{2} \leqq \lambda \leqq \frac{1}{2}</m>,
+                    <m>-\frac{1}{2} \leqq \mu \leqq \frac{1}{2}</m> ist,
+                    <xref ref="van-der-corput-1921-eq-9" text="custom">(9)</xref> fast
+                    überall<!-- Original: footnote 11 --><fn xml:id="van-der-corput-1921-fn-11"><q>Fast überall</q> soll heißen: überall mit Ausnahme höchstens abzählbar unendlich vieler Punkte. Das Integral in <xref ref="van-der-corput-1921-eq-39" text="custom">(39)</xref> ist im Riemannschen, nötigenfalls im Lebesgueschen Sinne genommen.</fn>
+                    gilt und <m>\sum_{-\infty}^{\infty} \frac{|a_m|}{\sqrt{|m|}}</m> konvergiert,
+                    ist unter Voraussetzung
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> für
+                    jedes <m>t \gt 0</m>
+                    <!-- Original: (39) -->
+                    <md xml:id="van-der-corput-1921-eq-39" number="yes">
+                        t \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \int_0^{\pm \frac{1}{t}} \psi(f(n) + y)\, dy \right|
+                    </md>
+                    höchstens gleich
+                    <!-- Original: (40), one label for both lines, set beside a brace -->
+                    <!-- The denominator of 5/3 cannot be told from 8 by shape at the scan's resolution (PDF 72); read as 3, the factor t/3 of the bound for |b_m| in the proof below times the 5 of (34). -->
+                    <md xml:id="van-der-corput-1921-eq-40" number="yes">
+                        \begin{aligned}
+                        \amp 5 \frac{|f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \sum_{|m| \leqq t} |a_m| \sqrt{|m|} + \frac{5}{3} \cdot \frac{t |f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \sum_{|m| \gt t} \frac{|a_m|}{\sqrt{|m|}} \\
+                        \amp + \frac{17}{3} \cdot \frac{1}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} \frac{|a_m|}{\sqrt{|m|}};
+                        \end{aligned}
+                    </md>
+                    wenn außerdem <m>|\lambda + \mu f'(\alpha)| \lt f'(\alpha) \lt f'(\beta)</m>
+                    ist, ist der Ausdruck
+                    <xref ref="van-der-corput-1921-eq-39" text="custom">(39)</xref> höchstens
+                    gleich
+                    <!-- Original: (41), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-41" number="yes">
+                        \begin{aligned}
+                        \amp \frac{47}{4} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} \sum_{|m| \leqq t} |a_m| \sqrt{|m|} + 4 \frac{t f'(\beta)}{\sqrt{\varrho}} \sum_{|m| \gt t} \frac{|a_m|}{\sqrt{|m|}} \\
+                        \amp + \frac{27}{2} \cdot \frac{|\lambda|}{\sqrt{\varrho}} \sum_{-\infty}^{\infty} \frac{|a_m|}{\sqrt{|m|}} + \frac{1}{f'(\alpha) - |\lambda + \mu f'(\alpha)|} \sum_{-\infty}^{\infty} \frac{|a_m|}{|m|}.
+                        \end{aligned}
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Es ist
+                    <md>
+                        t \int_0^{\pm \frac{1}{t}} \psi(v + y)\, dy = \sum_{-\infty}^{\infty} b_m e^{2m\pi i v} \quad \text{mit} \quad b_m = a_m t \int_0^{\pm \frac{1}{t}} e^{2m\pi i y}\, dy,
+                    </md>
+                    also
+                    <!-- The 3 of t/3 cannot be told from 8 by shape at the scan's resolution (PDF 72); read as 3, since 2/(2 pi) = 1/pi < 1/3. -->
+                    <md>
+                        |b_m| \leqq |a_m| \quad \text{und} \quad |b_m| \leqq |a_m| \cdot t \cdot \frac{2}{2 |m| \pi} \lt \frac{t}{3} \cdot \frac{|a_m|}{|m|},
+                    </md>
+                    so daß der Satz aus dem vorangehenden mit <m>b_m</m> statt <m>a_m</m> folgt.
+                </p>
+            </proof>
+        </theorem>
+        <!-- page 67 (PDF 73) -->
+        <!-- Original: run-in heading "Bemerkung." in bold, unnumbered -->
+        <paragraphs xml:id="van-der-corput-1921-bemerkung-satz-4">
+            <title>Bemerkung</title>
+            <p>
+                Falls in diesem Satze <m>\lambda = \mu = 0</m> gesetzt wird, und es eine positive
+                Zahl <m>\gamma</m> gibt mit der Eigenschaft
+                <md>
+                    \psi(v_2) - \psi(v_1) \leqq \gamma (v_2 - v_1)
+                </md>
+                für jedes Zahlenpaar <m>v_1</m> und <m>v_2 \gt v_1</m>, dann ist
+                <m>\left| \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \right|</m> höchstens gleich
+                dem Ausdruck <xref ref="van-der-corput-1921-eq-40" text="custom">(40)</xref>,
+                vermehrt um <m>\frac{\gamma |f'(\beta) - f'(\alpha)|}{2t\varrho}</m>, bzw.
+                höchstens gleich dem Ausdruck
+                <xref ref="van-der-corput-1921-eq-41" text="custom">(41)</xref> (mit
+                <m>\lambda = \mu = 0</m>), vermehrt um
+                <m>\frac{\gamma f'(\beta)}{2t\varrho}</m>; denn nach
+                <xref ref="van-der-corput-1921-eq-7" text="custom">(7)</xref> ist dann
+                <md>
+                    <mrow>t \sum_{\alpha \lt n \lt \beta} \int_0^{\frac{1}{t}} \bigl( \psi(f(n) + y) - \psi(f(n)) \bigr)\, dy \amp \leqq t (\beta - \alpha) \int_0^{\frac{1}{t}} \gamma y\, dy</mrow>
+                    <mrow>\amp \leqq \frac{\gamma}{2t} \cdot \frac{|f'(\beta) - f'(\alpha)|}{\varrho}</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>t \sum_{\alpha \lt n \lt \beta} \int_{-\frac{1}{t}}^{0} \bigl( \psi(f(n)) - \psi(f(n) + y) \bigr)\, dy \amp \leqq t (\beta - \alpha) \int_{-\frac{1}{t}}^{0} \gamma |y|\, dy</mrow>
+                    <mrow>\amp \leqq \frac{\gamma}{2t} \cdot \frac{|f'(\beta) - f'(\alpha)|}{\varrho}.</mrow>
+                </md>
+                Hieraus folgt als Spezialfall
+                <xref ref="van-der-corput-1921-eq-12" text="custom">(12)</xref> bzw.
+                <xref ref="van-der-corput-1921-eq-13" text="custom">(13)</xref>, wenn man
+                <md>
+                    <mrow>\psi(v) = v - [v] - \frac{1}{2}, \qquad \gamma = 1, \qquad a_m = \frac{i}{2\pi m} \qquad (m \gtrless 0),</mrow>
+                    <mrow>t = \frac{1}{5} \cdot \frac{1}{\sqrt[3]{\varrho}} \quad \text{bzw.} \quad \frac{1}{9} \cdot \frac{1}{\sqrt[3]{\varrho}}</mrow>
+                </md>
+                setzt, und
+                <!-- Original: (42) -->
+                <md xml:id="van-der-corput-1921-eq-42" number="yes">
+                    \sum_{m \leqq t} \frac{1}{\sqrt{m}} \lt 2\sqrt{t}, \qquad \sum_{m \gt t} \frac{1}{m\sqrt{m}} \lt \frac{3}{\sqrt{t}},
+                </md>
+                sowie <xref ref="van-der-corput-1921-eq-38" text="custom">(38)</xref> benutzt.
+            </p>
+        </paragraphs>
+
+        <!-- Original: Satz 5. (statement in italics) -->
+        <theorem xml:id="van-der-corput-1921-satz-5">
+            <statement>
+                <p>
+                    Wenn <m>-\frac{1}{2} \leqq \lambda \leqq \frac{1}{2}</m>,
+                    <m>-\frac{1}{2} \leqq \mu \leqq \frac{1}{2}</m> ist, sowie
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> und
+                    <xref ref="van-der-corput-1921-voraussetzung-b" text="custom">B</xref> gelten,
+                    ist der Ausdruck
+                    <xref ref="van-der-corput-1921-eq-39" text="custom">(39)</xref> für jedes
+                    <m>t \gt 0</m> kleiner als
+                    <md>
+                        \frac{14\sqrt{t} |f'(\beta) - f'(\alpha)| + 15}{\sqrt{\varrho}},
+                    </md>
+                    und wenn außerdem <m>|\lambda + \mu f'(\alpha)| \lt f'(\alpha) \lt f'(\beta)</m>
+                    ist, ist der Ausdruck
+                    <xref ref="van-der-corput-1921-eq-39" text="custom">(39)</xref> kleiner als
+                    <md>
+                        32 \cdot \frac{\sqrt{t} f'(\beta)}{\sqrt{\varrho}} + 35 \cdot \frac{|\lambda|}{\sqrt{\varrho}} + \frac{3}{2} \cdot \frac{1}{f'(\alpha) - |\lambda + \mu f'(\alpha)|}.
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <!-- page 68 (PDF 74) -->
+                <p>
+                    Bekanntlich ist unter der Voraussetzung
+                    <xref ref="van-der-corput-1921-voraussetzung-b" text="custom">B</xref> die
+                    Funktion <m>\psi(v)</m> fast
+                    überall<xref ref="van-der-corput-1921-fn-11" text="custom">11)</xref><!-- A superscript footnote mark 11) as printed, referring again to footnote 11 (PDF 72). -->
+                    in eine Fouriersche Reihe
+                    <xref ref="van-der-corput-1921-eq-9" text="custom">(9)</xref> entwickelbar mit
+                    <md>
+                        a_m = \int_0^1 e^{-2m\pi i v} \psi(v)\, dv \qquad \text{und} \qquad |a_m| \leqq \frac{1}{2|m|\pi} \cdot 2\sqrt{2} = \frac{\sqrt{2}}{\pi |m|}.
+                    </md>
+                    Aus <xref ref="van-der-corput-1921-eq-40" text="custom">(40)</xref> mit
+                    Rücksicht auf <xref ref="van-der-corput-1921-eq-42" text="custom">(42)</xref>
+                    und <xref ref="van-der-corput-1921-eq-38" text="custom">(38)</xref> folgt also,
+                    daß der Ausdruck <xref ref="van-der-corput-1921-eq-39" text="custom">(39)</xref>
+                    höchstens
+                    <md>
+                        <mrow>\amp 5 \cdot \frac{|f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \cdot \frac{\sqrt{2}}{\pi} \cdot 2 \sum_{m \leqq t} \frac{1}{\sqrt{m}} + \frac{5}{3} \cdot \frac{t |f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \cdot \frac{\sqrt{2}}{\pi} \cdot 2 \sum_{m \gt t} \frac{1}{m\sqrt{m}}</mrow>
+                        <mrow>\amp + \frac{17}{3} \cdot \frac{1}{\sqrt{\varrho}} \cdot \frac{\sqrt{2}}{\pi} \cdot 2 \sum_{m=1}^{\infty} \frac{1}{m\sqrt{m}} \lt \frac{14\sqrt{t} |f'(\beta) - f'(\alpha)| + 15}{\sqrt{\varrho}}</mrow>
+                    </md>
+                    ist, und wenn <m>|\lambda + \mu f'(\alpha)| \lt f'(\alpha) \lt f'(\beta)</m> ist,
+                    finden wir aus <xref ref="van-der-corput-1921-eq-41" text="custom">(41)</xref>
+                    auf dieselbe Art, daß der Ausdruck
+                    <xref ref="van-der-corput-1921-eq-39" text="custom">(39)</xref> höchstens den
+                    Wert hat
+                    <md>
+                        <mrow>\amp \frac{47}{4} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} \cdot \frac{\sqrt{2}}{\pi} \cdot 2 \sum_{m \leqq t} \frac{1}{\sqrt{m}} + 4 \cdot \frac{t f'(\beta)}{\sqrt{\varrho}} \cdot \frac{\sqrt{2}}{\pi} \cdot 2 \sum_{m \gt t} \frac{1}{m\sqrt{m}} + \frac{27}{2} \cdot \frac{|\lambda|}{\sqrt{\varrho}} \cdot \frac{\sqrt{2}}{\pi} \cdot 2 \sum_{m=1}^{\infty} \frac{1}{m\sqrt{m}}</mrow>
+                        <mrow>\amp + \frac{1}{f'(\alpha) - |\lambda + \mu f'(\alpha)|} \cdot \frac{\sqrt{2}}{\pi} \cdot 2 \sum_{m=1}^{\infty} \frac{1}{m^2}</mrow>
+                        <mrow>\amp \lt 32 \cdot \frac{\sqrt{t} f'(\beta)}{\sqrt{\varrho}} + 35 \cdot \frac{|\lambda|}{\sqrt{\varrho}} + \frac{3}{2} \cdot \frac{1}{f'(\alpha) - |\lambda + \mu f'(\alpha)|}.</mrow>
+                    </md>
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: run-in heading "Erste Anwendung." in bold, statement in italics, followed by "Beweis." -->
+        <corollary xml:id="van-der-corput-1921-erste-anwendung">
+            <title>Erste Anwendung</title>
+            <statement>
+                <p>
+                    Unter den Voraussetzungen
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> und
+                    <xref ref="van-der-corput-1921-voraussetzung-b" text="custom">B</xref> ist
+                    <!-- Original: (43) -->
+                    <md xml:id="van-der-corput-1921-eq-43" number="yes">
+                        \left| \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \right| \lt 31 \cdot \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{45}{\sqrt{\varrho}},
+                    </md>
+                    und wenn außerdem <m>0 \lt f'(\alpha) \lt f'(\beta)</m> ist, ist
+                    <!-- Original: (44) -->
+                    <md xml:id="van-der-corput-1921-eq-44" number="yes">
+                        \left| \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \right| \lt 53 \cdot \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{9}{2} \cdot \frac{1}{f'(\alpha)}.
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Es bezeichne <m>t</m> eine Zahl <m>\gt 1</m>. Falls das betrachtete
+                    <m>\psi(v)</m> nicht abnimmt, wenden wir den vorigen Satz an 1) auf
+                    <em>dieses</em> <m>\psi(v)</m> mit <m>\lambda = \mu = 0</m> und
+                    <m>\frac{1}{t}</m> als obere Grenze des Integrals 2) auf
+                    <m>\varphi(v) - \frac{1}{t}</m> statt <m>\psi(v)</m>, wenn <m>\varphi(v)</m> die
+                    Periode 1, im Intervall <m>0 \leqq v \leqq \frac{1}{t}</m> den Wert 1 und im
+                    Intervall <m>\frac{1}{t} \lt v \lt 1</m> den Wert 0 hat. Falls aber das
+                    betrachtete <m>\psi(v)</m> nicht zunimmt, nehmen wir <m>-\frac{1}{t}</m> statt
+                    <m>\frac{1}{t}</m> als obere Grenze des Integrals und wenden
+                    <xref ref="van-der-corput-1921-satz-5" text="custom">Satz 5</xref> an, indem wir
+                    dabei <m>\psi(v)</m> nicht durch <m>\varphi(v) - \frac{1}{t}</m>, sondern durch
+                    <m>\varphi(-v) - \frac{1}{t}</m> ersetzen. Wir werden beim Beweise weiter
+                    voraussetzen, daß <m>\psi(v)</m> im Intervall <m>0 \lt v \lt 1</m> nicht
+                    abnimmt.
+                </p>
+                <!-- page 69 (PDF 75) -->
+                <p>
+                    Um für <m>0 \leqq y \leqq \frac{1}{t}</m> die Ungleichung
+                    <!-- Original: (45) -->
+                    <md xml:id="van-der-corput-1921-eq-45" number="yes">
+                        \psi(v) \leqq \psi(v + y) + 2\varphi(v + y)
+                    </md>
+                    zu beweisen, genügt es, das Intervall <m>0 \leqq v + y \lt 1</m> zu
+                    betrachten. Wenn <m>0 \leqq v + y \leqq \frac{1}{t}</m> ist, gilt die
+                    Ungleichung wegen <m>\psi(v) \geqq -1</m>, <m>\psi(v + y) \leqq 1</m> und
+                    <m>\varphi(v + y) = 1</m>; wenn <m>\frac{1}{t} \lt v + y \lt 1</m>, also
+                    <m>0 \lt v \leqq v + y \lt 1</m> ist, gilt
+                    <xref ref="van-der-corput-1921-eq-45" text="custom">(45)</xref> wegen
+                    <m>\psi(v) \leqq \psi(v + y)</m> und <m>\varphi(v + y) = 0</m>. Aus
+                    <xref ref="van-der-corput-1921-eq-45" text="custom">(45)</xref> ergibt sich,
+                    mit Rücksicht auf <xref ref="van-der-corput-1921-eq-7" text="custom">(7)</xref>,
+                    <!-- Original: (46), one label for all three lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-46" number="yes">
+                        \begin{aligned}
+                        \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \amp \leqq t \sum_{\alpha \lt n \lt \beta} \int_0^{\frac{1}{t}} \psi(f(n) + y)\, dy + 2t \sum_{\alpha \lt n \lt \beta} \int_0^{\frac{1}{t}} \varphi(f(n) + y)\, dy \\
+                        \amp \leqq t \sum_{\alpha \lt n \lt \beta} \int_0^{\frac{1}{t}} \psi(f(n) + y)\, dy + 2t \sum_{\alpha \lt n \lt \beta} \int_0^{\frac{1}{t}} \left( \varphi(f(n) + y) - \frac{1}{t} \right) dy \\
+                        \amp \phantom{\leqq} + \frac{2 |f'(\beta) - f'(\alpha)|}{t\varrho}.
+                        \end{aligned}
+                    </md>
+                </p>
+
+                <p>
+                    Die erste Behauptung des vorigen Satzes mit <m>\lambda = \mu = 0</m>,
+                    <m>\psi(v) =</m> dem gegenwärtigen <m>\psi(v)</m> bzw.
+                    <m>\psi(v) = \varphi(v) - \frac{1}{t}</m>, angewendet auf
+                    <xref ref="van-der-corput-1921-eq-46" text="custom">(46)</xref>, gibt
+                    <!-- Original: (47), one label for both lines -->
+                    <md xml:id="van-der-corput-1921-eq-47" number="yes">
+                        \begin{aligned}
+                        \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \amp \lt 3 \cdot \frac{14\sqrt{t} |f'(\beta) - f'(\alpha)| + 15}{\sqrt{\varrho}} + 2 \cdot \frac{|f'(\beta) - f'(\alpha)|}{t\varrho} \\
+                        \amp = \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} \left( 42 \sqrt{t} \sqrt[6]{\varrho} + \frac{2}{t \sqrt[3]{\varrho}} \right) + \frac{45}{\sqrt{\varrho}}.
+                        \end{aligned}
+                    </md>
+                    Falls <m>\varrho \geqq \frac{1}{21^2}</m> ist, ist
+                    <xref ref="van-der-corput-1921-eq-43" text="custom">(43)</xref> trivial wegen
+                    <xref ref="van-der-corput-1921-eq-7" text="custom">(7)</xref> und
+                    <m>\sqrt[3]{21^2} \lt 31</m>, und wenn <m>\varrho \lt \frac{1}{21^2}</m> ist,
+                    darf in <xref ref="van-der-corput-1921-eq-47" text="custom">(47)</xref> gesetzt
+                    werden
+                    <md>
+                        t = \frac{1}{\sqrt[3]{21^2} \sqrt[3]{\varrho}}, \qquad \text{also} \qquad 42 \sqrt{t} \sqrt[6]{\varrho} + \frac{2}{t \sqrt[3]{\varrho}} = 4 \sqrt[3]{21^2} \lt 31,
+                    </md>
+                    und dann ist
+                    <md>
+                        \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \lt 31 \cdot \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{45}{\sqrt{\varrho}}.
+                    </md>
+                </p>
+
+                <p>
+                    Diese Ungleichung gilt für jede Funktion <m>\psi(v)</m>, welche der Bedingung
+                    <xref ref="van-der-corput-1921-voraussetzung-b" text="custom">B</xref> genügt,
+                    also auch für die Funktion <m>-\psi(v)</m>, womit
+                    <xref ref="van-der-corput-1921-eq-43" text="custom">(43)</xref> vollständig
+                    bewiesen ist.
+                </p>
+
+                <p>
+                    Die zweite Behauptung von
+                    <xref ref="van-der-corput-1921-satz-5" text="custom">Satz 5</xref> mit
+                    <m>\lambda = \mu = 0</m>, <m>\psi(v) = \psi(v)</m> bzw.
+                    <m>\psi(v) = \varphi(v) - \frac{1}{t}</m>, angewendet auf
+                    <xref ref="van-der-corput-1921-eq-46" text="custom">(46)</xref>, gibt
+                    <!-- page 70 (PDF 76) -->
+                    <!-- Original: (48), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-48" number="yes">
+                        \begin{aligned}
+                        \sum_{\alpha \lt n \lt \beta} \psi(f(n)) \amp \lt 3 \left( \frac{32\sqrt{t} f'(\beta)}{\sqrt{\varrho}} + \frac{3}{2} \cdot \frac{1}{f'(\alpha)} \right) + \frac{2 f'(\beta)}{t\varrho} \\
+                        \amp = \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} \left( 96 \sqrt{t} \sqrt[6]{\varrho} + \frac{2}{t \sqrt[3]{\varrho}} \right) + \frac{9}{2} \cdot \frac{1}{f'(\alpha)}.
+                        \end{aligned}
+                    </md>
+                    Falls <m>\varrho \geqq \frac{1}{48^2}</m> ist, ist
+                    <xref ref="van-der-corput-1921-eq-44" text="custom">(44)</xref> trivial wegen
+                    <m>\sqrt[3]{48^2} \lt 53</m>, und wenn <m>\varrho \lt \frac{1}{48^2}</m> ist,
+                    folgt <xref ref="van-der-corput-1921-eq-44" text="custom">(44)</xref> aus
+                    <xref ref="van-der-corput-1921-eq-48" text="custom">(48)</xref> mit
+                    <m>t = \frac{1}{\sqrt[3]{48^2} \cdot \sqrt[3]{\varrho}}</m> wegen
+                    <md>
+                        96 \sqrt{t} \sqrt[6]{\varrho} + \frac{2}{t \sqrt[3]{\varrho}} = 4 \sqrt[3]{48^2} \lt 53.
+                    </md>
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: run-in heading "Zweite Anwendung." in bold, statement in italics, followed by "Beweis." -->
+        <corollary xml:id="van-der-corput-1921-zweite-anwendung">
+            <title>Zweite Anwendung</title>
+            <statement>
+                <p>
+                    Wenn <m>-\frac{1}{2} \leqq \lambda \leqq \frac{1}{2}</m>,
+                    <m>-\frac{1}{2} \leqq \mu \leqq \frac{1}{2}</m> ist, ist unter den
+                    Voraussetzungen
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> und
+                    <xref ref="van-der-corput-1921-voraussetzung-b" text="custom">B</xref>
+                    <!-- Original: (49) -->
+                    <md xml:id="van-der-corput-1921-eq-49" number="yes">
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \psi(f(n)) \right| \lt 93 \cdot \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{135}{\sqrt{\varrho}},
+                    </md>
+                    und wenn außerdem <m>|\lambda + \mu f'(\alpha)| \lt f'(\alpha) \lt f'(\beta)</m>
+                    ist,
+                    <!-- Original: (50) -->
+                    <md xml:id="van-der-corput-1921-eq-50" number="yes">
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \psi(f(n)) \right| \lt 159 \cdot \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + 35 \cdot \frac{|\lambda|}{\sqrt{\varrho}} + \frac{14}{f'(\alpha) - |\lambda + \mu f'(\alpha)|}.
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Ohne Beschränkung der Allgemeinheit können wir <m>\psi(v)</m> im Intervall
+                    <m>0 \lt v \lt 1</m> nicht-abnehmend voraussetzen, da <m>\psi(v)</m> durch
+                    <m>-\psi(v)</m> ersetzt werden kann. Es bezeichne <m>t</m> eine Zahl
+                    <m>\gt 1</m>, <m>\varphi(v)</m> eine Funktion mit der Periode 1, welche im
+                    Intervall <m>0 \leqq v \leqq \frac{1}{t}</m> den Wert 1, im Intervall
+                    <m>\frac{1}{t} \lt v \lt 1</m> den Wert 0 hat. Um zu beweisen, daß für
+                    <m>0 \leqq y \leqq \frac{1}{t}</m>
+                    <!-- Original: (51) -->
+                    <md xml:id="van-der-corput-1921-eq-51" number="yes">
+                        |\psi(v + y) - \psi(v)| \leqq \psi(v + y) - \psi(v) + 4\varphi(v + y)
+                    </md>
+                    ist, genügt es, die Strecke <m>0 \leqq v + y \lt 1</m> zu betrachten. Wenn
+                    <m>0 \leqq v + y \leqq \frac{1}{t}</m> ist, gilt
+                    <xref ref="van-der-corput-1921-eq-51" text="custom">(51)</xref> wegen
+                    <m>|\psi| \leqq 1</m> und <m>\varphi(v + y) = 1</m>, und wenn
+                    <m>\frac{1}{t} \lt v + y \lt 1</m>, also <m>0 \lt v \leqq v + y \lt 1</m> ist,
+                    gilt <xref ref="van-der-corput-1921-eq-51" text="custom">(51)</xref> wegen
+                    <m>\psi(v) \leqq \psi(v + y)</m> und <m>\varphi(v + y) = 0</m>. Es ist
+                    <!-- Original: (52), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-52" number="yes">
+                        \begin{aligned}
+                        \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \psi(f(n)) = \amp\ t \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \int_0^{\frac{1}{t}} \psi(f(n) + y)\, dy \\
+                        \amp - t \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \int_0^{\frac{1}{t}} \bigl( \psi(f(n) + y) - \psi(f(n)) \bigr)\, dy
+                        \end{aligned}
+                    </md>
+                    und das letzte Glied hat nach
+                    <xref ref="van-der-corput-1921-eq-51" text="custom">(51)</xref>, mit
+                    Rücksicht auf <xref ref="van-der-corput-1921-eq-7" text="custom">(7)</xref>,
+                    höchstens den absoluten Wert
+                    <!-- page 71 (PDF 77) -->
+                    <!-- Original: (53), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-53" number="yes">
+                        \begin{aligned}
+                        \amp t \sum_{\alpha \lt n \lt \beta} \int_0^{\frac{1}{t}} |\psi(f(n) + y) - \psi(f(n))|\, dy \leqq t \sum_{\alpha \lt n \lt \beta} \int_0^{\frac{1}{t}} \psi(f(n) + y)\, dy \\
+                        \amp - \sum_{\alpha \lt n \lt \beta} \psi(f(n)) + 4t \sum_{\alpha \lt n \lt \beta} \int_0^{\frac{1}{t}} \left( \varphi(f(n) + y) - \frac{1}{t} \right) dy + \frac{4 |f'(\beta) - f'(\alpha)|}{t\varrho}
+                        \end{aligned}
+                    </md>
+                </p>
+
+                <p>
+                    Aus <xref ref="van-der-corput-1921-eq-52" text="custom">(52)</xref> und
+                    <xref ref="van-der-corput-1921-eq-53" text="custom">(53)</xref> folgt, wenn auf
+                    die verschiedenen Glieder bzw.
+                    <xref ref="van-der-corput-1921-satz-5" text="custom">Satz 5</xref>,
+                    <xref ref="van-der-corput-1921-satz-5" text="custom">Satz 5</xref> mit
+                    <m>\lambda = \mu = 0</m>, die vorige Anwendung und schließlich
+                    <xref ref="van-der-corput-1921-satz-5" text="custom">Satz 5</xref> mit
+                    <m>\lambda = \mu = 0</m> und <m>\varphi(v) - \frac{1}{t}</m> statt
+                    <m>\psi(v)</m> angewendet wird, daß die linke Seite von
+                    <xref ref="van-der-corput-1921-eq-49" text="custom">(49)</xref> kleiner ist als
+                    <md>
+                        <mrow>\amp 2 \cdot \frac{14\sqrt{t} |f'(\beta) - f'(\alpha)| + 15}{\sqrt{\varrho}} + \left( 31 \cdot \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{45}{\sqrt{\varrho}} \right)</mrow>
+                        <mrow>\amp + 4 \cdot \frac{14\sqrt{t} |f'(\beta) - f'(\alpha)| + 15}{\sqrt{\varrho}} + 4 \cdot \frac{|f'(\beta) - f'(\alpha)|}{t\varrho}</mrow>
+                        <mrow>\amp = \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} \left( 31 + 84 \sqrt{t} \sqrt[6]{\varrho} + \frac{4}{t \sqrt[3]{\varrho}} \right) + \frac{135}{\sqrt{\varrho}},</mrow>
+                    </md>
+                    und daß die linke Seite von
+                    <xref ref="van-der-corput-1921-eq-50" text="custom">(50)</xref> kleiner ist als
+                    <md>
+                        <mrow>\amp \left( 32 \cdot \frac{\sqrt{t} f'(\beta)}{\sqrt{\varrho}} + 35 \cdot \frac{|\lambda|}{\sqrt{\varrho}} + \frac{3}{2} \cdot \frac{1}{f'(\alpha) - |\lambda + \mu f'(\alpha)|} \right) + \left( 32 \cdot \frac{\sqrt{t} f'(\beta)}{\sqrt{\varrho}} + \frac{3}{2} \cdot \frac{1}{f'(\alpha)} \right)</mrow>
+                        <mrow>\amp + \left( 53 \cdot \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{9}{2} \cdot \frac{1}{f'(\alpha)} \right) + 4 \left( 32 \cdot \frac{\sqrt{t} f'(\beta)}{\sqrt{\varrho}} + \frac{3}{2} \cdot \frac{1}{f'(\alpha)} \right) + 4 \cdot \frac{f'(\beta)}{t\varrho}</mrow>
+                        <mrow>\amp \lt \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} \left( 53 + 192 \sqrt{t} \sqrt[6]{\varrho} + \frac{4}{t \sqrt[3]{\varrho}} \right) + 35 \cdot \frac{|\lambda|}{\sqrt{\varrho}} + \frac{14}{f'(\alpha) - |\lambda + \mu f'(\alpha)|}.</mrow>
+                    </md>
+                    Hieraus folgen aber unsere beiden Behauptungen; denn diese sind trivial, falls
+                    <m>\varrho \geqq \frac{1}{21^2}</m> bzw. <m>\geqq \frac{1}{48^2}</m> ist, und sonst
+                    kann man <m>t = \frac{1}{\sqrt[3]{21^2} \sqrt[3]{\varrho}}</m> bzw.
+                    <m>t = \frac{1}{\sqrt[3]{48^2} \sqrt[3]{\varrho}}</m> setzen, also
+                    <md>
+                        <mrow>31 + 84 \sqrt{t} \sqrt[6]{\varrho} + \frac{4}{t \sqrt[3]{\varrho}} \amp = 31 + 8 \sqrt[3]{21^2} \lt 93</mrow>
+                        <mrow>\text{bzw.} \quad 53 + 192 \sqrt{t} \sqrt[6]{\varrho} + \frac{4}{t \sqrt[3]{\varrho}} \amp = 53 + 8 \sqrt[3]{48^2} \lt 159.</mrow>
+                    </md>
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: run-in heading "Dritte Anwendung." in bold, statement in italics, followed by "Beweis." -->
+        <corollary xml:id="van-der-corput-1921-dritte-anwendung">
+            <title>Dritte Anwendung</title>
+            <statement>
+                <p>
+                    Es seien die Voraussetzungen
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref> und
+                    <xref ref="van-der-corput-1921-voraussetzung-b" text="custom">B</xref> erfüllt.
+                    Wenn <m>-\frac{1}{2} \leqq \lambda \leqq \frac{1}{2}</m>,
+                    <m>-\frac{1}{2} \leqq \mu \leqq \frac{1}{2}</m> ist und <m>\lambda</m> und
+                    <m>\mu</m> nicht beide verschwinden, gibt es eine nur von <m>\lambda</m>,
+                    <m>\mu</m> abhängige Konstante <m>c_1</m> mit der Eigenschaft
+                    <md>
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n) - \psi(f(n)))} \right| \lt c_1 \left( \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{1}{\sqrt{\varrho}} \right).
+                    </md>
+                    <!-- page 72 (PDF 78) -->
+                    Wenn <m>-\frac{1}{2} \leqq \mu \leqq \frac{1}{2}</m>, <m>\mu \neq 0</m>,
+                    <m>0 \lt f'(\alpha) \lt f'(\beta)</m> ist, gibt es eine nur von <m>\mu</m>
+                    abhängige Konstante <m>c_2</m> mit der Eigenschaft<fn xml:id="van-der-corput-1921-corrected-4">The original prints <m>e^{2\pi i f(n) - \psi(f(n))}</m>, an apparent misprint. The constant <m>c_2</m> depends on <m>\mu \neq 0</m>, and the proof uses <xref ref="van-der-corput-1921-eq-56" text="custom">(56)</xref>, <xref ref="van-der-corput-1921-eq-57" text="custom">(57)</xref> with <m>\lambda = 0</m>, and <xref ref="van-der-corput-1921-eq-59" text="custom">(59)</xref>, all with <m>e^{2\pi i \mu f(n)}</m>. Part 3 of the proof of Satz 6 applies the result in the form <m>e^{2\pi i \mu (f(n) - \chi(f(n)))}</m>.</fn>
+                    <md>
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\mu f(n) - \psi(f(n)))} \right| \lt c_2 \left( \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{1}{f'(\alpha)} \right).
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Beim Beweis bezeichnen <m>c_3</m>, <m>c_5</m> und <m>c_7</m> geeignet gewählte
+                    Konstanten, welche nur von <m>\lambda</m> und <m>\mu</m>; <m>c_4</m>,
+                    <m>c_6</m> und <m>c_8</m> geeignete Konstanten, welche nur von <m>\mu</m>
+                    abhängen.
+                </p>
+
+                <p>
+                    Es ist
+                    <!-- Original: (55). The page prints no display numbered (54): the numbering goes from (53) on PDF 77 to (55). From here on every label is written by hand. -->
+                    <md xml:id="van-der-corput-1921-eq-55">
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \right| \lt c_3 \left( \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{1}{\sqrt{\varrho}} \right). \tag{55}
+                    </md>
+                    Denn falls <m>\mu = 0</m> ist, ist <m>\lambda \neq 0</m>, also die linke Seite
+                    kleiner als eine nur von <m>\lambda</m> abhängige Konstante; falls dagegen
+                    <m>\mu \neq 0</m> ist, darf
+                    <xref ref="van-der-corput-1921-eq-29" text="custom">(29)</xref> angewendet
+                    werden mit <m>\lambda u + \mu f(u)</m> statt <m>f(u)</m>, und dann wird
+                    <m>\varrho</m> durch <m>|\mu| \varrho</m>, <m>|f'(\beta) - f'(\alpha)|</m> durch
+                    <m>|\mu| \cdot |f'(\beta) - f'(\alpha)|</m><!-- The multiplication sign is printed as a period on the line (PDF 78). --> ersetzt,
+                    so daß die linke Seite von
+                    <xref ref="van-der-corput-1921-eq-55" text="custom">(55)</xref> in diesem Falle
+                    kleiner ist als<!-- "ist als" is partly covered by a white flaw in the scan (PDF 78). -->
+                    <md>
+                        c_3 \frac{|f'(\beta) - f'(\alpha)| + 1}{\sqrt{\varrho}} \leqq c_3 \left( \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{1}{\sqrt{\varrho}} \right).
+                    </md>
+                </p>
+
+                <p>
+                    Wenn dagegen <m>\mu \neq 0</m>, <m>0 \lt f'(\alpha) \lt f'(\beta)</m> ist, darf
+                    <xref ref="van-der-corput-1921-eq-30" text="custom">(30)</xref> mit
+                    <m>|\mu| f(u)</m> statt <m>f(u)</m> angewendet werden, und man findet dann auf
+                    dieselbe Art
+                    <!-- Original: (56) -->
+                    <md xml:id="van-der-corput-1921-eq-56">
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i \mu f(n)} \right| \lt c_4 \left( \frac{f'(\beta)}{\sqrt{\varrho}} + \frac{1}{f'(\alpha)} \right) \leqq c_4 \left( \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{1}{f'(\alpha)} \right). \tag{56}
+                    </md>
+                </p>
+
+                <p>
+                    Nun ist
+                    <!-- Original: (57), one label for all three lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-57">
+                        \begin{aligned}
+                        \amp \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \left( e^{-2\pi i \psi(f(n))} - \int_0^1 e^{-2\pi i \psi(v)}\, dv \right) \right| \\
+                        \amp = \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \sum_{h=1}^{\infty} \frac{(-2\pi i)^h}{h!} \left( \psi^h(f(n)) - \int_0^1 \psi^h(v)\, dv \right) \right| \\
+                        \amp \leqq \sum_{h=1}^{\infty} \frac{(2\pi)^h}{h!} \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \left( \psi^h(f(n)) - \int_0^1 \psi^h(v)\, dv \right) \right|,
+                        \end{aligned} \tag{57}
+                    </md>
+                    vorbehaltlich des sogleich zu erledigenden Beweises für die Konvergenz der
+                    letzten Reihe. Die Funktion
+                    <md>
+                        \psi^h(v) - \int_0^1 \psi^h(v)\, dv
+                    </md>
+                    erfüllt Voraussetzung
+                    <xref ref="van-der-corput-1921-voraussetzung-b" text="custom">B</xref>, wenn
+                    <m>h</m> ungerade ist, und sie ist die Summe von zwei Funktionen, welche der
+                    Voraussetzung <xref ref="van-der-corput-1921-voraussetzung-b" text="custom">B</xref>
+                    genügen, wenn <m>h</m> gerade ist. Nach
+                    <xref ref="van-der-corput-1921-eq-49" text="custom">(49)</xref> ist daher
+                    <!-- page 73 (PDF 79) -->
+                    <md>
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\lambda n + \mu f(n))} \left( \psi^h(f(n)) - \int_0^1 \psi^h(v)\, dv \right) \right| \lt c_5 \left( \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{1}{\sqrt{\varrho}} \right),
+                    </md>
+                    also die rechte Seite von
+                    <xref ref="van-der-corput-1921-eq-57" text="custom">(57)</xref> kleiner als
+                    <!-- Original: (58) -->
+                    <md xml:id="van-der-corput-1921-eq-58">
+                        c_5 \left( \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{1}{\sqrt{\varrho}} \right) \sum_{h=1}^{\infty} \frac{(2\pi)^h}{h!} = c_7 \left( \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{1}{\sqrt{\varrho}} \right). \tag{58}
+                    </md>
+                </p>
+
+                <p>
+                    Nach <xref ref="van-der-corput-1921-eq-50" text="custom">(50)</xref> mit
+                    <m>\lambda = 0</m> ist ferner, <m>0 \lt f'(\alpha) \lt f'(\beta)</m> und
+                    <m>\mu \neq 0</m>, <m>|\mu| \leqq \frac{1}{2}</m> vorausgesetzt,
+                    <!-- Original: (59), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-59">
+                        \begin{aligned}
+                        \amp \sum_{h=1}^{\infty} \frac{(2\pi)^h}{h!} \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i \mu f(n)} \left( \psi^h(f(n)) - \int_0^1 \psi^h(v)\, dv \right) \right| \\
+                        \amp \lt c_6 \left( \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{1}{f'(\alpha)} \right) \sum_{h=1}^{\infty} \frac{(2\pi)^h}{h!} = c_8 \left( \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{1}{f'(\alpha)} \right).
+                        \end{aligned} \tag{59}
+                    </md>
+                    Wegen
+                    <md>
+                        \left| \int_0^1 e^{2\pi i \psi(v)}\, dv \right| \leqq 1
+                    </md>
+                    folgt die erste Behauptung aus
+                    <xref ref="van-der-corput-1921-eq-55" text="custom">(55)</xref>,
+                    <xref ref="van-der-corput-1921-eq-57" text="custom">(57)</xref> und
+                    <xref ref="van-der-corput-1921-eq-58" text="custom">(58)</xref>, die zweite aus
+                    <xref ref="van-der-corput-1921-eq-56" text="custom">(56)</xref>,
+                    <xref ref="van-der-corput-1921-eq-57" text="custom">(57)</xref> mit
+                    <m>\lambda = 0</m> und
+                    <xref ref="van-der-corput-1921-eq-59" text="custom">(59)</xref>.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Original: Hilfssatz 3. (statement in italics) -->
+        <lemma xml:id="van-der-corput-1921-hilfssatz-3">
+            <statement>
+                <p>
+                    Es sei <m>\lambda</m> reell, nicht ganz; es sei Voraussetzung
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref>
+                    erfüllt<!-- Original: footnote 12 --><fn xml:id="van-der-corput-1921-fn-12">Ungleichung <xref ref="van-der-corput-1921-eq-4" text="custom">(4)</xref> braucht hier nicht erfüllt zu sein.</fn>
+                    und es werde für <m>\alpha \leqq u \leqq \beta</m>
+                    <md>
+                        g(u) = \frac{e^{2\pi i \lambda u}}{2i \sin \pi\lambda} \left( f(u) + \frac{i}{2} f'(u) \operatorname{cotg} \pi\lambda \right)
+                    </md>
+                    gesetzt. Dann ist
+                    <md>
+                        \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i \lambda n} f(n) - g(\beta) + g(\alpha) \right| \leqq \frac{|f'(\beta) - f'(\alpha)|}{2 \sin^2 \pi\lambda}.
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Beim Beweise bezeichnen <m>\Theta_1</m>, <m>\Theta_2</m>, <m>\Theta_3</m>,
+                    <m>\Theta_4</m> und <m>\Theta_5</m> geeignet gewählte Zahlen <m>\geqq -1</m> und
+                    <m>\leqq 1</m>. Für jede ganze Zahl <m>n \gt \alpha</m> und <m>\lt \beta</m> ist<fn xml:id="van-der-corput-1921-corrected-5">The original prints <m>\frac{i}{2} \bigl( f'(n) + \Theta_2 ( \ldots ) \operatorname{cotg} \pi\lambda \Bigr)</m>, an apparent misprint. In the definition of <m>g(u)</m> the factor <m>\operatorname{cotg} \pi\lambda</m> multiplies the whole of <m>f'(u)</m>, so the bracket after <m>\frac{i}{2}</m> must close before it, and the large bracket of the first line closes after it.</fn><fn xml:id="van-der-corput-1921-corrected-6">The original prints <m>\frac{i}{2} \bigl( f'(n) + \Theta_4 ( \ldots ) \operatorname{cotg} \pi\lambda \Bigr)</m>, an apparent misprint. As in the formula for <m>g(n + \frac{1}{2})</m>: in <m>g(u)</m> the factor <m>\operatorname{cotg} \pi\lambda</m> multiplies the whole of <m>f'(u)</m>.</fn>
+                    <md>
+                        <mrow>g\left(n + \frac{1}{2}\right) = \amp \frac{e^{2\pi i \lambda (n + \frac{1}{2})}}{2i \sin \pi\lambda} \Bigl( f(n) + \frac{1}{2} f'(n) + \frac{1}{2} \Theta_1 \bigl( f'\bigl(n + \tfrac{1}{2}\bigr) - f'(n) \bigr)</mrow>
+                        <mrow>\amp + \frac{i}{2} \bigl( f'(n) + \Theta_2 \bigl( f'\bigl(n + \tfrac{1}{2}\bigr) - f'(n) \bigr) \bigr) \operatorname{cotg} \pi\lambda \Bigr),</mrow>
+                        <mrow>g\left(n - \frac{1}{2}\right) = \amp \frac{e^{2\pi i \lambda (n - \frac{1}{2})}}{2i \sin \pi\lambda} \Bigl( f(n) - \frac{1}{2} f'(n) + \frac{1}{2} \Theta_3 \bigl( f'(n) - f'\bigl(n - \tfrac{1}{2}\bigr) \bigr)</mrow>
+                        <mrow>\amp + \frac{i}{2} \bigl( f'(n) + \Theta_4 \bigl( f'(n) - f'\bigl(n - \tfrac{1}{2}\bigr) \bigr) \bigr) \operatorname{cotg} \pi\lambda \Bigr)</mrow>
+                    </md>
+                    <!-- page 74 (PDF 80) -->
+                    also
+                    <md>
+                        <mrow>\amp g\left(n + \frac{1}{2}\right) - g\left(n - \frac{1}{2}\right) - e^{2\pi i \lambda n} f(n)</mrow>
+                        <mrow>\amp \qquad = \frac{e^{2\pi i \lambda n} f'(n)}{4i \sin \pi\lambda} \left( e^{\pi i \lambda} + i e^{\pi i \lambda} \operatorname{cotg} \pi\lambda + e^{-\pi i \lambda} - i e^{-\pi i \lambda} \operatorname{cotg} \pi\lambda \right)</mrow>
+                        <mrow>\amp \qquad + \Theta_5 \frac{f'(n + \frac{1}{2}) - f'(n - \frac{1}{2})}{2 \sin^2 \pi\lambda} = \Theta_5 \frac{f'(n + \frac{1}{2}) - f'(n - \frac{1}{2})}{2 \sin^2 \pi\lambda}</mrow>
+                    </md>
+                    und wegen der Monotonie von <m>f'(u)</m> folgt hieraus die Behauptung durch
+                    Summation über alle ganzen Zahlen <m>n \gt \alpha</m> und <m>\lt \beta</m>.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Satz 6. (statement in italics) -->
+        <theorem xml:id="van-der-corput-1921-satz-6">
+            <statement>
+                <p>
+                    Es sei Voraussetzung
+                    <xref ref="van-der-corput-1921-voraussetzung-a" text="custom">A</xref>
+                    erfüllt; es sei <m>-\frac{1}{2} \leqq \lambda \leqq \frac{1}{2}</m>,
+                    <m>-\frac{1}{2} \leqq \mu \leqq \frac{1}{2}</m>, <m>\gamma - \frac{1}{2}</m>
+                    ganz, und es werde für <m>\alpha \leqq u \leqq \beta</m> im Falle
+                    <m>\lambda \neq 0</m>
+                    <md>
+                        g(u) = \frac{e^{2\pi i \lambda u}}{2i \sin \pi\lambda} \left( f(u) - \gamma + \frac{i}{2} f'(u) \operatorname{cotg} \pi\lambda \right)
+                    </md>
+                    gesetzt. Es sei weiter im Intervall <m>\alpha \leqq u \leqq \beta</m> stets
+                    <m>f(u) \geqq \gamma</m>; es bezeichne <m>G</m> den
+                    Bereich<!-- The r of "Bereich" is damaged in the print (PDF 80). -->
+                    <m>\alpha \leqq u \leqq \beta</m>, <m>\gamma \leqq v \leqq f(u)</m>, und es
+                    werde gesetzt
+                    <md>
+                        A(G) = \sum_G e^{2\pi i (\lambda u + \mu v)},
+                    </md>
+                    erstreckt über die Koordinatenpaare <m>u</m> und <m>v</m> der Gitterpunkte von
+                    <m>G</m>. Endlich sei
+                    <md>
+                        <mrow>T(G) \amp = A(G) - \iint_G du\, dv \amp\amp \text{falls } \lambda = \mu = 0,</mrow>
+                        <mrow>\amp = A(G) - g(\beta) + g(\alpha) \amp\amp \text{falls } \lambda \neq 0,\ \mu = 0,</mrow>
+                        <mrow>\amp = A(G) - \frac{i e^{2\pi i \mu \gamma}}{2 \sin \pi\mu} (\beta - \alpha) \amp\amp \text{falls } \lambda = 0,\ \mu \neq 0,</mrow>
+                        <mrow>\amp = A(G) \amp\amp \text{falls } \lambda \neq 0,\ \mu \neq 0.</mrow>
+                    </md>
+                    Dann gibt es eine nur von <m>\lambda</m> und <m>\mu</m> abhängige Konstante
+                    <m>c_9</m> mit der Eigenschaft
+                    <md>
+                        |T(G)| \lt c_9 \left( \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{1}{\sqrt{\varrho}} \right),
+                    </md>
+                    und wenn außerdem <m>\lambda = 0</m>, <m>0 \lt f'(\alpha) \lt f'(\beta)</m>
+                    ist, gibt es eine nur von <m>\mu</m> abhängige Konstante <m>c_{10}</m> mit der
+                    Eigenschaft
+                    <md>
+                        |T(G)| \lt c_{10} \left( \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{1}{f'(\alpha)} \right).
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Ohne Beschränkung der Allgemeinheit können wir <m>\gamma = \frac{1}{2}</m>
+                    setzen; denn wenn <m>G</m> um eine ganze Strecke <m>w</m> parallel zu der
+                    positiven <m>v</m>-Achse verschoben wird, wird <m>T(G)</m> um
+                    <m>e^{2\pi i \mu w}</m> multipliziert, ändert <m>|T(G)|</m> sich also nicht. Wir
+                    zerlegen den Beweis in vier verschiedene Teile:
+                </p>
+                <!-- page 75 (PDF 81) -->
+                <p>
+                    1. Es sei <m>\lambda = \mu = 0</m>. Dann ist
+                    <md>
+                        A(G) = \sum_{\alpha \lt n \lt \beta} [f(n)] = \sum_{\alpha \lt n \lt \beta} \left( f(n) - \frac{1}{2} \right) - \sum_{\alpha \lt n \lt \beta} \left( f(n) - [f(n)] - \frac{1}{2} \right).
+                    </md>
+                    Nach <xref ref="van-der-corput-1921-eq-12" text="custom">(12)</xref> bzw.
+                    <xref ref="van-der-corput-1921-eq-13" text="custom">(13)</xref> ist das letzte
+                    Glied absolut kleiner als
+                    <md>
+                        5 \cdot \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{6}{\sqrt{\varrho}} \quad \text{bzw.} \quad 9 \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{1}{f'(\alpha)}.
+                    </md>
+                    Ferner ist nach der Eulerschen Summenformel
+                    <md>
+                        <mrow>\sum_{\alpha \lt n \lt \beta} \left( f(n) - \frac{1}{2} \right) - \int_\alpha^\beta \left( f(u) - \frac{1}{2} \right) du \amp = \int_\alpha^\beta \chi(u) f'(u)\, du</mrow>
+                        <mrow>\amp = \int_\alpha^\beta \chi(u) (f'(u) - f'(\alpha))\, du,</mrow>
+                    </md>
+                    wo <m>\chi(u) = u - [u] - \frac{1}{2}</m> gesetzt ist, und der absolute Betrag
+                    des letzten Integrals ist wegen der Monotonie von <m>f'(u) - f'(\alpha)</m> und
+                    wegen
+                    <md>
+                        \left| \int \chi(u)\, du \right| \leqq \frac{1}{8}
+                    </md>
+                    nach dem zweiten Mittelwertsatz höchstens
+                    <m>\frac{1}{8} |f'(\beta) - f'(\alpha)|</m>. Es ist also in diesem Falle
+                    <md>
+                        |T(G)| \lt 6 \left( \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{1}{\sqrt{\varrho}} \right) \quad \text{bzw.} \quad \lt 10 \left( \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{1}{f'(\alpha)} \right).
+                    </md>
+                </p>
+
+                <p>
+                    2. Es sei <m>\lambda \neq 0</m>, <m>\mu = 0</m>. Dann ist
+                    <md>
+                        <mrow>A(G) = \sum_{\alpha \lt n \lt \beta} e^{2\pi i \lambda n} [f(n)] \amp = \sum_{\alpha \lt n \lt \beta} e^{2\pi i \lambda n} \left( f(n) - \frac{1}{2} \right)</mrow>
+                        <mrow>\amp - \sum_{\alpha \lt n \lt \beta} e^{2\pi i \lambda n} \left( f(n) - [f(n)] - \frac{1}{2} \right).</mrow>
+                    </md>
+                    Auf das letzte Glied ist
+                    <xref ref="van-der-corput-1921-eq-49" text="custom">(49)</xref> mit
+                    <m>\mu = 0</m>, auf das vorletzte der vorige
+                    <xref ref="van-der-corput-1921-hilfssatz-3" text="custom">Hilfssatz</xref> mit
+                    <m>f(u) - \frac{1}{2}</m> statt <m>f(u)</m> anwendbar, so daß
+                    <md>
+                        |T(G)| \lt \frac{|f'(\beta) - f'(\alpha)|}{2 \sin^2 \pi\lambda} + 93 \frac{|f'(\beta) - f'(\alpha)|}{\sqrt[3]{\varrho^2}} + \frac{135}{\sqrt{\varrho}}
+                    </md>
+                    ist.
+                </p>
+
+                <p>
+                    3. Es sei <m>\lambda = 0</m>, <m>\mu \neq 0</m>. Dann folgt die Behauptung aus
+                    <md>
+                        A(G) = \sum_{\alpha \lt u \lt \beta} \sum_{v=1}^{[f(u)]} e^{2\pi i \mu v} = \frac{i e^{\pi i \mu}}{2 \sin \pi\mu} (\beta - \alpha) + \frac{1}{2i \sin \pi\mu} \sum_{\alpha \lt n \lt \beta} e^{2\pi i \mu (f(n) - \chi(f(n)))},
+                    </md>
+                    da auf das Schlußglied die Ergebnisse der
+                    <xref ref="van-der-corput-1921-dritte-anwendung" text="custom">dritten Anwendung</xref>
+                    des vorigen Satzes mit <m>\mu \chi(v) = \mu (v - [v] - \frac{1}{2})</m> statt
+                    <m>\psi(v)</m> anzuwenden ist.
+                </p>
+                <!-- page 76 (PDF 82) -->
+                <p>
+                    4. Es sei <m>\lambda \neq 0</m>, <m>\mu \neq 0</m>. Dieselbe Beweisanordnung wie
+                    in 3, aber statt <m>\frac{i e^{\pi i \mu}}{2 \sin \pi\mu} (\beta - \alpha)</m>
+                    bekommen wir jetzt das Glied
+                    <md>
+                        \frac{i e^{\pi i \mu}}{2 \sin \pi\mu} \sum_{\alpha \lt n \lt \beta} e^{2\pi i \lambda n},
+                    </md>
+                    dessen absoluter Betrag
+                    <m>\leqq \frac{1}{2 |\sin \pi\lambda \sin \pi\mu|}</m> ist.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: run-in heading "Anwendung." in bold, statement in italics, followed by "Beweis." -->
+        <corollary xml:id="van-der-corput-1921-anwendung-satz-6">
+            <title>Anwendung</title>
+            <statement>
+                <p>
+                    Es sei <m>\lambda</m>, <m>\mu</m>, <m>p</m> und <m>q</m> reell, <m>\lambda</m>
+                    und <m>\mu</m> nicht ganz, <m>f \gt 0</m>, <m>h \gt 0</m>,
+                    <m>h \gt fq - hp \gt -f</m>. Dann konvergiert die das Produkt
+                    <md>
+                        \sum_{m=1}^{\infty} \frac{e^{2\pi i \lambda m}}{m^{fs - p}} \sum_{n=1}^{\infty} \frac{e^{2\pi i \mu n}}{n^{hs - q}}
+                    </md>
+                    darstellende Dirichletsche Reihe für
+                    <m>\Re(s) \gt \operatorname{Max}\left( \frac{1 + 2p + q}{2f + h}, \frac{1 + p + 2q}{f + 2h} \right)</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Ohne Beschränkung der Allgemeinheit können wir
+                    <m>-\frac{1}{2} \leqq \lambda \leqq \frac{1}{2}</m>,
+                    <m>-\frac{1}{2} \leqq \mu \leqq \frac{1}{2}</m> (also <m>\lambda \neq 0</m>,
+                    <m>\mu \neq 0</m>), <m>p \geqq 0</m> und <m>q \geqq 0</m> voraussetzen; denn der
+                    Satz ändert sich nicht, wenn man <m>\lambda</m> und <m>\mu</m> um eine ganze
+                    Zahl vermehrt und <m>s, p, q</m> bzw. durch <m>s + s_0</m>,
+                    <m>p + f s_0</m>, <m>q + h s_0</m> ersetzt, wo <m>s_0</m> eine beliebige reelle
+                    Zahl bezeichnet. Bekanntlich genügt es zu beweisen
+                    <!-- Original: (60) -->
+                    <md xml:id="van-der-corput-1921-eq-60">
+                        \sum_G = \sum_G e^{2\pi i (\lambda u + \mu v)} u^p v^q = O(y) \tag{60}
+                    </md>
+                    <!-- The footnote mark 13) stands inside display (60), after O(y) and before the comma; it is placed after the display here. -->
+                    <!-- Original: footnote 13 --><fn xml:id="van-der-corput-1921-fn-13">In diesem Beweis bezieht sich das Zeichen <m>O</m> auf <m>x</m>; die Abschätzungen sind zwar gleichmäßig in den Zahlen, welche beim Beweis eingeführt werden (<m>y, \tau, t, \nu, n</m>), jedoch nicht in <m>\lambda</m>, <m>\mu</m>, <m>p</m>, <m>q</m>, <m>f</m> und <m>h</m>.</fn>,
+                    wo die Summe <m>\sum_G</m> ausgedehnt wird über die Koordinatenpaare <m>u</m>
+                    und <m>v</m> der Gitterpunkte des in
+                    <xref ref="van-der-corput-1921-figure-1" text="custom">Figur 1</xref>
+                    gezeichneten Bereiches
+                    <md>
+                        G \ldots \frac{1}{2} \leqq u, \qquad \frac{1}{2} \leqq v, \qquad u^f v^h \leqq x,
+                    </md>
+                    und wo <m>y</m> den Wert <m>x^{\frac{1 + 2p + q}{2f + h}}</m>,
+                    <m>x^{\frac{1 + 2p + q}{2f + h}} \log x = x^{\frac{1 + p + 2q}{f + 2h}} \log x</m>
+                    oder <m>x^{\frac{1 + p + 2q}{f + 2h}}</m> hat, je nachdem
+                    <m>\frac{1 + 2p + q}{2f + h} \gt</m>, <m>=</m> oder
+                    <m>\lt \frac{1 + p + 2q}{f + 2h}</m> ist.
+                </p>
+
+                <p>
+                    Für hinreichend großes <m>x</m> wird <m>G</m> durch die Geraden
+                    <m>u = \left[ x^{\frac{1}{f + h}} \right] - \frac{1}{2}</m> und
+                    <m>v = \left[ x^{\frac{1}{f + h}} \right] - \frac{1}{2}</m> zerlegt in die vier in
+                    <xref ref="van-der-corput-1921-figure-1" text="custom">Figur 1</xref>
+                    gezeichneten Teilbereiche <m>G'</m>, <m>G''</m>, <m>G'''</m>,
+                    <m>G^{IV}</m>. Wegen <m>\lambda \neq 0</m>, <m>\mu \neq 0</m>, <m>p \geqq 0</m>,
+                    <m>q \geqq 0</m> und
+                    <!-- Original: (61) -->
+                    <md xml:id="van-der-corput-1921-eq-61">
+                        \frac{1 + p + 2q}{f + 2h} - \frac{p + q}{f + h} = \frac{f + h + fq - hp}{(f + 2h)(f + h)} \gt 0 \tag{61}
+                    </md>
+                    <!-- page 77 (PDF 83) -->
+                    ist
+                    <!-- Original: (62) -->
+                    <md xml:id="van-der-corput-1921-eq-62">
+                        \sum_{G'} = \sum_{u=1}^{\left[ x^{\frac{1}{f + h}} \right] - 1} e^{2\pi i \lambda u} u^p \sum_{v=1}^{\left[ x^{\frac{1}{f + h}} \right] - 1} e^{2\pi i \mu v} v^q = O\left( x^{\frac{p + q}{f + h}} \right) = O(y). \tag{62}
+                    </md>
+                    <m>G''</m> enthält eine beschränkte Anzahl von Gitterpunkten und zwar mit
+                    Koordinaten <m>O\left( x^{\frac{1}{f + h}} \right)</m>, so daß nach
+                    <xref ref="van-der-corput-1921-eq-61" text="custom">(61)</xref> auch
+                    <!-- Original: (63) -->
+                    <md xml:id="van-der-corput-1921-eq-63">
+                        \sum_{G''} = O(y) \tag{63}
+                    </md>
+                    ist. Es genügt jetzt die erste der zwei Abschätzungen
+                    <!-- Original: (64) -->
+                    <md xml:id="van-der-corput-1921-eq-64">
+                        \sum_{G'''} = O(y), \qquad \sum_{G^{IV}} = O(y) \tag{64}
+                    </md>
+                    zu beweisen; denn die zweite ergibt sich aus der ersten durch Vertauschung von
+                    <m>u</m> und <m>v</m>, <m>\lambda</m> und <m>\mu</m>, <m>p</m> und <m>q</m>,
+                    <m>f</m> und <m>h</m>, und
+                    <xref ref="van-der-corput-1921-eq-60" text="custom">(60)</xref> folgt dann aus
+                    <xref ref="van-der-corput-1921-eq-62" text="custom">(62)</xref>,
+                    <xref ref="van-der-corput-1921-eq-63" text="custom">(63)</xref> und
+                    <xref ref="van-der-corput-1921-eq-64" text="custom">(64)</xref>.
+                </p>
+
+                <!-- Original: Fig. 1 and Fig. 2, set side by side with no caption beyond the label (PDF 83) -->
+                <figure xml:id="van-der-corput-1921-figure-1">
+                    <caption/>
+                    <image source="van-der-corput-1921-figure-1" width="40%">
+                        <description><p>
+                            A pair of axes at right angles, and a decreasing curve that falls
+                            steeply from high up near the vertical axis and flattens out towards
+                            the horizontal axis, which it approaches at the right. Inside the
+                            region between the curve and the axes, a horizontal and a vertical
+                            line cut off four parts: G' in the lower left corner, G'' a small
+                            piece touching the curve in the middle, G''' the tall strip along the
+                            vertical axis above G', and G-IV the long strip along the
+                            horizontal axis to the right of G'.
+                        </p></description>
+                    </image>
+                </figure>
+
+                <figure xml:id="van-der-corput-1921-figure-2">
+                    <caption/>
+                    <image source="van-der-corput-1921-figure-2" width="45%">
+                        <description><p>
+                            The region BCDE: B at the lower left and C at the lower right on a
+                            horizontal base, E high above B, D a little above C, and a decreasing
+                            curve from E down to D. On the base between B and C lie, from right to
+                            left, the points P_1, P_2, ..., P_t, and vertical lines through them
+                            meet the curve at Q_1, Q_2, ..., Q_t. Between consecutive verticals,
+                            horizontal lines cut off rectangles R_2, ..., R_t below and leave the
+                            curved pieces G_2, ..., G_t above them; the part between P_1 and C,
+                            under the arc Q_1 D, is G_1.
+                        </p></description>
+                    </image>
+                </figure>
+
+                <p>
+                    Es sei also <m>G'''</m> der in
+                    <xref ref="van-der-corput-1921-figure-2" text="custom">Figur 2</xref>
+                    gezeichnete Bereich <m>BCDE</m>, so daß die Abszisse von <m>C</m> den Wert
+                    <m>\left[ x^{\frac{1}{f + h}} \right] - \frac{1}{2}</m>, die von <m>B</m> den Wert
+                    <m>\frac{1}{2}</m> hat. Wir betrachten auf <m>BC</m> die Punkte <m>P_\tau</m>
+                    (<m>1 \leqq \tau \leqq t</m>) mit Abszisse
+                    <m>\left[ 2^{-\tau} x^{\frac{1}{f + h}} \right] - \frac{1}{2}</m>, wo <m>t</m>
+                    die durch die Ungleichungen
+                    <!-- Original: (65) -->
+                    <md xml:id="van-der-corput-1921-eq-65">
+                        x^{\frac{1}{f + 2h}} \leqq 2^{-t} x^{\frac{1}{f + h}} \lt 2 x^{\frac{1}{f + 2h}} \tag{65}
+                    </md>
+                    eindeutig bestimmte ganze Zahl bezeichnet; für hinreichend großes <m>x</m> ist
+                    <m>t \gt 0</m> und die Lage der Punkte <m>P_\tau</m> wie in
+                    <xref ref="van-der-corput-1921-figure-2" text="custom">Figur 2</xref>
+                    angegeben. Es sei <m>Q_\tau</m> (<m>1 \leqq \tau \leqq t</m>) mit Koordinaten
+                    <m>u_\tau</m>, <m>v_\tau</m> der Schnittpunkt der Kurve <m>DE</m> mit der
+                    Geraden, welche durch <m>P_\tau</m> parallel zur <m>v</m>-Achse gezogen ist, und
+                    es mögen <m>u_0</m>, <m>v_0</m> die Koordinaten von <m>D</m>, sowie
+                    <m>u_B</m>, <m>v_B</m> die Koordinaten von <m>B</m> bezeichnen. Wegen
+                    <!-- page 78 (PDF 84) -->
+                    <md>
+                        \frac{hp - fq}{h} \gt -1, \qquad u_t \lt 2 x^{\frac{1}{f + 2h}}
+                    </md>
+                    und
+                    <md>
+                        \frac{q}{h} + \frac{hp - fq + h}{h} \cdot \frac{1}{f + 2h} = \frac{1 + p + 2q}{f + 2h}
+                    </md>
+                    ist
+                    <!-- Original: (66), one label for both lines, set beside a brace -->
+                    <md xml:id="van-der-corput-1921-eq-66">
+                        \begin{aligned}
+                        \sum_{BP_tQ_tE} \amp = \sum_{u=1}^{u_t - \frac{1}{2}} e^{2\pi i \lambda u} u^p \sum_{v = v_B + \frac{1}{2}}^{\left[ x^{\frac{1}{h}} u^{-\frac{f}{h}} \right]} e^{2\pi i \mu v} v^q = O \sum_{u=1}^{u_t - \frac{1}{2}} u^p x^{\frac{q}{h}} u^{-\frac{fq}{h}} \\
+                        \amp = O\left( x^{\frac{q}{h}} u_t^{\frac{hp - fq + h}{h}} \right) = O\left( x^{\frac{1 + p + 2q}{f + 2h}} \right) = O(y).
+                        \end{aligned} \tag{66}
+                    </md>
+                </p>
+
+                <p>
+                    Jedes der <m>t</m> anderen Teilgebiete von <m>BCDE</m> (vgl.
+                    <xref ref="van-der-corput-1921-figure-2" text="custom">Figur 2</xref>) wird
+                    durch die Gerade <m>v = [v_{\tau - 1}] - \frac{1}{2}</m> zerlegt in ein eventuell
+                    verschwindendes Rechteck <m>R_\tau</m> und ein Gebiet <m>G_\tau</m>
+                    (<m>R_1</m> verschwindet stets). Im Falle <m>2 \leqq \tau \leqq t</m> ist
+                    <!-- Original: (67) -->
+                    <md xml:id="van-der-corput-1921-eq-67">
+                        \sum_{R_\tau} = \sum_{u_\tau \lt u \lt u_{\tau - 1}} e^{2\pi i \lambda u} u^p \sum_{v_B \lt v \lt [v_{\tau - 1}]} e^{2\pi i \mu v} v^q = O(u_\tau^p v_\tau^q) = O(u_\tau^{p + \frac{1}{2}} v_\tau^{q + \frac{1}{2}}). \tag{67}
+                    </md>
+                </p>
+
+                <p>
+                    Falls <m>U_\tau = 2^{-\tau} x^{\frac{1}{f + h}}</m><fn xml:id="van-der-corput-1921-corrected-7">The original prints <m>U_\tau = 2^{-\tau} x^{\frac{1}{f + 2h}}</m>, an apparent misprint. The abscissa of <m>P_\tau</m> is <m>\bigl[ 2^{-\tau} x^{\frac{1}{f + h}} \bigr] - \frac{1}{2}</m>. Later the proof takes <m>U_{t-1} \gt x^{\frac{1}{f + 2h}}</m> from <xref ref="van-der-corput-1921-eq-65" text="custom">(65)</xref>, which holds only with the exponent <m>\frac{1}{f + h}</m>.</fn> und
+                    <m>U_\tau^f V_\tau^h = x</m> (<m>1 \leqq \tau \leqq t</m>) gesetzt wird, bilden
+                    die Zahlen <m>U_\tau^{p + \frac{1}{2}} V_\tau^{q + \frac{1}{2}}</m>
+                    (<m>1 \leqq \tau \leqq t</m>) eine geometrische Reihe, deren Summe
+                    <m>t U_t^{p + \frac{1}{2}} V_t^{q + \frac{1}{2}}</m> oder
+                    <m>O(U_1^{p + \frac{1}{2}} V_1^{q + \frac{1}{2}} + U_t^{p + \frac{1}{2}} V_t^{q + \frac{1}{2}})</m>
+                    ist, je nachdem die Glieder der geometrischen Reihe untereinander gleich sind
+                    oder nicht; im ersten Fall ist
+                    <m>\frac{1 + 2p + q}{2f + h} = \frac{1 + p + 2q}{f + 2h}</m>, und es hat die
+                    Summe der Reihe wegen <m>t = O(\log x)</m> den Wert
+                    <m>O\left( x^{\frac{1 + 2p + q}{2f + h}} \log x \right) = O(y)</m> und im
+                    zweiten Falle ist die Summe
+                    <md>
+                        O\left( x^{\frac{2 + 3p + 3q}{3(f + h)}} + x^{\frac{1 + 2p + q}{2f + h}} \right) = O(y),
+                    </md>
+                    da <m>\frac{2 + 3p + 3q}{3(f + h)}</m> zwischen
+                    <m>\frac{1 + 2p + q}{2f + h}</m> und <m>\frac{1 + p + 2q}{f + 2h}</m> liegt. Es
+                    ist also stets
+                    <!-- Original: (68) -->
+                    <md xml:id="van-der-corput-1921-eq-68">
+                        \sum_{\tau=1}^{t} u_\tau^{p + \frac{1}{2}} v_\tau^{q + \frac{1}{2}} = O \sum_{\tau=1}^{t} U_\tau^{p + \frac{1}{2}} V_\tau^{q + \frac{1}{2}} = O(y). \tag{68}
+                    </md>
+                </p>
+
+                <p>
+                    Um zu beweisen, daß die Behauptung wahr ist, genügt es jetzt zu beweisen
+                    <!-- Original: (69) -->
+                    <md xml:id="van-der-corput-1921-eq-69">
+                        \sum_{G_\tau} = O(u_\tau^{p + \frac{1}{2}} v_\tau^{q + \frac{1}{2}}) \qquad (1 \leqq \tau \leqq t); \tag{69}
+                    </md>
+                    denn <xref ref="van-der-corput-1921-eq-64" text="custom">(64)</xref> folgt dann
+                    aus <xref ref="van-der-corput-1921-eq-66" text="custom">(66)</xref>,
+                    <xref ref="van-der-corput-1921-eq-67" text="custom">(67)</xref>,
+                    <xref ref="van-der-corput-1921-eq-69" text="custom">(69)</xref> und
+                    <xref ref="van-der-corput-1921-eq-68" text="custom">(68)</xref>. Um
+                    <xref ref="van-der-corput-1921-eq-69" text="custom">(69)</xref> abzuleiten,
+                    brauchen wir <xref ref="van-der-corput-1921-satz-6" text="custom">Satz 6</xref>.
+                    Die Strecken <m>u - \frac{1}{2} =</m> ganz zerlegen den in
+                    <xref ref="van-der-corput-1921-figure-3" text="custom">Figur 3</xref>
+                    gezeichneten Bereich <m>G_\tau</m> in die Teilgebiete
+                    <m>H_1, H_2, \ldots, H_n</m>. Auf den Bereich
+                    <m>H_1 + H_2 + \ldots + H_\nu</m> (<m>1 \leqq \nu \leqq n</m>) ist
+                    <xref ref="van-der-corput-1921-satz-6" text="custom">Satz 6</xref> mit
+                    <!-- page 79 (PDF 85) -->
+                    <m>v = f(u) = x^{\frac{1}{h}} u^{-\frac{f}{h}}</m> anwendbar. Wegen
+                    <m>f'(u) = -\frac{f}{h} \cdot \frac{v}{u}</m> darf hierbei in der ersten
+                    Behauptung von
+                    <xref ref="van-der-corput-1921-satz-6" text="custom">Satz 6</xref> der
+                    Ausdruck <m>|f'(\beta) - f'(\alpha)|</m> durch die größere Zahl
+                    <m>\frac{f}{h} \cdot \frac{v_\tau}{u_\tau}</m> ersetzt werden. Wenn
+                    <md>
+                        \varrho = \frac{v_{\tau - 1}}{u_{\tau - 1}^2} \operatorname{Min}\left( \frac{f(f + h)}{h^2}, \frac{1}{2} \right)
+                    </md>
+                    gesetzt wird, ist ferner
+                    <md>
+                        f''(u) = \frac{f(f + h)}{h^2} \cdot \frac{v}{u^2} \geqq \varrho,
+                    </md>
+                    und es ist nach
+                    <xref ref="van-der-corput-1921-eq-65" text="custom">(65)</xref>
+                    <md>
+                        U_{t-1} \gt x^{\frac{1}{f + 2h}}, \qquad V_{t-1} \lt x^{\frac{2}{f + 2h}}, \qquad \frac{V_{t-1}}{U_{t-1}^2} \lt 1,
+                    </md>
+                    so daß
+                    <m>\frac{v_{\tau - 1}}{u_{\tau - 1}^2} \cdot \frac{1}{2} \leqq \frac{v_{t-1}}{2 u_{t-1}^2}</m>,
+                    also auch <m>\varrho</m> bei hinreichend großem <m>x</m> kleiner als 1 ist. Nach
+                    der ersten Behauptung von
+                    <xref ref="van-der-corput-1921-satz-6" text="custom">Satz 6</xref> wird also
+                    <!-- The small exponents (the 2 of u^2 and the outer square under the cube root, the halves in O(u^{1/2} v^{1/2})) are at the limit of the scan's resolution (PDF 85); read so as to agree with the definition of rho above and the factor rho^{2/3} of Satz 6. -->
+                    <md>
+                        A(H_1 + H_2 + \ldots + H_\nu) = O\left( \frac{\frac{v_\tau}{u_\tau}}{\sqrt[3]{\left( \frac{v_{\tau - 1}}{u_{\tau - 1}^2} \right)^2}} \right) = O(u_\tau^{\frac{1}{2}} v_\tau^{\frac{1}{2}}).
+                    </md>
+                </p>
+
+                <figure xml:id="van-der-corput-1921-figure-3">
+                    <!-- Original: Fig. 3, set at the right of the text, no caption beyond the label (PDF 85) -->
+                    <caption/>
+                    <image source="van-der-corput-1921-figure-3" width="40%">
+                        <description><p>
+                            The region G_tau: a horizontal base, a vertical left side, and a
+                            decreasing curve falling from the top of the left side to a short
+                            vertical right side. Vertical lines cut the region into strips,
+                            labelled from the left H_n, H_(n-1), and so on, down to H_2 and H_1 at
+                            the right.
+                        </p></description>
+                    </image>
+                </figure>
+
+                <p>
+                    Hieraus folgt, falls <m>w_\nu</m> die Abszisse
+                    der<!-- The e of "der" is broken in the print (PDF 85). --> Gitterpunkte in
+                    <m>H_\nu</m> bezeichnet,
+                    <md>
+                        <mrow>\amp \sum_{G_\tau} e^{2\pi i (\lambda u + \mu v)} u^p</mrow>
+                        <mrow>\amp = \sum_{\nu=1}^{n} w_\nu^p A(H_\nu) = \sum_{\nu=1}^{n} w_\nu^p (A(H_1 + H_2 + \ldots + H_\nu) - A(H_1 + H_2 + \ldots + H_{\nu - 1}))</mrow>
+                        <mrow>\amp = w_n^p A(H_1 + \ldots + H_n) + \sum_{\nu=1}^{n-1} (w_\nu^p - w_{\nu + 1}^p) A(H_1 + \ldots + H_\nu)</mrow>
+                        <mrow>\amp = w_n^p \cdot O(u_\tau^{\frac{1}{2}} v_\tau^{\frac{1}{2}}) + O(u_\tau^{\frac{1}{2}} v_\tau^{\frac{1}{2}}) \sum_{\nu=1}^{n-1} (w_\nu^p - w_{\nu + 1}^p)</mrow>
+                        <mrow>\amp = w_1^p O(u_\tau^{\frac{1}{2}} v_\tau^{\frac{1}{2}}) = O(u_\tau^{p + \frac{1}{2}} v_\tau^{\frac{1}{2}}).</mrow>
+                    </md>
+                    Mittels der in <m>G_\tau</m> liegenden Strecken <m>v - \frac{1}{2} =</m> ganz
+                    leitet man hieraus auf ähnliche Art (nach Vertauschung von <m>u</m> und
+                    <m>v</m>) <xref ref="van-der-corput-1921-eq-69" text="custom">(69)</xref> ab,
+                    womit die Anwendung vollständig bewiesen ist.
+                </p>
+            </proof>
+        </corollary>
+
+        <!-- Date line as printed, centred at the foot of the article: "(Eingegangen am 17. 12. 1920.)" -->
+        <p>
+            (Eingegangen am 17. 12. 1920.)
+        </p>
+    </section>
+
 </chapter>
