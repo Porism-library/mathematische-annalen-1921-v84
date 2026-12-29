@@ -164,8 +164,8 @@
         Die Gleichungen geben uns einen Fingerzeig, welche Spezialisierung
         <!-- page 231 (PDF 237) -->
         wir in der Darstellungsform <xref ref="muhlendyck-1921-eq-2" text="custom">(2)</xref>
-        einer Somen-<m>M_3</m> vornehmen müssen, damit unser Beweis vereinfacht
-        wird,<!-- As printed: a comma before "Wir", where a full stop is meant. --> Wir setzen
+        einer Somen-<m>M_3</m> vornehmen müssen, damit unser Beweis
+        vereinfacht wird.<fn xml:id="muhlendyck-1921-corrected-1">The original prints <q>wird, Wir</q>, an apparent typo. A new sentence begins with the capitalised <q>Wir</q>.</fn> Wir setzen
         <!-- Original: (10) -->
         <md xml:id="muhlendyck-1921-eq-10" number="yes">
             \left\{\begin{array}{l}
