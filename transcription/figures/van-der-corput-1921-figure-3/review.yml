@@ -1,0 +1,21 @@
+figure: van-der-corput-1921-figure-3
+findings:
+  - kind: place
+    severity: minor
+    where: "the curve between its top end (x = 27..32, y = 483) and the top of the first cut (x = 88, y = 415)"
+    scan_shows: "This piece of the curve is straight, about slope -1.2, like the rest of the boundary. It is a smooth, slightly convex line all along."
+    redraw_shows: "The spline points (27,486),(50,463),(80,425.2) make this piece get steeper going right, so it bows outward (concave). There is a small change of bend at the top of cut 1, which shows as a slight S at the top left in redraw.png. It stays within about a line width of the scan ink (the overlay is black there)."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the curve between the top of cut 5 (x = 352, y = 180) and the top of the right side (x = 420, y = 139)"
+    scan_shows: "The last piece is straight and meets the short right side at a sharp corner."
+    redraw_shows: "The last piece flattens visibly into the corner (the slope goes from about -0.64 to -0.53 through the point (390,155.5)), so the end looks rounded. It is within a line width of the scan."
+    confidence: low
+  - kind: missing
+    severity: minor
+    where: "small round dot at about (81,195), just left of cut 1 and right of the label H_n"
+    scan_shows: "A small round dot sits between H_n and the first cut, at the height of the subscripts. It is most likely a speck in the print: there is a similar speck in the middle unlabelled strip at about (235,240). It could also be a stray period."
+    redraw_shows: "No dot. That is probably right."
+    confidence: low
+summary: "The redraw is faithful. It has the base, a slightly tilted left side, a short right side, the convex falling curve, five cuts meeting the curve at the scan's points, and the labels H_n, H_{n-1}, H_2, H_1 in the right strips. The annotations are correct and complete for the text. Only small differences in the curve's shape at its two ends, and one probable speck, were found."

@@ -1,0 +1,9 @@
+figure: van-der-corput-1921-figure-2
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation ref=\"G1\" under \"pieces\""
+    scan_shows: "G_1 is the region between P_1 and C under the arc Q_1 D; nothing is drawn for it except its label."
+    redraw_shows: "The annotation for G one refers to ref \"G1\", but diagram.xml has no element with at=\"G1\". The tree still shows it (as \"G1 + lab-G1\"), so a listener can reach it, but the ref points at nothing drawn. It may be cleaner to attach the text to lab-G1 alone. Doubtful: this may be harmless."
+    confidence: low
+summary: "The redraw matches the scan closely: the boundary BCDE, the curve, the four verticals, the three horizontal rectangle tops, every crossing and corner, and all fifteen labels with the right subscripts and sides. The annotations are correct and complete against the text. The only point is a doubtful annotation ref that names no drawn element."

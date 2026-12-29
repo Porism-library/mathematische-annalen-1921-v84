@@ -1,0 +1,9 @@
+figure: doetsch-1921-figure-1
+findings:
+  - kind: topology
+    severity: minor
+    where: "point A, near (119, 404.5)"
+    scan_shows: "The smaller circle, the perpendicular and the segment OA all meet in one junction at about (117.5, 403.8)."
+    redraw_shows: "A is 151.4 units from the smaller circle's centre N=(158.8,258.4), but the circle's radius is 149. So A sits about 2.4 units outside the circle's centre line, roughly at the outer edge of its 4-unit stroke. In the overlay A still reads as on the circle. If N is put at the true midpoint of OR, (160.05, 256.9), A falls about 1.5 units away, which tightens the incidence."
+    confidence: low
+summary: "Faithful. Both circles, the three segments from O, the heavy perpendicular through A and R, and the labels O, A, R and J match the scan in place, ends, crossings and relative stroke weight. The annotations follow the text (the line through A and R is the perpendicular to OA at A). The one small item: A sits slightly off the smaller circle's centre line. Separately, and not a fault of the redraw: the transcription's description wrongly calls the line perpendicular to OR at R."

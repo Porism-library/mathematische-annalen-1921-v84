@@ -1,0 +1,15 @@
+figure: bonnesen-1921-figure-3
+findings:
+  - kind: style
+    severity: minor
+    where: "the perpendiculars A1P1 (x = 68), A2P2 (x = 184), A5P5 (x = 748), A6P6 (x = 813)"
+    scan_shows: "These perpendiculars are printed noticeably thinner (greyer) than the polygon and rectangle sides, close to the weight of the arc; A3P3 and A4P4 look heavier, but they are doubled by the nearby rectangle sides A3D3 and A4D4."
+    redraw_shows: "All perpendiculars at thickness 4.5 against 5.5 for the polygon and rectangles, so they are hardly lighter than the sides; side by side they look heavier than in the scan."
+    confidence: low
+  - kind: label
+    severity: minor
+    where: "the small letter inside the triangle A3 C2 P3, near (346, 338)"
+    scan_shows: "A small worn mark that could be a G, a 6 or an epsilon; it cannot be read with certainty from the crop, and the text after the figure is cut off before it would name it."
+    redraw_shows: "An italic G at (348, 336). The annotation says the reading is uncertain, which is right; check it against the next page of the text if that is available."
+    confidence: low
+summary: "Every line, corner, perpendicular, extension (D4D3 to P3, E5E4 to D3D4 at Q, F6F5 to P5) and label of the scan is present and in place, and the incidences hold (P2', P4', P5' on the arc, P points on the tangent sides, B1B2 tangent). The annotations agree with the text. The only doubts are the stroke weight of the perpendiculars and the worn letter read as G."

@@ -1,0 +1,15 @@
+figure: bonnesen-1921-figure-2
+findings:
+  - kind: style
+    severity: minor
+    where: "all strokes (circle, polygon, four rectangles)"
+    scan_shows: "Lines about 3 to 3.5 units thick (e.g. the bottom side of the lower rectangle near x = 150-310 measures roughly 3.5 units)."
+    redraw_shows: "Every stroke at thickness 5, so the redraw looks visibly heavier than the print side by side; the thin rectangles over C D and A B read as more crowded where their sides run alongside the circle."
+    confidence: medium
+  - kind: annotation
+    severity: minor
+    where: "annotation ref=\"rectangles\""
+    scan_shows: "n/a"
+    redraw_shows: "The grouping node 'rectangles' refers to no graphical element (no <group at=\"rectangles\"> wrapping rect-AD, rect-AB, rect-BC, rect-CD), so the group cannot be highlighted as a whole. The tree reads correctly; wrapping the four rectangle polygons in a group with that id would fix it."
+    confidence: low
+summary: "Circle, inscribed quadrilateral with the diameter as one side, and the four outward rectangles all match the scan in position (corners within about 1-2 units), and each rectangle's outer side touches the circle as printed. The annotations correctly describe the figure in the text's terms. The only differences are a heavier stroke than the print and an annotation group with no element behind it."

@@ -1,0 +1,9 @@
+figure: bonnesen-1921-figure-1
+findings:
+  - kind: place
+    severity: minor
+    where: "point F, foot of side E F on the base, near x = 605, y = 33"
+    scan_shows: "The side E F meets the base N M at about x = 609-611 (the centre of the junction blob, just above the label F)."
+    redraw_shows: "F is defined at x = 601, so the foot of E F sits about 8-10 units (about two line widths) left of the scan's junction. The upper part of E F and the point E agree with the scan, so the side is only slightly steeper near its foot."
+    confidence: medium
+summary: "The redraw is faithful. Every line, the incircle, all fourteen labels and every incidence (A, A1, H on L N; C, C1, D on L M; G, F on N M; B on L B1; the circle touching all three sides) match the scan, and the annotation tree is correct and covers what the text uses. The only difference is a slight leftward shift of F on the base."

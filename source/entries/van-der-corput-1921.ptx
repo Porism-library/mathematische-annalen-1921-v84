@@ -1608,7 +1608,8 @@
                 <!-- Original: Fig. 1 and Fig. 2, set side by side with no caption beyond the label (PDF 83) -->
                 <figure xml:id="van-der-corput-1921-figure-1">
                     <caption/>
-                    <image source="van-der-corput-1921-figure-1" width="40%">
+                    <image width="40%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/van-der-corput-1921-figure-1.pdf, which stays beside it. -->
                         <description><p>
                             A pair of axes at right angles, and a decreasing curve that falls
                             steeply from high up near the vertical axis and flattens out towards
@@ -1619,12 +1620,66 @@
                             vertical axis above G', and G-IV the long strip along the
                             horizontal axis to the right of G'.
                         </p></description>
+                        <prefigure xmlns="https://prefigure.org" label="van-der-corput-1921-figure-1-diagram">
+                            <diagram dimensions="(508,496)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,508,496)">
+                                <definition>O=(17.8,26.5)</definition>
+                                <definition>B=(50,59.5)</definition>
+                                <definition>T=(48.4,459)</definition>
+                                <definition>R=(452,58.4)</definition>
+                                <definition>V0=(119.6,59.4)</definition>
+                                <definition>V1=(119.4,191)</definition>
+                                <definition>H0=(49.6,126.2)</definition>
+                                <definition>H1=(181,126.6)</definition>
+
+                                <line at="u-axis" endpoints="(O,(504,27.8))" thickness="4.5"/>
+                                <line at="v-axis" endpoints="(O,(15,478))" thickness="4.5"/>
+
+                                <line at="left-edge" endpoints="(B,T)" thickness="4"/>
+                                <line at="bottom-edge" endpoints="(B,R)" thickness="4"/>
+                                <spline at="curve" stroke="black" thickness="4.5"
+                                  points="(T,(51.5,430),(57.5,390),(63.8,360),(70.5,330),(77.5,300),(85.2,270),(95,240),(107.2,210),V1,(140,163.5),(160,144),H1,(200,117.5),(220,108.5),(250,99.2),(280,91.2),(310,84),(340,76.5),(370,69.8),(400,63.6),(430,60),R)"/>
+
+                                <line at="u-line" endpoints="(V0,V1)" thickness="4"/>
+                                <line at="v-line" endpoints="(H0,H1)" thickness="4"/>
+
+                                <label at="lab-G1" anchor="(83.8,97.5)" alignment="c"><m>G'</m></label>
+                                <label at="lab-G2" anchor="(137.5,143.8)" alignment="c"><m>G''</m></label>
+                                <label at="lab-G3" anchor="(82,199)" alignment="c"><m>G'''</m></label>
+                                <label at="lab-G4" anchor="(175,96)" alignment="c"><m>G^{IV}</m></label>
+                              </coordinates>
+                              <annotations>
+                                <annotation ref="figure" text="Figur 1: the region G, bounded below and on the left by the lines u equals one half and v equals one half and above by the curve u to the f times v to the h equals x, cut by two lines into the parts G prime, G double prime, G triple prime and G four. Four parts.">
+                                  <annotation ref="axes" text="The coordinate axes, at right angles, below and to the left of the region.">
+                                    <annotation ref="u-axis" text="The horizontal axis, unlabelled; u is measured along it."/>
+                                    <annotation ref="v-axis" text="The vertical axis, unlabelled; v is measured along it."/>
+                                  </annotation>
+                                  <annotation ref="region-G" text="The boundary of the region G.">
+                                    <annotation ref="left-edge" text="The vertical line u equals one half, the left side of G, from the bottom side up to the top of the curve."/>
+                                    <annotation ref="bottom-edge" text="The horizontal line v equals one half, the lower side of G, from the left side out to where the curve comes down to it on the right."/>
+                                    <annotation ref="curve" text="The curve u to the f times v to the h equals x, the upper boundary of G. It falls steeply from the top of the left side and flattens out, reaching the lower side at the far right."/>
+                                  </annotation>
+                                  <annotation ref="dividers" text="The two lines that cut G into four parts.">
+                                    <annotation ref="u-line" text="The vertical line u equals the integer part of x to the power one over f plus h, minus one half, from the lower side up to the curve."/>
+                                    <annotation ref="v-line" text="The horizontal line v equals the integer part of x to the power one over f plus h, minus one half, from the left side across to the curve."/>
+                                  </annotation>
+                                  <annotation ref="parts" text="The four parts of G.">
+                                    <annotation ref="part-G1" text="G prime, the rectangle in the lower left corner, below the horizontal line and left of the vertical line."><annotation ref="lab-G1"/></annotation>
+                                    <annotation ref="part-G2" text="G double prime, the small piece above the horizontal line and right of the vertical line, under the curve."><annotation ref="lab-G2"/></annotation>
+                                    <annotation ref="part-G3" text="G triple prime, the tall strip along the left side, above G prime, up to the curve."><annotation ref="lab-G3"/></annotation>
+                                    <annotation ref="part-G4" text="G four, the long strip along the lower side, right of G prime, out to where the curve meets it."><annotation ref="lab-G4"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
 
                 <figure xml:id="van-der-corput-1921-figure-2">
                     <caption/>
-                    <image source="van-der-corput-1921-figure-2" width="45%">
+                    <image width="45%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/van-der-corput-1921-figure-2.pdf, which stays beside it. -->
                         <description><p>
                             The region BCDE: B at the lower left and C at the lower right on a
                             horizontal base, E high above B, D a little above C, and a decreasing
@@ -1635,6 +1690,100 @@
                             curved pieces G_2, ..., G_t above them; the part between P_1 and C,
                             under the arc Q_1 D, is G_1.
                         </p></description>
+                        <prefigure xmlns="https://prefigure.org" label="van-der-corput-1921-figure-2-diagram">
+                            <diagram dimensions="(550,492)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,550,492)">
+                                <definition>B=(48,32.5)</definition>
+                                <definition>C=(501.5,35.5)</definition>
+                                <definition>D=(501.5,70)</definition>
+                                <definition>E=(44.5,449)</definition>
+                                <definition>Pt=(139.3,33.5)</definition>
+                                <definition>Pm=(182.8,34)</definition>
+                                <definition>P2=(249.3,34)</definition>
+                                <definition>P1=(349.6,34.5)</definition>
+                                <definition>Qt=(136.5,332)</definition>
+                                <definition>Qm=(179.5,284)</definition>
+                                <definition>Q2=(246,224.5)</definition>
+                                <definition>Q1=(347.5,150.5)</definition>
+
+                                <line at="BC" endpoints="(B,C)" thickness="5"/>
+                                <line at="BE" endpoints="(B,E)" thickness="5"/>
+                                <line at="CD" endpoints="(C,D)" thickness="5"/>
+                                <spline at="curve" stroke="black" thickness="5"
+                                  points="(E,(60,428),(80,400),(100,373),(120,350),Qt,Qm,(200,265),(220,247),Q2,(270,205),(300,182.5),(330,162),Q1,(380,130),(420,107.5),(460,87),D)"/>
+
+                                <line at="PtQt" endpoints="(Pt,Qt)" thickness="5"/>
+                                <line at="PmQm" endpoints="(Pm,Qm)" thickness="5"/>
+                                <line at="P2Q2" endpoints="(P2,Q2)" thickness="5"/>
+                                <line at="P1Q1" endpoints="(P1,Q1)" thickness="5"/>
+
+                                <line at="top-Rt" endpoints="((137.5,256),(180.5,256))" thickness="5"/>
+                                <line at="top-Rm" endpoints="((180.5,191),(246.5,191))" thickness="5"/>
+                                <line at="top-R2" endpoints="((248,118),(348.5,118))" thickness="5"/>
+
+                                <label at="lab-E" anchor="(37,460)" alignment="c"><m>E</m></label>
+                                <label at="lab-B" anchor="(37,15)" alignment="c"><m>B</m></label>
+                                <label at="lab-C" anchor="(502,15)" alignment="c"><m>C</m></label>
+                                <label at="lab-D" anchor="(506,86)" alignment="c"><m>D</m></label>
+                                <label at="lab-Pt" anchor="(141,13)" alignment="c"><m>P_t</m></label>
+                                <label at="lab-P2" anchor="(251,13)" alignment="c"><m>P_2</m></label>
+                                <label at="lab-P1" anchor="(351,13)" alignment="c"><m>P_1</m></label>
+                                <label at="lab-Qt" anchor="(143,342)" alignment="c"><m>Q_t</m></label>
+                                <label at="lab-Q2" anchor="(253,242)" alignment="c"><m>Q_2</m></label>
+                                <label at="lab-Q1" anchor="(353,160)" alignment="c"><m>Q_1</m></label>
+                                <label at="lab-Gt" anchor="(156,280)" alignment="c"><m>G_t</m></label>
+                                <label at="lab-Rt" anchor="(160,150)" alignment="c"><m>R_t</m></label>
+                                <label at="lab-G2" anchor="(298,147)" alignment="c"><m>G_2</m></label>
+                                <label at="lab-R2" anchor="(307,80)" alignment="c"><m>R_2</m></label>
+                                <label at="lab-G1" anchor="(425,71)" alignment="c"><m>G_1</m></label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="The region B C D E, called G triple prime: a horizontal base B C, a vertical side B E, a short vertical side C D, and a decreasing curve from E down to D. Verticals from points P on the base up to the curve cut it into strips. Three parts.">
+                                  <annotation ref="boundary" text="The boundary of the region B C D E.">
+                                    <annotation ref="BC" text="The base B C, horizontal. B is at abscissa one half, C at abscissa the integer part of x to the power one over f plus h, minus one half. It carries, from right to left, P one, P two and P t.">
+                                      <annotation ref="lab-B"/>
+                                      <annotation ref="lab-C"/>
+                                    </annotation>
+                                    <annotation ref="BE" text="The side B E, vertical, from B up to E at the top of the curve.">
+                                      <annotation ref="lab-E"/>
+                                    </annotation>
+                                    <annotation ref="curve" text="The curve D E, decreasing from E high above B down to D. It carries, from left to right, Q t, Q two and Q one."/>
+                                    <annotation ref="CD" text="The side C D, a short vertical from C up to D, where the curve ends.">
+                                      <annotation ref="lab-D"/>
+                                    </annotation>
+                                  </annotation>
+                                  <annotation ref="verticals" text="The verticals through the points P tau on B C, parallel to the v axis, each meeting the curve D E at Q tau. From right to left.">
+                                    <annotation ref="P1Q1" text="The vertical from P one on B C up to Q one on the curve, the rightmost.">
+                                      <annotation ref="lab-P1"/>
+                                      <annotation ref="lab-Q1"/>
+                                    </annotation>
+                                    <annotation ref="P2Q2" text="The vertical from P two on B C up to Q two on the curve.">
+                                      <annotation ref="lab-P2"/>
+                                      <annotation ref="lab-Q2"/>
+                                    </annotation>
+                                    <annotation ref="PmQm" text="An unlettered vertical between P two and P t, from B C up to the curve, standing for the verticals in between."/>
+                                    <annotation ref="PtQt" text="The vertical from P t on B C up to Q t on the curve, the leftmost.">
+                                      <annotation ref="lab-Pt"/>
+                                      <annotation ref="lab-Qt"/>
+                                    </annotation>
+                                  </annotation>
+                                  <annotation ref="pieces" text="The pieces of the region between the verticals: G one at the right, then in each strip a rectangle R below a horizontal line and a curved piece G above it.">
+                                    <annotation ref="G1" text="G one, the part between P one and C, under the arc from Q one to D."><annotation ref="lab-G1"/></annotation>
+                                    <annotation ref="top-R2" text="The horizontal line across the strip from P two to P one, somewhat below Q one as drawn. Below it is the rectangle R two, above it the curved piece G two.">
+                                      <annotation ref="lab-R2"/>
+                                      <annotation ref="lab-G2"/>
+                                    </annotation>
+                                    <annotation ref="top-Rm" text="The horizontal line across the unlettered strip left of P two, somewhat below the curve; no letters in it."/>
+                                    <annotation ref="top-Rt" text="The horizontal line across the strip right of P t, a little below the curve. Below it is the rectangle R t, above it the small curved piece G t under Q t.">
+                                      <annotation ref="lab-Rt"/>
+                                      <annotation ref="lab-Gt"/>
+                                    </annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
 
@@ -1766,7 +1915,8 @@
                 <figure xml:id="van-der-corput-1921-figure-3">
                     <!-- Original: Fig. 3, set at the right of the text, no caption beyond the label (PDF 85) -->
                     <caption/>
-                    <image source="van-der-corput-1921-figure-3" width="40%">
+                    <image width="40%">
+                        <!-- Redrawn in PreFigure from the scan's crop, assets/van-der-corput-1921-figure-3.pdf, which stays beside it. -->
                         <description><p>
                             The region G_tau: a horizontal base, a vertical left side, and a
                             decreasing curve falling from the top of the left side to a short
@@ -1774,6 +1924,67 @@
                             labelled from the left H_n, H_(n-1), and so on, down to H_2 and H_1 at
                             the right.
                         </p></description>
+                        <prefigure xmlns="https://prefigure.org" label="van-der-corput-1921-figure-3-diagram">
+                            <diagram dimensions="(521,483)" margins="(0,0,0,0)">
+                              <coordinates bbox="(0,0,521,483)">
+                                <definition>A=(25.5,85.2)</definition>
+                                <definition>B=(420.2,85.2)</definition>
+                                <definition>T=(21,483)</definition>
+                                <definition>C=(420,139.5)</definition>
+                                <definition>K1=(93.2,85.2)</definition>
+                                <definition>K1t=(87.6,415.5)</definition>
+                                <definition>K2=(158.2,85.2)</definition>
+                                <definition>K2t=(155.4,341)</definition>
+                                <definition>K3=(223,85.2)</definition>
+                                <definition>K3t=(219.4,280)</definition>
+                                <definition>K4=(288.4,85.2)</definition>
+                                <definition>K4t=(286.4,225.5)</definition>
+                                <definition>K5=(353.2,85.2)</definition>
+                                <definition>K5t=(351.9,180.5)</definition>
+
+                                <line at="base" endpoints="((22.5,85.2),(423,85.2))" thickness="5.5"/>
+                                <line at="left-side" endpoints="(A,T)" thickness="5.5"/>
+                                <line at="right-side" endpoints="(B,C)" thickness="5.5"/>
+                                <spline at="curve" stroke="black" thickness="5.5"
+                                  points="((27,486),(50,463),(80,425.2),K1t,(120,379.2),K2t,(180,316.5),K3t,(250,254.5),K4t,(310,208.8),K5t,(390,155.5),C)"/>
+
+                                <line at="cut-1" endpoints="(K1,K1t)" thickness="5.5"/>
+                                <line at="cut-2" endpoints="(K2,K2t)" thickness="5.5"/>
+                                <line at="cut-3" endpoints="(K3,K3t)" thickness="5.5"/>
+                                <line at="cut-4" endpoints="(K4,K4t)" thickness="5.5"/>
+                                <line at="cut-5" endpoints="(K5,K5t)" thickness="5.5"/>
+
+                                <label at="lab-Hn" anchor="(54,210)" alignment="c"><m>H_n</m></label>
+                                <label at="lab-Hn1" anchor="(126,192)" alignment="c"><m>H_{n-1}</m></label>
+                                <label at="lab-H2" anchor="(319,141)" alignment="c"><m>H_2</m></label>
+                                <label at="lab-H1" anchor="(386,123)" alignment="c"><m>H_1</m></label>
+                              </coordinates>
+
+                              <annotations>
+                                <annotation ref="figure" text="Figur 3: der Bereich G tau, unten von einer waagerechten Grundlinie, links von einer senkrechten Seite und oben von einer fallenden Kurve begrenzt, rechts von einer kurzen senkrechten Seite. Senkrechte Strecken zerlegen ihn in Streifen H n bis H eins. Drei Teile.">
+                                  <annotation ref="boundary" text="Der Rand des Bereichs G tau.">
+                                    <annotation ref="base" text="Die waagerechte Grundlinie, über die ganze Breite."/>
+                                    <annotation ref="left-side" text="Die linke Seite, senkrecht und die höchste; an ihrem oberen Ende beginnt die Kurve."/>
+                                    <annotation ref="curve" text="Die fallende Kurve v gleich f von u, von links oben nach rechts unten, konvex, nach rechts flacher werdend wie gezeichnet."/>
+                                    <annotation ref="right-side" text="Die rechte Seite, eine kurze senkrechte Strecke von der Grundlinie bis zum Ende der Kurve."/>
+                                  </annotation>
+                                  <annotation ref="cuts" text="Fünf senkrechte Strecken u minus ein halb gleich ganz, von der Grundlinie bis zur Kurve, nach rechts immer kürzer.">
+                                    <annotation ref="cut-1" text="Die erste Strecke von links, zwischen H n und H n minus eins."/>
+                                    <annotation ref="cut-2" text="Die zweite Strecke, rechts von H n minus eins."/>
+                                    <annotation ref="cut-3" text="Die dritte Strecke."/>
+                                    <annotation ref="cut-4" text="Die vierte Strecke, links von H zwei."/>
+                                    <annotation ref="cut-5" text="Die fünfte Strecke, zwischen H zwei und H eins."/>
+                                  </annotation>
+                                  <annotation ref="strips" text="Die Teilgebiete, von links H n, H n minus eins, ein unbeschrifteter Streifen, ein weiterer unbeschrifteter Streifen, H zwei und H eins rechts.">
+                                    <annotation ref="strip-Hn" text="H n, der Streifen ganz links, zwischen der linken Seite und der ersten Strecke."><annotation ref="lab-Hn"/></annotation>
+                                    <annotation ref="strip-Hn1" text="H n minus eins, der zweite Streifen von links."><annotation ref="lab-Hn1"/></annotation>
+                                    <annotation ref="strip-H2" text="H zwei, der vorletzte Streifen."><annotation ref="lab-H2"/></annotation>
+                                    <annotation ref="strip-H1" text="H eins, der Streifen ganz rechts, zwischen der letzten Strecke und der rechten Seite."><annotation ref="lab-H1"/></annotation>
+                                  </annotation>
+                                </annotation>
+                              </annotations>
+                            </diagram>
+                        </prefigure>
                     </image>
                 </figure>
 

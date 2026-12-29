@@ -144,7 +144,8 @@
         <!-- Original: Fig. 1 (set beside the text on PDF 253; the caption prints only the label; not cited in the text) -->
         <figure xml:id="doetsch-1921-figure-1">
             <caption/>
-            <image source="doetsch-1921-figure-1" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/doetsch-1921-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     Two circles meet at the point O on the left. The larger circle has the segment
                     from O to J, on its right side, as a diameter; the smaller circle has the segment
@@ -152,6 +153,49 @@
                     perpendicular to OR at R, runs from the upper left to the lower right; it meets
                     the smaller circle again at A, near its top, and A is joined to O by a segment.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="doetsch-1921-figure-1-diagram">
+                    <diagram dimensions="(492,471)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,492,471)">
+                        <definition>O=(44.5,166)</definition>
+                        <definition>J=(427,226)</definition>
+                        <definition>A=(119,404.5)</definition>
+                        <definition>R=(275.6,347.8)</definition>
+                        <definition>M=(236,196.3)</definition>
+                        <definition>N=(158.8,258.4)</definition>
+
+                        <circle at="circle-OJ" center="M" radius="194" stroke="black" thickness="5.5"/>
+                        <circle at="circle-OR" center="N" radius="149" stroke="black" thickness="4"/>
+                        <line at="seg-OJ" endpoints="(O,J)" thickness="3.5"/>
+                        <line at="seg-OR" endpoints="(O,R)" thickness="3.5"/>
+                        <line at="seg-OA" endpoints="(O,A)" thickness="3.5"/>
+                        <line at="perp" endpoints="((22,440.1),(443,286.1))" thickness="5.5"/>
+
+                        <label at="lab-O" anchor="(22,161)" alignment="c"><m>O</m></label>
+                        <label at="lab-J" anchor="(447,230)" alignment="c"><m>J</m></label>
+                        <label at="lab-A" anchor="(124,422)" alignment="c"><m>A</m></label>
+                        <label at="lab-R" anchor="(273,328)" alignment="c"><m>R</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Borel's construction of the summability polygon: from the origin O, a circle on O J as diameter, a circle on O R as diameter through the singular point A, the segment O A, and the perpendicular to O A at A, which passes through R. Four parts.">
+                          <annotation ref="O" text="The origin O, on the left, where both circles meet and from which the three segments start."><annotation ref="lab-O"/></annotation>
+                          <annotation ref="circle-OJ" text="The larger circle, drawn heavier, on O J as diameter: J is an interior point of the polygon.">
+                            <annotation ref="seg-OJ" text="The diameter O J, running nearly horizontally to the right side of the larger circle."/>
+                            <annotation ref="J" text="J, on the right of the larger circle, at the end of the diameter from O."><annotation ref="lab-J"/></annotation>
+                          </annotation>
+                          <annotation ref="singular" text="The singular point A and the perpendicular at it.">
+                            <annotation ref="A" text="A, a singular point, near the top of the smaller circle."><annotation ref="lab-A"/></annotation>
+                            <annotation ref="seg-OA" text="The segment O A, joining the origin to the singular point A, steeply up to the right."/>
+                            <annotation ref="perp" text="The perpendicular to O A at A, a heavy line from the upper left to the lower right. It passes through R and crosses the larger circle twice, near its top and on its upper right."/>
+                          </annotation>
+                          <annotation ref="circle-OR" text="The smaller circle, on O R as diameter, R a boundary point of the polygon. It passes through A.">
+                            <annotation ref="seg-OR" text="The diameter O R, from O up to the right."/>
+                            <annotation ref="R" text="R, a boundary point of the polygon, where the diameter from O meets the perpendicular at A."><annotation ref="lab-R"/></annotation>
+                            <annotation ref="A" text="A lies on this circle as well."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
@@ -342,7 +386,8 @@
         <!-- Original: Fig. 2 (set beside the proof on PDF 256; the caption prints only the label; not cited in the text) -->
         <figure xml:id="doetsch-1921-figure-2">
             <caption/>
-            <image source="doetsch-1921-figure-2" width="35%">
+            <image width="35%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/doetsch-1921-figure-2.pdf, which stays beside it. -->
                 <description><p>
                     A circle with the point O at its left end and the point Q on its right side; the
                     diameter OQ is drawn dashed. A straight line, perpendicular to OQ at Q, runs from
@@ -350,6 +395,46 @@
                     solid segment joins O to A. A dotted vertical line through the right of the
                     circle meets it at A′, which is joined to O by a dotted segment.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="doetsch-1921-figure-2-diagram">
+                    <diagram dimensions="(442,488)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,442,488)">
+                        <definition>O=(46,225)</definition>
+                        <definition>Q=(375.5,310.5)</definition>
+                        <definition>A=(310.5,132)</definition>
+                        <definition>Ap=(366,201)</definition>
+                        <circle at="circle" center="(209,270)" radius="173" stroke="black" thickness="4.5"/>
+                        <line at="OQ" endpoints="(O,Q)" thickness="5" dash="16 4"/>
+                        <line at="tangent" endpoints="((273.5,18),(421,448))" thickness="4.5"/>
+                        <line at="OA" endpoints="(O,A)" thickness="4.5"/>
+                        <line at="side-Ap" endpoints="((359.5,104),(381,401))" thickness="3" dash="2 3.5" stroke="gray"/>
+                        <line at="OAp" endpoints="(O,Ap)" thickness="3" dash="2 3.5" stroke="gray"/>
+                        <label at="lab-O" anchor="(22.5,224)" alignment="c"><m>O</m></label>
+                        <label at="lab-Q" anchor="(395,314)" alignment="c"><m>Q</m></label>
+                        <label at="lab-A" anchor="(326,124)" alignment="c"><m>A</m></label>
+                        <label at="lab-Ap" anchor="(388,199)" alignment="c"><m>A'</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="The circle over O Q as diameter, with the polygon side through Q, which meets the circle again at the singular point A and is perpendicular to O A there; and, dotted, a supposed second singular point A prime with its polygon side through Q. Four parts.">
+                          <annotation ref="circle" text="The circle over O Q as diameter. O and Q are the ends of the diameter; A and A prime lie on it.">
+                            <annotation ref="OQ" text="The diameter O Q, dashed, from O at the left of the circle to Q at its right."/>
+                          </annotation>
+                          <annotation ref="O" text="The point O, at the left end of the diameter, on the circle.">
+                            <annotation ref="lab-O"/>
+                          </annotation>
+                          <annotation ref="tangent" text="The polygon side through Q, a solid line running from the upper right down to the lower left. It meets the circle again at A, below Q, and is perpendicular to O A there.">
+                            <annotation ref="Q" text="Q, the boundary point, where the polygon side meets the circle at the right end of the diameter."><annotation ref="lab-Q"/></annotation>
+                            <annotation ref="A" text="A, the singular point on this polygon side, where it meets the circle again, below Q."><annotation ref="lab-A"/></annotation>
+                            <annotation ref="OA" text="The solid segment from O to A."/>
+                          </annotation>
+                          <annotation ref="supposed" text="Dotted: a supposed second singular point A prime on the circle, and its polygon side, which would pass through Q.">
+                            <annotation ref="Ap" text="A prime, on the circle at the right, below Q and above A."><annotation ref="lab-Ap"/></annotation>
+                            <annotation ref="OAp" text="The dotted segment from O to A prime."/>
+                            <annotation ref="side-Ap" text="The dotted polygon side belonging to A prime, nearly vertical, through A prime and Q, perpendicular to O A prime as drawn."/>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
 
