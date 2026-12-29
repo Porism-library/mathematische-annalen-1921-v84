@@ -285,7 +285,7 @@
             <!-- The f of the first "min exp. f_k" below is broken and looks like a t (PDF 110); read as f. -->
             Vergleicht man diese Werte für <m>\min \mathrm{exp.}\, f_k(\alpha_h)</m> und
             <m>\max \mathrm{Exp.}\, f_k(\alpha_h)</m> (<m>\lambda \leqq k \leqq n</m>) mit den
-            entsprechenden Minimal- und Maximalwerte von <m>\mathrm{exp.}\, f_k(\alpha_h)</m> und
+            entsprechenden Minimal- und Maximalwerten<fn xml:id="tschakaloff-1921-corrected-1">The original prints <q>Maximalwerte</q>, an apparent typo.</fn> von <m>\mathrm{exp.}\, f_k(\alpha_h)</m> und
             <m>\mathrm{Exp.}\, f_k(\alpha_h)</m> für <m>\mu \leqq k \leqq \lambda</m> (S. P.
             <xref ref="tschakaloff-1921-point-3b" text="custom">3, b</xref>), so erkennt man
             leicht, daß
@@ -564,10 +564,10 @@
             <md xml:id="tschakaloff-1921-eq-16">
                 r^{\frac{n(n-1)}{2}} N^{n-\mu} A_h f_k(\alpha_h) = r^{\frac{n(n-1)}{2}} N^{n-\mu} A_h a^{\frac{k(k-1)}{2} + k(\lambda-k)} \alpha_h^{\lambda-k} \varphi_1(a^k \alpha_h) \ldots \varphi_m(a^k \alpha_h). \tag{16}
             </md>
-            Wird ferner <m>N\alpha_h = b_h</m> gesetzt, so ist
+            Wird ferner <m>N\alpha_h = b_h</m> gesetzt, so ist<fn xml:id="tschakaloff-1921-corrected-2">The original prints <m>(a^k \alpha_h - \alpha_i)(a^k \alpha_h - \alpha_i) \ldots</m>, an apparent misprint. By the definition <m>\varphi_i(x) = \prod_{k=1}^{\mu}(x - a^{k-1}\alpha_i)</m> the second factor is <m>(a^k\alpha_h - a\alpha_i)</m>, and the next line, which takes a factor <m>a</m> out of it to give <m>(a^{k-1}\alpha_h - \alpha_i)</m>, needs it.</fn>
             <!-- The phi at the start of the first line is lost in the inner margin of the scan (PDF 114); only the subscript i shows. -->
             <md>
-                <mrow>\varphi_i(a^k \alpha_h) \amp = (a^k \alpha_h - \alpha_i)(a^k \alpha_h - \alpha_i) \ldots (a^k \alpha_h - a^{\mu-1} \alpha_i)<!-- As printed: the second factor is (a^k alpha_h - alpha_i), the same as the first (PDF 114, zoomed at 600 dpi); the definition of phi_i requires (a^k alpha_h - a alpha_i). --></mrow>
+                <mrow>\varphi_i(a^k \alpha_h) \amp = (a^k \alpha_h - \alpha_i)(a^k \alpha_h - a \alpha_i) \ldots (a^k \alpha_h - a^{\mu-1} \alpha_i)</mrow>
                 <mrow>\amp = a^{\frac{\mu(\mu-1)}{2}} (a^k \alpha_h - \alpha_i)(a^{k-1} \alpha_h - \alpha_i) \ldots (a^{k-\mu+1} \alpha_h - \alpha_i)</mrow>
                 <mrow>\amp = r^{-k\mu} N^{-\mu} s^{\frac{\mu(\mu-1)}{2}} (s^k b_h - r^k b_i)(s^{k-1} b_h - r^{k-1} b_i) \ldots (s^{k-\mu+1} b_h - r^{k-\mu+1} b_i)</mrow>
                 <mrow>\amp = r^{-k\mu} N^{-\mu} s^{\frac{\mu(\mu-1)}{2}} M_{hi}^{(k)},</mrow>
@@ -918,12 +918,12 @@
             <!-- page 114 (PDF 120) -->
             und aus Formel <xref ref="tschakaloff-1921-eq-III" text="custom">(III)</xref>
             (angewandt bei <m>h = 2k + 1</m> und <m>x = \varepsilon a^{-k-\frac{3}{2}}</m>) erhält
-            man
+            man<fn xml:id="tschakaloff-1921-corrected-3">The original prints <q>Zabl</q>, an apparent typo.</fn>
             <!-- UNREADABLE: PDF page 120, the fraction after k in the exponent (k + 3/2)nu of the sum; supplied as 3/2, which (III) with h = 2k+1 and x = epsilon a^{-k-3/2} requires. -->
             <!-- The sign before "rat. Zahl" in the second line shows as a dash with a faint mark below it (PDF 120, zoomed at 600 dpi), where the plus signs of this page have broken vertical strokes; read as +. -->
             <md>
                 <mrow>\Psi(\varepsilon a^{k-\frac{1}{2}}) \amp = 2\varepsilon a^{-k-\frac{1}{2}}\, \Phi(\varepsilon a^{-k-\frac{3}{2}}) + \varepsilon a^{-k-\frac{1}{2}} \sum_{\nu=1}^{2k+1} \varepsilon^{\nu} a^{-\frac{\nu(\nu+1)}{2} + (k + \frac{3}{2})\nu}</mrow>
-                <mrow>\amp = 2\varepsilon a^{-k-\frac{1}{2}}\, \Phi(\varepsilon a^{-k-\frac{3}{2}}) + \text{rat. Zabl}.<!-- As printed: "Zabl" (b for h; the letter has a closed bowl at 600 dpi, unlike the open h of "Zahl" two lines below, PDF 120); "Zahl" is meant. --></mrow>
+                <mrow>\amp = 2\varepsilon a^{-k-\frac{1}{2}}\, \Phi(\varepsilon a^{-k-\frac{3}{2}}) + \text{rat. Zahl}.</mrow>
             </md>
             Wäre also <m>\Psi(\varepsilon a^{k-\frac{1}{2}})</m> rational, so wäre nach der
             letzten Gleichung auch <m>\Phi(\varepsilon a^{-k-\frac{3}{2}})</m> rational, was bei den
