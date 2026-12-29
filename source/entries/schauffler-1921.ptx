@@ -1,8 +1,593 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="schauffler-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über wiederholbare Funktionen</title>
+    <!-- Byline as printed: "Von Rudolf Schauffler in Berlin-Wilmersdorf." -->
     <author>Rudolf Schauffler</author>
+
+    <!-- page 137 (PDF 143) -->
     <p>
-        Not yet transcribed (printed pages 137-142).
+        Die Funktion <m>f(x)</m> sei
+        <!-- Original: (V₁), label in the left margin -->
+        <md xml:id="schauffler-1921-V1">
+            \text{stetig für } a \leqq x \leqq b \quad (\text{wobei } a \lt b) \tag{$\mathrm{V}_1$}
+        </md>
+        und es sei
+        <!-- Original: (V₂), label in the left margin -->
+        <md xml:id="schauffler-1921-V2">
+            a \leqq f(x) \leqq b \quad\text{für}\quad a \leqq x \leqq b. \tag{$\mathrm{V}_2$}
+        </md>
+        Ferner werde gesetzt:
+        <md>
+            f_0(x) = x, \qquad f_n(x) = f(f_{n-1}(x)) \quad\text{für}\quad n = 1, 2, 3, \ldots.
+        </md>
+        Durch die Voraussetzung <xref ref="schauffler-1921-V2" text="custom"><m>(\mathrm{V}_2)</m></xref>
+        ist die Existenz der Funktionen <m>f_n(x)</m> <m>(n = 2, 3, 4, \ldots)</m> für
+        <m>a \leqq x \leqq b</m> gewährleistet. Wir bezeichnen eine Funktion dann und nur
+        dann als <em>für <m>a \leqq x \leqq b</m> wiederholbar</em>, wenn sie
+        <xref ref="schauffler-1921-V2" text="custom"><m>(\mathrm{V}_2)</m></xref> erfüllt.
+    </p>
+
+    <p>
+        Wir bezeichnen als <em>Fixstellen</em> von <m>f(x)</m> die Wurzeln der Gleichung
+        <m>f(x) = x</m>; <m>f(x)</m> hat unter den Voraussetzungen
+        <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref> und
+        <xref ref="schauffler-1921-V2" text="custom"><m>(\mathrm{V}_2)</m></xref> für
+        <m>a \leqq x \leqq b</m> mindestens eine Fixstelle. Wir nehmen an,
+    </p>
+
+    <!-- Original: (V₃), a statement with its label at the start of the line -->
+    <p xml:id="schauffler-1921-V3">
+        <m>(\mathrm{V}_3)</m> <m>f(x)</m> habe für <m>a \leqq x \leqq b</m> nur <em>eine</em>
+        Fixstelle, und zwar die Stelle <m>x = c</m>, es sei also
+        <!-- The not-equal signs are printed as an equals sign crossed by a vertical stroke (PDF 143); written \neq. -->
+        <md>
+            f(c) = c, \qquad f(x) \neq x \quad\text{für}\quad x \neq c, \qquad a \leqq x \leqq b.
+        </md>
+    </p>
+
+    <p>
+        Unter diesen Voraussetzungen habe ich in einer früheren
+        Arbeit<fn xml:id="schauffler-1921-fn-1">Über wiederholte Funktionen,
+        <pubtitle>Math. Ann.</pubtitle> 78 (1917), S. 52<ndash/>62. Kenntnis dieser
+        Abhandlung wird hier nicht vorausgesetzt.</fn> eine einfache hinreichende
+        <em>Bedingung für die Existenz der Grenzfunktion</em>
+        <m>\lim\limits_{n \to \infty} f_n(x)</m>
+        mitgeteilt<fn xml:id="schauffler-1921-fn-2">A. a. O., S. 53 unter <q>Satz II</q>.</fn>.
+    </p>
+
+    <p>
+        Diesmal möchte ich die notwendige und hinreichende Konvergenzbedingung aufstellen
+        und ein Maß für die Konvergenz angeben. Auch diese erschöpfende
+        Konvergenzbedingung ist sehr einfacher Art.
+    </p>
+
+    <!-- page 138 (PDF 144) -->
+    <p>
+        Zunächst seien noch einige Bezeichnungen vorausgeschickt.
+    </p>
+
+    <p>
+        <m>\varepsilon</m> sei eine beliebige positive Zahl; dann gibt es wegen
+        <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref> und
+        <xref ref="schauffler-1921-V3" text="custom"><m>(\mathrm{V}_3)</m></xref> eine positive
+        Zahl <m>\delta</m> derart, daß
+        <!-- Original: (1). The x in |x - c| is broken in the print (PDF 144), only its lower half shows; read as x. -->
+        <md xml:id="schauffler-1921-equation-1" number="yes">
+            |f(x) - c| \leqq \varepsilon \quad\text{für}\quad 0 \leqq |x - c| \leqq \delta \leqq \varepsilon, \qquad a \leqq x \leqq b.
+        </md>
+    </p>
+
+    <p>
+        Wir wollen annehmen, daß <m>\delta</m> nicht größer sei als die größere der beiden
+        Zahlen <m>c - a</m> und <m>b - c</m> bzw. deren gemeinsamer Wert. Alsdann
+        bezeichnen wir das Minimum von <m>|f(x) - x|</m> für <m>|x - c| \geqq \delta</m>,
+        <m>a \leqq x \leqq b</m> mit <m>\eta_1</m>, das Minimum von <m>|f_2(x) - x|</m> für
+        <m>|x - c| \geqq \delta</m>, <m>a \leqq x \leqq b</m> mit <m>\eta_2</m> und die kleinere
+        der beiden Zahlen <m>\eta_1</m> und <m>\eta_2</m> bzw. deren gemeinsamen Wert mit
+        <m>\eta</m>; so wird:
+        <!-- Original: (2) -->
+        <md xml:id="schauffler-1921-equation-2" number="yes">
+            |f(x) - x| \geqq \eta \quad\text{für}\quad |x - c| \geqq \delta, \qquad a \leqq x \leqq b
+        </md>
+        und
+        <!-- Original: (3) -->
+        <md xml:id="schauffler-1921-equation-3" number="yes">
+            |f_2(x) - x| \geqq \eta \quad\text{für}\quad |x - c| \geqq \delta, \qquad a \leqq x \leqq b.
+        </md>
+    </p>
+
+    <p>
+        Nun lautet unser Konvergenztheorem wie folgt:
+    </p>
+
+    <!-- Original: Lehrsatz (run-in head "Lehrsatz.", unnumbered). The labels (V₁) to (V₃) are printed again inside the statement, each on a line of its own; references go to their first appearance on PDF 143. -->
+    <theorem xml:id="schauffler-1921-lehrsatz">
+        <statement>
+            <p>
+                Ist <m>f(x)</m> für <m>a \leqq x \leqq b</m>
+            </p>
+            <p>
+                <m>(\mathrm{V}_1)</m> stetig,
+            </p>
+            <p>
+                <m>(\mathrm{V}_2)</m> wiederholbar und
+            </p>
+            <p>
+                <m>(\mathrm{V}_3)</m> nur mit der <em>einen</em> Fixstelle <m>x = c</m> behaftet,
+            </p>
+            <p>
+                so ist dafür, daß die Grenzfunktion <m>\lim\limits_{n \to \infty} f_n(x)</m> für
+                <m>a \leqq x \leqq b</m> existiere, die folgende Bedingung hinreichend und
+                notwendig:
+            </p>
+            <!-- Original: (V₄), label at the start of the line -->
+            <p xml:id="schauffler-1921-V4">
+                <m>(\mathrm{V}_4)</m> Auch <m>f_2(x)</m> habe für <m>a \leqq x \leqq b</m> nur die
+                <em>eine</em> Fixstelle <m>x = c</m>.
+            </p>
+            <p>
+                Unter den Voraussetzungen
+                <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref> bis
+                <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref>
+                konvergiert die Folge
+                <!-- Original: (𝔉) -->
+                <md xml:id="schauffler-1921-folge-F">
+                    f_0(x),\ f_1(x),\ f_2(x), \ldots \tag{$\mathfrak{F}$}
+                </md>
+                für <m>a \leqq x \leqq b</m> gleichmäßig gegen den Wert <m>c</m>, und es ist
+                <!-- Original: (4) -->
+                <md xml:id="schauffler-1921-equation-4" number="yes">
+                    |f_n(x) - c| \leqq \varepsilon \quad\text{für}\quad a \leqq x \leqq b, \qquad n \geqq \frac{b - a - \delta}{\eta} + 1.
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <proof>
+        <p>
+            I. <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref>
+            <em>ist hinreichende Bedingung.</em>
+        </p>
+
+        <p>
+            Die Voraussetzungen
+            <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref> bis
+            <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref> seien
+            erfüllt.
+        </p>
+
+        <p>
+            Ist <m>a \lt c</m>, so ist nach
+            <xref ref="schauffler-1921-V2" text="custom"><m>(\mathrm{V}_2)</m></xref> und
+            <xref ref="schauffler-1921-V3" text="custom"><m>(\mathrm{V}_3)</m></xref>:
+            <m>f(a) \gt a</m>; hieraus folgt wegen
+            <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref> und
+            <xref ref="schauffler-1921-V3" text="custom"><m>(\mathrm{V}_3)</m></xref>:
+            <!-- Original: (5) -->
+            <md xml:id="schauffler-1921-equation-5" number="yes">
+                f(x) \gt x \quad\text{für}\quad a \leqq x \lt c;
+            </md>
+            analog wird
+            <!-- Original: (6) -->
+            <md xml:id="schauffler-1921-equation-6" number="yes">
+                f(x) \lt x \quad\text{für}\quad c \lt x \leqq b.
+            </md>
+        </p>
+
+        <p>
+            Aus <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref>,
+            <xref ref="schauffler-1921-V2" text="custom"><m>(\mathrm{V}_2)</m></xref> und
+            <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref> folgen
+            entsprechende Ungleichungen für die Funktion <m>f_2(x)</m>, nämlich:
+            <!-- Original: (7) -->
+            <md xml:id="schauffler-1921-equation-7" number="yes">
+                f_2(x) \gt x \quad\text{für}\quad a \leqq x \lt c,
+            </md>
+            <!-- Original: (8). A speck stands over the < sign (PDF 144); not part of the formula. -->
+            <md xml:id="schauffler-1921-equation-8" number="yes">
+                f_2(x) \lt x \quad\text{für}\quad c \lt x \leqq b.
+            </md>
+            <!-- page 139 (PDF 145) -->
+            <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref> und
+            <xref ref="schauffler-1921-V3" text="custom"><m>(\mathrm{V}_3)</m></xref> geben
+            <m>\eta_1 \gt 0</m>,
+            <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref> und
+            <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref> geben
+            <m>\eta_2 \gt 0</m>, also ist
+            <!-- Original: (9) -->
+            <md xml:id="schauffler-1921-equation-9" number="yes">
+                \eta \gt 0.
+            </md>
+        </p>
+
+        <p>
+            Wir greifen nun einen beliebigen Argumentwert <m>x</m> heraus (wo
+            <m>a \leqq x \leqq b</m>) und zerlegen die Zahlfolge
+            <!-- Original: (𝔉), the label of PDF 144 printed again -->
+            <md>
+                f_0(x),\ f_1(x),\ f_2(x), \ldots \tag{$\mathfrak{F}$}
+            </md>
+            in die drei Folgen:
+            <!-- Original: (𝔘) -->
+            <md xml:id="schauffler-1921-folge-U">
+                u_0,\ u_1,\ u_2, \ldots, \tag{$\mathfrak{U}$}
+            </md>
+            <!-- Original: (𝔙) -->
+            <md xml:id="schauffler-1921-folge-V">
+                v_0,\ v_1,\ v_2, \ldots, \tag{$\mathfrak{V}$}
+            </md>
+            <!-- Original: (𝔚) -->
+            <md xml:id="schauffler-1921-folge-W">
+                w_0,\ w_1,\ w_2, \ldots. \tag{$\mathfrak{W}$}
+            </md>
+            <xref ref="schauffler-1921-folge-U" text="custom"><m>(\mathfrak{U})</m></xref>
+            enthalte alle Glieder von
+            <xref ref="schauffler-1921-folge-F" text="custom"><m>(\mathfrak{F})</m></xref>, die
+            <m>\lt c</m> sind,
+            <xref ref="schauffler-1921-folge-V" text="custom"><m>(\mathfrak{V})</m></xref> alle
+            Glieder, die <m>\gt c</m> sind, und
+            <xref ref="schauffler-1921-folge-W" text="custom"><m>(\mathfrak{W})</m></xref> alle
+            Glieder, die <m>= c</m> sind, und zwar jeweils in derselben Reihenfolge wie in
+            <xref ref="schauffler-1921-folge-F" text="custom"><m>(\mathfrak{F})</m></xref>.
+        </p>
+
+        <p>
+            Ist <m>x = c</m>, so sind die Folgen
+            <xref ref="schauffler-1921-folge-U" text="custom"><m>(\mathfrak{U})</m></xref> und
+            <xref ref="schauffler-1921-folge-V" text="custom"><m>(\mathfrak{V})</m></xref> beide
+            leer, alle Glieder von
+            <xref ref="schauffler-1921-folge-F" text="custom"><m>(\mathfrak{F})</m></xref> haben
+            den Wert <m>c</m> und Ungleichung
+            <xref ref="schauffler-1921-equation-4" text="custom">(4)</xref> ist gesichert.
+        </p>
+
+        <p>
+            Wir nehmen jetzt an, es sei <m>x \neq c</m>, so sind
+            <xref ref="schauffler-1921-folge-U" text="custom"><m>(\mathfrak{U})</m></xref> und
+            <xref ref="schauffler-1921-folge-V" text="custom"><m>(\mathfrak{V})</m></xref> nicht
+            beide leer. Wir wollen überdies annehmen,
+            <xref ref="schauffler-1921-folge-U" text="custom"><m>(\mathfrak{U})</m></xref>
+            besitze zum mindesten die beiden Glieder <m>u_0</m> und <m>u_1</m>. Dann ist
+            <m>f(u_0) \neq c</m>.
+        </p>
+
+        <p>
+            Es sei zunächst <m>f(u_0) \lt c</m>, so wird <m>u_1 = f(u_0)</m>, also gemäß
+            <xref ref="schauffler-1921-equation-5" text="custom">(5)</xref>:
+            <m>u_1 \gt u_0</m>. Ist überdies <m>u_0 \leqq c - \delta</m>, so ist nach
+            <xref ref="schauffler-1921-equation-2" text="custom">(2)</xref>:
+            <m>u_1 - u_0 \geqq \eta</m>. Ist <m>u_1 \leqq c - \delta</m>, so gilt die
+            Ungleichung <m>u_1 - u_0 \geqq \eta</m> um so mehr.
+        </p>
+
+        <p>
+            Nun sei andererseits <m>f(u_0) \gt c</m>. In diesem Falle gehört <m>f(u_0)</m> zu
+            <xref ref="schauffler-1921-folge-V" text="custom"><m>(\mathfrak{V})</m></xref>. Es
+            sei etwa <m>f(u_0) = v_i</m>, so muß es, da wir Existenz von <m>u_1</m>
+            voraussetzen, einen Index <m>j \geqq i</m> geben, für welchen
+            <!-- Original: (10) -->
+            <md xml:id="schauffler-1921-equation-10" number="yes">
+                f(v_j) = u_1
+            </md>
+            ist. Ist <m>j \gt i</m>, so wird nach
+            <xref ref="schauffler-1921-equation-6" text="custom">(6)</xref>
+            <md>
+                v_\nu - v_{\nu-1} = f(v_{\nu-1}) - v_{\nu-1} \lt 0 \quad\text{für}\quad i + 1 \leqq \nu \leqq j,
+            </md>
+            also
+            <md>
+                v_j - v_i = \sum_{\nu=i+1}^{j} (v_\nu - v_{\nu-1}) \lt 0;
+            </md>
+            nimmt man den Fall <m>j = i</m> hinzu, so erhält man:
+            <!-- Original: (11) -->
+            <md xml:id="schauffler-1921-equation-11" number="yes">
+                c \lt v_j \leqq v_i.
+            </md>
+            Nun ist <m>f(u_0) = v_i</m>, <m>f(c) = c</m>, also gibt es wegen
+            <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref> und
+            <xref ref="schauffler-1921-equation-11" text="custom">(11)</xref> eine Zahl
+            <m>\xi</m>, für welche
+            <!-- Original: (12) -->
+            <md xml:id="schauffler-1921-equation-12" number="yes">
+                u_0 \leqq \xi \lt c, \qquad f(\xi) = v_j
+            </md>
+            ist. <xref ref="schauffler-1921-equation-7" text="custom">(7)</xref>,
+            <xref ref="schauffler-1921-equation-10" text="custom">(10)</xref> und
+            <xref ref="schauffler-1921-equation-12" text="custom">(12)</xref> ergeben:
+            <!-- Original: (13) -->
+            <md xml:id="schauffler-1921-equation-13" number="yes">
+                u_1 = f_2(\xi) \gt \xi \geqq u_0
+            </md>
+            <!-- page 140 (PDF 146) -->
+            oder <m>u_1 \gt u_0</m>, wie in dem zuerst betrachteten Falle <m>f(u_0) \lt c</m>.
+            Ist überdies <m>u_1 \leqq c - \delta</m>, so ist nach
+            <xref ref="schauffler-1921-equation-13" text="custom">(13)</xref>:
+            <m>\xi \lt c - \delta</m>, also wegen
+            <xref ref="schauffler-1921-equation-3" text="custom">(3)</xref>:
+            <m>f_2(\xi) \geqq \xi + \eta</m>, und es wird wieder wie im Falle
+            <m>f(u_0) \lt c</m>: <m>u_1 - u_0 \geqq \eta</m>.
+        </p>
+
+        <p>
+            Dieselbe Betrachtung wie für <m>u_0</m> und <m>u_1</m> kann man für zwei beliebige
+            aufeinanderfolgende Glieder der Folge
+            <xref ref="schauffler-1921-folge-U" text="custom"><m>(\mathfrak{U})</m></xref>
+            anstellen, und findet so:
+            <!-- Original: (14) -->
+            <md xml:id="schauffler-1921-equation-14" number="yes">
+                u_\nu - u_{\nu-1} \gt 0 \quad\text{für}\quad \nu = 1, 2, 3, \ldots
+            </md>
+            und
+            <!-- Original: (15) -->
+            <md xml:id="schauffler-1921-equation-15" number="yes">
+                u_\nu - u_{\nu-1} \geqq \eta \quad\text{für}\quad u_\nu \leqq c - \delta, \quad \nu \geqq 1.
+            </md>
+            Aus <xref ref="schauffler-1921-equation-14" text="custom">(14)</xref> folgt:
+            <!-- Original: (16) -->
+            <md xml:id="schauffler-1921-equation-16" number="yes">
+                u_l - u_k = \sum_{\nu=k+1}^{l} (u_\nu - u_{\nu-1}) \gt 0 \quad\text{für}\quad 0 \leqq k \lt l;
+            </md>
+            aus <xref ref="schauffler-1921-equation-15" text="custom">(15)</xref> folgt:
+            <!-- Original: (17) -->
+            <md xml:id="schauffler-1921-equation-17" number="yes">
+                u_l - u_0 \geqq l\eta \quad\text{für}\quad u_l \leqq c - \delta, \quad l \geqq 0.
+            </md>
+            Die Ungleichung <xref ref="schauffler-1921-equation-17" text="custom">(17)</xref>,
+            die unter der Voraussetzung bewiesen wurde, daß <m>u_1</m> existiere, gilt für
+            <m>l = 0</m> auch ohne diese Voraussetzung.
+        </p>
+
+        <p>
+            Ganz analog erhält man:
+            <!-- Original: (18) -->
+            <md xml:id="schauffler-1921-equation-18" number="yes">
+                v_{\nu-1} - v_\nu \gt 0 \quad\text{für}\quad \nu = 1, 2, 3, \ldots,
+            </md>
+            <!-- Original: (19) -->
+            <md xml:id="schauffler-1921-equation-19" number="yes">
+                v_{\nu-1} - v_\nu \geqq \eta \quad\text{für}\quad v_\nu \geqq c + \delta, \quad \nu \geqq 1;
+            </md>
+            <!-- Original: (20) -->
+            <md xml:id="schauffler-1921-equation-20" number="yes">
+                v_0 - v_m \geqq m\eta \quad\text{für}\quad v_m \geqq c + \delta, \quad m \geqq 0.
+            </md>
+        </p>
+
+        <p>
+            Wir nehmen nun an, es sei für einen gewissen Indexwert <m>n</m>:
+            <!-- Original: (21) -->
+            <md xml:id="schauffler-1921-equation-21" number="yes">
+                f_n(x) \lt c - \varepsilon.
+            </md>
+        </p>
+
+        <p>
+            In der Teilfolge von
+            <xref ref="schauffler-1921-folge-F" text="custom"><m>(\mathfrak{F})</m></xref>:
+            <!-- Original: (𝔉ₙ) -->
+            <md xml:id="schauffler-1921-folge-Fn">
+                f_0(x),\ f_1(x), \ldots,\ f_n(x) \tag{$\mathfrak{F}_n$}
+            </md>
+            mögen sich <m>q + 1</m> Glieder der Folge
+            <xref ref="schauffler-1921-folge-U" text="custom"><m>(\mathfrak{U})</m></xref> und
+            <m>r + 1</m> Glieder der Folge
+            <xref ref="schauffler-1921-folge-V" text="custom"><m>(\mathfrak{V})</m></xref>
+            befinden; Glieder von
+            <xref ref="schauffler-1921-folge-W" text="custom"><m>(\mathfrak{W})</m></xref>
+            können wegen <xref ref="schauffler-1921-equation-21" text="custom">(21)</xref> in
+            <xref ref="schauffler-1921-folge-Fn" text="custom"><m>(\mathfrak{F}_n)</m></xref>
+            nicht vorkommen. Alsdann wird:
+            <md>
+                q + 1 \geqq 0, \qquad r + 1 \geqq 0,
+            </md>
+            und
+            <md>
+                (q + 1) + (r + 1) = n + 1,
+            </md>
+            oder
+            <!-- Original: (22) -->
+            <md xml:id="schauffler-1921-equation-22" number="yes">
+                q + r + 1 = n;
+            </md>
+            ferner wird wegen <xref ref="schauffler-1921-equation-21" text="custom">(21)</xref>:
+            <!-- Original: (23) -->
+            <md xml:id="schauffler-1921-equation-23" number="yes">
+                u_q = f_n(x).
+            </md>
+        </p>
+
+        <p>
+            Nun sei zunächst <m>r + 1 \gt 0</m>. In diesem Fall enthält
+            <xref ref="schauffler-1921-folge-Fn" text="custom"><m>(\mathfrak{F}_n)</m></xref>
+            mindestens <em>ein</em> Glied von
+            <xref ref="schauffler-1921-folge-V" text="custom"><m>(\mathfrak{V})</m></xref>, und
+            <!-- The v of v_r is damaged in the print (PDF 146); read as v. -->
+            <m>v_r</m> ist das letzte Glied von
+            <xref ref="schauffler-1921-folge-V" text="custom"><m>(\mathfrak{V})</m></xref>, das
+            in <xref ref="schauffler-1921-folge-Fn" text="custom"><m>(\mathfrak{F}_n)</m></xref>
+            <!-- page 141 (PDF 147) -->
+            vorkommt. <m>f(v_r)</m> ist demnach eine der Zahlen
+            <!-- The last subscript is printed small, its descender barely visible (PDF 147); read as q, as in u_q below. -->
+            <m>u_0, u_1, \ldots, u_q</m>; es sei etwa
+            <!-- Original: (24) -->
+            <md xml:id="schauffler-1921-equation-24" number="yes">
+                f(v_r) = u_p,
+            </md>
+            wo <m>0 \leqq p \leqq q</m>, so ist nach
+            <xref ref="schauffler-1921-equation-1" text="custom">(1)</xref>,
+            <xref ref="schauffler-1921-equation-16" text="custom">(16)</xref>,
+            <xref ref="schauffler-1921-equation-21" text="custom">(21)</xref> und
+            <xref ref="schauffler-1921-equation-23" text="custom">(23)</xref>:
+            <!-- Original: (25) -->
+            <md xml:id="schauffler-1921-equation-25" number="yes">
+                u_p \leqq u_q \lt c - \varepsilon \leqq c - \delta,
+            </md>
+            also wegen <xref ref="schauffler-1921-equation-24" text="custom">(24)</xref>:
+            <m>|f(v_r) - c| \gt \varepsilon</m>; aus
+            <xref ref="schauffler-1921-equation-1" text="custom">(1)</xref> folgt hiermit:
+            <!-- Original: (26) -->
+            <md xml:id="schauffler-1921-equation-26" number="yes">
+                v_r \gt c + \delta.
+            </md>
+            Nach <xref ref="schauffler-1921-equation-17" text="custom">(17)</xref>,
+            <xref ref="schauffler-1921-equation-20" text="custom">(20)</xref>,
+            <xref ref="schauffler-1921-equation-25" text="custom">(25)</xref> und
+            <xref ref="schauffler-1921-equation-26" text="custom">(26)</xref> wird:
+            <!-- A speck between r and eta in the second line (PDF 147) looks like a raised dot; read as the product r eta, as q eta in the first line. -->
+            <md>
+                <mrow>u_q - u_0 \geqq q\eta,</mrow>
+                <mrow>v_0 - v_r \geqq r\eta.</mrow>
+            </md>
+            Andererseits ist aber wegen
+            <xref ref="schauffler-1921-equation-25" text="custom">(25)</xref> und
+            <xref ref="schauffler-1921-equation-26" text="custom">(26)</xref>:
+            <md>
+                <mrow>u_q - u_0 \lt c - \delta - a,</mrow>
+                <mrow>v_0 - v_r \lt b - c - \delta;</mrow>
+            </md>
+            somit wird, wenn man die Ungleichung
+            <xref ref="schauffler-1921-equation-9" text="custom">(9)</xref> berücksichtigt:
+            <md>
+                q \lt \frac{c - \delta - a}{\eta}, \qquad r \lt \frac{b - c - \delta}{\eta},
+            </md>
+            also wegen <xref ref="schauffler-1921-equation-22" text="custom">(22)</xref>:
+            <md>
+                n \lt \frac{b - a - 2\delta}{\eta} + 1 \lt \frac{b - a - \delta}{\eta} + 1.
+            </md>
+        </p>
+
+        <p>
+            Jetzt sei <m>r + 1 = 0</m>. In diesem Falle kommt in
+            <xref ref="schauffler-1921-folge-Fn" text="custom"><m>(\mathfrak{F}_n)</m></xref>
+            kein Glied von
+            <xref ref="schauffler-1921-folge-V" text="custom"><m>(\mathfrak{V})</m></xref> vor
+            und man erhält:
+            <md>
+                <mrow>q = n,</mrow>
+                <mrow>n\eta \leqq u_n - u_0 \lt c - \delta - a,</mrow>
+                <mrow>n \lt \frac{c - \delta - a}{\eta},</mrow>
+            </md>
+            also um so mehr
+            <md>
+                n \lt \frac{b - a - \delta}{\eta} + 1
+            </md>
+            wie für <m>r + 1 \gt 0</m>.
+        </p>
+
+        <p>
+            Dieselbe Ungleichung erhält man durch ähnliche Betrachtungen auch für
+            <m>f_n(x) \gt c + \varepsilon</m>. Es ist somit:
+            <!-- Original: (4), the label of PDF 144 printed again -->
+            <md>
+                |f_n(x) - c| \leqq \varepsilon \quad\text{für}\quad a \leqq x \leqq b, \quad n \geqq \frac{b - a - \delta}{\eta} + 1, \tag{4}
+            </md>
+            was zu beweisen war.
+        </p>
+
+        <p>
+            II. <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref>
+            <em>ist notwendige Bedingung.</em>
+        </p>
+
+        <p>
+            Die Voraussetzungen
+            <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref>,
+            <xref ref="schauffler-1921-V2" text="custom"><m>(\mathrm{V}_2)</m></xref>,
+            <xref ref="schauffler-1921-V3" text="custom"><m>(\mathrm{V}_3)</m></xref> seien
+            erfüllt. Nimmt man an, <m>f_2(x)</m> habe außer <m>x = c</m> noch die Fixstelle
+            <m>x = \alpha</m>, wo <m>a \leqq \alpha \leqq b</m>, so wird <m>f_2(\alpha) = \alpha</m>,
+            und nach <xref ref="schauffler-1921-V3" text="custom"><m>(\mathrm{V}_3)</m></xref>:
+            <m>f(\alpha) \neq \alpha</m>, und es wird:
+            <md>
+                f_{2n}(\alpha) = \alpha, \quad f_{2n+1}(\alpha) = f(\alpha) \neq \alpha \quad\text{für}\quad n = 0, 1, 2, \ldots;
+            </md>
+            <!-- page 142 (PDF 148) -->
+            demnach divergiert die Folge
+            <md>
+                f_0(\alpha),\ f_1(\alpha),\ f_2(\alpha), \ldots.
+            </md>
+            Hiermit ist bewiesen, daß
+            <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref> für
+            Konvergenz der Folge
+            <xref ref="schauffler-1921-folge-F" text="custom"><m>(\mathfrak{F})</m></xref> im
+            abgeschlossenen Intervall <m>a \leqq x \leqq b</m> notwendig ist. <mdash/>
+        </p>
+    </proof>
+
+    <p>
+        Jetzt werde unsere Konvergenzbedingung der Anschaulichkeit halber noch auf eine
+        mehr geometrische Form gebracht:
+    </p>
+
+    <!-- Original: an unheaded italic statement, followed by "Beweis." -->
+    <theorem xml:id="schauffler-1921-satz-geometrisch">
+        <statement>
+            <p>
+                Unter Beibehaltung der Voraussetzungen
+                <xref ref="schauffler-1921-V1" text="custom"><m>(\mathrm{V}_1)</m></xref>,
+                <xref ref="schauffler-1921-V2" text="custom"><m>(\mathrm{V}_2)</m></xref> und
+                <xref ref="schauffler-1921-V3" text="custom"><m>(\mathrm{V}_3)</m></xref> ist die
+                folgende Bedingung mit
+                <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref>
+                gleichbedeutend:
+            </p>
+            <!-- Original: (V₅), label at the start of the line -->
+            <p xml:id="schauffler-1921-V5">
+                <m>(\mathrm{V}_5)</m> Die Kurve <m>y = f(x)</m> und ihre
+                Spiegelkurve<fn xml:id="schauffler-1921-fn-3"><m>x = f(y)</m> ist offenbar das
+                Spiegelbild von <m>y = f(x)</m> bezüglich der ersten Mediane <m>y = x</m>.</fn>
+                <m>x = f(y)</m> haben in dem Quadrat <m>a \leqq x \leqq b</m>,
+                <m>a \leqq y \leqq b</m> nur den Punkt <m>x = y = c</m> gemein.
+            </p>
+        </statement>
+    </theorem>
+
+    <proof>
+            <p>
+                Ist <m>f_2(\alpha) = \alpha</m>, wo <m>a \leqq \alpha \leqq b</m>, so ist der
+                Punkt <m>x = \alpha</m>, <m>y = f(\alpha)</m> ein gemeinsamer Punkt der Kurven
+                <m>y = f(x)</m> und <m>x = f(y)</m>, wie man durch Einsetzen erkennt. Also ist
+                <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref>
+                erfüllt, sobald
+                <xref ref="schauffler-1921-V5" text="custom"><m>(\mathrm{V}_5)</m></xref>
+                erfüllt ist.
+            </p>
+            <p>
+                Ist andererseits <m>x = \beta</m>, <m>y = \gamma</m>
+                <m>(a \leqq \beta \leqq b)</m> ein gemeinsamer Punkt der beiden Kurven, so
+                wird <m>\gamma = f(\beta)</m> und <m>\beta = f(\gamma)</m>, woraus folgt:
+                <m>\beta = f_2(\beta)</m>, d. h.
+                <xref ref="schauffler-1921-V5" text="custom"><m>(\mathrm{V}_5)</m></xref> ist
+                erfüllt, sobald
+                <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref>
+                erfüllt ist. Damit ist die Äquivalenz von
+                <xref ref="schauffler-1921-V4" text="custom"><m>(\mathrm{V}_4)</m></xref> und
+                <xref ref="schauffler-1921-V5" text="custom"><m>(\mathrm{V}_5)</m></xref>
+                bewiesen<fn xml:id="schauffler-1921-fn-4">Versteht man unter <m>G</m> das
+                Maximum von <m>f(x)</m> für <m>a \leqq x \leqq c</m>, so läßt sich ferner
+                beweisen, daß unter den Voraussetzungen des Lehrsatzes <em>die Kurve
+                <m>y = f(x)</m> für <m>c \lt x \leqq G</m> oberhalb der Spiegelkurve
+                <m>x = f(y)</m></em> verlaufen muß, wenn man sich die positive
+                <m>y</m>-Halbachse nach oben gerichtet denkt.</fn>.
+            </p>
+    </proof>
+
+    <p>
+        Zum Schlusse sei noch auf die Anwendung des
+        <xref ref="schauffler-1921-lehrsatz" text="custom">Lehrsatzes</xref> auf die
+        numerische Lösung der Gleichung <m>f(x) = x</m> hingewiesen. Erfüllt <m>f(x)</m> die
+        Voraussetzungen des <xref ref="schauffler-1921-lehrsatz" text="custom">Lehrsatzes</xref>
+        und ist <m>a \leqq x_1 \leqq b</m>, so konvergiert die Folge
+        <md>
+            x_1,\ f(x_1),\ f_2(x_1),\ f_3(x_1), \ldots
+        </md>
+        gegen die Wurzel <m>c</m> der Gleichung <m>f(x) = x</m>. Da die Konvergenz, wie
+        bewiesen, gleichmäßig ist, so ist es unwesentlich, welcher Wert des Intervalles
+        <m>a \leqq x \leqq b</m> zum ersten Näherungswert gemacht wird.
+    </p>
+
+    <!-- Date line as printed, centred at the foot of the article. -->
+    <p>
+        (Eingegangen am 26. 1. 1921.)
     </p>
 </chapter>
