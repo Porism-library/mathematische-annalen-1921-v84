@@ -1,8 +1,966 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="tschakaloff-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Arithmetische Eigenschaften der unendlichen Reihe $\sum_{\nu=0}^{\infty} x^{\nu} a^{-\frac{\nu(\nu-1)}{2}}$ (2. Abhandlung)</title>
+    <!-- The title prints a full stop after the formula, dropped here (PreTeXt supplies none, and a title is stored without its final stop). -->
+    <title>Arithmetische Eigenschaften der unendlichen Reihe <m>\sum_{\nu=0}^{\infty} x^{\nu} a^{-\frac{\nu(\nu-1)}{2}}</m> (2. Abhandlung.)</title>
+    <!-- A short title without mathematics, for the table of contents and running heads (PreTeXt asks for one when the title holds math); not printed in the original. -->
+    <shorttitle>Arithmetische Eigenschaften der unendlichen Reihe (2. Abhandlung)</shorttitle>
+    <!-- Byline as printed: "Von Ljubomir Tschakaloff in Sofia." -->
     <author>Ljubomir Tschakaloff</author>
-    <p>
-        Not yet transcribed (printed pages 100-114).
-    </p>
+
+    <introduction>
+        <!-- page 100 (PDF 106) -->
+        <p>
+            In einer früheren, gleich betitelten Arbeit<!-- Original: footnote 1) --><fn xml:id="tschakaloff-1921-fn-1"><pubtitle>Mathematische Annalen</pubtitle> 80, S. 62<ndash/>74.</fn>
+            habe ich die Irrationalität der unendlichen Reihe
+            <!-- Original: (I) -->
+            <md xml:id="tschakaloff-1921-eq-I">
+                \Phi(x, a) = \sum_{\nu=0}^{\infty} x^{\nu} a^{-\frac{\nu(\nu-1)}{2}} \qquad (|a| \gt 1) \tag{I}
+            </md>
+            für beliebige von Null verschiedene rationale Werte von <m>x</m> bewiesen, unter
+            der Voraussetzung, daß <m>a = \frac{s}{r}</m> eine rationale Zahl bedeutet, deren
+            Zähler und Nenner den Bedingungen <m>r \neq 0</m>,
+            <m>|s| \gt |r|^{\frac{3+\sqrt{5}}{2}}</m> genügen. Das Ziel der vorliegenden Arbeit
+            ist es, durch geeignete Modifikation meiner Methode, einen viel allgemeineren Satz
+            von der oben definierten Funktion <m>\Phi(x, a)</m> zu beweisen, der gewissermaßen
+            das Analogon des Hermiteschen Satzes über die Exponentialfunktion bildet.
+            Bekanntlich hat Hermite in seiner berühmten Arbeit <q>Sur la fonction
+            exponentielle</q><!-- Original: footnote 2) --><fn xml:id="tschakaloff-1921-fn-2"><pubtitle>Comptes rendus des séances de l'Académie des Sciences de Paris</pubtitle> 77.</fn>
+            einen Satz bewiesen, dem man folgende Fassung geben kann: Bedeuten
+            <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m> <m>m</m> voneinander verschiedene
+            rationale Zahlen, so kann nicht eine Gleichung der Gestalt
+            <md>
+                C_1 e^{\alpha_1} + C_2 e^{\alpha_2} + \ldots + C_m e^{\alpha_m} = 0
+            </md>
+            für rationale und nicht sämtlich verschwindende Werte der Koeffizienten <m>C_k</m>
+            bestehen. Es entsteht nun naturgemäß die Frage, ob man auch für die Funktion
+            <m>\Phi(x, a)</m> einen ähnlichen Satz aufstellen und beweisen kann. Folgendes
+            Beispiel zeigt, daß der entsprechende Satz für die Funktion
+            <!-- page 101 (PDF 107) -->
+            <m>\Phi(x, a)</m> (ohne weitere Einschränkungen über die rationalen Zahlen
+            <m>\alpha_k</m>) im allgemeinen nicht besteht. Durch einfache Umformungen erhält
+            man nämlich
+            <md>
+                <mrow>\Phi(ax, a) \amp = \sum_{\nu=0}^{\infty} (ax)^{\nu} a^{-\frac{\nu(\nu-1)}{2}} = 1 + ax \sum_{\nu=1}^{\infty} x^{\nu-1} a^{-\frac{(\nu-1)(\nu-2)}{2}}</mrow>
+                <mrow>\amp = 1 + ax\, \Phi(x, a), \quad \text{d. h.,}</mrow>
+            </md>
+            <!-- Original: (II) -->
+            <md xml:id="tschakaloff-1921-eq-II">
+                \Phi(ax, a) = 1 + ax\, \Phi(x, a) \tag{II}
+            </md>
+            und die wiederholte Anwendung der Formel
+            <xref ref="tschakaloff-1921-eq-II" text="custom">(II)</xref> gestattet auch
+            <m>\Phi(a^h x, a)</m> (<m>h =</m> ganz und positiv) linear durch
+            <m>\Phi(x, a)</m> auszudrücken. Man erhält:
+            <!-- Original: (III) -->
+            <md xml:id="tschakaloff-1921-eq-III">
+                \Phi(a^h x, a) = a^{\frac{h(h+1)}{2}} x^h\, \Phi(x, a) + a^{\frac{h(h+1)}{2}} x^h \sum_{\nu=1}^{h} x^{-\nu} a^{-\frac{\nu(\nu+1)}{2}}. \tag{III}
+            </md>
+            Sind also <m>\alpha</m> und <m>\beta</m> zwei rationale Zahlen, deren Quotient eine
+            ganze (positive oder negative) Potenz von <m>a</m> ist, so besteht stets eine
+            Gleichung der Gestalt
+            <md>
+                A\, \Phi(\alpha, a) + B\, \Phi(\beta, a) = C
+            </md>
+            mit nicht sämtlich verschwindenden Koeffizienten <m>A, B</m> und <m>C</m>.
+        </p>
+
+        <p>
+            Um das Hauptergebnis dieser Arbeit bequemer formulieren zu können, führe ich
+            folgende zwei Definitionen ein:
+        </p>
+
+        <!-- Original: 1. (first of two numbered definitions, set as numbered paragraphs without a heading) -->
+        <definition xml:id="tschakaloff-1921-definition-1">
+            <statement>
+                <p>
+                    Ein System von <m>m</m> rationalen und von Null verschiedenen Zahlen
+                    <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m> heißt reduziert (in bezug auf
+                    <m>a</m>), wenn der Quotient <m>\alpha_h : \alpha_k</m> irgend zweier Zahlen
+                    <m>\alpha_h</m> und <m>\alpha_k</m> (<m>h \neq k</m>) des Systems nicht eine
+                    ganze Potenz von <m>a</m> ist.
+                </p>
+            </statement>
+        </definition>
+
+        <!-- Original: 2. -->
+        <definition xml:id="tschakaloff-1921-definition-2">
+            <statement>
+                <p>
+                    Ein Ausdruck von der Form
+                    <!-- Original: (IV) -->
+                    <md xml:id="tschakaloff-1921-eq-IV">
+                        A_1\, \Phi(\alpha_1, a) + A_2\, \Phi(\alpha_2, a) + \ldots + A_m\, \Phi(\alpha_m, a) + A_0, \tag{IV}
+                    </md>
+                    wo <m>A_k</m> und <m>\alpha_k</m> rational sind, heißt reduziert (in bezug auf
+                    <m>a</m>), wenn das entsprechende Zahlensystem
+                    <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m> reduziert ist.
+                </p>
+            </statement>
+        </definition>
+
+        <p>
+            Gleichung <xref ref="tschakaloff-1921-eq-III" text="custom">(III)</xref> gestattet
+            stets, einen nichtreduzierten Ausdruck von der Form
+            <xref ref="tschakaloff-1921-eq-IV" text="custom">(IV)</xref> in einen reduzierten zu
+            transformieren. Unter Benutzung der Definitionen
+            <xref ref="tschakaloff-1921-definition-1" text="custom">1.</xref> und
+            <xref ref="tschakaloff-1921-definition-2" text="custom">2.</xref> läßt sich die in
+            Frage stehende Eigenschaft von <m>\Phi(x, a)</m> folgendermaßen aussprechen:
+        </p>
+
+        <!-- Original: Satz I. -->
+        <theorem xml:id="tschakaloff-1921-theorem-I">
+            <title>I</title>
+            <statement>
+                <p>
+                    Es sei <m>m</m> eine ganze positive Zahl und
+                    <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m> ein reduziertes System rationaler
+                    Zahlen. Es bedeute ferner <m>a = \frac{s}{r}</m> eine rationale Zahl, deren
+                    Zähler und Nenner den Bedingungen
+                    <md>
+                        r \neq 0, \quad |s| \gt |r|^{\sigma_m} \quad \Bigl(\sigma_m = \tfrac{1}{2}\bigl(2m + 1 + \sqrt{1 + 4m^2}\bigr)\Bigr)
+                    </md>
+                    genügen. Dann hat der reduzierte Ausdruck
+                    <md>
+                        A_1\, \Phi(\alpha_1, a) + \ldots + A_m\, \Phi(\alpha_m, a)
+                    </md>
+                    einen irrationalen Wert, wenn die rationalen Koeffizienten <m>A_k</m> nicht
+                    sämtlich verschwinden.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- page 102 (PDF 108) -->
+        <p>
+            Der (indirekte) Beweis dieses Satzes wird in den folgenden vier Paragraphen
+            erbracht. Im letzten (fünften) Paragraphen sind einige Folgerungen aus
+            <xref ref="tschakaloff-1921-theorem-I" text="custom">Satz I</xref> abgeleitet. Dort
+            beweise ich z. B. (um eine spezielle Folgerung hervorzuheben), daß die Jacobische
+            Thetareihe
+            <!-- The left bar of |n| is not printed (a gap where it should be) and the right bar is faint (PDF 108, zoomed at 600 dpi); read as |n| > 1, as in (23). -->
+            <md>
+                \Psi(x, n) = \sum_{\nu=-\infty}^{+\infty} x^{\nu} n^{-\frac{\nu(\nu-1)}{2}} \quad (n = \text{ganz und } |n| \gt 1)
+            </md>
+            einen irrationalen Wert hat, wenn <m>x</m> rational und von den Nullstellen der
+            Funktion <m>\Psi(x, n)</m> verschieden ist.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="tschakaloff-1921-section-1">
+        <title/>
+
+        <p>
+            Um Wiederholungen zu vermeiden, verweise ich auf § 1<!-- XREF: Tschakaloff, Mathematische Annalen 80, S. 62-74 (the first paper), § 1; not in this book --> meiner oben zitierten
+            Abhandlung, den ich als ersten Paragraphen dieser Arbeit ansehe; dabei behalte ich
+            die Numerierung der dort auftretenden Formeln auch hier bei.
+        </p>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="tschakaloff-1921-section-2">
+        <title/>
+
+        <p>
+            Ich definiere nun das Polynom <m>f(x)</m> folgendermaßen. Es seien
+            <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m> <m>m</m> von Null verschiedene rationale
+            Zahlen und <m>\lambda</m> und <m>\mu</m> zwei ganze Zahlen, die den Ungleichungen
+            <m>\lambda - m \gt \mu \gt 1</m> genügen. Ich setze
+            <md>
+                \varphi_h(x) = \prod_{k=1}^{\mu} (x - a^{k-1} \alpha_h) \qquad (h = 1, 2, \ldots, m)
+            </md>
+            und
+            <md>
+                f(x) = x^{\lambda} \varphi_1(x) \varphi_2(x) \ldots \varphi_m(x).
+            </md>
+            Der Grad von <m>f(x)</m> ist offenbar <m>n = \lambda + m\mu</m>. Für das Folgende
+            ist es von Wichtigkeit, einige Eigenschaften der Polynome <m>f_k(0)</m>,
+            <m>f_k(\alpha_h)</m>, <m>F(0)</m>, <m>F(\alpha_h)</m> (als Polynome der
+            unbestimmten Größen <m>a; \alpha_1, \alpha_2, \ldots, \alpha_m</m> betrachtet)
+            abzuleiten.
+        </p>
+
+        <p>
+            1. Es ist offenbar <m>c_0 = 1</m> und
+            <m>c_n = c_{n-1} = \ldots = c_{n-\lambda+1} = 0</m>.
+        </p>
+
+        <p>
+            2. Für <m>k = 0, 1, \ldots, n - \lambda</m> ist <m>c_k</m> ein Polynom in
+            <m>a, \alpha_1, \alpha_2, \ldots, \alpha_m</m> mit ganzen Koeffizienten; in bezug auf
+            <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m> ist dieses Polynom homogen und vom Grade
+            <m>k</m>. Um den größten und den kleinsten Exponenten von <m>a</m> in <m>c_k</m> zu
+            bestimmen, bezeichne ich mit <m>q</m> und <m>r'</m> den Quotienten bzw. den Rest der
+            Division von <m>k</m> durch <m>m</m>, so daß <m>k = qm + r'</m>
+            (<m>0 \leqq r' \lt m</m>). Durch Vergleichung der Koeffizienten von
+            <m>x^{m\mu-k}</m> beiderseits der Identität
+            <md>
+                \varphi_1(x) \varphi_2(x) \ldots \varphi_m(x) = c_0 x^{m\mu} + c_1 x^{m\mu-1} + \ldots + c_{m\mu}
+            </md>
+            erhält man leicht, wenn man den größten und den kleinsten Exponenten von <m>a</m> in
+            <m>c_k</m> kurz mit <m>\mathrm{Exp.}\, c_k</m> bzw. <m>\mathrm{exp.}\, c_k</m>
+            bezeichnet,<!-- The c of "exp. c_k" has a speck above it (PDF 108); read as c_k. -->
+            <!-- page 103 (PDF 109) -->
+            <md>
+                <mrow>\mathrm{Exp.}\, c_k \amp = m\Bigl(q\mu - \frac{q(q+1)}{2}\Bigr) + r'(\mu - q - 1)</mrow>
+                <mrow>\amp = -\frac{1}{2m}(qm + r')^2 + \Bigl(\mu - \frac{1}{2}\Bigr)(qm + r') - \frac{r'(m - r')}{2m},</mrow>
+                <mrow>\mathrm{exp.}\, c_k \amp = m\frac{q(q-1)}{2} + r'q = \frac{1}{2m}(qm + r')^2 - \frac{1}{2}(qm + r') + \frac{r'(m - r')}{2m}.</mrow>
+            </md>
+            Wird nun die periodische Funktion <m>\varrho_x = \varrho(x)</m> durch die
+            Gleichungen
+            <md>
+                \left\{
+                \begin{array}{l}
+                \varrho_x = \dfrac{x(m - x)}{2m} \text{ für } 0 \leqq x \leqq m, \\[1ex]
+                \varrho_{x+m} = \varrho_x \text{ für jedes reelle } x
+                \end{array}
+                \right.
+            </md>
+            definiert, so lassen sich die Ausdrücke für <m>\mathrm{Exp.}\, c_k</m> und
+            <m>\mathrm{exp.}\, c_k</m> einfacher folgendermaßen darstellen:
+            <md>
+                \mathrm{Exp.}\, c_k = -\frac{1}{2m} k^2 + \Bigl(\mu - \frac{1}{2}\Bigr) k - \varrho_k, \quad \mathrm{exp.}\, c_k = \frac{1}{2m} k^2 - \frac{1}{2} k + \varrho_k.
+            </md>
+            Die Funktion <m>\varrho_x</m> genügt offenbar für jedes reelle <m>x</m> den
+            Ungleichungen <m>0 \leqq \varrho_x \leqq \frac{m}{8}</m>.
+        </p>
+
+        <p>
+            3. Nach Formel (6) des § 1<!-- XREF: Tschakaloff, Mathematische Annalen 80, S. 62-74 (the first paper), § 1, formula (6); not in this book --> ist für <m>k = 0, 1, \ldots \lambda</m> und
+            <m>h = 1, 2, \ldots, m</m>
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="tschakaloff-1921-eq-7">f_k(\alpha_h) \amp = a^{\frac{k(k-1)}{2}} \bigl\{c_0 (a^k \alpha_h)^{n-k} + c_1 (a^k \alpha_h)^{n-k-1} + \ldots + c_{n-\lambda} (a^k \alpha_h)^{\lambda-k}\bigr\} \tag{7}</mrow>
+                <mrow>\amp = a^{\frac{k(k-1)}{2} + k(\lambda-k)} \alpha_h^{\lambda-k} \varphi_1(a^k \alpha_h) \varphi_2(a^k \alpha_h) \ldots \varphi_m(a^k \alpha_h).</mrow>
+            </md>
+            Aus <xref ref="tschakaloff-1921-eq-7" text="custom">(7)</xref> folgt
+        </p>
+
+        <p>
+            a) für <m>k = 0, 1, \ldots \mu - 1</m> ist <m>f_k(\alpha_h) = 0</m>;
+        </p>
+
+        <p xml:id="tschakaloff-1921-point-3b">
+            b) für <m>k = \mu, \mu + 1, \ldots \lambda</m> ist <m>f_k(\alpha_h)</m> ein Polynom,
+            in <m>a, \alpha_1, \alpha_2, \ldots, \alpha_m</m> mit ganzen Koeffizienten, homogen
+            in bezug auf <m>\alpha_1\, \alpha_2, \ldots, \alpha_m</m><!-- As printed: no comma after alpha_1 (PDF 109, zoomed at 600 dpi). --> und vom Grade
+            <m>\lambda - k + m\mu = n - k</m>. Der größte und der kleinste Exponent von
+            <m>a</m> in <m>f_k(\alpha_h)</m> sind in diesem Falle
+            <md>
+                <mrow>\mathrm{Exp.}\, f_k(\alpha_h) \amp = \frac{k(k-1)}{2} + k(\lambda - k) + \mu k m,</mrow>
+                <mrow>\mathrm{exp.}\, f_k(\alpha_h) \amp = \frac{k(k-1)}{2} + k(\lambda - k) + m\frac{\mu(\mu-1)}{2}</mrow>
+            </md>
+            und man bestätigt leicht, daß für <m>\mu \leqq k \leqq \lambda</m>
+            <md>
+                \min \mathrm{exp.}\, f_k(\alpha_h) = (m + 1)\frac{\mu(\mu-1)}{2} + \mu(\lambda - \mu)
+            </md>
+            und
+            <md>
+                \max \mathrm{Exp.}\, f_k(\alpha_h) = \frac{\lambda(\lambda-1)}{2} + m\lambda\mu.
+            </md>
+        </p>
+
+        <p xml:id="tschakaloff-1921-point-4">
+            4. Es sei <m>\lambda \lt k \leqq n</m>. Nach Formel (6)<!-- XREF: Tschakaloff, Mathematische Annalen 80, S. 62-74 (the first paper), § 1, formula (6); not in this book --> ist
+            <md>
+                f_k(\alpha_h) = a^{\frac{k(k-1)}{2}} \bigl\{c_0 (a^k \alpha_h)^{n-k} + c_1 (a^k \alpha_h)^{n-k-1} + \ldots + c_{n-k}\bigr\}.
+            </md>
+            <!-- page 104 (PDF 110) -->
+            Es ist also wieder <m>f_k(\alpha_h)</m> ein Polynom in
+            <m>a, \alpha_1, \ldots, \alpha_m</m> mit ganzen Koeffizienten, homogen in bezug auf
+            <m>\alpha_1, \ldots, \alpha_m</m> und vom Grade <m>n - k</m>. Man findet in diesem
+            Falle für <m>\mathrm{exp.}\, f_k(\alpha_h)</m> und <m>\mathrm{Exp.}\, f_k(\alpha_h)</m>
+            <md>
+                <mrow>\mathrm{exp.}\, f_k(\alpha_h) \amp = \frac{k(k-1)}{2} + \frac{1}{2m}(n - k)^2 - \frac{1}{2}(n - k) + \varrho_{n-k},</mrow>
+                <mrow>\mathrm{Exp.}\, f_k(\alpha_h) \amp = \frac{k(k-1)}{2} + k(n - k).</mrow>
+            </md>
+            Ferner ist für <m>\lambda \leqq k \leqq n</m>
+            <md>
+                \min \mathrm{exp.}\, f_k(\alpha_h) = \frac{\lambda(\lambda-1)}{2} + m\frac{\mu(\mu-1)}{2}
+            </md>
+            und
+            <md>
+                \max \mathrm{Exp.}\, f_k(\alpha_h) = \frac{n(n-1)}{2}.
+            </md>
+            <!-- The f of the first "min exp. f_k" below is broken and looks like a t (PDF 110); read as f. -->
+            Vergleicht man diese Werte für <m>\min \mathrm{exp.}\, f_k(\alpha_h)</m> und
+            <m>\max \mathrm{Exp.}\, f_k(\alpha_h)</m> (<m>\lambda \leqq k \leqq n</m>) mit den
+            entsprechenden Minimal- und Maximalwerte von <m>\mathrm{exp.}\, f_k(\alpha_h)</m> und
+            <m>\mathrm{Exp.}\, f_k(\alpha_h)</m> für <m>\mu \leqq k \leqq \lambda</m> (S. P.
+            <xref ref="tschakaloff-1921-point-3b" text="custom">3, b</xref>), so erkennt man
+            leicht, daß
+            <md>
+                \mathop{\mathrm{min\,exp.}}\limits_{\lambda \leqq k \leqq n} f_k(\alpha_h) \gt \mathop{\mathrm{min\,exp.}}\limits_{\mu \leqq k \lt \lambda} f_k(\alpha_h)
+            </md>
+            und
+            <md>
+                \mathop{\mathrm{max\,Exp.}}\limits_{\lambda \leqq k \leqq n} f_k(\alpha_h) \gt \mathop{\mathrm{max\,Exp.}}\limits_{\mu \leqq k \lt \lambda} f_k(\alpha_h).
+            </md>
+        </p>
+
+        <!-- Original: (A), an italic conclusion with the label (A) in the left margin, without a heading; cited as "Schlußfolgerung (A)" -->
+        <claim xml:id="tschakaloff-1921-claim-A">
+            <title>(A)</title>
+            <statement>
+                <p>
+                    Zusammengenommen folgt aus 3. und 4., daß
+                    <md>
+                        F(\alpha_h) = \sum_{k=0}^{n} f_k(\alpha_h) = \sum_{k=\mu}^{n} f_k(\alpha_h)
+                    </md>
+                    ein Polynom in <m>a, \alpha_1, \ldots, \alpha_m</m> mit ganzen Koeffizienten
+                    darstellt. Der kleinste und der größte Exponent von <m>a</m> in
+                    <m>F(\alpha_h)</m> sind gleich
+                    <m>(m + 1)\frac{\mu(\mu-1)}{2} + \mu(\lambda - \mu)</m> bzw.
+                    <m>\frac{n(n-1)}{2}</m>. In bezug auf die <m>m</m> Größen
+                    <m>\alpha_1, \ldots, \alpha_m</m> ist der Grad von <m>F(\alpha_h)</m> gleich
+                    demjenigen von <m>f_{\mu}(\alpha_h)</m>, d. h. gleich <m>n - \mu</m>.
+                </p>
+            </statement>
+        </claim>
+
+        <p>
+            5. Nach Formel (6) des § 1<!-- XREF: Tschakaloff, Mathematische Annalen 80, S. 62-74 (the first paper), § 1, formula (6); not in this book --> ist <m>f_k(0) = a^{\frac{k(k-1)}{2}} c_{n-k}</m>,
+            woraus folgt, daß auch <m>f_k(0)</m> ein Polynom in
+            <m>a, \alpha_1, \ldots, \alpha_m</m> mit ganzen Koeffizienten darstellt. Es ist
+            außerdem
+        </p>
+
+        <p>
+            a) <m>f(0) = f_1(0) = \ldots = f_{\lambda-1}(0) = 0</m>;
+        </p>
+
+        <p>
+            b) für <m>\lambda \leqq k \leqq n</m> ist der kleinste Exponent von <m>a</m> in
+            <m>f_k(0)</m> gleich
+            <md>
+                \mathrm{exp.}\, f_k(0) = \frac{k(k-1)}{2} + \frac{1}{2m}(n - k)^2 - \frac{1}{2}(n - k) + \varrho_{n-k} = \mathrm{exp.}\, f_k(\alpha_h).
+            </md>
+            Man erhält also für den Minimalwert von <m>\mathrm{exp.}\, f_k(0)</m> (vgl. Punkt
+            <xref ref="tschakaloff-1921-point-4" text="custom">4</xref>)
+            <md>
+                \min \mathrm{exp.}\, f_k(0) = \mathrm{exp.}\, f_{\lambda}(0) = \frac{\lambda(\lambda-1)}{2} + m\frac{\mu(\mu-1)}{2}.
+            </md>
+        </p>
+
+        <!-- page 105 (PDF 111) -->
+        <p>
+            c) Für <m>\lambda \leqq k \leqq n</m> ist
+            <md>
+                \mathrm{Exp.}\, f_k(0) = \frac{k(k-1)}{2} - \frac{1}{2m}(n - k)^2 + \Bigl(\mu - \frac{1}{2}\Bigr)(n - k) - \varrho_{n-k}
+            </md>
+            und
+            <md>
+                \max \mathrm{Exp.}\, f_k(0) = \frac{n(n-1)}{2}.
+            </md>
+        </p>
+
+        <p>
+            d) Endlich ist das Polynom <m>f_k(0) = a^{\frac{k(k-1)}{2}} c_{n-k}</m> homogen in
+            bezug auf <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m> und vom Grade <m>n - k</m>.
+        </p>
+
+        <!-- Original: (B), italic, label in the left margin, without a heading; cited as "Schlußfolgerung (B)". In the original "5. a), b), c), d)" is upright inside the italic text. -->
+        <claim xml:id="tschakaloff-1921-claim-B">
+            <title>(B)</title>
+            <statement>
+                <p>
+                    Aus 5. a), b), c), d) folgt, daß
+                    <md>
+                        F(0) = \sum_{k=0}^{n} f_k(0) = \sum_{k=\lambda}^{n} f_k(0)
+                    </md>
+                    ein Polynom in <m>a, \alpha_1, \ldots, \alpha_m</m> mit ganzen Koeffizienten
+                    ist. Der kleinste und der größte Exponent von <m>a</m> in <m>F(0)</m> sind
+                    <m>\frac{\lambda(\lambda-1)}{2} + m\frac{\mu(\mu-1)}{2}</m> bzw.
+                    <m>\frac{n(n-1)}{2}</m>. In bezug auf <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m>
+                    ist <m>F(0)</m> vom Grade <m>n - \lambda</m>.
+                </p>
+            </statement>
+        </claim>
+
+        <p>
+            Es sei noch bemerkt, daß <m>\mathrm{exp.}\, F(0) \gt \mathrm{exp.}\, F(\alpha_h)</m>,
+            d. h.
+            <md>
+                \frac{\lambda(\lambda-1)}{2} + m\frac{\mu(\mu-1)}{2} \gt (m + 1)\frac{\mu(\mu-1)}{2} + \mu(\lambda - \mu).
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="tschakaloff-1921-section-3">
+        <title/>
+
+        <p>
+            Nach diesen vorläufigen Untersuchungen über die Polynome <m>f_k(\alpha_h)</m> und
+            <m>f_k(0)</m> gehe ich zum indirekten Beweise des in der Einleitung formulierten
+            Satzes über. Ich nehme also an, es gäbe ein reduziertes System von <m>m</m>
+            rationalen und von Null verschiedenen Zahlen <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m>
+            derart, daß der reduzierte Ausdruck
+            <md>
+                A_1\, \Phi(\alpha_1, a) + A_2\, \Phi(\alpha_2, a) + \ldots + A_m\, \Phi(\alpha_m, a)
+            </md>
+            (wo die rationalen Koeffizienten <m>A_h</m> nicht sämtlich verschwinden) einen
+            rationalen Wert hat:
+            <!-- Original: (8) -->
+            <md xml:id="tschakaloff-1921-eq-8">
+                A_1\, \Phi(\alpha_1, a) + \ldots + A_m\, \Phi(\alpha_m, a) = A. \tag{8}
+            </md>
+        </p>
+
+        <p>
+            Ohne Beschränkung der Allgemeinheit darf ich annehmen, daß die Koeffizienten
+            <m>A_1, \ldots, A_m, A</m> ganz und (mit etwaiger Ausnahme von <m>A</m>) von Null
+            verschieden sind. Unter <m>f(x)</m> verstehe ich jetzt das am Anfang des vorigen
+            Paragraphen definierte Polynom
+            <md>
+                f(x) = x^{\lambda} \prod_{h=1}^{m} \prod_{k=1}^{\mu} (x - a^{k-1} \alpha_h),
+            </md>
+            wobei <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m> das reduzierte System bedeutet, für
+            welches (nach
+            <!-- page 106 (PDF 112) -->
+            der oben gemachten Annahme) Gl. <xref ref="tschakaloff-1921-eq-8" text="custom">(8)</xref>
+            besteht. Man setze nun in die Fundamentalformel (5′)<!-- XREF: Tschakaloff, Mathematische Annalen 80, S. 62-74 (the first paper), § 1, formula (5'); not in this book --> des § 1 sukzessiv
+            <m>x = \alpha_1, \alpha_2, \ldots, \alpha_m, 0</m> ein und addiere die so entstandenen
+            Gleichungen, nachdem sie der Reihe nach mit den ganzen Koeffizienten
+            <m>A_1, A_2, \ldots, A_m, -A</m> multipliziert werden. Auf diese Weise entsteht
+            <ndash/> mit Rücksicht auf <xref ref="tschakaloff-1921-eq-8" text="custom">(8)</xref>
+            <ndash/> die Gleichung
+            <md>
+                <mrow>0 \amp = A_1 F(\alpha_1) + A_2 F(\alpha_2) + \ldots + A_m F(\alpha_m) - A F(0)</mrow>
+                <mrow>\amp \quad + \sum_{k=1}^{m} A_k (c_0 \Theta_{nk} \alpha_k^n + c_1 \Theta_{n-1,k} \alpha_k^{n-1} + \ldots + c_n \Theta_{0k})\, \Phi(|\alpha_k|, |a|)</mrow>
+                <mrow>\amp \qquad (\Theta_{hk} = \Theta_h(\alpha_k, a),\ h = 0, 1, \ldots, n;\ k = 1, 2, \ldots, m),</mrow>
+            </md>
+            welche durch Multiplikation mit <m>a^{-\varrho}</m> in
+            <!-- Original: (9) -->
+            <md>
+                <mrow>\amp a^{-\varrho} \{A_1 F(\alpha_1) + \ldots + A_m F(\alpha_m) - A F(0)\}</mrow>
+                <mrow xml:id="tschakaloff-1921-eq-9">\amp \quad = -a^{-\varrho} \sum_{k=1}^{m} A_k (c_0 \Theta_{nk} \alpha_k^n + \ldots + c_n \Theta_{0k})\, \Phi(|\alpha_k|, |a|) \tag{9}</mrow>
+            </md>
+            übergeht; hierbei bedeutet <m>\varrho</m> die ganze Zahl
+            <m>\varrho = (m + 1)\frac{\mu(\mu-1)}{2} + \mu(\lambda - \mu)</m>. Nach den
+            Schlußfolgerungen <xref ref="tschakaloff-1921-claim-A" text="custom">(A)</xref> und
+            <xref ref="tschakaloff-1921-claim-B" text="custom">(B)</xref> des vorigen Paragraphen
+            ist die linke Seite von <xref ref="tschakaloff-1921-eq-9" text="custom">(9)</xref>
+            ein Polynom in <m>a, \alpha_1, \ldots, \alpha_m</m> mit ganzen Koeffizienten, dessen
+            Grad in bezug auf <m>a</m> gleich <m>\frac{n(n-1)}{2} - \varrho</m> und in bezug auf
+            die Gesamtheit der Zahlen <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m> gleich
+            <m>n - \mu</m> ist. Ich setze nun <m>a = \frac{s}{r}</m> (<m>s</m> und <m>r</m> ganz
+            und teilerfremd) und bezeichne mit <m>N</m> den Generalnenner der rationalen Zahlen
+            <m>\alpha_1, \alpha_2, \ldots, \alpha_m</m>. Dann folgt aus
+            <xref ref="tschakaloff-1921-eq-9" text="custom">(9)</xref>, wenn man beiderseits mit
+            <m>r^{\frac{n(n-1)}{2} - \varrho} N^{n-\mu}</m> multipliziert, die Gleichung
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="tschakaloff-1921-eq-10">\amp r^{\frac{n(n-1)}{2} - \varrho} N^{n-\mu} a^{-\varrho} \{A_1 F(\alpha_1) + \ldots + A_m F(\alpha_m) - A F(0)\} \tag{10}</mrow>
+                <mrow>\amp \quad = -r^{\frac{n(n-1)}{2} - \varrho} N^{n-\mu} a^{-\varrho} \sum_{k=1}^{m} A_k (c_0 \Theta_{nk} \alpha_k^n + \ldots + c_n \Theta_{0k})\, \Phi(|\alpha_k|, |a|)</mrow>
+            </md>
+            in der die linke Seite eine ganze Zahl ist.
+        </p>
+
+        <p>
+            Das Ziel der folgenden Betrachtungen ist, zu zeigen, daß Gl.
+            <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref> zu einem Widerspruch
+            führt. Zu diesem Zweck bestimme ich zunächst eine obere Schranke für die rechte Seite
+            von <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref>. Bedeutet
+            <m>\alpha</m> die größte der Zahlen <m>|\alpha_k|</m>, so findet man leicht (vgl. die
+            entsprechende Abschätzung auf S. 70<!-- XREF: Tschakaloff, Mathematische Annalen 80, S. 62-74 (the first paper), page 70; not in this book --> meiner früheren Arbeit)
+            <md>
+                |c_0 \Theta_{nk} \alpha_k^n + \ldots + c_n \Theta_{0k}| \lt \alpha^n 2^{m\mu} |a|^{m\frac{\mu(\mu-1)}{2}}.
+            </md>
+            Folglich muß der Betrag der rechten Seite von
+            <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref> kleiner als
+            <!-- A dot far to the right of this display (PDF 112) is a speck: the sentence runs on with "sein, wobei". -->
+            <md>
+                R = |r|^{\frac{n(n-1)}{2} - \varrho} |N|^{n-\mu} |a|^{-\varrho} K m \alpha^n 2^{m\mu} |a|^{m\frac{\mu(\mu-1)}{2}}\, \Phi(\alpha, |a|)
+            </md>
+            <!-- page 107 (PDF 113) -->
+            sein, wobei <m>K</m> die größte der Zahlen <m>|A_h|</m> bedeutet. Es sei ferner
+            <m>\beta</m> eine feste Zahl, größer als 1, und es bedeute <m>\lambda</m> irgend
+            eine ganze Zahl der Reihe
+            <m>[\beta\mu] = \lambda_0, \lambda_0 + 1, \ldots, \lambda_0 + m - 1</m>. Offenbar ist
+            <m>\lim_{\mu \to \infty} \frac{\lambda}{\mu} = \beta \gt 1</m>, so daß für genügend
+            große Werte von <m>\mu</m> die Ungleichungen <m>\lambda - m \gt \mu \gt 1</m>
+            bestehen. Diese obere Schranke <m>R</m> kann beliebig klein gemacht werden, falls
+            <m>\lim_{\mu \to \infty} R = 0</m>, oder (was dasselbe bedeutet) falls
+            <m>\lim \log R = -\infty</m>. Das ist aber sicher der Fall, wenn
+            <m>\lim \frac{1}{\mu^2} \log R \lt 0</m>, d. h. wenn
+            <!-- Original: (11) -->
+            <md xml:id="tschakaloff-1921-eq-11">
+                \Bigl\{\frac{1}{2}(\beta + m)^2 - \frac{1}{2} m\Bigr\} \log |r| + \Bigl(\frac{1}{2} - \beta\Bigr) \log |s| \lt 0. \tag{11}
+            </md>
+            Ist <m>a</m> eine ganze Zahl, so ist die letzte Ungleichung von selbst erfüllt, da in
+            diesem Falle <m>|r| = 1</m>, <m>|a| = |s| \gt 1</m> und <m>\beta \gt 1</m> ist. Ist
+            dagegen <m>|r| \gt 1</m><!-- The left bar of |r| at the start of the line is not visible (PDF 113); read as |r|. -->, so kann man
+            <md>
+                |s| = |r|^{\tau} \quad \Bigl(\tau = \frac{\log |s|}{\log |r|}\Bigr)
+            </md>
+            setzen; dann ist <xref ref="tschakaloff-1921-eq-11" text="custom">(11)</xref>
+            äquivalent mit
+            <!-- Original: (12) -->
+            <md xml:id="tschakaloff-1921-eq-12">
+                (\beta + m)^2 - m + (1 - 2\beta)\tau \lt 0, \quad \text{oder mit } \tau \gt \frac{(\beta + m)^2 - m}{2\beta - 1}. \tag{12}
+            </md>
+        </p>
+
+        <p>
+            Ich bestimme nun <m>\beta</m> derart, daß die rechte Seite von
+            <xref ref="tschakaloff-1921-eq-12" text="custom">(12)</xref> möglichst klein ausfällt.
+            Dieser günstigste Wert von <m>\beta</m> ist
+            <m>\beta = \frac{1}{2}\bigl(1 + \sqrt{1 + 4m^2}\bigr)</m>, wobei die Ungleichung
+            <xref ref="tschakaloff-1921-eq-12" text="custom">(12)</xref> in
+            <!-- Original: (13) -->
+            <md xml:id="tschakaloff-1921-eq-13">
+                \tau \gt \frac{1}{2}\bigl(2m + 1 + \sqrt{1 + 4m^2}\bigr) = \sigma_m, \quad \text{oder in } |s| \gt |r|^{\sigma_m} \tag{13}
+            </md>
+            übergeht.
+        </p>
+
+        <p>
+            Bedeuten also <m>s</m> und <m>r</m> zwei von Null verschiedene ganze Zahlen, die der
+            Bedingung <xref ref="tschakaloff-1921-eq-13" text="custom">(13)</xref> genügen, so hat
+            der Ausdruck <m>R</m> den Limes Null, wenn die ganzen Zahlen <m>\lambda</m> und
+            <m>\mu</m> derart nach <m>+\infty</m> streben, daß
+            <m>\lim \frac{\lambda}{\mu} = \frac{1}{2}\bigl(1 + \sqrt{1 + 4m^2}\bigr)</m>.
+            Dasselbe gilt auch von der rechten Seite der Gl.
+            <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="tschakaloff-1921-section-4">
+        <title/>
+
+        <p>
+            Um die Unmöglichkeit der Gl.
+            <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref> zu beweisen, bleibt noch
+            übrig zu zeigen, daß unter denselben Voraussetzungen für die Zahl
+            <m>a = \frac{s}{r}</m> und für jeden genügend großen Wert der ganzen Zahl <m>\mu</m>
+            mindestens ein ganzer Wert von <m>\lambda</m> zwischen <m>\lambda_0 = [\beta\mu]</m>
+            (inkl.) und <m>\lambda_0 + m - 1</m> (inkl.) besteht derart, daß die linke Seite von
+            <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref> eine <em>von Null
+            verschiedene</em> ganze Zahl darstellt. Ich betrachte zunächst die Summe
+            <!-- page 108 (PDF 114) -->
+            <!-- Original: (14) -->
+            <md>
+                <mrow>\amp r^{\frac{n(n-1)}{2}} N^{n-\mu} \{A_1 F(\alpha_1) + \ldots + A_m F(\alpha_m) - A F(0)\}</mrow>
+                <mrow xml:id="tschakaloff-1921-eq-14">\amp \quad = r^{\frac{n(n-1)}{2}} N^{n-\mu} \sum_{k=\mu}^{\lambda} \{A_1 f_k(\alpha_1) + \ldots + A_m f_k(\alpha_m)\} \tag{14}</mrow>
+                <mrow>\amp \quad + r^{\frac{n(n-1)}{2}} N^{n-\mu} \sum_{k=\lambda+1}^{n} \{A_1 f_k(\alpha_1) + \ldots + A_m f_k(\alpha_m)\} - r^{\frac{n(n-1)}{2}} N^{n-\mu} A F(0),</mrow>
+            </md>
+            welche aus der linken Seite von
+            <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref> durch Multiplikation mit
+            der ganzen Zahl <m>s^{\varrho}</m> hervorgeht. Das allgemeine Glied der Summe
+            <!-- Original: (15) -->
+            <md xml:id="tschakaloff-1921-eq-15">
+                r^{\frac{n(n-1)}{2}} N^{n-\mu} \sum_{k=\mu}^{\lambda} \{A_1 f_k(\alpha_1) + \ldots + A_m f_k(\alpha_m)\} \tag{15}
+            </md>
+            ist die ganze Zahl
+            <m>r^{\frac{n(n-1)}{2}} N^{n-\mu} \{A_1 f_k(\alpha_1) + \ldots + A_m f_k(\alpha_m)\}</m>,
+            die ihrerseits eine Summe von <m>m</m> ganzen Zahlen der Gestalt
+            <md>
+                r^{\frac{n(n-1)}{2}} N^{n-\mu} A_h f_k(\alpha_h) \qquad (h = 1, 2, \ldots, m)
+            </md>
+            darstellt. Nach Formel <xref ref="tschakaloff-1921-eq-7" text="custom">(7)</xref> ist
+            <!-- Original: (16); the opening bracket of the label is lost in the inner margin of the scan (PDF 114). -->
+            <md xml:id="tschakaloff-1921-eq-16">
+                r^{\frac{n(n-1)}{2}} N^{n-\mu} A_h f_k(\alpha_h) = r^{\frac{n(n-1)}{2}} N^{n-\mu} A_h a^{\frac{k(k-1)}{2} + k(\lambda-k)} \alpha_h^{\lambda-k} \varphi_1(a^k \alpha_h) \ldots \varphi_m(a^k \alpha_h). \tag{16}
+            </md>
+            Wird ferner <m>N\alpha_h = b_h</m> gesetzt, so ist
+            <!-- The phi at the start of the first line is lost in the inner margin of the scan (PDF 114); only the subscript i shows. -->
+            <md>
+                <mrow>\varphi_i(a^k \alpha_h) \amp = (a^k \alpha_h - \alpha_i)(a^k \alpha_h - \alpha_i) \ldots (a^k \alpha_h - a^{\mu-1} \alpha_i)<!-- As printed: the second factor is (a^k alpha_h - alpha_i), the same as the first (PDF 114, zoomed at 600 dpi); the definition of phi_i requires (a^k alpha_h - a alpha_i). --></mrow>
+                <mrow>\amp = a^{\frac{\mu(\mu-1)}{2}} (a^k \alpha_h - \alpha_i)(a^{k-1} \alpha_h - \alpha_i) \ldots (a^{k-\mu+1} \alpha_h - \alpha_i)</mrow>
+                <mrow>\amp = r^{-k\mu} N^{-\mu} s^{\frac{\mu(\mu-1)}{2}} (s^k b_h - r^k b_i)(s^{k-1} b_h - r^{k-1} b_i) \ldots (s^{k-\mu+1} b_h - r^{k-\mu+1} b_i)</mrow>
+                <mrow>\amp = r^{-k\mu} N^{-\mu} s^{\frac{\mu(\mu-1)}{2}} M_{hi}^{(k)},</mrow>
+            </md>
+            wenn man mit <m>M_{hi}^{(k)}</m> die ganze Zahl
+            <md>
+                M_{hi}^{(k)} = (s^k b_h - r^k b_i)(s^{k-1} b_h - r^{k-1} b_i) \ldots (s^{k-\mu+1} b_h - r^{k-\mu+1} b_i)
+            </md>
+            bezeichnet (<m>h, i = 1, 2, \ldots, m</m>; <m>k = \mu, \mu + 1, \ldots, \lambda</m>). Da
+            <m>\alpha_1, \ldots, \alpha_m</m> ein reduziertes System bilden, so ist
+            <m>\varphi_i(a^k \alpha_h)</m> und folglich <m>M_{hi}^{(k)}</m> von Null verschieden.
+            Es ist also
+            <md>
+                \varphi_1(a^k \alpha_h) \varphi_2(a^k \alpha_h) \ldots \varphi_m(a^k \alpha_h) = r^{-km\mu} N^{-m\mu} s^{m\frac{\mu(\mu-1)}{2}} M_{h1}^{(k)} M_{h2}^{(k)} \ldots M_{hm}^{(k)}
+            </md>
+            und
+            <!-- Original: (17) -->
+            <md xml:id="tschakaloff-1921-eq-17">
+                r^{\frac{n(n-1)}{2}} N^{n-\mu} A_h f_k(\alpha_h) = r^c s^d N^{k-\mu} A_h b_h^{\lambda-k} M_{h1}^{(k)} \ldots M_{hm}^{(k)}, \tag{17}
+            </md>
+            <!-- page 109 (PDF 115) -->
+            wobei die Exponenten <m>c</m> und <m>d</m> der Kürze halber die positiven ganzen
+            Zahlen
+            <md>
+                c = \frac{n(n-1)}{2} - \frac{k(k-1)}{2} - k(\lambda - k) - mk\mu = \frac{(n-k)(n-k-1)}{2}
+            </md>
+            und
+            <md>
+                d = \frac{k(k-1)}{2} + k(\lambda - k) + m\frac{\mu(\mu-1)}{2}
+            </md>
+            bedeuten.
+        </p>
+
+        <p>
+            Es bedeute ferner <m>p</m> eine in <m>s</m> aufgehende Primzahl (eine solche
+            existiert, da <m>|s| \gt 1</m> ist). Es sei außerdem
+            <!-- The original sets this list as five lines, with ditto marks for "der Exponent von" and "in" in the second and third lines; the ditto marks are written here as ''. -->
+            <md>
+                <mrow>t \amp \;\text{der Exponent von } p \text{ in } s \amp\amp (t \geqq 1);</mrow>
+                <mrow>u \amp \;\text{''} \qquad\quad \text{''} \qquad\quad \text{''}\;\; p \;\;\text{''}\;\; N \amp\amp (u \geqq 0);</mrow>
+                <mrow>v_h \amp \;\text{''} \qquad\quad \text{''} \qquad\quad \text{''}\;\; p \;\;\text{''}\;\; b_h \amp\amp (v_h \geqq 0);</mrow>
+                <mrow>v \amp \;\text{der größte der Exponenten } v_1, v_2, \ldots, v_m \amp\amp (v \geqq v_h);</mrow>
+                <mrow>w_h \amp \;\text{der Exponent von } p \text{ in } A_h \amp\amp (w_h \geqq 0).</mrow>
+            </md>
+        </p>
+
+        <p>
+            Um eine untere Schranke für den Exponenten von <m>p</m> in <m>M_{hi}^{(k)}</m> zu
+            bestimmen, bemerke ich zunächst, daß <m>M_{hi}^{(k)}</m> gleich dem Produkte von
+            <m>\mu</m> Faktoren von der Form <m>s^g b_h - r^g b_i</m>
+            (<m>g = k, k - 1, \ldots, k - \mu + 1</m>) ist. Da <m>k \geqq \mu</m> ist, so geht die
+            Primzahl <m>p</m> in jedem der ersten <m>\mu - v</m><!-- Original: footnote 3) --><fn xml:id="tschakaloff-1921-fn-3">Es wird <m>\mu \gt v</m> vorausgesetzt.<!-- The a of "vorausgesetzt" is blurred and looks like an n (PDF 115, zoomed at 600 dpi); read as a. --></fn>
+            dieser Faktoren genau <m>v_i</m> mal auf. Der Exponent von <m>p</m> in
+            <m>M_{hi}^{(k)}</m> ist also nicht kleiner als <m>(\mu - v) v_i</m>, und daraus folgt,
+            daß der Exponent von <m>p</m> in der ganzen Zahl
+            <xref ref="tschakaloff-1921-eq-17" text="custom">(17)</xref> mindestens gleich
+            <!-- Original: (18). A speck between mu and (mu-1) in the first line (PDF 115) is not a sign. -->
+            <md>
+                <mrow xml:id="tschakaloff-1921-eq-18">\amp \Bigl\{\frac{k(k-1)}{2} + k(\lambda - k) + m\frac{\mu(\mu-1)}{2}\Bigr\} t + (k - \mu) u + w_h \tag{18}</mrow>
+                <mrow>\amp \qquad + (\lambda - k) v_h + (\mu - v) \cdot \sigma \qquad (\sigma = v_1 + v_2 + \ldots + v_m)</mrow>
+            </md>
+            ist. Ist etwa <m>v_1</m> die kleinste (oder eine der kleinsten) der Zahlen
+            <m>v_h</m>, so erhält man leicht aus
+            <xref ref="tschakaloff-1921-eq-18" text="custom">(18)</xref> folgende untere Schranke
+            für den Exponenten von <m>p</m> in der ganzen Zahl
+            <xref ref="tschakaloff-1921-eq-17" text="custom">(17)</xref>:
+            <!-- Original: (18') -->
+            <md>
+                <mrow xml:id="tschakaloff-1921-eq-18p">\amp \Bigl\{\frac{k(k-1)}{2} + k(\lambda - k) + m\frac{\mu(\mu-1)}{2}\Bigr\} t + (k - \mu) u \tag{18'}</mrow>
+                <mrow>\amp \qquad + (\lambda - k) v_1 + (\mu - v) \sigma.</mrow>
+            </md>
+            Dies ist zugleich eine untere Schranke für den Exponenten von <m>p</m> in
+            <md>
+                r^{\frac{n(n-1)}{2}} N^{n-\mu} \{A_1 f_k(\alpha_1) + \ldots + A_m f_k(\alpha_m)\},
+            </md>
+            d. h. im allgemeinen Gliede der Summe
+            <xref ref="tschakaloff-1921-eq-15" text="custom">(15)</xref>.
+        </p>
+
+        <p>
+            Es ist notwendig, außerdem den Exponenten von <m>p</m> im Produkte
+            <!-- Original: (19) -->
+            <md xml:id="tschakaloff-1921-eq-19">
+                M_{h1}^{(\mu)} M_{h2}^{(\mu)} \ldots M_{hm}^{(\mu)} = M_h \tag{19}
+            </md>
+            <!-- page 110 (PDF 116) -->
+            genau zu bestimmen. Das Produkt der ersten <m>\mu - v</m> Faktoren von
+            <md>
+                M_{hi}^{(\mu)} = (s^{\mu} b_h - r^{\mu} b_i)(s^{\mu-1} b_h - r^{\mu-1} b_i) \ldots (s b_h - r b_i)
+            </md>
+            ist genau durch <m>p^{(\mu-v) v_i}</m> und nicht durch eine höhere Potenz von
+            <m>p</m> teilbar. Bezeichnet ferner <m>e_{hi}</m> den Exponenten der höchsten Potenz
+            von <m>p</m>, die im Produkte
+            <!-- The mark of footnote 4) stands at the end of this display in the original; PreTeXt allows no footnote inside a display, so the footnote follows it. -->
+            <md>
+                (s^v b_h - r^v b_i)(s^{v-1} b_h - r^{v-1} b_i) \ldots (s b_h - r b_i)
+            </md>
+            <!-- Original: footnote 4) --><fn xml:id="tschakaloff-1921-fn-4">Dieses Produkt ist durch 1 zu ersetzen, falls <m>v = 0</m> ist.</fn>
+            aufgeht, so ist der Exponent von <m>p</m> in <m>M_{hi}^{(\mu)}</m> gleich
+            <m>(\mu - v) v_i + e_{hi}</m>; daraus folgt, daß der Exponent von <m>p</m> in
+            <m>M_h</m> genau gleich <m>(\mu - v)\sigma + e_h</m> ist, wobei zur Abkürzung
+            <md>
+                \sigma = v_1 + v_2 + \ldots + v_m \quad \text{und} \quad e_h = e_{h1} + e_{h2} + \ldots + e_{hm}
+            </md>
+            gesetzt ist.
+        </p>
+
+        <p>
+            Das erste Glied der Summe
+            <xref ref="tschakaloff-1921-eq-15" text="custom">(15)</xref> kann, unter Benutzung der
+            Gleichungen <xref ref="tschakaloff-1921-eq-17" text="custom">(17)</xref> und
+            <xref ref="tschakaloff-1921-eq-19" text="custom">(19)</xref>, auch folgendermaßen
+            geschrieben werden:
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="tschakaloff-1921-eq-20">\amp r^{c'} s^{d'} \{A_1 M_1 b_1^{\lambda-\mu} + \ldots + A_m M_m b_m^{\lambda-\mu}\} \tag{20}</mrow>
+                <mrow>\amp \Bigl(c' = \frac{(n-\mu)(n-\mu-1)}{2}, \qquad d' = (m + 1)\frac{\mu(\mu-1)}{2} + \mu(\lambda - \mu)\Bigr);</mrow>
+            </md>
+            die Zahlen <m>M_1, \ldots, M_m</m> sind dabei von <m>\lambda</m> unabhängig. Ich
+            wähle nun die ganze Zahl <m>\lambda</m> zwischen <m>\lambda_0 = [\beta\mu]</m> und
+            <m>\lambda_0 + m</m> so, daß der Exponent von <m>p</m> in
+            <md>
+                A_1 M_1 b_1^{\lambda-\mu} + \ldots + A_m M_m b_m^{\lambda-\mu}
+            </md>
+            möglichst klein wird. Dieser kleinste Exponent kann nicht größer als
+            <md>
+                \omega = w_1 + (\lambda_0 - \mu) v_1 + (\mu - v)\sigma + e_1 + \delta
+            </md>
+            sein, unter <m>\delta</m> den Exponenten von <m>p</m> in der ganzen Zahl
+            <!-- The original fills the third and fourth rows of the determinant with rows of dots; written here as \cdots in each column. -->
+            <md>
+                \Delta = \begin{vmatrix} 1 \amp 1 \amp \ldots \amp 1 \\ b_1 \amp b_2 \amp \ldots \amp b_m \\ \cdots \amp \cdots \amp \cdots \amp \cdots \\ \cdots \amp \cdots \amp \cdots \amp \cdots \\ b_1^{m-1} \amp b_2^{m-1} \amp \ldots \amp b_m^{m-1} \end{vmatrix} = \prod_{\substack{i, k = 1 \\ i \lt k}}^{m} (b_k - b_i)
+            </md>
+            verstanden. Wäre nämlich
+            <md>
+                A_1 M_1 b_1^{\lambda-\mu} + \ldots + A_m M_m b_m^{\lambda-\mu} \equiv 0 \pmod{p^{\omega+1}}
+            </md>
+            für <m>\lambda = \lambda_0, \lambda_0 + 1, \ldots, \lambda_0 + m - 1</m>, so folgt
+            daraus (analog wie bei einem Gleichungssystem) die Kongruenz
+            <md>
+                \Delta \cdot A_1 M_1 b_1^{\lambda_0-\mu} \equiv 0 \pmod{p^{\omega+1}},
+            </md>
+            welche unmöglich ist, da die linke Seite genau durch <m>p^{\omega}</m> und nicht
+            durch eine höhere Potenz von <m>p</m> teilbar ist.
+        </p>
+
+        <!-- page 111 (PDF 117) -->
+        <p>
+            Bei dieser Wahl von <m>\lambda</m> ist der Exponent von <m>p</m> in der Zahl
+            <xref ref="tschakaloff-1921-eq-20" text="custom">(20)</xref>, d. h. im ersten Gliede
+            der Summe <xref ref="tschakaloff-1921-eq-15" text="custom">(15)</xref>, nicht größer
+            als
+            <!-- Original: (21) -->
+            <md>
+                <mrow xml:id="tschakaloff-1921-eq-21">\amp \Bigl\{(m + 1)\frac{\mu(\mu-1)}{2} + \mu(\lambda - \mu)\Bigr\} t + w_1 + (\lambda_0 - \mu) v_1 \tag{21}</mrow>
+                <mrow>\amp \qquad + (\mu - v)\sigma + e_1 + \delta,</mrow>
+            </md>
+            und dieser Exponent ist seinerseits kleiner als die Exponenten von <m>p</m> in allen
+            übrigen Gliedern der Summe
+            <xref ref="tschakaloff-1921-eq-15" text="custom">(15)</xref>, wenn nur die Zahl
+            <m>\mu</m> groß genug vorausgesetzt wird. Dies folgt aus der Ungleichung
+            <md>
+                <mrow>\amp \Bigl\{(m + 1)\frac{\mu(\mu-1)}{2} + \mu(\lambda - \mu)\Bigr\} t + w_1 + (\lambda_0 - \mu) v_1 + (\mu - v)\sigma + e_1 + \delta</mrow>
+                <mrow>\amp \qquad \lt \Bigl\{\frac{k(k-1)}{2} + k(\lambda - k) + m\frac{\mu(\mu-1)}{2}\Bigr\} t + (k - \mu) u</mrow>
+                <mrow>\amp \qquad + (\lambda - k) v_1 + (\mu - v)\sigma</mrow>
+            </md>
+            oder
+            <md>
+                w_1 + e_1 + \delta \lt (k - \mu)\Bigl\{\Bigl(\lambda - \frac{k + \mu + 1}{2}\Bigr) t + u - v_1\Bigr\} + (\lambda - \lambda_0) v_1,
+            </md>
+            deren Richtigkeit für <m>k \geqq \mu + 1</m> und für alle genügend großen Werte von
+            <m>\mu</m> leicht bestätigt werden kann. (Es ist zu beachten, daß
+            <m>t, u, v_1, w_1, e_1</m> und <m>\delta</m> von <m>\mu</m> und <m>\lambda</m>
+            unabhängige, nicht negative Zahlen bedeuten.)
+        </p>
+
+        <p>
+            Es läßt sich ebenso beweisen, daß die ganzen Zahlen
+            <!-- Original: (22) -->
+            <md xml:id="tschakaloff-1921-eq-22">
+                \left\{
+                \begin{array}{l}
+                r^{\frac{n(n-1)}{2}} N^{n-\mu} \displaystyle\sum_{k=\lambda+1}^{n} \{A_1 f_k(\alpha_1) + \ldots + A_m f_k(\alpha_m)\} \quad \text{und} \\[2ex]
+                r^{\frac{n(n-1)}{2}} N^{n-\mu} A F(0)
+                \end{array}
+                \right. \tag{22}
+            </md>
+            den Primfaktor <m>p</m> in einer höheren Potenz enthalten als das erste Glied der
+            Summe <xref ref="tschakaloff-1921-eq-15" text="custom">(15)</xref>. Nach
+            <xref ref="tschakaloff-1921-point-4" text="custom">Punkt 4</xref> des
+            <xref ref="tschakaloff-1921-section-2" text="custom">§ 2</xref> und der
+            Schlußfolgerung <xref ref="tschakaloff-1921-claim-B" text="custom">(B)</xref>
+            desselben Paragraphen sind <m>f_k(\alpha_h)</m> und <m>F(0)</m> (für
+            <m>\lambda \leqq k \leqq n</m><!-- A speck after lambda (PDF 117) is not a sign. -->) Polynome in <m>a, \alpha_1, \ldots, \alpha_m</m> mit ganzen
+            Koeffizienten, die algebraisch durch <m>a^{\eta}</m> teilbar sind, wobei zur
+            Abkürzung <m>\frac{\lambda(\lambda-1)}{2} + m\frac{\mu(\mu-1)}{2} = \eta</m> gesetzt
+            wird. Multipliziert man diese Polynome mit <m>r^{\frac{n(n-1)}{2}} N^{n-\mu}</m>, so
+            geht offenbar jedes Glied in eine ganze Zahl über, die durch <m>s^{\eta}</m>, also
+            auch durch <m>p^{\eta t}</m> teilbar ist. Für genügend großes <m>\mu</m> ist aber der
+            Exponent
+            <m>\eta t = \Bigl\{\frac{\lambda(\lambda-1)}{2} + m\frac{\mu(\mu-1)}{2}\Bigr\} t</m>
+            größer als die ganze Zahl
+            <xref ref="tschakaloff-1921-eq-21" text="custom">(21)</xref>.
+        </p>
+
+        <p>
+            Zusammenfassend folgt aus den letzten Betrachtungen: jedem genügend großen ganzen
+            Wert von <m>\mu</m> entspricht mindestens ein ganzer Wert von <m>\lambda</m> zwischen
+            <m>[\beta\mu]</m> und <m>[\beta\mu] + m</m> derart, daß der Exponent von <m>p</m> im
+            ersten Gliede der Summe <xref ref="tschakaloff-1921-eq-14" text="custom">(14)</xref>
+            nicht größer als die Zahl <xref ref="tschakaloff-1921-eq-21" text="custom">(21)</xref>
+            ist, während alle übrigen Glieder dieser Summe durch eine Potenz von <m>p</m>
+            <!-- page 112 (PDF 118) -->
+            teilbar sind, deren Exponent größer als die Zahl
+            <xref ref="tschakaloff-1921-eq-21" text="custom">(21)</xref> ist. Hiernach hat diese
+            Summe einen <em>von Null verschiedenen</em> ganzen Wert. Dasselbe gilt natürlich auch
+            von der linken Seite der Gleichung
+            <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref>. Andererseits kann der
+            Betrag der rechten Seite von
+            <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref>, unter denselben
+            Voraussetzungen über <m>\mu</m> und <m>\lambda</m>, beliebig klein gemacht werden, was
+            zu einem Widerspruch führt. Man kann also von vornherein die ganzen Zahlen
+            <m>\mu</m> und <m>\lambda</m> so wählen, daß die Gleichung
+            <xref ref="tschakaloff-1921-eq-10" text="custom">(10)</xref> unmöglich ist. Daraus
+            folgt aber die Unzulässigkeit der Annahme, daß der reduzierte Ausdruck
+            <md>
+                A_1\, \Phi(\alpha_1, a) + \ldots + A_m\, \Phi(\alpha_m, a)
+            </md>
+            einen rationalen Wert hat, d. h. die Richtigkeit von
+            <xref ref="tschakaloff-1921-theorem-I" text="custom">Satz I</xref>.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="tschakaloff-1921-section-5">
+        <title/>
+
+        <p>
+            In diesem Paragraphen werden gewisse arithmetische Eigenschaften der Jacobischen
+            Thetareihe
+            <!-- Original: (23) -->
+            <md xml:id="tschakaloff-1921-eq-23">
+                \Psi(x, a) = \sum_{\nu=-\infty}^{+\infty} x^{\nu} a^{-\frac{\nu(\nu-1)}{2}} \qquad (|a| \gt 1) \tag{23}
+            </md>
+            abgeleitet, die sich fast unmittelbar als Folgerungen aus
+            <xref ref="tschakaloff-1921-theorem-I" text="custom">Satz I</xref> ergeben. Ich
+            bemerke zunächst, daß die unendliche Reihe
+            <xref ref="tschakaloff-1921-eq-23" text="custom">(23)</xref> sich als Summe zweier
+            Reihen der Gestalt
+            <md>
+                \Phi(x, a) = \sum_{\nu=0}^{\infty} x^{\nu} a^{-\frac{\nu(\nu-1)}{2}}
+            </md>
+            darstellen läßt. In der Tat ist
+            <md>
+                <mrow>\Psi(x, a) \amp = \Phi(x, a) + \sum_{\nu=-1}^{-\infty} x^{\nu} a^{-\frac{\nu(\nu-1)}{2}} = \Phi(x, a) + \sum_{\nu=1}^{\infty} x^{-\nu} a^{-\frac{\nu(\nu+1)}{2}}</mrow>
+                <mrow>\amp = \Phi(x, a) + \frac{1}{ax} \sum_{\nu=1}^{\infty} (a^2 x)^{-\nu+1} a^{-\frac{(\nu-1)(\nu-2)}{2}} = \Phi(x, a) + \frac{1}{ax}\, \Phi\Bigl(\frac{1}{a^2 x}, a\Bigr)</mrow>
+            </md>
+            oder
+            <!-- Original: (24) -->
+            <md xml:id="tschakaloff-1921-eq-24">
+                \Psi(x, a) = \Phi(x, a) + \frac{1}{ax}\, \Phi\Bigl(\frac{1}{a^2 x}, a\Bigr). \tag{24}
+            </md>
+        </p>
+
+        <p>
+            Die letzte Formel gestattet, die in Frage stehenden Eigenschaften der Funktion
+            <m>\Psi(x, a)</m> auf diejenigen von <m>\Phi(x, a)</m> zurückzuführen. Auf diese Weise
+            ergibt sich z. B. der
+        </p>
+
+        <!-- Original: Satz II. -->
+        <theorem xml:id="tschakaloff-1921-theorem-II">
+            <title>II</title>
+            <statement>
+                <p>
+                    Es sei <m>a = \frac{s}{r}</m> eine rationale Zahl, deren Zähler und Nenner den
+                    Bedingungen
+                    <md>
+                        r \neq 0, \quad |s| \gt |r|^{\frac{5+\sqrt{17}}{2}}
+                    </md>
+                    <!-- page 113 (PDF 119) -->
+                    genügen. Dann hat die transzendente Funktion
+                    <md>
+                        \Psi(x, a) = \sum_{\nu=-\infty}^{+\infty} x^{\nu} a^{-\frac{\nu(\nu-1)}{2}}
+                    </md>
+                    einen irrationalen Wert, wenn <m>x</m> rational und von den
+                    Nullstellen<!-- Original: footnote 5) --><fn xml:id="tschakaloff-1921-fn-5">Bekanntlich hat <m>\Psi(x, a)</m> unendlich viele Nullstellen, die durch die Formel <m>x = -a^k</m> (<m>k = 0, \pm 1, \pm 2, \ldots</m>) gegeben sind.</fn>
+                    der Funktion <m>\Psi(x, a)</m> verschieden ist.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Nach <xref ref="tschakaloff-1921-theorem-I" text="custom">Satz I</xref> (angewandt auf
+            <m>m = 2</m>) hat nämlich der zweigliedrige Ausdruck
+            <!-- The mark of footnote 6) stands at the end of this display in the original; PreTeXt allows no footnote inside a display, so the footnote follows it. -->
+            <md>
+                \Phi(x) + \frac{1}{ax}\, \Phi\Bigl(\frac{1}{a^2 x}\Bigr) = \Psi(x)
+            </md>
+            <!-- Original: footnote 6) --><fn xml:id="tschakaloff-1921-fn-6">Ich schreibe kürzer <m>\Phi(x)</m> und <m>\Psi(x)</m> statt <m>\Phi(x, a)</m> und <m>\Psi(x, a)</m>.</fn>
+            für rationale (und von Null verschiedene) Werte von <m>x</m> einen irrationalen Wert,
+            falls der Quotient <m>x : \frac{1}{a^2 x} = a^2 x^2</m> nicht eine ganze Potenz von
+            <m>a</m> ist. Nun kann aber <m>a^2 x^2</m> gleich einer ganzen Potenz von <m>a</m>
+            sein, wenn <m>x = \varepsilon a^{k-1}</m> oder
+            <m>x = \varepsilon a^{k-\frac{1}{2}}</m> ist, wobei <m>\varepsilon = \pm 1</m> und
+            <m>k</m> eine ganze Zahl bedeutet. Es bleiben demnach noch folgende drei Fälle zu
+            betrachten:
+        </p>
+
+        <p>
+            1. <m>x = a^{k-1}</m>. Aus der (leicht verifizierbaren) Funktionalgleichung
+            <m>\Psi\bigl(\frac{1}{x}\bigr) = \frac{1}{x}\, \Psi(x)</m> folgt, daß man sich in
+            diesem Falle auf positive (ganze) Werte von <m>k</m> beschränken darf. Nach
+            <xref ref="tschakaloff-1921-eq-24" text="custom">(24)</xref> ist, wenn man
+            <m>x = a^{k-1}</m> setzt,
+            <md>
+                \Psi(a^{k-1}) = \Phi(a^{k-1}) + a^{-k}\, \Phi(a^{-k-1}).
+            </md>
+            Aus Formel <xref ref="tschakaloff-1921-eq-III" text="custom">(III)</xref> der
+            Einleitung ergibt sich ferner, wenn man <m>h = 2k</m> und <m>x = a^{-k-1}</m> setzt,
+            <md>
+                \Phi(a^{k-1}) = a^{-k}\, \Phi(a^{-k-1}) + \text{rationale Zahl}.
+            </md>
+            Somit geht Gleichung <xref ref="tschakaloff-1921-eq-24" text="custom">(24)</xref> über
+            in
+            <md>
+                \Psi(a^{k-1}) = 2a^{-k}\, \Phi(a^{-k-1}) + \text{rat. Zahl}.
+            </md>
+            Wäre nun <m>\Psi(a^{k-1})</m> rational, so wäre auch <m>\Phi(a^{-k-1})</m> rational,
+            was bei den gemachten Voraussetzungen über die Zahl <m>a</m> unmöglich ist (vgl. den
+            Hauptsatz meiner anfangs zitierten Arbeit<!-- XREF: Tschakaloff, Mathematische Annalen 80, S. 62-74 (the first paper), its main theorem; not in this book -->).
+        </p>
+
+        <p>
+            2. <m>x = -a^{k-1}</m>. In diesem Falle ist <m>\Psi(-a^{k-1}) = 0</m>.
+        </p>
+
+        <p>
+            3. <m>x = \varepsilon a^{k-\frac{1}{2}}</m>. Da <m>x</m> stets als rational
+            vorausgesetzt wird, so kommt dieser Fall in Betracht nur wenn <m>a</m> das Quadrat
+            einer rationalen Zahl ist. Der Funktionalgleichung
+            <m>\Psi\bigl(\frac{1}{x}\bigr) = \frac{1}{x}\, \Psi(x)</m> zufolge kann man wieder
+            <m>k</m> positiv voraussetzen. Aus
+            <!-- The numerator of the last exponent's fraction is worn (PDF 119, zoomed at 600 dpi); it reads as 3, which (24) with x = epsilon a^{k-1/2} requires. -->
+            <md>
+                \Psi(\varepsilon a^{k-\frac{1}{2}}) = \Phi(\varepsilon a^{k-\frac{1}{2}}) + \varepsilon a^{-k-\frac{1}{2}}\, \Phi(\varepsilon a^{-k-\frac{3}{2}})
+            </md>
+            <!-- page 114 (PDF 120) -->
+            und aus Formel <xref ref="tschakaloff-1921-eq-III" text="custom">(III)</xref>
+            (angewandt bei <m>h = 2k + 1</m> und <m>x = \varepsilon a^{-k-\frac{3}{2}}</m>) erhält
+            man
+            <!-- UNREADABLE: PDF page 120, the fraction after k in the exponent (k + 3/2)nu of the sum; supplied as 3/2, which (III) with h = 2k+1 and x = epsilon a^{-k-3/2} requires. -->
+            <!-- The sign before "rat. Zahl" in the second line shows as a dash with a faint mark below it (PDF 120, zoomed at 600 dpi), where the plus signs of this page have broken vertical strokes; read as +. -->
+            <md>
+                <mrow>\Psi(\varepsilon a^{k-\frac{1}{2}}) \amp = 2\varepsilon a^{-k-\frac{1}{2}}\, \Phi(\varepsilon a^{-k-\frac{3}{2}}) + \varepsilon a^{-k-\frac{1}{2}} \sum_{\nu=1}^{2k+1} \varepsilon^{\nu} a^{-\frac{\nu(\nu+1)}{2} + (k + \frac{3}{2})\nu}</mrow>
+                <mrow>\amp = 2\varepsilon a^{-k-\frac{1}{2}}\, \Phi(\varepsilon a^{-k-\frac{3}{2}}) + \text{rat. Zabl}.<!-- As printed: "Zabl" (b for h; the letter has a closed bowl at 600 dpi, unlike the open h of "Zahl" two lines below, PDF 120); "Zahl" is meant. --></mrow>
+            </md>
+            Wäre also <m>\Psi(\varepsilon a^{k-\frac{1}{2}})</m> rational, so wäre nach der
+            letzten Gleichung auch <m>\Phi(\varepsilon a^{-k-\frac{3}{2}})</m> rational, was bei den
+            gemachten Voraussetzungen über die Zahl <m>a</m> unmöglich ist.
+        </p>
+
+        <p>
+            Damit ist <xref ref="tschakaloff-1921-theorem-II" text="custom">Satz II</xref>
+            vollständig bewiesen.
+        </p>
+
+        <p>
+            <xref ref="tschakaloff-1921-theorem-I" text="custom">Satz I</xref> gestattet auch in
+            gewissen Fällen durch endlich viele Schritte zu entscheiden, ob ein Ausdruck von der
+            Form
+            <!-- Original: (25) -->
+            <md xml:id="tschakaloff-1921-eq-25">
+                A_1\, \Psi(\alpha_1) + A_2\, \Psi(\alpha_2) + \ldots + A_m\, \Psi(\alpha_m) \tag{25}
+            </md>
+            für rationale Werte von <m>\alpha_k</m> und <m>A_k</m> einen rationalen Wert hat oder
+            nicht. Bedeutet z. B. <m>a</m> eine ganze Zahl, absolut größer als 1, so läßt sich
+            der Ausdruck <xref ref="tschakaloff-1921-eq-25" text="custom">(25)</xref> mittels der
+            Formeln <xref ref="tschakaloff-1921-eq-24" text="custom">(24)</xref> und
+            <xref ref="tschakaloff-1921-eq-III" text="custom">(III)</xref> in einen reduzierten
+            Ausdruck der Gestalt <xref ref="tschakaloff-1921-eq-IV" text="custom">(IV)</xref>
+            transformieren, auf welchen
+            <xref ref="tschakaloff-1921-theorem-I" text="custom">Satz I</xref> unmittelbar
+            anwendbar ist.
+        </p>
+
+        <p>
+            Sofia, den 1. April 1920.
+        </p>
+
+        <!-- Date line as printed, centred at the foot of the article. -->
+        <p>
+            (Eingegangen am 16. 12. 1920.)
+        </p>
+    </section>
 </chapter>
