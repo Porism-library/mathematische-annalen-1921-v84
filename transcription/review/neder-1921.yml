@@ -1,0 +1,59 @@
+entry: neder-1921
+decisions:
+  - pdf_page: 127
+    where: "Abschnitt I, footnote 15"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"a. a. S.\" and the transcription has it. It is a real abbreviation (an angeführter Stelle), not a misspelling. The article uses \"a. a. O.\" everywhere else, but the change is not certain enough to count as an errata-type slip, so it is kept as printed."
+  - pdf_page: 132
+    where: "Abschnitt II, § 1, display (2)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\frac{1}{m_\nu} \quad \text{divergiert,}'
+    corrected: '\frac{1}{m_n} \quad \text{divergiert,}'
+    prints: '$\sum_{n=1}^{\infty} \frac{1}{m_\nu}$'
+    means: '$\sum_{n=1}^{\infty} \frac{1}{m_n}$'
+    reason: 'The summation index is $n$, and the condition concerns the sequence $m_n$ of [[neder-1921-equation-II-1]], whose partial sums [[neder-1921-equation-II-7]] uses.'
+    note: "the transcriber's 300 dpi zoom and the reviewer both read the subscript as ν. The sum runs over n and ν is not defined there, so only m_n makes sense. Nothing later relies on ν. The worker should check the glyph on a zoom: Bash was unavailable to me, so I saw only the 150 dpi page."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 133
+    where: "Abschnitt II, § 2, proof of Satz I, last sentence"
+    reviewers: [claude]
+    severity: meaning
+    verdict: question
+    source: page
+    printed: '<m>\mathfrak{T}(x)</m><!-- CORRECTED 2 --> nach dem Dirichletschen Kriterium'
+    corrected: '<m>\mathfrak{T}_0(x)</m><!-- CORRECTED 2 --> nach dem Dirichletschen Kriterium'
+    prints: '$\mathfrak{T}(x)$'
+    means: '$\mathfrak{T}_0(x)$'
+    reason: 'Dirichlet''s test, applied to the bounded partial sums of $\mathfrak{T}(x)$ and the monotone factors $1/m_n$ of [[neder-1921-equation-II-1]], gives the uniform convergence of $\mathfrak{T}_0(x)$, which is what Satz I asserts.'
+    note: "the page clearly prints 𝔗(x) with no subscript. The proof only works if the series is 𝔗_0, the claim of Satz I. Left as printed: the correction changes markup, not only what is printed."
+    reading: 1
+    reader_note: The original prints $\mathfrak{T}(x)$, perhaps a misprint for $\mathfrak{T}_0(x)$. Dirichlet's test, applied to the bounded partial sums of $\mathfrak{T}(x)$ and the monotone factors $1/m_n$ of [[neder-1921-equation-II-1]], gives the uniform convergence of $\mathfrak{T}_0(x)$, which is what Satz I asserts.
+  - pdf_page: 134
+    where: "Abschnitt II, § 4, footnote 25"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: 'm\{\beta(\alpha) = \infty\}'
+    corrected: 'm\{\beta(x) = \infty\}'
+    prints: '$m\{\beta(\alpha) = \infty\}$'
+    means: '$m\{\beta(x) = \infty\}$'
+    reason: 'Footnote 23, which this footnote cites, defines the measure $\beta(x)$ of non-uniform convergence at the point $x$ and states the claim for the set of $x$ with $\beta(x) = \infty$.'
+    note: "the page shows the rounded α. The footnote repeats the claim of footnote 23 about the set {x : β(x) = ∞}. α in § 3 is the index of ν(α) and makes no sense here."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 139
+    where: "the whole page"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "the three displays on this page belong to footnote 32. A footnote cannot hold md, so they are inline <m>\\displaystyle …</m> with a comment, as in notes.md. The text itself has no display on this page that was set inline."
+summary: "The transcription matches the scan. I sent three slips of the original for correction (m_ν for m_n in II (2), 𝔗 for 𝔗_0 in the proof of Satz I, β(α) for β(x) in fn 25): each now has a CORRECTED marker, and its 'As printed' comment is gone. I rejected two findings: 'a. a. S.' is a real abbreviation, and the displays on PDF 139 are in a footnote. Bash was unavailable, so I checked against the 150 dpi page images without zooming."

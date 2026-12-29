@@ -1,8 +1,1366 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="neder-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Zur Theorie der trigonometrischen Reihen</title>
+    <!-- Byline as printed: "Von Ludwig Neder in Göttingen." -->
     <author>Ludwig Neder</author>
-    <p>
-        Not yet transcribed (printed pages 117-136).
-    </p>
+
+    <introduction>
+        <!-- page 117 (PDF 123) -->
+        <p>
+            Die drei Abschnitte der vorliegenden Arbeit<!-- Original: footnote 1 --><fn>Dieselbe
+            bildet einen Teil meiner Habilitationsschrift, die Ostern 1920 der Philos. Fakultät
+            der Universität Göttingen vorgelegen hat.</fn> sind voneinander durchaus unabhängig
+            und jeder mit einer besonderen Einleitung versehen.
+        </p>
+    </introduction>
+
+    <!-- Original: Abschnitt I. (PreTeXt numbers it 1) -->
+    <section xml:id="neder-1921-section-riemann">
+        <title>Eine Ergänzung zu Riemanns Theorie der trigonometrischen Reihen</title>
+
+        <p>
+            Riemann gibt in seiner klassischen Theorie<!-- Original: footnote 2 --><fn>Über die
+            Darstellbarkeit einer Funktion durch eine trigonometrische Reihe; Art. 9,
+            Absatz III.</fn> der trigonometrischen Reihen mit nach Null strebenden Koeffizienten
+            eine notwendige und hinreichende Bedingung für die Konvergenz in einem Punkte
+            <m>x</m> und formuliert anschließend<!-- Original: footnote 3 --><fn>A. a. O.,
+            Art. 10.</fn> den daraus folgenden Satz, daß die letztere nur abhängt von den Werten
+            der (scil. durch Riemannsche Summation zu bestimmenden) Reihensumme <m>f(x)</m> in
+            unmittelbarer Nähe dieses Wertes.
+        </p>
+
+        <p>
+            Die entsprechenden Fragen für <em>gleichmäßige</em> Konvergenz in einem
+            Intervall<!-- Original: footnote 4 --><fn>Die Formulierung für andere Punktmengen
+            erscheint hier nicht der Mühe wert.</fn> sind bisher vernachlässigt worden und sollen
+            im folgenden erledigt werden. Diese Darstellung ist bereits für den speziellen Fall
+            der Konvergenz in nur einem Punkte in verschiedener Hinsicht
+            einfacher<!-- Original: footnote 5 --><fn>Vgl. weiter unten, besonders
+            <xref ref="neder-1921-fn-12" text="custom">Fußnote 12</xref>.</fn> als die (in allzu
+            engem Anschluß an Riemann) bisher gegebenen<!-- Original: footnote 6 --><fn>H.
+            Lebesgue, <pubtitle>Leçons sur les séries trigonométriques</pubtitle>, Paris 1906,
+            S. 113<ndash/>120<!-- "113": the third digit is worn; it reads as 3 on the page image, both OCR readings give 8 (PDF 123) -->.
+            E. W. Hobson, <pubtitle>The theory of functions of a real variable and the theory of
+            Fourier's series</pubtitle>, Cambridge 1907, S. 741, 742.</fn>. Sie folgt im übrigen
+            durchaus dem von Riemann gegebenen Vorbilde und ist nur soweit ausgeführt, als
+            nennenswerte Abweichungen von demselben in Frage kommen.
+        </p>
+
+        <!-- page 118 (PDF 124) -->
+        <p>
+            Weiter wird ein von Herrn M. Riesz ausgesprochener<!-- A footnote mark 18) is printed here too; footnote 18 is attached at its other mark, the theorem heading on PDF 129, where it stands in the original's sequence of footnotes. -->,
+            recht allgemeiner Konvergenzsatz für Potenzreihen auf dem Rande des
+            Konvergenzkreises ebenfalls auf gleichmäßige Konvergenz übertragen, worin eine
+            ebenfalls von Herrn M. Riesz gegebene Verallgemeinerung des bekannten Fatouschen
+            Satzes enthalten ist.
+        </p>
+
+        <!-- Original: Hilfssatz 1. (statement set upright) -->
+        <lemma xml:id="neder-1921-lemma-1">
+            <statement>
+                <p>
+                    Es sei <m>0 \lt \varepsilon \lt \pi</m>; die überall definierte Funktion
+                    <m>\lambda(t)</m> besitze die Periode <m>2\pi</m>, eine stetige dritte
+                    Ableitung, und es sei
+                    <md>
+                        \lambda(t) = 0 \quad \text{für} \quad -\varepsilon \leqq t \leqq \varepsilon,
+                    </md>
+                    also
+                    <!-- Original: (1) -->
+                    <md xml:id="neder-1921-equation-I-1">
+                        \lambda(\pm\varepsilon) = \lambda'(\pm\varepsilon) = \lambda''(\pm\varepsilon) = \lambda'''(\pm\varepsilon) = 0; \tag{1}
+                    </md>
+                    die überall (oder <q>fast überall</q>) definierte Funktion <m>\mu(t)</m>
+                    besitze die Periode <m>2\pi</m> und für
+                    <m>\varepsilon \leqq t \leqq 2\pi - \varepsilon</m> eine stetige dritte
+                    Ableitung. Dann gibt es eine Konstante <m>\gamma</m>, so daß
+                    <md>
+                        \left| \int_0^{2\pi} \lambda(t)\, \mu(t) \nedercossin nt\, dt \right| \leqq \frac{\gamma}{n^3} \qquad (n = 1, 2, 3, \ldots).
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Es besitzt die überall definierte Funktion
+                    <m>\psi(t) = \lambda(t)\, \mu(t)</m> die Periode <m>2\pi</m> und, mit
+                    Rücksicht auf <xref ref="neder-1921-equation-I-1" text="custom">(1)</xref>,
+                    eine stetige dritte Ableitung. Daher ergibt sich die Behauptung durch
+                    dreimalige partielle Integration unmittelbar.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Hilfssatz 2. (statement set upright) -->
+        <lemma xml:id="neder-1921-lemma-2">
+            <statement>
+                <p>
+                    Es seien die Voraussetzungen des vorigen Hilfssatzes erfüllt; weiter sei
+                    <m>|c_n| = \sqrt{a_n^2 + b_n^2} \to 0</m>, so daß
+                    <!-- Original: (2) -->
+                    <md xml:id="neder-1921-equation-I-2">
+                        F(x) = -\sum_{n=1}^{\infty} \frac{a_n \cos nx + b_n \sin nx}{n^2} = -\sum_{n=1}^{\infty} \frac{|c_n|}{n^2} \cos(nx - k_n) \tag{2}
+                    </md>
+                    eine überall stetige Funktion mit der Periode <m>2\pi</m> ist. Wenn dann
+                    <m>m</m> ganzzahlig <m>\to \infty</m>, so ist
+                    <!-- The lower limit of the integral is a worn epsilon (PDF 124). -->
+                    <md>
+                        J_m(x) = m^2 \int_{\varepsilon}^{2\pi - \varepsilon} F(x + t)\, \lambda(t)\, \mu(t) \nedercossin mt\, dt \to 0,
+                    </md>
+                    gleichmäßig für alle <m>x</m><!-- Original: footnote 7; two paragraphs in the original, joined, since a footnote holds no paragraphs --><fn>Für
+                    einfache Konvergenz in allem Wesentlichen<!-- the final n is broken in the print (PDF 124) -->
+                    bei Riemann, a. a. O., Art. 8, Lehrsatz 3. Aus der hier hinzutretenden
+                    Gleichmäßigkeit fließt dieselbe im folgenden Satze des Textes ohne weiteres.
+                    Es würde genügen, <m>\lambda''(t)</m> vorhanden und schwankungsbeschränkt
+                    anzunehmen (Lebesgue, a. a. O., S. 115, Absatz 2'), doch ist dies
+                    nebensächlich, da <m>\lambda(t)</m> in unserer Willkür steht.</fn>.
+                </p>
+            </statement>
+            <proof>
+                <!-- page 119 (PDF 125) -->
+                <p>
+                    Wird <m>k = 0</m> oder <m>\frac{1}{2}\pi</m> gesetzt, so ist nach Definition
+                    von <m>\lambda(t)</m>
+                    <md>
+                        J_m(x) = m^2 \int_0^{2\pi} F(x + t)\, \lambda(t)\, \mu(t) \cos(mt - k)\, dt.
+                    </md>
+                    Ferner konvergiert in
+                    <md>
+                        F(x + t) = -\sum_{n=1}^{\infty} \frac{|c_n|}{n^2} \cos(nt - x_n) \qquad (x_n = k_n - nx)
+                    </md>
+                    die Reihe gleichmäßig für alle <m>t</m>, so daß
+                    <md>
+                        <mrow>-J_m(x) \amp = m^2 \sum_{n=1}^{\infty} \frac{|c_n|}{n^2} \int_0^{2\pi} \lambda(t)\, \mu(t) \cos(mt - k) \cos(nt - x_n)\, dt</mrow>
+                        <mrow>\amp = m^2 \sum_{n=1}^{\infty} \frac{|c_n|}{2 n^2} \int_0^{2\pi} \lambda(t)\, \mu(t) \{\cos((m + n) t - x_n') + \cos((m - n) t - x_n'')\}\, dt.</mrow>
+                    </md>
+                    Daher gilt nach <xref ref="neder-1921-lemma-1" text="custom">Hilfssatz 1</xref>,
+                    wenn <m>\varepsilon_n = 2\gamma \cdot |c_n|</m> gesetzt wird (also
+                    <m>\varepsilon_n \to 0</m>), für alle <m>m = 1, 2, 3, \ldots</m> und
+                    gleichmäßig für alle <m>x</m> die Ungleichung
+                    <md>
+                        |J_m(x)| \leqq m^2 \sideset{}{'}\sum_{n=1}^{\infty} \frac{\varepsilon_n}{n^2 |m - n|^3} + \text{konst.}\, |c_m|,
+                    </md>
+                    wobei der Apostroph bedeutet, dass in der Summe das Glied <m>n = m</m> fehlt.
+                    Für die Summe gilt die Abschätzung
+                    <!-- First term of the second line: the exponents of m and of (m/2) are tiny and worn; read as m^2 over (m/2)^3 (PDF 125). -->
+                    <md>
+                        <mrow>m^2 \sideset{}{'}\sum \amp = m^2 \sum_{n=1}^{[\frac{1}{2} m]} + m^2 \sideset{}{'}\sum_{[\frac{1}{2} m] + 1}^{2m} + m^2 \sum_{2m+1}^{\infty}</mrow>
+                        <mrow>\amp \leqq \frac{m^2}{(\frac{1}{2} m)^3} \sum_{n=1}^{\infty} \frac{\varepsilon_n}{n^2} + \bar{\varepsilon}_m \frac{m^2}{(\frac{1}{2} m)^2} \sum_{n=1}^{\infty} \frac{2}{n^3} + \frac{m^2}{m^3} \sum_{n=1}^{\infty} \frac{\varepsilon_n}{n^2} \to 0;</mrow>
+                    </md>
+                    und da auch <m>\text{konst.}\, |c_m| \to 0</m>, ist die Behauptung bewiesen.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Hauptsatz. (unnumbered, statement in italics) -->
+        <theorem xml:id="neder-1921-theorem-hauptsatz">
+            <title>Hauptsatz</title>
+            <statement>
+                <p>
+                    Es sei: <m>a \leqq b</m>, <m>0 \lt \varepsilon \lt \frac{1}{2}\pi</m>;
+                    <m>\varrho(t)</m> dreimal stetig differentiierbar für
+                    <m>-2\varepsilon \leqq t \leqq 2\varepsilon</m>,
+                    <md>
+                        \varrho(t) = 1 \quad \text{für} \quad -\varepsilon \leqq t \leqq \varepsilon
+                    </md>
+                    <!-- Original: footnote 8; its mark stands at the end of the display above, which cannot hold a footnote. --><fn>Hierin
+                    weiche ich von den bisherigen Darstellungen ab. Der Grund ist aus
+                    <xref ref="neder-1921-fn-12" text="custom">Fußnote 12</xref>
+                    ersichtlich.</fn>
+                    und
+                    <!-- Original: (3) -->
+                    <md xml:id="neder-1921-equation-I-3">
+                        \varrho(\pm 2\varepsilon) = \varrho'(\pm 2\varepsilon) = \varrho''(\pm 2\varepsilon) = \varrho'''(\pm 2\varepsilon) = 0; \tag{3}
+                    </md>
+                    weiter <m>F(x)</m> durch
+                    <xref ref="neder-1921-equation-I-2" text="custom">(2)</xref> definiert und
+                    <m>Q_m(t)</m> als überall stetige Funktion festgelegt durch
+                    <md>
+                        Q_m(t) = \frac{\sin mt}{\tan \frac{1}{2} t} \quad \text{für} \quad t \not\equiv 0 \pmod{\pi}.
+                    </md>
+                </p>
+                <!-- page 120 (PDF 126) -->
+                <p>
+                    Damit dann die trigonometrische Reihe
+                    <!-- Original: (4) -->
+                    <md xml:id="neder-1921-equation-I-4">
+                        \sum_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx) \tag{4}
+                    </md>
+                    mit Koeffizienten <m>a_n \to 0</m>, <m>b_n \to 0</m> für
+                    <m>a \leqq x \leqq b</m> gleichmäßig<!-- Original: footnote 9 --><fn xml:id="neder-1921-fn-9">Dies
+                    Wort ist unnötig, falls <m>a = b</m>.</fn> konvergiert, ist notwendig und
+                    hinreichend, daß der Ausdruck
+                    <md>
+                        \frac{1}{2\pi} \int_{-2\varepsilon}^{2\varepsilon} F(x + t)\, \varrho(t)\, Q_m''(t)\, dt
+                    </md>
+                    für <m>a \leqq x \leqq b</m> gleichmäßig<!-- footnote mark 9) printed again here; the footnote is attached at its first mark above -->
+                    gegen einen Grenzwert <m>s(x)</m> strebt<!-- Original: footnote 10 --><fn>Für
+                    einfache Konvergenz bei Riemann, a. a. O., Art. 9, Absatz III.</fn>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Statt der <m>m</m>-ten Partialsumme
+                    <md>
+                        \sum_{n=1}^{m} (a_n \cos nx + b_n \sin nx)
+                    </md>
+                    genügt es wegen <m>a_m \to 0</m>, <m>b_m \to 0</m> offenbar, den Ausdruck
+                    <md>
+                        s_m(x) = \sideset{}{'}\sum_{n=1}^{m} (a_n \cos nx + b_n \sin nx)
+                    </md>
+                    zu betrachten, wo der Strich bedeutet, daß von dem letzten Glied nur die
+                    Hälfte aufzunehmen ist<!-- Original: footnote 11 --><fn>Auch für die Theorie
+                    der Fourierreihen empfehlenswert.</fn>. Dann ist
+                    <md>
+                        s_m(x) = \frac{1}{\pi} \int_0^{2\pi} F(x + t) \sideset{}{'}\sum_{n=1}^{m} (-n^2 \cos nt)\, dt = \frac{1}{2\pi} \int_0^{2\pi} F(x + t)\, Q_m''(t)\, dt.
+                    </md>
+                    Wird nun die Funktion <m>\varrho(t)</m> für
+                    <m>2\varepsilon \leqq t \leqq 2\pi - 2\varepsilon</m> gleich Null definiert und
+                    im übrigen mit der Periode <m>2\pi</m> fortgesetzt, so erfüllt
+                    <m>\lambda(t) = 1 - \varrho(t)</m> die Voraussetzungen des
+                    <xref ref="neder-1921-lemma-1" text="custom">Hilfssatzes 1</xref> (stetiger
+                    Anschluß der Ableitungen für <m>t = \pm 2\varepsilon</m> durch
+                    <xref ref="neder-1921-equation-I-3" text="custom">(3)</xref> gesichert), und es
+                    ist
+                    <md>
+                        s_m(x) = \frac{1}{2\pi} \int_{-2\varepsilon}^{2\varepsilon} F(x + t)\, \varrho(t)\, Q_m''(t)\, dt + \frac{1}{2\pi} \int_{\varepsilon}^{2\pi - \varepsilon} F(x + t)\, \lambda(t)\, Q_m''(t)\, dt.
+                    </md>
+                    Von dem zweiten Teil <m>\bar{s}_m(x)</m> zeigen wir leicht, daß er, sogar für
+                    alle <m>x</m>, gleichmäßig gegen Null strebt<!-- Original: footnote 12; two paragraphs in the original, joined --><fn xml:id="neder-1921-fn-12">Dieser
+                    Nachweis ist durch unsere Festsetzung, daß <m>\varrho(t)</m> in einem ganzen
+                    <em>Intervall</em> um <m>t = 0</m>, und <em>nicht nur in diesem Punkte</em>
+                    gleich 1 sein soll, gegenüber dem Bisherigen sehr abgekürzt. Insbesondere ist
+                    es nicht nötig, zur Diskussion von <m>\bar{s}_m(x)</m> verschiedenerlei
+                    Integrale zu betrachten wie Lebesgue, a. a. O., S. 118, 119 (vgl. die Fußnote
+                    S. 119), oder Hobson, a. a. O., S. 741 unten, S. 742 oben. Dagegen ist es
+                    nebensächlich, daß wir über <m>\varrho''''(t)</m> nichts voraussetzen, da ja
+                    <m>\varrho(t)</m> in unserer Willkür steht.</fn>. Es ist nämlich
+                    <m>\varphi(t) = \frac{1}{\tan \frac{1}{2} t}</m> für
+                    <!-- page 121 (PDF 127) -->
+                    <m>\varepsilon \leqq t \leqq 2\pi - \varepsilon</m> beliebig oft
+                    differentiierbar, infolgedessen daselbst
+                    <md>
+                        Q_m''(t) = -m^2 \varphi(t) \sin mt + 2m \varphi'(t) \cos mt + \varphi''(t) \sin mt,
+                    </md>
+                    und jede der Funktionen <m>-\varphi(t)</m>, <m>2\varphi'(t)</m>,
+                    <m>\varphi''(t)</m> eine Funktion <m>\mu(t)</m> im Sinne des
+                    <xref ref="neder-1921-lemma-1" text="custom">Hilfssatzes 1</xref>. Es wird also
+                    <md>
+                        \bar{s}_m(x) = \frac{1}{2\pi} \sum_{\alpha=0}^{2} m^\alpha \int_{\varepsilon}^{2\pi - \varepsilon} F(x + t)\, \lambda(t)\, \mu_\alpha(t) \nedercossin mt\, dt,
+                    </md>
+                    und es strebt jedes der drei Integrale nach
+                    <xref ref="neder-1921-lemma-2" text="custom">Hilfssatz 2</xref> für alle
+                    <m>x</m> gleichmäßig nach Null; w. z. b. w.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Hilfssatz 3. (statement set upright) -->
+        <lemma xml:id="neder-1921-lemma-3">
+            <statement>
+                <p>
+                    Ist <m>a \leqq b</m>, <m>0 \lt \varepsilon \lt \frac{1}{2}\pi</m>,
+                    <md>
+                        F(x) = A + Bx \quad \text{für} \quad a - 2\varepsilon \leqq x \leqq b + 2\varepsilon,
+                    </md>
+                    und erfüllt <m>\varrho(t)</m> die Voraussetzungen des vorigen Satzes, so ist
+                    <md>
+                        \int_{-2\varepsilon}^{2\varepsilon} F(x + t)\, \varrho(t)\, Q_m''(t)\, dt \to 0
+                    </md>
+                    gleichmäßig<!-- footnote mark 9) printed again here; the footnote is attached at its first mark, in the Hauptsatz -->
+                    für <m>a \leqq x \leqq b</m><!-- Original: footnote 13 --><fn>Vgl. Riemann,
+                    a. a. O. zu Ende des Art. 9.</fn>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Klar.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Riemanns Lokalisationssatz. (unnumbered, statement in italics; footnote 14 on the heading) -->
+        <theorem xml:id="neder-1921-theorem-lokalisationssatz">
+            <title>Riemanns Lokalisationssatz</title>
+            <statement>
+                <p>
+                    <!-- Footnote 14 is printed on the heading, which cannot hold a footnote; it is hung on the first word of the statement. -->
+                    Wenn<!-- Original: footnote 14 --><fn>Diese Bezeichnung entnehme ich der sehr
+                    lesenswerten Arbeit des Herrn A. Rajchman, O Riemann'owskiej <q>zasadzie
+                    umiejscowienia</q> (Sur le principe de localisation de Riemann);
+                    <pubtitle>C. R. Soc. Scientif. de Varsovie</pubtitle> 9 (1918), S. 115 bzw.
+                    149. Riemanns Satz wird darin auf neue Art bewiesen und (für Cesàrosche statt
+                    Riemannsche Summation) verallgemeinert.</fn> zwei trigonometrische Reihen,
+                    deren Koeffizienten nach Null streben, für
+                    <m>a - 2\varepsilon \leqq x \leqq b + 2\varepsilon</m> (wo <m>a \leqq b</m>,
+                    <m>\varepsilon \gt 0</m> und ohne Beschränkung der Allgemeinheit
+                    <m>\lt \frac{1}{2}\pi</m>) durch Riemannsche Summation dieselbe Summe
+                    <m>f(x)</m> zugehört, und wenn für <m>a \leqq x \leqq b</m> die eine der beiden
+                    Reihen gleichmäßig<!-- footnote mark 9) printed again here -->
+                    konvergiert, so desgleichen die andere<!-- Original: footnote 15 --><fn>Für
+                    einfache Konvergenz bei Riemann, a. a. O., Art. 10. Vgl. auch Lebesgue,
+                    a. a. S., S. 120.</fn>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Es genügt (nach dem für einfache Konvergenz bekannten Vorbilde) zu zeigen, daß
+                    die Differenz beider Reihen für <m>a \leqq x \leqq b</m> gleichmäßig
+                    konvergiert. Nun ist diese Differenz eine trigonometrische Reihe mit
+                    Koeffizienten <m>a_n \to 0</m>, <m>b_n \to 0</m> und hat im Intervall
+                    <m>(a - 2\varepsilon, b + 2\varepsilon)</m> die Riemannsche Summe 0, d. h. es
+                    ist für die ihr kraft
+                    <xref ref="neder-1921-equation-I-2" text="custom">(2)</xref> zugehörende stetige
+                    Funktion <m>F(x)</m>
+                    <md>
+                        \frac{F(x + 2h) - 2F(x) + F(x - 2h)}{4h^2} \to 0,
+                    </md>
+                    <!-- page 122 (PDF 128) -->
+                    also <m>F(x) = A + Bx</m> für
+                    <m>a - 2\varepsilon \leqq x \leqq b + 2\varepsilon</m>. Nach
+                    <xref ref="neder-1921-lemma-3" text="custom">Hilfssatz 3</xref> und dem
+                    <xref ref="neder-1921-theorem-hauptsatz" text="custom">Hauptsatz</xref>
+                    resultiert daraus die gleichmäßige Konvergenz der Differenzreihe für
+                    <m>a \leqq x \leqq b</m>; w. z. b. w.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- Original: Hilfssatz 4. (statement set upright) -->
+        <lemma xml:id="neder-1921-lemma-4">
+            <statement>
+                <p>
+                    Wenn <m>f(x)</m> eine mod <m>2\pi</m> periodische, über <m>(0, 2\pi)</m>
+                    Lebesgue-integrierbare Funktion und
+                    <md>
+                        \int_0^{2\pi} f(t)\, dt = 0
+                    </md>
+                    ist, so gilt für die zur Fourierreihe von <m>f(x)</m> kraft
+                    <xref ref="neder-1921-equation-I-2" text="custom">(2)</xref> gehörige
+                    periodische Funktion <m>F(x)</m> der Ausdruck
+                    <!-- Original: (5) -->
+                    <md xml:id="neder-1921-equation-I-5">
+                        F(x) = \int_0^x du \int_0^u f(t)\, dt + Cx + D'. \tag{5}
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Klar.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Satz von Hobson. (unnumbered, statement in italics; footnote 16 on the heading) -->
+        <theorem xml:id="neder-1921-theorem-hobson">
+            <title>Satz von Hobson</title>
+            <statement>
+                <p>
+                    <!-- Footnote 16 is printed on the heading; it is hung on the first word of the statement. -->
+                    Ist<!-- Original: footnote 16 --><fn>On the uniform convergence of Fourier's
+                    series; <pubtitle>Proc. Lond. Math. Soc.</pubtitle> (2) 5 (1907), S. 275; vgl.
+                    S. 282. Der leichteren Zugänglichkeit wegen zitiere ich auch: <pubtitle>The
+                    theory of functions of a real variable</pubtitle> <ellipsis/>, § 459,
+                    Abs. (2).</fn> <m>f(x)</m> eine mod <m>2\pi</m> periodische, über
+                    <m>(0, 2\pi)</m> Lebesgue-integrierbare Funktion, so hängt die gleichmäßige
+                    Konvergenz der Fourierreihe von <m>f(x)</m> in dem abgeschlossenen Intervall
+                    <m>(a, b)</m> nur ab von den Werten der Funktion <m>f(x)</m> in einem Intervall
+                    <m>(a - 2\varepsilon, b + 2\varepsilon)</m>, wo <m>\varepsilon \gt 0</m>, ohne
+                    Beschränkung der Allgemeinheit <m>\lt \frac{1}{2}\pi</m> und im übrigen
+                    beliebig ist.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Ohne Einschränkung der Allgemeinheit nehmen wir
+                    <m>\int_0^{2\pi} f(t) dt = 0</m> an, so daß Formel
+                    <xref ref="neder-1921-equation-I-5" text="custom">(5)</xref> gilt. Setzen wir
+                    nun <m>a + b = 2c</m> und zerlegen das in
+                    <xref ref="neder-1921-equation-I-5" text="custom">(5)</xref> auftretende
+                    iterierte Integral nach dem Schema
+                    <md>
+                        \int_0^x \int_0^u = \int_0^c \int_0^u + \int_c^x \int_0^c + \int_c^x \int_c^u,
+                    </md>
+                    so ergibt sich mit passenden Konstanten <m>A</m>, <m>B</m>
+                    <md>
+                        F(x) = (A + Bx) + \int_c^x du \int_c^u f(t)\, dt.
+                    </md>
+                    Es besteht also der entscheidende Ausdruck des
+                    <xref ref="neder-1921-theorem-hauptsatz" text="custom">Hauptsatzes</xref> aus
+                    zwei Teilen; der erste von <m>A + Bx</m> stammende Teil strebt nach
+                    <xref ref="neder-1921-lemma-3" text="custom">Hilfssatz 3</xref> in
+                    <m>(a, b)</m> gleichmäßig nach Null; der zweite, von dem Doppelintegral
+                    herrührende Teil hängt offensichtlich nur von den Werten der Funktion
+                    <m>f(t)</m> im Intervall <m>(a - 2\varepsilon, b + 2\varepsilon)</m> ab;
+                    w. z. b. w.<!-- Original: footnote 17; three paragraphs in the original (PDF 128-129), joined --><fn>Im
+                    vorliegenden Zusammenhang sei noch bemerkt, daß das hiermit bewiesene
+                    Resultat erlaubt, einen anderen Satz des Herrn Hobson (<pubtitle>Theory of
+                    functions</pubtitle> <ellipsis/>, § 459, Abs. (3)) auf ähnliche Weise zu
+                    begründen, wie es Herr Hardy (Theorems
+                    <!-- the footnote continues on page 123 (PDF 129) -->
+                    relating to the summability and convergence of slowly oscillating series;
+                    <pubtitle>Proc. Lond. Math. Soc.</pubtitle> (2) 8 (1910), S. 301; vgl. § 6,
+                    Absatz (ii)) für Dirichlets klassischen Konvergenzsatz aus der Theorie der
+                    Fourierreihen ausgeführt hat. Jener Hobsonsche Satz lautet: Wenn eine mod
+                    <m>2\pi</m> periodische, über <m>(0, 2\pi)</m> Lebesgue-integrierbare Funktion
+                    <m>f(x)</m> für jedes der Ungleichung <m>a \leqq x \leqq b</m> genügende
+                    <m>x</m> nach beiden Seiten stetig und in einem Intervall
+                    <m>(a - 2\varepsilon, b + 2\varepsilon)</m> schwankungsbeschränkt ist, so ist
+                    die Fourierreihe von <m>f(x)</m> für <m>a \leqq x \leqq b</m>
+                    gleichmäßig<!-- footnote mark 9) printed again here -->
+                    konvergent. Beim Beweise dürfen wir zunächst <m>b - a \lt 2\pi</m>
+                    voraussetzen (sonst zerlege man <m>(a, b)</m> in endlich viele Teile), sodann
+                    <m>\varepsilon</m> so klein annehmen, daß
+                    <m>b + 2\varepsilon \lt a - 2\varepsilon + 2\pi</m> ist, und endlich nach dem
+                    im Text bewiesenen
+                    <xref ref="neder-1921-theorem-hobson" text="custom">Satze von Hobson</xref>
+                    <m>f(x)</m>, unter Aufrechterhaltung der Periodizität, in
+                    <m>(b + 2\varepsilon, a - 2\varepsilon + 2\pi)</m> so zu einer Funktion
+                    <m>f_1(x)</m> abändern, daß <m>f_1(x)</m> im ganzen Intervall
+                    <m>(0, 2\pi)</m> schwankungsbeschränkt ist. Bei der Funktion <m>f_1(x)</m> ist
+                    nun die Fourierreihe in <m>(a, b)</m> nach Herrn Fejér gleichmäßig summierbar
+                    durch arithmetische Mittel erster Ordnung, während die Fourierkonstanten
+                    <m>a_n, b_n = O\left(\frac{1}{n}\right)</m> sind. Aus beiden Tatsachen folgert
+                    man nach dem von Herrn Hardy (a. a. O., § 3) für den Fall der einfachen
+                    Konvergenz gegebenen Vorbilde mühelos die gleichmäßige Konvergenz der
+                    Fourierreihe von <m>f_1(x)</m> im Intervall <m>(a, b)</m>, wie bereits Herr
+                    Steinhaus festgestellt hat: O pewnym szeregu potęgowym <ellipsis/> (Sur une
+                    série entière <ellipsis/>); <pubtitle>C. R. Soc. Scientif. de
+                    Varsovie</pubtitle> 6 (1913), S. 357 bzw. 367; vgl. S. 364 unten.</fn>.
+                </p>
+            </proof>
+        </theorem>
+
+        <!-- page 123 (PDF 129) -->
+        <!-- Original: Ein Satz über die gleichmäßige Konvergenz der Potenzreihen auf dem Rande des Konvergenzkreises. (unnumbered, spaced heading, statement in italics; footnote 18 on the heading) -->
+        <theorem xml:id="neder-1921-theorem-potenzreihen-rand">
+            <title>Ein Satz über die gleichmäßige Konvergenz der Potenzreihen auf dem Rande des Konvergenzkreises</title>
+            <statement>
+                <p>
+                    <!-- Footnote 18 is printed on the heading (and its mark again on PDF 124); it is hung on the first words of the statement. -->
+                    Es sei<!-- Original: footnote 18 --><fn>Derselbe findet sich bei Herrn
+                    M. Riesz: Ausgesprochen für den Fall der Summierbarkeit in einem Punkte durch
+                    arithmetische Mittel positiver Ordnung in der Note: Sur les séries de
+                    Dirichlet et les séries entières; <pubtitle>Comptes Rendus</pubtitle> 149
+                    (1909), S. 909; vgl. Absatz 4<degree/>. Angedeutet für den Fall der Konvergenz in einem
+                    Punkte in der Arbeit: Über einen Satz des Herrn Fatou; <pubtitle>Journ. f.
+                    Math.</pubtitle> 140 (1911), S. 89; vgl. S. 94, Fußnote.</fn>
+                    <m>a_n \to 0</m>, <m>b_n \to 0</m>, also
+                    <!-- Original: (6) -->
+                    <md xml:id="neder-1921-equation-I-6">
+                        f(r, x) = \sum_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx) r^n \qquad (0 \leqq r \lt 1) \tag{6}
+                    </md>
+                    der Real- oder Imaginärteil einer im Einheitskreise konvergenten
+                    Potenzreihe<!-- Original: footnote 19 --><fn>Falls deren Konvergenzradius
+                    <m>\gt 1</m>, ist der Satz ohne Interesse.</fn>,
+                    <m>a \leqq b \lt a + 2\pi</m><!-- Original: footnote 20; two paragraphs in the original, joined --><fn>Falls
+                    die ganze Einheitsperipherie in Frage kommt, so zerlege man sie in die
+                    Teilbögen <m>0 \leqq x \leqq \pi</m> und <m>\pi \leqq x \leqq 2\pi</m>.
+                    Übrigens ist der Satz (mit den nötigen Änderungen) dann trivial.</fn>, sowie
+                    <m>0 \lt \varepsilon \lt \frac{1}{4}(a + 2\pi - b) \leqq \frac{1}{2}\pi</m>.
+                    Weiter konvergiere <m>f(r, x)</m> für
+                    <m>a' = a - 2\varepsilon \leqq x \leqq b + 2\varepsilon = b'</m> (wo also
+                    <m>b' \lt a' + 2\pi</m>) bei <m>r \to 1</m> ausnahmslos gegen eine
+                    Lebesgue-integrierbare Randfunktion <m>f(x)</m> in solcher Weise, daß
+                    <!-- Original: (7) -->
+                    <md xml:id="neder-1921-equation-I-7">
+                        \int_{a'}^{x} f(r, t)\, dt \to \int_{a'}^{x} f(t)\, dt, \quad \text{gleichmäßig für } a' \leqq x \leqq b'. \tag{7}
+                    </md>
+                    <!-- page 124 (PDF 130) -->
+                    Wird dann <m>f(x)</m> für <m>b' \lt x \lt a' + 2\pi</m> irgendwie zu einer über
+                    <m>(0, 2\pi)</m> Lebesgue-integrierbaren Funktion ergänzt und diese mod
+                    <m>2\pi</m> periodisch fortgesetzt, so ist zur
+                    gleichmäßigen<!-- footnote mark 9) printed again here -->
+                    Konvergenz der Reihe aus
+                    <xref ref="neder-1921-equation-I-6" text="custom">(6)</xref> auf dem Randstück
+                    <m>r = 1</m>, <m>a \leqq x \leqq b</m> notwendig und hinreichend die
+                    gleichmäßige Konvergenz<!-- Original: footnote 21 --><fn>Diese ist nach dem
+                    vorigen Satz unabhängig von den zur Ergänzung von <m>f(x)</m> verwendeten
+                    Werten.</fn> der Fourierreihe der Funktion <m>f(x)</m> für dieselben
+                    <m>x</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Ohne Beschränkung der Allgemeinheit nehmen wir <m>a' = 0</m> an, sowie, daß in
+                    der Fourierreihe von <m>f(x)</m> das konstante Glied verschwindet.
+                </p>
+                <p>
+                    Nach dem <xref ref="neder-1921-theorem-hauptsatz" text="custom">Hauptsatz</xref>
+                    hängt die in Frage stehende gleichmäßige Konvergenz der Reihe aus
+                    <xref ref="neder-1921-equation-I-6" text="custom">(6)</xref> nur ab von den
+                    Werten der Funktion
+                    <md>
+                        F(1, x) = -\sum_{n=1}^{\infty} \frac{a_n \cos nx + b_n \sin nx}{n^2} \qquad \text{für } 0 = a' \leqq x \leqq b',
+                    </md>
+                    diejenige der Fourierreihe von <m>f(x)</m> wegen
+                    <xref ref="neder-1921-lemma-4" text="custom">Hilfssatz 4</xref> nur von denen
+                    der Funktion
+                    <md>
+                        F(x) = \int_0^x du \int_0^u f(t)\, dt + Cx + D \qquad \text{für } 0 = a' \leqq x \leqq b'.
+                    </md>
+                    Nun ist, z. B. nach
+                    <xref ref="neder-1921-lemma-4" text="custom">Hilfssatz 4</xref>, für
+                    <m>0 \lt r \lt 1</m>
+                    <md>
+                        -\sum_{n=1}^{\infty} \frac{a_n \cos nx + b_n \sin nx}{n^2} r^n = \int_0^x du \int_0^u f(r, t)\, dt + C(r) \cdot x + D(r).
+                    </md>
+                    Hierin strebt bei <m>r \to 1</m> die linke Seite für alle <m>x</m> gegen
+                    <m>F(1, x)</m>, das Integral rechts wegen
+                    <xref ref="neder-1921-equation-I-7" text="custom">(7)</xref> für
+                    <m>0 = a' \leqq x \leqq b'</m> gegen <m>\int_0^x du \int_0^u f(t)\, dt</m>; also
+                    resultiert zunächst für <m>x = 0</m> bzw. <m>b'</m>, daß <m>D(r)</m> und
+                    <m>C(r)</m> gegen bestimmte Grenzwerte konvergieren, und weiter, daß
+                    <md>
+                        F(1, x) = F(x) + (A + Bx) \qquad \text{für } 0 = a' \leqq x \leqq b'.
+                    </md>
+                    Wegen <xref ref="neder-1921-lemma-3" text="custom">Hilfssatz 3</xref> folgt
+                    daher die Behauptung ohne weiteres aus unserem
+                    <xref ref="neder-1921-theorem-hauptsatz" text="custom">Hauptsatz</xref>.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: Abschnitt II. (PreTeXt numbers it 2) -->
+    <section xml:id="neder-1921-section-riesz-frage">
+        <title>Eine von Herrn M. Riesz gestellte Frage</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="neder-1921-subsection-fragestellung">
+            <title/>
+
+            <p>
+                Gegen Ende seiner Arbeit <em>Über summierbare trigonometrische
+                Reihen</em><!-- Original: footnote 22 --><fn><pubtitle>Math. Ann.</pubtitle> 71
+                (1912), S. 54; vgl. S. 74 unten.</fn> sagt Herr M. Riesz:
+            </p>
+
+            <!-- page 125 (PDF 131) -->
+            <!-- The original runs the quotation on in the text, between German quotation marks „ ... “, around the two displays; a quotation holding displays is set here as a block quotation, without the marks. -->
+            <blockquote>
+                <p>
+                    An jeder Stelle ist nicht nur die Reihe
+                    <!-- Original: (37), Riesz's own number -->
+                    <md xml:id="neder-1921-equation-II-37">
+                        \sum_{n=1}^{\infty} (\alpha_n \cos nx + \beta_n \sin nx), \tag{37}
+                    </md>
+                    sondern auch<!-- "auch": the first letters are faint in the print (PDF 131) --> die Reihe
+                    <!-- Original: (38), Riesz's own number -->
+                    <md xml:id="neder-1921-equation-II-38">
+                        \sum_{n=1}^{\infty} (n\alpha_n \cos nx + n\beta_n \sin nx) \tag{38}
+                    </md>
+                    konvergent. Ob daraus die gleichmäßige Konvergenz der Reihe
+                    <xref ref="neder-1921-equation-II-37" text="custom">(37)</xref> folgt, kann ich
+                    nicht entscheiden.
+                </p>
+            </blockquote>
+
+            <p>
+                Indem wir <m>n\alpha_n = a_n</m>, <m>n\beta_n = -b_n</m> schreiben und den Faktor
+                <m>\frac{1}{n}</m>, den das <m>n</m>-te Glied von
+                <xref ref="neder-1921-equation-II-38" text="custom">(38)</xref> beim Übergang zu
+                <xref ref="neder-1921-equation-II-37" text="custom">(37)</xref> erhält, durch
+                <m>\frac{1}{m_n}</m> ersetzen, wo
+                <!-- Original: (1) -->
+                <md xml:id="neder-1921-equation-II-1">
+                    0 \lt m_n \leqq m_{n+1} \to \infty \qquad (n = 1, 2, 3, \ldots), \tag{1}
+                </md>
+                gelangen wir zu der folgenden etwas <em>allgemeineren Fragestellung</em>:
+            </p>
+
+            <p>
+                Es sei die trigonometrische Reihe
+                <md>
+                    \mathfrak{T}(x) = \sum_{n=1}^{\infty} (a_n \cos nx - b_n \sin nx)
+                </md>
+                für alle reellen <m>x</m> ausnahmslos konvergent, also desgleichen die Reihe
+                <md>
+                    \mathfrak{T}_0(x) = \sum_{n=1}^{\infty} \frac{a_n \cos nx - b_n \sin nx}{m_n}.
+                </md>
+                Was läßt sich dann über die <em>gleichmäßige</em> Konvergenz der letzteren Reihe
+                aussagen?
+            </p>
+
+            <p>
+                Zunächst ist es trivial, daß, wenn <m>\sum_{n=1}^{\infty} \frac{1}{m_n}</m>
+                konvergiert, die Reihe <m>\mathfrak{T}_0(x)</m> bei jeder Wahl von
+                <m>\mathfrak{T}(x)</m> auf der ganzen reellen Achse gleichmäßig konvergiert.
+            </p>
+
+            <p>
+                Wenn dagegen über die <m>m_n</m> nur die Beziehung
+                <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref> vorausgesetzt wird,
+                so läßt sich immerhin beweisen, daß bei jeder Wahl von <m>\mathfrak{T}(x)</m> die
+                zugehörige Reihe <m>\mathfrak{T}_0(x)</m> in jedem Intervall <m>(a, b)</m> ein
+                Teilintervall <m>(\alpha, \beta)</m> gleichmäßiger Konvergenz besitzt, und daß
+                der entsprechende Satz auch für Potenzreihen auf dem Konvergenzkreise gilt. Dies
+                bildet den Inhalt des
+                <xref ref="neder-1921-subsection-teilintervall" text="custom">§ 2</xref>.
+            </p>
+
+            <p>
+                Nunmehr beschränken wir unsere Betrachtungen erlaubter Weise auf das Intervall
+                <m>(0, 2\pi)</m>. Darin gibt es bei einer Reihe beliebiger Funktionen von <m>x</m>
+                zu jedem Intervall <m>(\alpha, \beta)</m> gleichmäßiger Konvergenz ein eindeutig
+                bestimmtes größtes Intervall <m>(\alpha', \beta')</m> der Art, daß
+                <m>(\alpha, \beta)</m> darin enthalten ist und in jedem inneren Teilintervall von
+                <m>(\alpha', \beta')</m> gleichmäßige Konvergenz
+                <!-- page 126 (PDF 132) -->
+                stattfindet. Wir wollen <m>(\alpha', \beta')</m> ein <em>Grenzintervall
+                gleichmäßiger Konvergenz</em> nennen. Offenbar greifen verschiedene Intervalle
+                <m>(\alpha', \beta')</m> nicht übereinander, können aber aneinanderstoßen.
+            </p>
+
+            <p>
+                Aus <xref ref="neder-1921-subsection-teilintervall" text="custom">§ 2</xref> folgt
+                daher insbesondere, daß für jede Wahl von <m>\mathfrak{T}(x)</m> bei der Reihe
+                <m>\mathfrak{T}_0(x)</m> im Intervall <m>(0, 2\pi)</m> die Längensumme aller
+                <m>(\alpha', \beta')</m> positiv (aber natürlich <m>\leqq 2\pi</m>)
+                ist<!-- Original: footnote 23; two paragraphs in the original, joined --><fn xml:id="neder-1921-fn-23">Da
+                in jedem Innenpunkt eines Intervalls <m>(\alpha', \beta')</m> das Maß
+                <m>\beta(x)</m> der ungleichmäßigen Konvergenz von <m>\mathfrak{T}_0(x)</m> den
+                Wert Null hat, so ist damit insbesondere gezeigt, daß im Intervall
+                <m>(0, 2\pi)</m> die Menge der Punkte <m>x</m>, wo <m>\beta(x) = \infty</m> ist,
+                stets das Maß <m>m \lt 2\pi</m> hat. Und es wird sich im
+                <xref ref="neder-1921-subsection-beispiel" text="custom">§ 4</xref> ergeben, daß
+                <m>m</m> seiner oberen Schranke <m>2\pi</m> beliebig nahe kommen kann. Im Text
+                ist die Bezugnahme auf den Begriff des Maßes der ungleichmäßigen Konvergenz
+                <em>absichtlich</em> vermieden.</fn>, und daß das Entsprechende auch für
+                Potenzreihen auf dem Konvergenzkreise gilt.
+            </p>
+
+            <p>
+                Im <xref ref="neder-1921-subsection-beispiel" text="custom">§ 4</xref> wird nun
+                gezeigt werden, daß vorstehende Resultate nicht verbessert werden können, sobald<fn xml:id="neder-1921-corrected-1">The original prints <m>\sum_{n=1}^{\infty} \frac{1}{m_\nu}</m>, an apparent misprint. The summation index is <m>n</m>, and the condition concerns the sequence <m>m_n</m> of <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref>, whose partial sums <xref ref="neder-1921-equation-II-7" text="custom">(7)</xref> uses.</fn>
+                <!-- Original: (2) -->
+                <md xml:id="neder-1921-equation-II-2">
+                    \sum_{n=1}^{\infty} \frac{1}{m_n} \quad \text{divergiert,} \tag{2}
+                </md>
+                indem zu jeder derartigen Folge ein Beispiel <m>\mathfrak{T}(x)</m> angegeben
+                wird, wo bei der Reihe <m>\mathfrak{T}_0(x)</m> im Intervall <m>(0, 2\pi)</m> die
+                Längensumme aller <m>(\alpha', \beta')</m> beliebig klein ist. Auch wird das
+                Entsprechende für Potenzreihen auf dem Konvergenzkreise geleistet.
+            </p>
+
+            <p>
+                Hierin ist für <m>m_n = n</m> speziell enthalten, daß die ursprüngliche
+                M. Rieszsche Frage mit <em>Nein</em> zu beantworten ist, was am Ende dieses
+                Abschnitts durch ein besonders einfaches Beispiel nochmals nachgewiesen werden
+                soll.
+            </p>
+
+            <p>
+                Endlich sei darauf hingewiesen, daß die Betrachtungen des vorliegenden Abschnitts
+                große Ähnlichkeit besitzen mit dem Abschnitt VI (Über das Maß der ungleichmäßigen
+                Konvergenz bei ausnahmslos konvergenten Fourier- und Potenzreihen stetiger
+                Funktionen) der Inauguraldissertation<!-- Original: footnote 24 --><fn><pubtitle>Zur
+                Konvergenz der trigonometrischen Reihen, einschließlich der Potenzreihen auf dem
+                Konvergenzkreise</pubtitle>; Göttingen 1914, gedruckt 1919.</fn> des Verfassers.
+                Dies liegt in der Natur der Sache.
+            </p>
+        </subsection>
+
+        <!-- Original: § 2. -->
+        <subsection xml:id="neder-1921-subsection-teilintervall">
+            <title/>
+
+            <!-- Original: Satz I. (statement in italics) -->
+            <theorem xml:id="neder-1921-theorem-satz-I">
+                <title>I</title>
+                <statement>
+                    <p>
+                        Wenn die Reihe <m>\mathfrak{T}(x)</m> ausnahmslos konvergiert und
+                        Beziehung <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref>
+                        gilt, so besitzt die Reihe <m>\mathfrak{T}_0(x)</m> in jedem Intervall
+                        <m>(a, b)</m> ein Teilintervall <m>(\alpha, \beta)</m> gleichmäßiger
+                        Konvergenz.
+                    </p>
+                </statement>
+                <proof>
+                    <p>
+                        Wegen der Periodizität der Reihenglieder darf <m>(a, b)</m> ohne
+                        Beschränkung der Allgemeinheit als Teil von <m>(0, 2\pi)</m> angenommen
+                        werden.
+                    </p>
+                    <!-- page 127 (PDF 133) -->
+                    <p>
+                        Nach bekannten Sätzen über Reihen stetiger Funktionen, die in einem
+                        Intervall (hier <m>(a, b)</m>) ausnahmslos konvergieren, enthält dasselbe
+                        ein Teilintervall <m>(\alpha, \beta)</m>, worin die Partialsummen von
+                        <m>\mathfrak{T}(x)</m> gleichbeschränkt sind. Daher und wegen
+                        <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref> ist die Reihe
+                        <m>\mathfrak{T}(x)</m><fn xml:id="neder-1921-reading-1">The original prints <m>\mathfrak{T}(x)</m>, perhaps a misprint for <m>\mathfrak{T}_0(x)</m>. Dirichlet's test, applied to the bounded partial sums of <m>\mathfrak{T}(x)</m> and the monotone factors <m>1/m_n</m> of <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref>, gives the uniform convergence of <m>\mathfrak{T}_0(x)</m>, which is what Satz I asserts. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/27" visual="the question on GitHub">See the question on GitHub</url></fn> nach dem Dirichletschen Kriterium gleichmäßig
+                        konvergent in <m>(\alpha, \beta)</m>.
+                    </p>
+                </proof>
+            </theorem>
+
+            <!-- Original: Satz II. (statement in italics) -->
+            <theorem xml:id="neder-1921-theorem-satz-II">
+                <title>II</title>
+                <statement>
+                    <p>
+                        Wenn die Potenzreihe
+                        <md>
+                            \mathfrak{P}(z) = \sum_{n=1}^{\infty} (a_n + i b_n) z^n
+                        </md>
+                        auf dem Einheitskreise ausnahmslos konvergiert und Beziehung
+                        <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref> gilt, so
+                        besitzt die Potenzreihe
+                        <md>
+                            \mathfrak{P}_0(z) = \sum_{n=1}^{\infty} \frac{a_n + i b_n}{m_n} z^n
+                        </md>
+                        für <m>z = e^{ix}</m> in jedem Intervall
+                        <m>\{a \leqq x \leqq b\}</m> ein Teilintervall <m>(\alpha, \beta)</m>,
+                        worin sie gleichmäßig konvergiert.
+                    </p>
+                </statement>
+                <proof>
+                    <p>
+                        Es ist, wenn <m>\mathfrak{T}(x)</m> und <m>\mathfrak{T}_0(x)</m> ihre alte
+                        Bedeutung behalten,
+                        <md>
+                            <mrow>\mathfrak{P}(e^{ix}) \amp = \mathfrak{T}(x) + i \overline{\mathfrak{T}}(x), \amp \amp \text{wo} \quad \overline{\mathfrak{T}}(x) = \sum_{n=1}^{\infty} (b_n \cos nx + a_n \sin nx),</mrow>
+                            <mrow>\mathfrak{P}_0(e^{ix}) \amp = \mathfrak{T}_0(x) + i \overline{\mathfrak{T}}_0(x), \amp \amp \text{wo} \quad \overline{\mathfrak{T}}_0(x) = \sum_{n=1}^{\infty} \frac{b_n \cos nx + a_n \sin nx}{m_n}.</mrow>
+                        </md>
+                        Nun enthält nach
+                        <xref ref="neder-1921-theorem-satz-I" text="custom">Satz I</xref> das
+                        Intervall <m>(a, b)</m> ein Teilintervall, worin <m>\mathfrak{T}_0(x)</m>
+                        gleichmäßig konvergiert, und dieses (weil darin
+                        <m>\overline{\mathfrak{T}}(x)</m> ausnahmslos konvergiert) ein
+                        Unterintervall <m>(\alpha, \beta)</m>, worin auch
+                        <m>\overline{\mathfrak{T}}_0(x)</m> gleichmäßig konvergiert; daraus die
+                        Behauptung.
+                    </p>
+                </proof>
+            </theorem>
+        </subsection>
+
+        <!-- Original: § 3. -->
+        <subsection xml:id="neder-1921-subsection-cantor-menge">
+            <title/>
+
+            <p>
+                Bevor wir jetzt an den Nachweis herantreten, daß die vorstehenden Ergebnisse nicht
+                verbessert werden können, sei über Cantors wohlbekannte perfekte, nirgends dichte
+                Punktmenge einiges vorausgeschickt.
+            </p>
+
+            <p>
+                Es sei <m>\delta</m> eine gegebene Zahl, <m>0 \lt \delta \lt 2\pi</m> und
+                <m>\delta = 4\varepsilon</m> gesetzt.
+            </p>
+
+            <p>
+                Wir schneiden vom Intervall <m>(0, 2\pi)</m> an jedem Ende ein Stück der Länge
+                <m>\varepsilon</m> ab und konstruieren in dem verbleibenden Teilintervall
+                <m>(A, B)</m> von <m>(0, 2\pi)</m> Cantors Menge, indem wir (Schritt 0) aus der
+                Mitte von <m>(A, B)</m> ein offenes Intervall der Länge <m>\varepsilon</m>
+                herausnehmen, dann (Schritt 1) aus der Mitte eines jeden der <m>2^1</m>
+                verbliebenen Intervalle ein offenes Intervall der Länge
+                <m>\frac{\varepsilon}{2^1 \cdot 2^1}</m>, dann (Schritt 2) aus der Mitte eines
+                jeden der <m>2^2</m> verbliebenen Intervalle ein offenes Intervall der Länge
+                <m>\frac{\varepsilon}{2^2 \cdot 2^2}</m>, usw.
+            </p>
+
+            <!-- page 128 (PDF 134) -->
+            <p>
+                Wir numerieren nun die herausgenommenen Intervalle in der vorgenannten
+                Reihenfolge irgendwie mit <m>\nu = 1, 2, 3, \ldots</m> und bezeichnen ihre
+                Mittelpunkte mit <m>x_\nu</m>, ihre Längen mit <m>2\gamma_\nu</m>. Dann werden im
+                nächsten Paragraphen folgende bekannte Tatsachen benutzt:
+            </p>
+
+            <p>
+                Die überbleibenden Punkte von <m>(A, B)</m> bilden eine perfekte, nirgends dichte
+                Punktmenge <m>\mathfrak{M}</m>, die das Maß <m>2\pi - \delta</m> hat. Die Punkte
+                <m>x_\nu</m> sind paarweise verschieden, genügen der Ungleichung
+                <!-- Original: (3) -->
+                <md xml:id="neder-1921-equation-II-3">
+                    A = \varepsilon \leqq x_\nu \leqq 2\pi - \varepsilon = B \qquad (\nu = 1, 2, 3, \ldots), \tag{3}
+                </md>
+                und es ist
+                <!-- Original: (4) -->
+                <md xml:id="neder-1921-equation-II-4">
+                    2\gamma_\nu \leqq \varepsilon \lt \frac{\pi}{2} \qquad (\nu = 1, 2, 3, \ldots). \tag{4}
+                </md>
+                Jeder Punkt <m>x'</m> von <m>\mathfrak{M}</m> ist Häufungspunkt von Punkten
+                <m>x_\nu</m>, d. h. es gibt eine Folge ganzer Zahlen <m>\nu(\alpha)</m>
+                (<m>\alpha = 1, 2, 3, \ldots</m>) der Art, daß
+                <!-- Original: (5) -->
+                <md xml:id="neder-1921-equation-II-5">
+                    \nu(\alpha) \to \infty; \qquad \lim_{\alpha = \infty} x_{\nu(\alpha)} = x'. \tag{5}
+                </md>
+            </p>
+        </subsection>
+
+        <!-- Original: § 4. -->
+        <subsection xml:id="neder-1921-subsection-beispiel">
+            <title/>
+
+            <p>
+                Nach dieser Vorbereitung gestaltet sich die Darstellung unseres Beispiels wie
+                folgt:
+            </p>
+
+            <p>
+                Ist <m>\delta</m> gemäß
+                <xref ref="neder-1921-subsection-cantor-menge" text="custom">§ 3</xref> gegeben,
+                <m>\mathfrak{M}</m> die daselbst konstruierte Punktmenge und besteht die
+                Beziehung <xref ref="neder-1921-equation-II-2" text="custom">(2)</xref>, so werden
+                wir eine Reihe <m>\mathfrak{P}(e^{ix})</m> angeben, die für alle <m>x</m>
+                konvergiert, während die zugehörige Reihe <m>\mathfrak{P}_0(e^{ix})</m>, und zwar
+                sogar bereits ihr Realteil <m>\mathfrak{T}_0(x)</m>, in keiner zweiseitigen
+                Umgebung eines Punktes <m>x'</m> unserer Menge <m>\mathfrak{M}</m> vom Maße
+                <m>2\pi - \delta</m> gleichbeschränkte Partialsummen
+                hat<!-- Original: footnote 25 --><fn>Es ist also
+                <m>m\{\beta(x) = \infty\} \geqq 2\pi - \delta</m>, wie in
+                <xref ref="neder-1921-fn-23" text="custom">Fußnote 23)</xref> behauptet.</fn><fn xml:id="neder-1921-corrected-2">The original prints <m>m\{\beta(\alpha) = \infty\}</m>, an apparent misprint. Footnote 23, which this footnote cites, defines the measure <m>\beta(x)</m> of non-uniform convergence at the point <m>x</m> and states the claim for the set of <m>x</m> with <m>\beta(x) = \infty</m>.</fn>.
+            </p>
+
+            <p>
+                Damit wird dann bewiesen sein, daß kein Punkt <m>x'</m> von <m>\mathfrak{M}</m>
+                Innenpunkt eines der (im
+                <xref ref="neder-1921-subsection-fragestellung" text="custom">§ 1</xref>
+                definierten) Grenzintervalle <m>(\alpha', \beta')</m> gleichmäßiger Konvergenz
+                von <m>\mathfrak{T}_0(x)</m> bzw. <m>\mathfrak{P}_0(e^{ix})</m> sein kann. Alle
+                derartigen Intervalle sind daher Teile der zu <m>\mathfrak{M}</m> komplementären
+                Restintervalle von <m>(0, 2\pi)</m>, und da sie nicht übereinander greifen, so muß
+                ihre Längensumme <m>\leqq \delta</m> sein.
+            </p>
+
+            <p>
+                Sobald wir also am nachstehenden Beispiel die oben genannten Eigenschaften
+                nachgewiesen haben werden, ist gezeigt, daß weder
+                <xref ref="neder-1921-theorem-satz-I" text="custom">Satz I</xref> noch
+                <xref ref="neder-1921-theorem-satz-II" text="custom">Satz II</xref> verschärft
+                werden kann.
+            </p>
+
+            <!-- "Definition des Beispiels." is a spaced run-in head; it stays words of the paragraph. -->
+            <p>
+                Definition des Beispiels. Es seien <m>\Gamma_\nu</m>
+                (<m>\nu = 1, 2, 3, \ldots</m>) positive Zahlen, für welche (mit Benutzung der im
+                <xref ref="neder-1921-subsection-cantor-menge" text="custom">§ 3</xref>
+                eingeführten Bezeichnungen)
+                <!-- Original: (6) -->
+                <md xml:id="neder-1921-equation-II-6">
+                    \sum_{\nu=1}^{\infty} \frac{1}{\Gamma_\nu \gamma_\nu}, \quad \text{also auch} \quad \sum_{\nu=1}^{\infty} \frac{1}{\Gamma_\nu} \quad \text{konvergiert} \tag{6}
+                </md>
+                <!-- Original: footnote 26; its mark stands at the end of the display above, after "konvergiert", which cannot hold a footnote. --><fn>Da,
+                wie man leicht sieht, <m>2\gamma_\nu \geqq \varepsilon/\nu^2</m> ist, würde es
+                genügen <m>\Gamma_\nu = \nu^4</m> zu setzen. Doch ist es durchsichtiger, die
+                Rechnung in obiger allgemeiner Bezeichnung durchzuführen.</fn>.
+            </p>
+
+            <!-- page 129 (PDF 135) -->
+            <p>
+                Weiter seien die ganzen Zahlen <m>M_\nu</m> (<m>\nu = 1, 2, 3, \ldots</m>)
+                monoton wachsend und so definiert, daß
+                <!-- Original: (7) -->
+                <md xml:id="neder-1921-equation-II-7">
+                    M_1 = 0, \quad \text{und für} \quad \nu = 1, 2, 3, \ldots: \sum_{n=M_\nu+1}^{M_{\nu+1}} \frac{1}{m_n} \geqq \nu \cdot \Gamma_\nu, \tag{7}
+                </md>
+                was auf Grund von
+                <xref ref="neder-1921-equation-II-2" text="custom">(2)</xref> stets möglich ist.
+            </p>
+
+            <p>
+                Alsdann ist unser Beispiel definiert durch die Formel
+                <md>
+                    \mathfrak{P}(e^{ix}) = \sum_{\nu=1}^{\infty} \frac{1}{\Gamma_\nu} \sum_{n=M_\nu+1}^{M_{\nu+1}} e^{n(x - x_\nu)i},
+                </md>
+                wo die <m>x_\nu</m> aus
+                <xref ref="neder-1921-subsection-cantor-menge" text="custom">§ 3</xref> bekannt
+                sind.
+            </p>
+
+            <!-- "Nachweis der ausnahmslosen Konvergenz von ..." is a spaced run-in head; it stays words of the paragraph. -->
+            <p>
+                Nachweis der ausnahmslosen Konvergenz von <m>\mathfrak{P}(e^{ix})</m>. Es sei
+                <m>p</m> eine ganze Zahl <m>\geqq 1</m>, und <m>\mu = \mu(p)</m> die größte unter
+                den Zahlen <m>\nu</m> der Reihe <m>1, 2, 3, \ldots</m>, für die
+                <m>M_\nu \lt p</m> ist, also
+                <!-- Original: (8) -->
+                <md xml:id="neder-1921-equation-II-8">
+                    M_\mu \lt p \leqq M_{\mu+1}, \quad \text{woraus} \quad \mu = \mu(p) \to \infty \tag{8}
+                </md>
+                folgt. Es sei ferner (ohne Beschränkung der Allgemeinheit)
+                <!-- Original: (9) -->
+                <md xml:id="neder-1921-equation-II-9">
+                    0 \leqq x \lt 2\pi. \tag{9}
+                </md>
+                Der Punkt <m>x</m> gehört nach
+                <xref ref="neder-1921-subsection-cantor-menge" text="custom">§ 3</xref> höchstens
+                einem der zur Konstruktion der Menge <m>\mathfrak{M}</m> aus dem Intervall
+                <m>(A, B)</m> herausgenommenen, nicht übereinander greifenden Intervalle (mit den
+                Mitten <m>x_\nu</m> und den Längen <m>2\gamma_\nu</m>) an; wenn ja, so sei
+                <m>\nu'</m> dessen Index, sonst sei <m>\nu' = 0</m>. Dann ist wegen
+                <xref ref="neder-1921-equation-II-3" text="custom">(3)</xref>,
+                <xref ref="neder-1921-equation-II-9" text="custom">(9)</xref> und
+                <xref ref="neder-1921-equation-II-4" text="custom">(4)</xref>
+                <md>
+                    \gamma_\nu \leqq |x - x_\nu| \leqq 2\pi - \varepsilon \leqq 2\pi - \gamma_\nu \qquad (\nu \gt \nu'),
+                </md>
+                also
+                <md>
+                    |e^{(x - x_\nu)i} - 1| = 2 \left| \sin \frac{x - x_\nu}{2} \right| \geqq 2 \sin \frac{\gamma_\nu}{2} \geqq 2 \frac{\gamma_\nu}{\pi} \qquad (\nu \gt \nu').
+                </md>
+                Bezeichnet daher <m>S_p(x)</m> die <m>p</m>-te Partialsumme von
+                <m>\mathfrak{P}(e^{ix})</m>, so ist wegen
+                <xref ref="neder-1921-equation-II-8" text="custom">(8)</xref>
+                <!-- Original: (10) -->
+                <md xml:id="neder-1921-equation-II-10">
+                    S_p(x) = \sum_{\nu=1}^{\mu-1} \frac{1}{\Gamma_\nu} \sum_{n=M_\nu+1}^{M_{\nu+1}} e^{n(x - x_\nu)i} + \frac{1}{\Gamma_\mu} \sum_{n=M_\mu+1}^{p} e^{n(x - x_\mu)i}, \tag{10}
+                </md>
+                und wir finden für alle <m>\mu - 1 \gt \nu'</m>, also kraft
+                <xref ref="neder-1921-equation-II-8" text="custom">(8)</xref> für alle großen
+                <m>p</m>, daß der zweite Teil von <m>S_p(x)</m>, absolut genommen,
+                <md>
+                    \leqq \frac{1}{\Gamma_\mu} \cdot \frac{2}{|e^{(x - x_\mu)i} - 1|} \leqq \frac{\pi}{\Gamma_\mu \gamma_\mu}
+                </md>
+                ist, während der erste, von Anfangsgliedern abgesehen, durch
+                <md>
+                    \sum_{\nu=\nu'+1}^{\mu-1} \frac{1}{\Gamma_\nu} \cdot \frac{2}{|e^{(x - x_\nu)i} - 1|} \leqq \sum_{\nu=\nu'+1}^{\mu-1} \frac{\pi}{\Gamma_\nu \gamma_\nu}
+                </md>
+                majorisiert wird. Daraus geht aber unter nochmaligem Hinblick auf
+                <xref ref="neder-1921-equation-II-8" text="custom">(8)</xref>, und wegen
+                <xref ref="neder-1921-equation-II-6" text="custom">(6)</xref> die Konvergenz von
+                <m>\mathfrak{P}(e^{ix})</m> hervor.
+            </p>
+
+            <!-- page 130 (PDF 136) -->
+            <!-- "Nachweis, daß der Realteil von ... nicht-gleichbeschränkte Partialsummen hat." is a spaced run-in head; it stays words of the paragraph. -->
+            <p>
+                Nachweis, daß der Realteil von <m>\mathfrak{P}_0(e^{ix})</m>,
+                <md>
+                    \mathfrak{T}_0(x) = \sum_{\nu=1}^{\infty} \frac{1}{\Gamma_\nu} \sum_{n=M_\nu+1}^{M_{\nu+1}} \frac{\cos n(x - x_\nu)}{m_n},
+                </md>
+                in einer jeden zweiseitigen Umgebung eines jeden Punktes <m>x'</m> von
+                <m>\mathfrak{M}</m> nicht-gleichbeschränkte Partialsummen hat. Wir betrachten die
+                in <xref ref="neder-1921-equation-II-5" text="custom">(5)</xref> genannte, zu
+                <m>x'</m> gehörige Folge der <m>\nu(\alpha)</m>. Wären nun in einer Umgebung von
+                <m>x'</m> die Partialsummen <m>s_p(x)</m> von <m>\mathfrak{T}_0(x)</m>
+                gleichbeschränkt, etwa <m>\leqq k</m>, so müßte angesichts von
+                <xref ref="neder-1921-equation-II-5" text="custom">(5)</xref> für
+                <m>\nu = \nu(\alpha)</m> und alle hinlänglich großen <m>\alpha</m>
+                <md>
+                    |s_{M_{\nu+1}}(x_\nu) - s_{M_\nu}(x_\nu)| = \frac{1}{\Gamma_\nu} \sum_{n=M_\nu+1}^{M_{\nu+1}} \frac{1}{m_n} \leqq 2k
+                </md>
+                sein, was jedoch der Beziehung
+                <xref ref="neder-1921-equation-II-7" text="custom">(7)</xref>
+                widerspricht<!-- Original: footnote 27 --><fn>Will man nur die ursprüngliche
+                Rieszsche Frage (vgl.
+                <xref ref="neder-1921-subsection-fragestellung" text="custom">§ 1</xref>)
+                beantworten, so genügt es, <m>M_\nu = 2^{\nu^5} - 1</m><!-- the exponent of nu is tiny; read as 5, as in ((nu+1)^5 - nu^5) below (PDF 136) -->
+                zu setzen und das Beispiel
+                <!-- This and the next two formulas are displays in the original; a footnote cannot hold a display (md), so they are inline in display style. -->
+                <m>\displaystyle \mathfrak{P}(e^{ix}) = \sum_{\nu=1}^{\infty} \frac{1}{\nu^3} \sum_{n=M_\nu+1}^{M_{\nu+1}} e^{n(x - 1/\nu)i}</m>
+                zu betrachten. Dessen Konvergenz ergibt sich genau wie oben, während bei
+                <m>\displaystyle \mathfrak{T}_0(x) = \sum_{\nu=1}^{\infty} \frac{1}{\nu^3} \sum_{n=M_\nu+1}^{M_{\nu+1}} \frac{\cos n(x - 1/\nu)}{n}</m>
+                die ungleichmäßige Konvergenz im Intervall <m>(0, 2\pi)</m> daraus folgt, daß im
+                Punkte <m>x = 1/\nu</m> die Sequenz
+                <m>\displaystyle \frac{1}{\nu^3} \cdot \sum_{n=M_\nu+1}^{M_{\nu+1}} \frac{1}{n} \geqq \frac{1}{\nu^3} \cdot \log \frac{M_{\nu+1} + 1}{M_\nu + 1} = \frac{\log 2}{\nu^3} ((\nu + 1)^5 - \nu^5) \sim \nu</m>.</fn>.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: Abschnitt III. (PreTeXt numbers it 3) -->
+    <section xml:id="neder-1921-section-groessenordnung">
+        <title>Konvergenz trigonometrischer Reihen und Größenordnung der Koeffizienten</title>
+
+        <!-- Original: § 1. -->
+        <subsection xml:id="neder-1921-subsection-plancherel">
+            <title/>
+
+            <p>
+                Es sei
+                <md>
+                    \mathfrak{T}(x) = \sum_{n=1}^{\infty} (a_n \cos nx + b_n \sin nx)
+                </md>
+                eine trigonometrische Reihe ohne konstantes
+                Glied<!-- Original: footnote 28 --><fn>Dasselbe ist bei Untersuchungen über
+                Konvergenz und Divergenz Nebensache.</fn> und
+                <md>
+                    |c_n| = \sqrt{a_n^2 + b_n^2}.
+                </md>
+                <!-- page 131 (PDF 137) -->
+                Dann verdankt man Herrn Plancherel als letztes Glied einer längeren
+                Kette<!-- Original: footnote 29; four paragraphs in the original, joined --><fn>P.
+                Fatou, Séries trigonométriques et séries de Taylor; <pubtitle>Acta
+                Math.</pubtitle> 30 (1906), S. 335; vgl. S. 379, [§] 4 und Fußnote 1. F. Jerosch
+                und H. Weyl, Über die Konvergenz von Reihen, die nach periodischen Funktionen
+                fortschreiten; <pubtitle>Math. Ann.</pubtitle> 66 (1909), S. 67. H. Weyl, Über
+                die Konvergenz von Reihen, die nach Orthogonalfunktionen fortschreiten;
+                <pubtitle>Math. Ann.</pubtitle> 67 (1909), S. 225. M. Plancherel, Sur la
+                convergence des séries de fonctions orthogonales; <pubtitle>C. R.</pubtitle> 157
+                (1913), S. 539.</fn> den Satz:
+            </p>
+
+            <!-- Original: unnumbered statement in italics, without a heading, introduced by "den Satz:" (PDF 137); its first part is the labelled display (1) -->
+            <theorem xml:id="neder-1921-theorem-plancherel">
+                <statement>
+                    <p>
+                        <!-- Original: (1), two lines joined by a left brace -->
+                        <md xml:id="neder-1921-equation-III-1">
+                            \left\{ \begin{array}{l} \text{Die Reihe } \mathfrak{T}(x) \text{ divergiert im Intervall } (0, 2\pi) \\ \text{höchstens in einer Menge vom Maße Null,} \end{array} \right. \tag{1}
+                        </md>
+                        wenn für <m>\alpha = 3</m> die Reihe
+                        <!-- Original: (2) -->
+                        <md xml:id="neder-1921-equation-III-2">
+                            \sum_{n=1}^{\infty} (\log n)^\alpha \cdot |c_n|^2 \quad \text{konvergiert.} \tag{2}
+                        </md>
+                    </p>
+                </statement>
+            </theorem>
+
+            <p xml:id="neder-1921-p-alpha-zwei">
+                Es scheint bisher nicht bemerkt worden zu sein, daß dieser Satz <em>auch noch für
+                <m>\alpha = 2</m></em> seine Richtigkeit behält: Da nämlich in diesem Falle die
+                Reihe
+                <md>
+                    \sum_{n=1}^{\infty} \{(a_n \log n)^2 + (b_n \log n)^2\}
+                </md>
+                konvergiert, bilden die Zahlen
+                <md>
+                    \alpha_n = a_n \log n, \qquad \beta_n = b_n \log n
+                </md>
+                die Fourierkonstanten einer (sogar quadratisch) nach Lebesgue integrierbaren
+                Funktion, weshalb dann nach einem Satze des Herrn
+                Hardy<!-- Original: footnote 30 --><fn>On the summability of Fourier's series;
+                <pubtitle>Proc. Lond. Math. Soc.</pubtitle> (2) 12 (1913), S. 365; vgl. S. 370,
+                Theorem 8.</fn> die Reihe
+                <md>
+                    \sum_{n=1}^{\infty} \frac{\alpha_n \cos nx + \beta_n \sin nx}{\log n}, \quad \text{d. h.} \quad \mathfrak{T}(x)
+                </md>
+                fast überall konvergiert. (Vgl. hierzu den
+                <xref ref="neder-1921-p-zusatz" text="custom">Zusatz am Schluß</xref>.)
+            </p>
+
+            <p>
+                Nun ist es eine interessante Frage, ob im obigen Satze unbeschadet seiner
+                Richtigkeit der Wert von <m>\alpha</m> noch weiter verkleinert werden kann. Zur
+                Beantwortung dieser Frage liefert der vorliegende Abschnitt einen Beitrag, indem
+                gezeigt wird, daß <em>Werte <m>\alpha \lt 0</m> ausgeschlossen</em> sind, so daß
+                also die Frage nur noch für die Werte des Intervalls <m>0 \leqq \alpha \lt 2</m>
+                offen bleibt.
+            </p>
+
+            <p>
+                Allgemeiner werden wir (vgl.
+                <xref ref="neder-1921-subsection-reduktion" text="custom">§ 3</xref>) beweisen,
+                daß bei <m>0 \lt \lambda_n \to \infty</m> die Voraussetzung
+                <!-- Original: (3) -->
+                <md xml:id="neder-1921-equation-III-3">
+                    \sum_{n=1}^{\infty} \frac{1}{\lambda_n} |c_n|^2 \quad \text{konvergiert} \tag{3}
+                </md>
+                <em>nicht ausreicht</em> für
+                <xref ref="neder-1921-equation-III-1" text="custom">(1)</xref>.
+            </p>
+        </subsection>
+
+        <!-- page 132 (PDF 138) -->
+        <!-- Original: § 2. -->
+        <subsection xml:id="neder-1921-subsection-bezeichnungen">
+            <title/>
+
+            <p>
+                Ehe wir nun daran gehen, den Weg auseinanderzusetzen, auf dem der angekündigte
+                Beweis erbracht werden wird, seien noch einige Bezeichnungen eingeführt:
+            </p>
+
+            <p>
+                Es ist für unsere Betrachtungen erforderlich, neben der Reihe
+                <m>\mathfrak{T}(x)</m> noch die Potenzreihe
+                <md>
+                    \mathfrak{P}(z) = \sum_{n=1}^{\infty} c_n z^n \quad \text{mit} \quad c_n = a_n - i b_n
+                </md>
+                heranzuziehen, deren Realteil auf dem Einheitskreise <m>z = e^{ix}</m> jene ist,
+                und zweckmäßig, in beiden Reihen die <q>Koeffizientenbeträge</q>
+                <m>|c_n| = \sqrt{a_n^2 + b_n^2}</m> in Evidenz zu bringen, indem man für
+                <m>n = 1, 2, 3, \ldots</m> setzt
+                <md>
+                    c_n = |c_n| \cdot e^{-n x_n i}, \quad \text{also} \quad a_n = |c_n| \cdot \cos n x_n, \qquad b_n = |c_n| \sin n x_n,
+                </md>
+                wobei <m>n x_n</m> unbestimmt bleibe mod <m>2\pi</m> bzw., falls <m>c_n = 0</m>,
+                ganz beliebig. Dann wird die Reihe
+                <md>
+                    \mathfrak{P}(z) = \sum_{n=1}^{\infty} |c_n|\, e^{-n x_n i} z^n,
+                </md>
+                und für <m>z = e^{ix}</m> deren Komponenten
+                <md>
+                    <mrow>\mathfrak{T}(x) \amp = \Re \mathfrak{P}(e^{ix}) = \sum_{n=1}^{\infty} |c_n| \cos n(x - x_n),</mrow>
+                    <mrow>\overline{\mathfrak{T}}(x) \amp = \Im \mathfrak{P}(e^{ix}) = \sum_{n=1}^{\infty} |c_n| \cos n(x - x_n'),</mrow>
+                </md>
+                wobei <m>n x_n' \equiv n x_n + \frac{1}{2}\pi \pmod{2\pi}</m>.
+            </p>
+        </subsection>
+
+        <!-- Original: § 3. -->
+        <subsection xml:id="neder-1921-subsection-reduktion">
+            <title/>
+
+            <p>
+                Wir werden nun im
+                <xref ref="neder-1921-subsection-divergente-potenzreihe" text="custom">§ 4</xref>
+                zu jeder Folge <m>|c_n|</m>, <m>n = 1, 2, 3, \ldots</m>, für welche
+                <!-- Original: (4), two lines joined by a left brace; the word "posi-tiven" is hyphenated across the two lines in the original -->
+                <md xml:id="neder-1921-equation-III-4">
+                    \left\{ \begin{array}{l} |c_n|^2 \geqq d_n \text{ gilt, wo } \displaystyle\sum_{n=1}^{\infty} d_n \text{ eine divergente Reihe mit} \\ \text{positiven, niemals zunehmenden Gliedern ist,} \end{array} \right. \tag{4}
+                </md>
+                eine mit diesen Koeffizientenbeträgen <m>|c_n|</m> gebildete Potenzreihe
+                <m>\mathfrak{P}(z)</m> angeben<!-- Original: footnote 31 --><fn>Das Vorbild der
+                dabei benutzten Konstruktion hat Herr N. Lusin gegeben: Über eine Potenzreihe,
+                <pubtitle>Rendic. Circ. Mat. di Pal.</pubtitle> 32 (1911), S. 386.</fn>, die auf
+                dem Einheitskreis ausnahmslos
+                divergiert<!-- Original: footnote 32; two paragraphs in the original (PDF 138-139), joined --><fn xml:id="neder-1921-fn-32">Es
+                gibt nachweislich <em>nicht zu jeder</em> Folge <m>|c_n|</m>, für welche
+                <m>\sum |c_n|^2</m> divergiert, eine Potenzreihe <m>\mathfrak{P}(z)</m> mit der
+                oben genannten Eigenschaft. Vielmehr gibt es unter
+                <!-- the footnote continues on page 133 (PDF 139) -->
+                diesen Koeffizientenbeträgen solche, daß jede mit ihnen gebildete Reihe
+                <m>\mathfrak{P}(z)</m> auf jedem Teilbogen des Einheitskreises kontinuierlich
+                viele Konvergenzpunkte besitzt. Ein Beispiel für diese Merkwürdigkeit ist die
+                Folge
+                <!-- This and the next two formulas are displays in the original; a footnote cannot hold a display (md), so they are inline in display style. -->
+                <m>\displaystyle |c_n| = 1/\sqrt{\nu} \quad \text{für} \quad n = (\nu - 1)! \quad \text{und} \quad \nu = 2, 3, \ldots; \qquad |c_n| = 0 \text{ sonst.}</m>
+                Hierbei hat jede zugehörige Reihe <m>\mathfrak{P}(z)</m> auf dem Rande des
+                Einheitskreises die Gestalt
+                <m>\displaystyle \mathfrak{P}(e^{ix}) = \sum_{\nu=2}^{\infty} \frac{1}{\sqrt{\nu}} e^{(\nu - 1)!\, (x - \xi_\nu) i}</m>.
+                Drückt man nun <m>x/2\pi</m> und die gegebenen <m>\xi_\nu/2\pi</m> in der
+                <q>systematischen</q> Form <m>\sum \alpha_\mu/\mu!</m> aus
+                (<m>0 \leqq \alpha_\mu \lt \mu</m>), so findet man nach elementarer Rechnung
+                Zahlen <m>x</m> in der behaupteten Lage und Häufigkeit, für welche
+                <m>\displaystyle e^{(\nu - 1)!\, (x - \xi_\nu) i} = e^{(\nu + 1)\pi i + O(1/\nu)} = (-1)^{\nu+1} + O(1/\nu)</m>,
+                also <m>\mathfrak{P}(e^{ix})</m> konvergent wird.</fn>, oder gar daselbst in
+                keinem Punkte beschränkte Partialsummen hat.
+            </p>
+
+            <!-- page 133 (PDF 139) -->
+            <p>
+                Dann sind die beiden Komponenten <m>\mathfrak{T}(x)</m> und
+                <m>\overline{\mathfrak{T}}(x)</m> von <m>\mathfrak{P}(e^{ix})</m> mit jenen
+                selben <m>|c_n|</m> gebildete trigonometrische Reihen (s. oben), von denen
+                wenigstens eine in einer Menge vom Maße <m>\geqq \pi</m> divergiert bzw.
+                nirgendsbeschränkte<!-- printed "nirgends-" / "beschränkte", hyphenated at a line end; joined --> Partialsummen
+                hat. Womit also gezeigt ist, daß immer dann, wenn für eine Folge <m>|c_n|</m> die
+                Aussage <xref ref="neder-1921-equation-III-4" text="custom">(4)</xref> zutrifft,
+                für die mit diesen <m>|c_n|</m> gebildeten Reihen <m>\mathfrak{T}(x)</m> die
+                Behauptung <xref ref="neder-1921-equation-III-1" text="custom">(1)</xref> nicht
+                allgemein gilt<!-- Original: footnote 33 --><fn>Es wäre zweifellos im vorliegenden
+                Zusammenhang abschließender, wenn es gelänge, zu jeder Folge <m>|c_n|</m> mit
+                divergenter Quadratsumme eine zugehörige Reihe <m>\mathfrak{T}(x)</m> anzugeben,
+                die in einer Menge positiven Maßes divergiert. Doch würde ein solches Ergebnis der
+                Bedeutung unserer Potenzreihenbeispiele, die ja ausnahmslose Divergenz von
+                <m>\mathfrak{P}(e^{ix})</m> aufweisen, angesichts der
+                <xref ref="neder-1921-fn-32" text="custom">vorigen Fußnote</xref> keinen Eintrag
+                tun.</fn>.
+            </p>
+
+            <p>
+                Zum Beweise des am Ende von
+                <xref ref="neder-1921-subsection-plancherel" text="custom">§ 1</xref>
+                angekündigten Resultats genügt daher der Nachweis, daß wir imstande sind, bei
+                gegebener Folge <m>0 \lt \lambda_n \to \infty</m> die Koeffizientenbeträge
+                <m>|c_n|</m> so zu wählen, daß einerseits
+                <xref ref="neder-1921-equation-III-3" text="custom">(3)</xref> erfüllt ist und
+                andererseits die Aussage
+                <xref ref="neder-1921-equation-III-4" text="custom">(4)</xref> zutrifft, weil dann
+                nach dem soeben Gesagten die Behauptung
+                <xref ref="neder-1921-equation-III-1" text="custom">(1)</xref> nicht allgemein
+                gilt. Dieser Nachweis wird im
+                <xref ref="neder-1921-subsection-koeffizienten-wahl" text="custom">§ 5</xref>
+                erbracht werden.
+            </p>
+        </subsection>
+
+        <!-- Original: § 4. -->
+        <subsection xml:id="neder-1921-subsection-divergente-potenzreihe">
+            <title/>
+
+            <!-- Original: unnumbered statement in italics, without a heading (PDF 139) -->
+            <theorem xml:id="neder-1921-theorem-divergente-potenzreihe">
+                <statement>
+                    <p>
+                        Zu jeder Folge von Koeffizientenbeträgen <m>|c_n|</m>, für welche
+                        <m>|c_n|^2 \geqq d_n</m> gilt, wo <m>\sum_{n=1}^{\infty} d_n</m> eine
+                        divergente Reihe mit positiven, nie zunehmenden Gliedern ist, gibt es eine
+                        mit ihnen gebildete Potenzreihe <m>\mathfrak{P}(z)</m>, die auf dem
+                        Einheitskreise überall divergiert.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Bedeuten die <m>M_\nu</m> (<m>\nu = 0, 1, 2, \ldots</m>) solche noch zu
+                bestimmenden
+                <!-- page 134 (PDF 140) -->
+                ganzen Zahlen, die von <m>M_0 = 0</m> an monoton, also gegen <m>\infty</m>,
+                wachsen, so lautet unser Beispiel
+                <md>
+                    \mathfrak{P}(e^{ix}) = \sum_{\nu=1}^{\infty} \sum_{n=M_{\nu-1}+1}^{M_\nu} |c_n| \cdot e^{n(x - \xi_\nu)i}, \quad \text{wo} \quad \xi_\nu = \sum_{\nu'=1}^{\nu} \frac{\pi/3}{M_{\nu'} - M_{\nu'-1}}.
+                </md>
+            </p>
+
+            <!-- "a) Definition und Eigenschaften der M_nu." and "b) Divergenzbeweis für ..." are spaced run-in heads; they stay words of their paragraphs. -->
+            <p>
+                a) Definition und Eigenschaften der <m>M_\nu</m>. Wegen der Voraussetzungen über
+                die <m>d_n</m> ist <m>\sum_{n=1}^{\infty} \sqrt{d_n}</m> divergent, so daß für
+                jedes <m>\nu</m> der Reihe <m>1, 2, 3, \ldots</m> und nach Festlegung von
+                <m>M_0 = 0, M_1, \ldots, M_{\nu-1}</m> eine ganze Zahl <m>M_\nu</m> existiert der
+                Art, daß
+                <md>
+                    \sum_{n=M_{\nu-1}+1}^{M_\nu} \sqrt{d_n} \geqq 1, \quad \text{aber} \quad \sum_{n=M_{\nu-1}+1}^{M_\nu - 1} \sqrt{d_n} \lt 1.
+                </md>
+                Dann haben die <m>M_\nu</m> alle genannten Eigenschaften, und es ist
+                <md>
+                    \sum_{n=M_\nu+1}^{M_{\nu+1}} d_n \leqq (1 + \sqrt{d_1}) \sqrt{d_{M_\nu}} \leqq \frac{1 + \sqrt{d_1}}{M_\nu - M_{\nu-1}} \sum_{n=M_{\nu-1}+1}^{M_\nu} \sqrt{d_n} \leqq \frac{(1 + \sqrt{d_1})^2}{M_\nu - M_{\nu-1}},
+                </md>
+                also
+                <!-- Original: (5) -->
+                <md xml:id="neder-1921-equation-III-5">
+                    \sum_{\nu=1}^{\infty} \frac{1}{M_\nu - M_{\nu-1}} \quad \text{divergent.} \tag{5}
+                </md>
+            </p>
+
+            <p>
+                b) Divergenzbeweis für <m>\mathfrak{P}(e^{ix})</m>. Es sei
+                <md>
+                    \Omega_\nu(x) = \left| \sum_{n=M_{\nu-1}+1}^{M_\nu} |c_n| \cdot e^{n(x - \xi_\nu)i} \right| = \left| \sum_{n=M_{\nu-1}+1}^{M_\nu} |c_n| \cdot e^{(n - M_{\nu-1})(x - \xi_\nu)i} \right|
+                </md>
+                Für
+                <md>
+                    |x - \xi_\nu| \leqq \frac{\pi/3}{M_\nu - M_{\nu-1}}
+                </md>
+                ist dann
+                <md>
+                    \Omega_\nu(x) \geqq \sum_{n=M_{\nu-1}+1}^{M_\nu} |c_n| \cdot \cos(n - M_{\nu-1})(x - \xi_\nu) \geqq \frac{1}{2} \sum_{n=M_{\nu-1}+1}^{M_\nu} \sqrt{d_n} \geqq \frac{1}{2}.
+                </md>
+            </p>
+
+            <p>
+                Sei jetzt <m>x</m> fest, wo <m>0 \leqq x \lt 2\pi</m>, und die Divergenz von
+                <m>\mathfrak{P}(e^{ix})</m> zu beweisen. Wegen
+                <xref ref="neder-1921-equation-III-5" text="custom">(5)</xref> gibt es zu jedem
+                <m>k = 0, 1, 2, \ldots</m> einen Index <m>\nu = \nu(k)</m> der Art, daß
+                <md>
+                    \sum_{\nu=1}^{\nu(k)-1} \frac{\pi/3}{M_\nu - M_{\nu-1}} \lt x + 2k\pi \leqq \sum_{\nu=1}^{\nu(k)} \frac{\pi/3}{M_\nu - M_{\nu-1}} = \xi_{\nu(k)}
+                </md>
+                ist; bei <m>k \to \infty</m> ist <m>\nu(k)</m>, also auch
+                <m>M_{\nu(k)-1} \to \infty</m>. Wäre also <m>x</m>
+                Konvergenzpunkt<!-- page 135 (PDF 141) --><!-- the page turns inside "Konver-genzpunkt" -->
+                von <m>\mathfrak{P}(e^{ix})</m>, so müßte <m>\Omega_{\nu(k)}(x) \to 0</m> bei
+                <m>k \to \infty</m>, während tatsächlich
+                <md>
+                    |(x + 2k\pi) - \xi_{\nu(k)}| \leqq \frac{\pi/3}{M_{\nu(k)} - M_{\nu(k)-1}},
+                </md>
+                und daher für alle <m>k</m>
+                <md>
+                    \Omega_{\nu(k)}(x) = \Omega_{\nu(k)}(x + 2k\pi) \geqq \frac{1}{2}
+                </md>
+                ist<!-- Original: footnote 34 --><fn>Nach bekannten Vorbildern kann leicht
+                erreicht werden, daß die Partialsummen von <m>\mathfrak{P}(e^{ix})</m>
+                <em>nirgends beschränkt</em> sind.</fn>.
+            </p>
+        </subsection>
+
+        <!-- Original: § 5. -->
+        <subsection xml:id="neder-1921-subsection-koeffizienten-wahl">
+            <title/>
+
+            <!-- Original: unnumbered statement in italics, without a heading, phrased "Nachweis, daß ..." (PDF 141) -->
+            <theorem xml:id="neder-1921-theorem-koeffizienten-wahl">
+                <statement>
+                    <p>
+                        Nachweis, daß wir bei gegebener Zahlenfolge <m>\lambda_n</m>, wo
+                        <md>
+                            0 \lt \lambda_n \to \infty \qquad (n = 1, 2, 3, \ldots),
+                        </md>
+                        die Zahlen <m>|c_n|</m> so wählen können, daß die Bedingungen
+                        <xref ref="neder-1921-equation-III-3" text="custom">(3)</xref> und
+                        <xref ref="neder-1921-equation-III-4" text="custom">(4)</xref> zugleich
+                        erfüllt sind.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Zum Beweise genügt es offenbar (da es auf endlich viele Anfangsglieder nicht
+                ankommt), <m>\lambda_n \geqq 1</m> vorauszusetzen und dann Zahlen
+                <m>M_0 = 0, M_1, M_2, \ldots</m> anzugeben der Art, daß für
+                <m>n = 1, 2, 3, \ldots</m>
+                <md>
+                    0 \lt M_n \leqq \sqrt{\lambda_n}, \qquad M_n \to \infty, \qquad M_n - M_{n-1} \geqq M_{n+1} - M_n \gt 0.
+                </md>
+                Denn dann haben,
+                <md>
+                    |c_n|^2 = d_n = M_n - M_{n-1}
+                </md>
+                gesetzt, die Zahlen <m>|c_n|</m> die in
+                <xref ref="neder-1921-equation-III-4" text="custom">(4)</xref> genannten
+                Eigenschaften<!-- Original: footnote 35 --><fn xml:id="neder-1921-fn-35">A.
+                Pringsheim, Allgemeine Theorie der Divergenz und Konvergenz von Reihen mit
+                positiven Gliedern; <pubtitle>Math. Ann.</pubtitle> 35 (1890), S. 297; vgl.
+                Lehrsatz I bzw. III.</fn>, während andererseits
+                <md>
+                    \frac{1}{\lambda_n} |c_n|^2 \leqq \frac{M_n - M_{n-1}}{M_n^2},
+                </md>
+                also<!-- footnote mark 35) printed again here; the footnote is attached at its first mark above -->
+                auch Bedingung <xref ref="neder-1921-equation-III-3" text="custom">(3)</xref>
+                erfüllt ist.
+            </p>
+
+            <p>
+                Nun sei zwecks Definition der <m>M_n</m> zunächst <m>n_0 = 0</m>. Darauf lassen
+                sich der Reihe nach die ganzen Zahlen <m>n_1, n_2, n_3, \ldots</m> so bestimmen,
+                daß
+                <md>
+                    <mrow>n_1 - n_0 \amp \geqq 1 \amp \amp \text{und für } n \geqq n_1\colon \sqrt{\lambda_n} \geqq 2,</mrow>
+                    <mrow>n_2 - n_1 \amp \geqq n_1 - n_0 \amp \amp \text{und für } n \geqq n_2\colon \sqrt{\lambda_n} \geqq 3,</mrow>
+                    <mrow>n_3 - n_2 \amp \geqq n_2 - n_1 \amp \amp \text{und für } n \geqq n_3\colon \sqrt{\lambda_n} \geqq 4,</mrow>
+                </md>
+                usw. Dann werde gesetzt
+                <md>
+                    M_n = (\nu - 1) + \frac{n - n_{\nu-1}}{n_\nu - n_{\nu-1}} = \varphi_\nu(n) \quad \text{für} \quad n_{\nu-1} \leqq n \lt n_\nu \qquad (\nu = 1, 2, 3, \ldots),
+                </md>
+                <!-- page 136 (PDF 142) -->
+                so daß <m>M_0 = 0</m> und für <m>n \geqq 1</m> auch
+                <m>0 \lt M_n \leqq \sqrt{\lambda_n}</m>, sowie <m>M_n \to \infty</m> unmittelbar
+                ersichtlich ist. Ferner hat man
+                <md>
+                    M_{n_\nu} = \varphi_{\nu+1}(n_\nu) = \nu = \varphi_\nu(n_\nu) \qquad (\nu = 1, 2, 3, \ldots),
+                </md>
+                also
+                <!-- Original: (6) -->
+                <md xml:id="neder-1921-equation-III-6">
+                    M_n - M_{n-1} = \frac{1}{n_\nu - n_{\nu-1}} \gt 0 \quad \text{für} \quad n_{\nu-1} \lt n \leqq n_\nu \qquad (\nu = 1, 2, 3, \ldots), \tag{6}
+                </md>
+                woraus für <m>n = n_\nu</m> folgt
+                <md>
+                    M_n - M_{n-1} = \frac{1}{n_\nu - n_{\nu-1}} \geqq \frac{1}{n_{\nu+1} - n_\nu} = M_{n+1} - M_n,
+                </md>
+                während dieselbe Ungleichung für <m>n_{\nu-1} \lt n \lt n_\nu</m> aus
+                <xref ref="neder-1921-equation-III-6" text="custom">(6)</xref> unmittelbar
+                abzulesen ist. W. z. b. w.
+            </p>
+
+            <p>
+                Göttingen, 17. Oktober 1920.
+            </p>
+
+            <p>
+                (Eingegangen 31. 12. 1920.)
+            </p>
+
+            <!-- "Zusatz zu Abschn. III, § 1, Abs. 2" is a spaced run-in head; it stays words of the paragraph. -->
+            <p xml:id="neder-1921-p-zusatz">
+                Zusatz zu
+                <xref ref="neder-1921-p-alpha-zwei" text="custom">Abschn. III, § 1, Abs. 2</xref>:
+                Dieselbe Bemerkung hat, wie mir bei der Korrektur Herr Rademacher mitteilt,
+                bereits Herr Hobson gemacht, <pubtitle>Proc. Lond. Math. Soc.</pubtitle> (2) 14
+                (1915) auf S. 429 (dieser Band ist bis jetzt in keiner hiesigen öffentlichen
+                Bibliothek vorhanden).
+            </p>
+        </subsection>
+    </section>
 </chapter>
