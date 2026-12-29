@@ -1,0 +1,136 @@
+entry: van-der-corput-1921
+decisions:
+  - pdf_page: 61
+    where: "Einleitung, display (10), coefficient before |f'(β) − f'(α)| in the numerator"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: dropped
+    note: "Settled on the archive's full-size photograph (zooms vdc10-display-photo, vdc10-frac-close). The tiny fraction reads 3 over 2. The top digit has the two right-hand bowls, open on the left, of the small 3 index of ∛ϱ² in (12) (vdc12-index3-exp2b). The bottom digit has the hooked top and heavy flat base of the small exponent 2 in (12) and (13) (vdc12-index3-exp2b, vdc13-index3-exp2). It is not 8, which would be closed on the left, and not 4, which has a stem and no flat base. The verdict rests on the photograph. The mathematics agrees with it: Satz 3 with a_m = 1/(2π²m²) and (38) needs a coefficient of at least about 1,42. I replaced ?/? with 3/2, rewrote the UNREADABLE comment to say what the photograph shows, and took out READING 1 and its reader note."
+  - pdf_page: 65
+    where: "Footnote 10, Landau, Sitzungsberichte Wien"
+    reviewers: [claude]
+    severity: minor
+    verdict: question
+    source: page
+    printed: '71, Abt. IIa (1912)'
+    corrected: '121, Abt. IIa (1912)'
+    prints: '"71"'
+    means: '"121"'
+    reason: 'Landau''s paper (S. 2195–2332, 1912) appeared in volume 121, Abt. IIa, of the Wiener Sitzungsberichte.'
+    note: "The page clearly prints 71. Landau's paper is in volume 121 (1912), whose Abt. IIa runs to these page numbers. I removed the old 'Kept as printed' comment and put the CORRECTED comment after the footnote. Left as printed: PreTeXt allows no note there."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 69
+    where: "Proof of Satz 2, paragraph before (33): \"Da Summe (29)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"Da Summe (29)\" and the transcription keeps it, with its comment. A dropped article is a missing word, not a misspelling. It does not obscure the sense, so it gets no correction."
+  - pdf_page: 70
+    where: "Satz 3, display (35), last sum"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\sum_{-\infty}^{\infty} \frac{|a_m|}{m}'
+    corrected: '\sum_{-\infty}^{\infty} \frac{|a_m|}{|m|}'
+    prints: '$\frac{|a_m|}{m}$'
+    means: '$\frac{|a_m|}{|m|}$'
+    reason: 'The sum runs over negative $m$ as well and bounds a modulus. The last display of the proof, from which (35) is read off, and [[van-der-corput-1921-eq-41]] both have $\frac{|a_m|}{|m|}$.'
+    note: "The page shows |a_m|/m. The proof's final line has |a_m|/|m|, and so do (41) and the Satz 5 proof. A bound with signed m would make no sense."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 71
+    where: "Proof of Satz 3, first unnumbered display, second sum of the first line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\frac{4}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} \frac{a_m}{\sqrt{|m + \mu|}}'
+    corrected: '\frac{4}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} \frac{|a_m|}{\sqrt{|m + \mu|}}'
+    prints: '$\frac{a_m}{\sqrt{|m + \mu|}}$'
+    means: '$\frac{|a_m|}{\sqrt{|m + \mu|}}$'
+    reason: 'Each term comes from $|a_m|$ times the bound of Satz 2 in [[van-der-corput-1921-eq-36]], and the line it is estimated by has $\frac{|a_m|}{\sqrt{|m|}}$. The $a_m$ may be complex, so without the bars the inequality has no meaning.'
+    note: "The page prints a_m with no bars. (36) has |a_m|, and so do every other sum here and the bound 17/3·Σ|a_m|/√|m| two lines below. I removed the old comment and put the CORRECTED comment after \"höchstens\"."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 71
+    where: "Proof of Satz 3, last display, second sum of the third line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 4
+    source: page
+    printed: '\frac{\sqrt{|m|}}{|a_m|}'
+    corrected: '\frac{|a_m|}{\sqrt{|m|}}'
+    prints: '$\frac{\sqrt{|m|}}{|a_m|}$'
+    means: '$\frac{|a_m|}{\sqrt{|m|}}$'
+    reason: 'The line above has $\frac{|a_m|}{\sqrt{|m + \mu|}}$ in this place, and the result is [[van-der-corput-1921-eq-35]], which has $\frac{|a_m|}{\sqrt{|m|}}$.'
+    note: "The fraction is visibly inverted on the page. I removed the old 'As printed' comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 78
+    where: "Dritte Anwendung, second statement (constant c_2)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 5
+    source: page
+    printed: 'e^{2\pi i f(n) - \psi(f(n))}'
+    corrected: 'e^{2\pi i (\mu f(n) - \psi(f(n)))}'
+    prints: '$e^{2\pi i f(n) - \psi(f(n))}$'
+    means: '$e^{2\pi i (\mu f(n) - \psi(f(n)))}$'
+    reason: 'The constant $c_2$ depends on $\mu \neq 0$, and the proof uses [[van-der-corput-1921-eq-56]], [[van-der-corput-1921-eq-57]] with $\lambda = 0$, and [[van-der-corput-1921-eq-59]], all with $e^{2\pi i \mu f(n)}$. Part 3 of the proof of Satz 6 applies the result in the form $e^{2\pi i \mu (f(n) - \chi(f(n)))}$.'
+    note: "The page prints the exponent without μ and without the bracket. The first statement and the proof both force the corrected form. I removed the old comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 79
+    where: "Proof of Hilfssatz 3, formula for g(n + 1/2)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 6
+    source: page
+    printed: '\Theta_2 \bigl( f''\bigl(n + \tfrac{1}{2}\bigr) - f''(n) \bigr) \operatorname{cotg}'
+    corrected: '\Theta_2 \bigl( f''\bigl(n + \tfrac{1}{2}\bigr) - f''(n) \bigr) \bigr) \operatorname{cotg}'
+    prints: '$\frac{i}{2} \bigl( f''(n) + \Theta_2 ( \ldots ) \operatorname{cotg} \pi\lambda \Bigr)$'
+    means: '$\frac{i}{2} \bigl( f''(n) + \Theta_2 ( \ldots ) \bigr) \operatorname{cotg} \pi\lambda \Bigr)$'
+    reason: 'In the definition of $g(u)$ the factor $\operatorname{cotg} \pi\lambda$ multiplies the whole of $f''(u)$, so the bracket after $\frac{i}{2}$ must close before it, and the large bracket of the first line closes after it.'
+    note: "As printed, only one bracket follows cotg πλ, and it matches the large one opened after 2i sin πλ, so the i/2 bracket is left open. Closing it after the Θ_2 term is the only placement that agrees with g(u). I removed the old comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 79
+    where: "Proof of Hilfssatz 3, formula for g(n − 1/2)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 7
+    source: page
+    printed: '\Theta_4 \bigl( f''(n) - f''\bigl(n - \tfrac{1}{2}\bigr) \bigr) \operatorname{cotg}'
+    corrected: '\Theta_4 \bigl( f''(n) - f''\bigl(n - \tfrac{1}{2}\bigr) \bigr) \bigr) \operatorname{cotg}'
+    prints: '$\frac{i}{2} \bigl( f''(n) + \Theta_4 ( \ldots ) \operatorname{cotg} \pi\lambda \Bigr)$'
+    means: '$\frac{i}{2} \bigl( f''(n) + \Theta_4 ( \ldots ) \bigr) \operatorname{cotg} \pi\lambda \Bigr)$'
+    reason: 'As in the formula for $g(n + \frac{1}{2})$: in $g(u)$ the factor $\operatorname{cotg} \pi\lambda$ multiplies the whole of $f''(u)$.'
+    note: "This is the same slip in the second formula, at a different place in the text."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 82
+    where: "Anwendung of Satz 6, footnote 13, the list of quantities introduced in the proof"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["r", "\\tau"]
+    note: "In this face τ looks like a small r. The letter matches the τ of P_τ, Q_τ on PDF 83, and the proof introduces y, τ, t, ν, n but never r."
+  - pdf_page: 84
+    where: "Proof of the Anwendung of Satz 6, definition of U_τ (paragraph after (67))"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 8
+    source: page
+    printed: 'U_\tau = 2^{-\tau} x^{\frac{1}{f + 2h}}'
+    corrected: 'U_\tau = 2^{-\tau} x^{\frac{1}{f + h}}'
+    prints: '$U_\tau = 2^{-\tau} x^{\frac{1}{f + 2h}}$'
+    means: '$U_\tau = 2^{-\tau} x^{\frac{1}{f + h}}$'
+    reason: 'The abscissa of $P_\tau$ is $\bigl[ 2^{-\tau} x^{\frac{1}{f + h}} \bigr] - \frac{1}{2}$. Later the proof takes $U_{t-1} \gt x^{\frac{1}{f + 2h}}$ from [[van-der-corput-1921-eq-65]], which holds only with the exponent $\frac{1}{f + h}$.'
+    note: "The page prints f+2h, as the transcriber's zoom confirmed. With 1/(f+h), U_{t−1} = 2·2^{−t}x^{1/(f+h)} ≥ 2x^{1/(f+2h)} by (65). With 1/(f+2h) the inequality fails for t > 1. I removed the old comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+summary: "There were two transcription fixes: r for τ in footnote 13, and the coefficient in (10). The full-size photograph shows that coefficient as 3/2, and it replaces ?/?. Eight slips of the original are marked for correction: a volume number, |m| in (35), the bars on a_m, an inverted fraction, the lost μ in the Dritte Anwendung, two unclosed brackets and the exponent of U_τ. The missing article on PDF 69 stays as printed. No questions remain."
