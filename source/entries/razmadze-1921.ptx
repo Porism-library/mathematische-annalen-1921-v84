@@ -1,8 +1,132 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="razmadze-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über das Fundamentallemma der Variationsrechnung</title>
+    <!-- Byline as printed: "Von A. Razmadzé in Tiflis (Georgien)." -->
     <author>A. Razmadzé</author>
+
+    <!-- page 115 (PDF 121) -->
     <p>
-        Not yet transcribed (printed pages 115-116).
+        Der Zweck der vorliegenden Note ist eine Verallgemeinerung des
+        Fundamentallemmas der Variationsrechnung, welche sowohl die gewöhnliche
+        Form dieses Lemmas als auch das Du Bois-Reymondsche Lemma als
+        Spezialfälle enthält.
+    </p>
+
+    <!-- Original: Satz (run-in head "Satz.", unnumbered; no "Beweis" printed, so the argument follows as plain paragraphs) -->
+    <theorem xml:id="razmadze-1921-satz">
+        <statement>
+            <p>
+                <!-- The mark between M(x) and N(x) is faint on the page (PDF 121); read as a comma. -->
+                Es seien <m>M(x)</m>, <m>N(x)</m> zwei stetige und definierte Funktionen
+                im Intervall <m>(x_1, x_2)</m>. Wenn dann
+                <md>
+                    I = \int_{x_1}^{x_2} [M(x) y(x) + N(x) y'(x)]\, dx
+                </md>
+                verschwindet für alle möglichen Formen der stetig differentiierbaren
+                Funktion <m>y(x)</m>, welche in <m>x_1</m> und <m>x_2</m> verschwinden, so existiert eine
+                stetige Ableitung der Funktion <m>N(x)</m> im Innern des Intervalls <m>(x_1, x_2)</m>
+                und es ist
+                <md>
+                    \frac{d}{dx} N(x) = M(x).
+                </md>
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Man wähle eine Funktion <m>\varphi(z)</m> folgendermaßen:
+    </p>
+
+    <p>
+        Es sei <m>x, \xi</m> ein Teilintervall von <m>(x_1, x_2)</m> und <m>\varepsilon</m> eine positive Größe,
+        die <m>\lt \frac{\xi - x}{2}</m>. Die Funktion <m>\varphi(z)</m> wächst beständig von <m>0</m> bis <m>\varepsilon</m>,
+        während <m>z</m> von <m>x</m> bis <m>x + \varepsilon</m> wächst, und nimmt beständig von <m>\varepsilon</m> bis
+        <m>0</m> ab, wenn <m>z</m> von <m>\xi - \varepsilon</m> bis <m>\xi</m> wächst. Aber im Intervall
+        <m>(x + \varepsilon, \xi - \varepsilon)</m> bleibt sie konstant <m>= \varepsilon</m>, und
+        <!-- The sign is printed with its bars partly worn (PDF 121); read as the identity sign, as at "N(x) ≡ 0" on PDF 122. -->
+        <m>\varphi(z) \equiv 0</m> in <m>(x_1, x)</m> und in <m>(\xi, x_2)</m>. Außerdem besitzt sie durchweg
+        eine stetige Ableitung, auch für <m>z = x, x + \varepsilon, \xi - \varepsilon, \xi</m>.
+    </p>
+
+    <p>
+        Diese Funktion ist genau von der Form <m>y(z)</m>, welche in unserem Satze
+        angegeben war, daher muß das Integral <m>I</m> gebildet für diese Funktion <m>\varphi(z)</m>
+        gleich <m>0</m> sein, d. h.
+        <md>
+            \int_{x}^{x+\varepsilon} [M(z)\varphi(z) + N(z)\varphi'(z)]\, dz
+            + \varepsilon \int_{x+\varepsilon}^{\xi-\varepsilon} M(z)\, dz
+            + \int_{\xi-\varepsilon}^{\xi} [M(z)\varphi(z) + N(z)\varphi'(z)]\, dz = 0,
+        </md>
+        <!-- page 116 (PDF 122) -->
+        oder
+        <!-- Original: (1) -->
+        <!-- The final "dz" is cut by the edge of the scan (PDF 122); read as dz, as in the other terms. -->
+        <md xml:id="razmadze-1921-equation-1" number="yes">
+            \int_{x}^{x+\varepsilon} N(z)\varphi'(z)\, dz
+            + \int_{\xi-\varepsilon}^{\xi} N(z)\varphi'(z)\, dz
+            + \varepsilon \int_{x+\varepsilon}^{\xi-\varepsilon} M(z)\, dz
+            = - \int_{x}^{x+\varepsilon} M(z)\varphi(z)\, dz
+            - \int_{\xi-\varepsilon}^{\xi} M(z)\varphi(z)\, dz.
+        </md>
+    </p>
+
+    <p>
+        Sei <m>G</m> das Maximum der Funktion <m>|M(z)|</m> im Intervall <m>(x_1, x_2)</m>. Aus
+        der vorhergehenden Gleichung folgt:
+        <md>
+            \left| \int_{x}^{x+\varepsilon} N(z)\varphi'(z)\, dz
+            + \int_{\xi-\varepsilon}^{\xi} N(z)\varphi'(z)\, dz
+            + \varepsilon \int_{x+\varepsilon}^{\xi-\varepsilon} M(z)\, dz \right| \lt 2G\varepsilon^2.
+        </md>
+    </p>
+
+    <p>
+        Dividieren wir nun beide Seiten der Gleichung <xref ref="razmadze-1921-equation-1"/> durch
+        <m>\varepsilon(\xi - x)</m> und gehen wir zur Grenze <m>\varepsilon = 0</m> über, so folgt unter
+        Anwendung des ersten Mittelwertsatzes
+        <md>
+            \frac{N(x) - N(\xi)}{\xi - x} + \frac{1}{\xi - x} \int_{x}^{\xi} M(z)\, dz = 0,
+        </md>
+        oder
+        <!-- Original: (2) -->
+        <md xml:id="razmadze-1921-equation-2" number="yes">
+            \frac{N(\xi) - N(x)}{\xi - x} = \frac{1}{\xi - x} \int_{x}^{\xi} M(z)\, dz.
+        </md>
+    </p>
+
+    <p>
+        Diese Gleichung soll für jedes Zahlenpaar <m>x, \xi</m>, das zum Intervall <m>(x_1, x_2)</m>
+        gehört, identisch erfüllt sein.
+    </p>
+
+    <p>
+        Nehmen wir <m>x</m> als konstant und lassen wir <m>\xi</m> sich der Grenze <m>x</m> nähern,
+        dann geht die rechte Seite der Gleichung <xref ref="razmadze-1921-equation-2"/> zur Grenze
+        <m>M(x)</m>, also muß auch die Grenze der linken Seite existieren, d. h.
+        <md>
+            \frac{dN(x)}{dx} = M(x).
+        </md>
+    </p>
+
+    <p>
+        Unser Satz enthält das Fundamentallemma der Variationsrechnung
+        einerseits (für <m>N(x) \equiv 0</m>) und das Du Bois-Reymondsche Lemma andererseits
+        (für <m>M(x) \equiv 0</m>) als spezielle Fälle und zwar in der allgemein üblichen
+        Formulierung (vgl. Bolza, <pubtitle>Vorlesungen über Variationsrechnung</pubtitle>, S. 25, 27).
+    </p>
+
+    <p>
+        Ferner folgt mit Hilfe dieses Satzes unmittelbar und ohne Anwendung
+        einer partiellen Integration, weder der Lagrangeschen noch der Du
+        Bois-Reymondschen, aus dem Verschwinden der ersten Variation des
+        Integrals <m>\int_{x_1}^{x_2} f(x, y, y')\, dx</m> die Eulersche Differentialgleichung.
+    </p>
+
+    <p>
+        Tiflis, Universität, 17. Oktober 1920.
+    </p>
+
+    <p>
+        (Eingegangen am 15. 2. 1921.)
     </p>
 </chapter>
