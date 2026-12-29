@@ -631,11 +631,10 @@
 
             <p>
                 Im <xref ref="neder-1921-subsection-beispiel" text="custom">§ 4</xref> wird nun
-                gezeigt werden, daß vorstehende Resultate nicht verbessert werden können, sobald
+                gezeigt werden, daß vorstehende Resultate nicht verbessert werden können, sobald<fn xml:id="neder-1921-corrected-1">The original prints <m>\sum_{n=1}^{\infty} \frac{1}{m_\nu}</m>, an apparent misprint. The summation index is <m>n</m>, and the condition concerns the sequence <m>m_n</m> of <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref>, whose partial sums <xref ref="neder-1921-equation-II-7" text="custom">(7)</xref> uses.</fn>
                 <!-- Original: (2) -->
-                <!-- As printed: the subscript of m reads as nu (m_\nu) beside the summation index n; m_n is meant (PDF 132). -->
                 <md xml:id="neder-1921-equation-II-2">
-                    \sum_{n=1}^{\infty} \frac{1}{m_\nu} \quad \text{divergiert,} \tag{2}
+                    \sum_{n=1}^{\infty} \frac{1}{m_n} \quad \text{divergiert,} \tag{2}
                 </md>
                 indem zu jeder derartigen Folge ein Beispiel <m>\mathfrak{T}(x)</m> angegeben
                 wird, wo bei der Reihe <m>\mathfrak{T}_0(x)</m> im Intervall <m>(0, 2\pi)</m> die
@@ -690,8 +689,7 @@
                         ein Teilintervall <m>(\alpha, \beta)</m>, worin die Partialsummen von
                         <m>\mathfrak{T}(x)</m> gleichbeschränkt sind. Daher und wegen
                         <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref> ist die Reihe
-                        <!-- As printed: "\mathfrak{T}(x)" without the subscript 0; the series shown uniformly convergent by Dirichlet's test is \mathfrak{T}_0(x) (PDF 133). -->
-                        <m>\mathfrak{T}(x)</m> nach dem Dirichletschen Kriterium gleichmäßig
+                        <m>\mathfrak{T}(x)</m><fn xml:id="neder-1921-reading-1">The original prints <m>\mathfrak{T}(x)</m>, perhaps a misprint for <m>\mathfrak{T}_0(x)</m>. Dirichlet's test, applied to the bounded partial sums of <m>\mathfrak{T}(x)</m> and the monotone factors <m>1/m_n</m> of <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref>, gives the uniform convergence of <m>\mathfrak{T}_0(x)</m>, which is what Satz I asserts. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/27" visual="the question on GitHub">See the question on GitHub</url></fn> nach dem Dirichletschen Kriterium gleichmäßig
                         konvergent in <m>(\alpha, \beta)</m>.
                     </p>
                 </proof>
@@ -816,9 +814,8 @@
                 Umgebung eines Punktes <m>x'</m> unserer Menge <m>\mathfrak{M}</m> vom Maße
                 <m>2\pi - \delta</m> gleichbeschränkte Partialsummen
                 hat<!-- Original: footnote 25 --><fn>Es ist also
-                <!-- As printed: "\beta(\alpha)"; footnote 23 writes \beta(x), and x is meant (PDF 134). -->
-                <m>m\{\beta(\alpha) = \infty\} \geqq 2\pi - \delta</m>, wie in
-                <xref ref="neder-1921-fn-23" text="custom">Fußnote 23)</xref> behauptet.</fn>.
+                <m>m\{\beta(x) = \infty\} \geqq 2\pi - \delta</m>, wie in
+                <xref ref="neder-1921-fn-23" text="custom">Fußnote 23)</xref> behauptet.</fn><fn xml:id="neder-1921-corrected-2">The original prints <m>m\{\beta(\alpha) = \infty\}</m>, an apparent misprint. Footnote 23, which this footnote cites, defines the measure <m>\beta(x)</m> of non-uniform convergence at the point <m>x</m> and states the claim for the set of <m>x</m> with <m>\beta(x) = \infty</m>.</fn>.
             </p>
 
             <p>
