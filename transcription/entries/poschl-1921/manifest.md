@@ -80,8 +80,8 @@ see judgments.
 
 ## 10. Looks wrong in the original
 
-- PDF 154, § 4 b): "p = q + 0": the sign prints as a plus; the sense (Fall II, double root
-  not zero) needs ≠. Kept as printed with a comment.
+- PDF 154, § 4 b): settled on 2026-12-29: the sign prints as ≠ in its old upright form (two
+  bars and a stroke), so the entry has p = q ≠ 0 and nothing is wrong here.
 
 ## 11. Judgments
 

@@ -1,0 +1,10 @@
+entry: schauffler-1921
+decisions:
+  - pdf_page: 148
+    where: "footnote 4, line 2: \"unter den Voraussetzungen des Lehrsatzes\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at the largest scale: the last vowel of 'Voraussetzungen' is broken, heavy type whose loop has filled in, and it does not show a clear 'a'. The 150 dpi scan cannot resolve it further. The reading 'Voraussetzungen' stands. Even read as an 'a', it would only be a misspelling that does not change the sense, so it is not a question. The transcription is unchanged."
+summary: "The single finding was a damaged letter in footnote 4 on PDF 148. The scan shows broken type for 'Voraussetzungen', not a slip, so it is rejected and the transcription is unchanged."

@@ -292,8 +292,8 @@
                     <m>\varlimsup_{i \to \infty} \sqrt[i]{|\xi_i|} \lt q</m>
                     ist<fn xml:id="hilb-1921-2-fn-2">Vgl. hierzu Perron,
                     <xref ref="perron-1921" text="custom">Über Summengleichungen und
-                    Poincarésche Differenzengleichungen</xref>. <pubtitle>Math. Ann.</pubtitle>
-                    84, S. 1. Zunächst folgt nur
+                    Poincarésche Differenzengleichungen</xref>. <url href="https://porism-library.org/mathematische-annalen-1921-v84/perron-1921.html" visual=""><pubtitle>Math. Ann.</pubtitle>
+                    84, S. 1</url>. Zunächst folgt nur
                     <m>\varlimsup_{i \to \infty} \sqrt[i]{|\xi_i|} \leqq q</m>, da man aber in
                     der ganzen Ableitung <m>q</m> durch eine kleinere Größe ersetzen kann, so
                     ist <m>=</m> auszuschließen.</fn>.

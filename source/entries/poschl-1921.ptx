@@ -380,7 +380,7 @@
         </p>
 
         <p>
-            b)<fn xml:id="poschl-1921-reading-1">The original prints <m>p = q + 0</m>, perhaps a misprint for <m>p = q \neq 0</m>. Case b) is Fall II, a double root, which must differ from zero because case a) has already treated <m>p = q = 0</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/32" visual="the question on GitHub">See the question on GitHub</url></fn> <m>p = q + 0</m>, <m>X = A_1 e^{2p\xi} + B_1 \xi e^{2p\xi}</m>
+            b) <m>p = q \neq 0</m>, <m>X = A_1 e^{2p\xi} + B_1 \xi e^{2p\xi}</m>
             (Fall <xref ref="poschl-1921-case-II" text="custom">II</xref>). Wird darin <m>\xi = \log r</m>
             gesetzt, so folgen <m>r^2</m> und <m>r^2 \log r</m> als die eigentlichen Bipotentiale, die den
             Polarkoordinaten in der Ebene entsprechen.

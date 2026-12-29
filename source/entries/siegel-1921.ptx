@@ -1,8 +1,1346 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="siegel-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über Näherungswerte algebraischer Zahlen</title>
+    <!-- Byline as printed: "Von Carl Siegel in Göttingen." -->
     <author>Carl Siegel</author>
-    <p>
-        Not yet transcribed (printed pages 80-99).
-    </p>
+
+    <introduction>
+        <!-- page 80 (PDF 86) -->
+        <p>
+            In meiner Dissertation<!-- Original: footnote 1 --><fn xml:id="siegel-1921-fn-1"><pubtitle>Approximation algebraischer Zahlen</pubtitle> (Göttingen 1920); (<pubtitle>Mathematische Zeitschrift</pubtitle> 10 (1921)). Dort findet sich ausführliche Angabe der Literatur.</fn><fn xml:id="siegel-1921-corrected-1">The original prints <q>Matbematische</q>, an apparent typo.</fn>
+            bewies ich als Spezialfall allgemeinerer Sätze: Für jede algebraische Zahl
+            <m>\xi</m> vom Grade <m>n \geqq 2</m> hat die Ungleichung
+            <md>
+                \left| \xi - \frac{p}{q} \right| \leqq \frac{1}{q^{2\sqrt{n}}} \qquad (q \gt 0)
+            </md>
+            nur endlich viele Lösungen in ganzen rationalen Zahlen <m>p</m>, <m>q</m>.
+        </p>
+
+        <p>
+            In der vorliegenden Arbeit verallgemeinere ich meine früheren Überlegungen und
+            gelange u. a. zu folgendem
+        </p>
+
+        <!-- Original: Satz (run-in head "Satz.", unnumbered) -->
+        <theorem xml:id="siegel-1921-theorem-intro">
+            <statement>
+                <p>
+                    Es seien <m>\frac{p_1}{q_1}, \frac{p_2}{q_2}, \ldots</m> die
+                    Näherungsbrüche bei der Entwicklung einer reellen algebraischen Zahl
+                    <m>\xi</m> vom Grade <m>n \geqq 2</m> in einen regelmäßigen Kettenbruch.
+                    Dann gibt es unter diesen Näherungsbrüchen eine unendliche Teilfolge
+                    <m>\frac{p_{m_1}}{q_{m_1}}, \frac{p_{m_2}}{q_{m_2}}, \ldots</m>, für welche
+                    die Ungleichung
+                    <md>
+                        \left| \xi - \frac{p_{m_\nu}}{q_{m_\nu}} \right| \gt \frac{1}{q_{m_\nu}^{\alpha}} \qquad (\nu = 1, 2, \ldots)
+                    </md>
+                    mit <m>\alpha = e\left(\log n + \frac{1}{2 \log n}\right)</m> gilt.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Im folgenden bedeutet <m>\Omega</m> den Körper der rationalen Zahlen. <m>\xi</m>
+            sei eine ganze algebraische Zahl vom Grade <m>n \geqq 2</m>; <m>K_0</m> sei ein
+            algebraischer Zahlkörper des Grades <m>n_0</m>, in bezug auf welchen die Zahl
+            <m>\xi</m> den Grad <m>d \geqq 2</m> besitzt; der Körper <m>K_0(\xi) = K</m> hat
+            dann den Grad <m>d n_0 \geqq n</m>. Ist <m>\alpha</m> irgendeine algebraische Zahl
+            und
+            <md>
+                a_0 x^m + a_1 x^{m-1} + \ldots + a_m = 0 \qquad (a_0 \gt 0)
+            </md>
+            die in <m>\Omega</m> irreduzible Gleichung für <m>\alpha</m>, deren Koeffizienten
+            teilerfremde ganze
+            <!-- page 81 (PDF 87) -->
+            Zahlen sind, so verstehe ich unter <q>Höhe von <m>\alpha</m></q> die größte der
+            <m>m + 1</m> Zahlen <m>|a_0|, \ldots |a_m|</m> und bezeichne sie mit
+            <m>H(\alpha)</m>. Ist <m>P</m> ein Polynom mit algebraischen Koeffizienten, so
+            bedeutet das Zeichen <m>\siegelhouse{P}</m> das Maximum der absoluten Beträge
+            dieser Koeffizienten und ihrer in bezug auf <m>\Omega</m> Konjugierten. Dieses
+            Zeichen benutze ich auch, wenn sich <m>P</m> auf eine Konstante reduziert.
+        </p>
+
+        <p>
+            Von den Resultaten und Hilfssätzen meiner früheren Arbeit wird nichts
+            vorausgesetzt, sondern alles, soweit es gebraucht wird, neu entwickelt.
+        </p>
+    </introduction>
+
+    <!-- Original: § 1. -->
+    <section xml:id="siegel-1921-section-1">
+        <title/>
+
+        <!-- Original: Hilfssatz 1. -->
+        <lemma xml:id="siegel-1921-lemma-1">
+            <statement>
+                <p>
+                    Es seien <m>r_1, r_2, \ldots, r_k</m> und <m>m_1, m_2, \ldots, m_k</m>
+                    <m>2k</m> natürliche Zahlen (<m>k \geqq 2</m>); es sei
+                    <m>r_1 \geqq r_2 \geqq \ldots \geqq r_k</m> und
+                    <!-- Original: (1) -->
+                    <md xml:id="siegel-1921-eq-1" number="yes">
+                        \prod_{\nu=1}^{k} \left( \frac{m_\nu + 1}{r_\nu} + 1 \right) - d = \vartheta \gt 0.
+                    </md>
+                    Dann gibt es
+                    <ol marker="1.">
+                        <li>
+                            <m>k</m> Polynome <m>F^{(\nu)}(x_1, \ldots, x_k)</m>
+                            (<m>\nu = 1, \ldots, k</m>) vom Grade<!-- Original: footnote 2 --><fn xml:id="siegel-1921-fn-2">Grad bedeutet bei Polynomen nicht den <q>genauen</q> Grad.</fn>
+                            <m>m_\nu</m> in <m>x_\nu</m>, <m>m_\lambda + r_\lambda</m> in
+                            <m>x_\lambda</m> (<m>\lambda \neq \nu</m>), mit ganzen Koeffizienten
+                            aus <m>K</m>,
+                            <!-- The page writes the not-equal sign in the old form, = with a vertical stroke (PDF 87 and throughout); written \neq. -->
+                        </li>
+                        <li>
+                            ein nicht identisch verschwindendes Polynom
+                            <m>R(x_1, \ldots, x_k)</m> mit ganzen Koeffizienten aus <m>K_0</m>,
+                        </li>
+                        <li>
+                            eine natürliche Zahl <m>c_1</m>, die nur von <m>k, \xi, \vartheta</m>
+                            abhängt<!-- Original: footnote 3 --><fn xml:id="siegel-1921-fn-3">Die gleiche Bedeutung haben weiterhin <m>c_2, c_3, \ldots</m>.</fn>,
+                        </li>
+                    </ol>
+                    mit folgenden Eigenschaften:
+                    <ol marker="I.">
+                        <li>
+                            Es gilt identisch in <m>x_1, \ldots x_k</m>
+                            <!-- Original: (2) -->
+                            <md xml:id="siegel-1921-eq-2" number="yes">
+                                \sum_{\nu=1}^{k} (x_\nu - \xi)^{r_\nu} F^{(\nu)}(x_1, \ldots, x_k) = R(x_1, \ldots, x_k);
+                            </md>
+                        </li>
+                        <li>
+                            es ist, wenn <m>\max(r_1, \ldots, r_k) = r_1 = r</m> gesetzt wird,
+                            <!-- Original: (3) -->
+                            <md xml:id="siegel-1921-eq-3" number="yes">
+                                \siegelhouse{F^{(\nu)}} \lt c_1^r \quad \text{für} \quad \nu = 1, \ldots, k, \quad \siegelhouse{R} \lt c_1^r.
+                            </md>
+                        </li>
+                    </ol>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Es sei <m>a</m> eine natürliche Zahl und <m>N</m> die
+                    Anzahl<!-- Original: footnote 4 --><fn xml:id="siegel-1921-fn-4">Das ist natürlich eine endliche Zahl.</fn>
+                    der Polynome <m>P(x_1, \ldots x_k)</m> vom Grade <m>m_\nu + r_\nu</m> in
+                    <m>x_\nu</m> (<m>\nu = 1, \ldots k</m>) mit ganzen Koeffizienten aus
+                    <m>K_0</m>, die der Bedingung <m>\siegelhouse{P} \leqq a</m> genügen. In
+                    <m>P(x_1, \ldots, x_k)</m> treten
+                    <m>\prod_{\nu=1}^{k} (m_\nu + r_\nu + 1)</m> Koeffizienten auf. Ist
+                    <m>\omega_1, \ldots, \omega_{n_0}</m> eine Basis von <m>K_0</m>, so ist
+                    <m>\alpha = t_1 \omega_1 + \ldots + t_{n_0} \omega_{n_0}</m> als Koeffizient
+                    von <m>P</m> sicher zulässig,
+                    <!-- page 82 (PDF 88) -->
+                    wenn <m>|t_\nu| \leqq \frac{a}{c_2}</m> (<m>\nu = 1, \ldots, n_0</m>) ist.
+                    Solcher Zahlen <m>\alpha</m> gibt es genau
+                    <m>\left(2 \left[\frac{a}{c_2}\right] + 1\right)^{n_0} \geqq \left(\frac{a}{c_2}\right)^{n_0}</m>;
+                    folglich ist
+                    <!-- Original: (4) -->
+                    <md xml:id="siegel-1921-eq-4" number="yes">
+                        N \geqq \left(\frac{a}{c_2}\right)^{n_0 \prod\limits_{\nu=1}^{k} (m_\nu + r_\nu + 1)}.
+                    </md>
+                    Für <m>\lambda_\nu = 0, \ldots, r_\nu - 1</m> (<m>\nu = 1, \ldots, k</m>) sei
+                    <!-- Original: (5) -->
+                    <md xml:id="siegel-1921-eq-5" number="yes">
+                        \frac{\partial^{\lambda_1 + \cdots + \lambda_k} P(x_1, \ldots, x_k)}{\lambda_1! \ldots \lambda_k! \, \partial x_1^{\lambda_1} \ldots \partial x_k^{\lambda_k}} = P_{\lambda_1 \ldots \lambda_k}(x_1, \ldots, x_k);
+                    </md>
+                    dann ist
+                    <md>
+                        <mrow>\siegelhouse{P_{\lambda_1 \ldots \lambda_k}(x_1, \ldots, x_k)} \leqq \prod_{\nu=1}^{k} \binom{m_\nu + r_\nu}{\lambda_\nu} a \lt 2^{\sum\limits_{\nu=1}^{k} (m_\nu + r_\nu)} a,</mrow>
+                        <mrow>\siegelhouse{P_{\lambda_1 \ldots \lambda_k}(\xi, \ldots, \xi)} \lt 2^{\sum\limits_{\nu=1}^{k} (m_\nu + r_\nu)} a \prod_{\nu=1}^{k} (1 + c_4 + \ldots + c_4^{m_\nu + r_\nu});</mrow>
+                    </md>
+                    also, da nach <xref ref="siegel-1921-eq-1" text="custom">(1)</xref> für
+                    <m>\nu = 1, \ldots, k</m>
+                    <!-- Original: (6) -->
+                    <md xml:id="siegel-1921-eq-6" number="yes">
+                        m_\nu + r_\nu \lt m_\nu + r_\nu + 1 \lt r_\nu (d + \vartheta) \leqq r (d + \vartheta)
+                    </md>
+                    ist,
+                    <!-- Original: (7) -->
+                    <md xml:id="siegel-1921-eq-7" number="yes">
+                        \siegelhouse{P_{\lambda_1 \ldots \lambda_k}(\xi, \ldots, \xi)} \lt c_5^r a = t.
+                    </md>
+                </p>
+
+                <p>
+                    Für <m>\lambda_1, \ldots \lambda_k</m> sind genau <m>r_1 r_2 \ldots r_k</m>
+                    Kombinationen möglich. Ist <m>\beta</m> eine der <m>r_1 \ldots r_k</m>
+                    Zahlen <m>P_{\lambda_1 \ldots \lambda_k}(\xi, \ldots, \xi)</m> (bei festem
+                    <m>P(x_1, \ldots, x_k)</m>), und setzt man
+                    <md>
+                        <mrow>\beta_\varkappa = \beta^{(\varkappa)} \quad \text{für die reellen Konjugierten von } \beta \quad (\varkappa = 1, \ldots, n_1),</mrow>
+                        <mrow>\beta_\varkappa + i \beta_{\varkappa + n_2} = \beta^{(\varkappa)} \quad \text{für die nicht reellen Konjugierten}</mrow>
+                        <mrow>\qquad (\varkappa = n_1 + 1, \ldots, n_1 + n_2),</mrow>
+                    </md>
+                    so entsprechen jedem <m>\beta</m> genau <m>n_1 + 2 n_2 = d n_0</m> reelle
+                    Zahlen <m>\beta_1, \ldots, \beta_n</m>, also jedem
+                    <m>P(x_1, \ldots, x_k)</m>
+                    <!-- Original: (8) -->
+                    <md xml:id="siegel-1921-eq-8" number="yes">
+                        w = d n_0 r_1 \ldots r_k
+                    </md>
+                    reelle Zahlen, d. h. ein Punkt eines <m>w</m>-dimensionalen Raumes. Dieser
+                    Punkt liegt wegen <xref ref="siegel-1921-eq-7" text="custom">(7)</xref> in
+                    einem festen Würfel von der Kantenlänge <m>2t</m>. Jede Kante zerlege ich in
+                    <m>3t</m> gleiche Teile. Dadurch zerfällt der Würfel in <m>(3t)^w</m>
+                    kongruente Teilwürfel von der Kantenlänge <m>\frac{2}{3}</m>. Ist nun
+                    <!-- Original: (9) -->
+                    <md xml:id="siegel-1921-eq-9" number="yes">
+                        N \gt (3t)^w,
+                    </md>
+                    so sind zwei Polynomen <m>P^*</m> und <m>P^{**}</m> zwei Punkte zugewiesen,
+                    die in demselben Teilwürfel liegen; und daher ist
+                    <md>
+                        \siegelhouse{\beta^* - \beta^{**}} \leqq \frac{2}{3} |1 + i| \doteq \frac{2\sqrt{2}}{3} \lt 1
+                    </md>
+                    <!-- page 83 (PDF 89) -->
+                    für jedes <m>\beta = P_{\lambda_1 \ldots \lambda_k}(\xi, \ldots, \xi)</m>.
+                    Sämtliche Konjugierten der ganzen Zahl <m>\beta^* - \beta^{**}</m> sind also
+                    absolut <m>\lt 1</m>, also auch ihre Norm. Folglich ist
+                    <m>\beta^* = \beta^{**}</m>, d. h.
+                    <md>
+                        P^*_{\lambda_1 \ldots \lambda_k}(\xi, \ldots, \xi) = P^{**}_{\lambda_1 \ldots \lambda_k}(\xi, \ldots, \xi) \quad (\lambda_\nu = 0, \ldots, r_\nu - 1 \text{ für } \nu = 1, \ldots, k).
+                    </md>
+                </p>
+
+                <p>
+                    Die Bezeichnung <xref ref="siegel-1921-eq-5" text="custom">(5)</xref> werde
+                    auch für <m>\lambda_\nu \geqq r_\nu</m> beibehalten; dann ist identisch
+                    <md>
+                        P^*(x_1, \ldots, x_k) = \sum_{\lambda_1=0}^{m_1+r_1} \cdots \sum_{\lambda_k=0}^{m_k+r_k} P^*_{\lambda_1 \ldots \lambda_k}(\xi, \ldots, \xi) (x_1 - \xi)^{\lambda_1} \ldots (x_k - \xi)^{\lambda_k},
+                    </md>
+                    und eine analoge Gleichung gilt für <m>P^{**}</m>. Ich setze nun
+                    <!-- Original: (10) -->
+                    <md xml:id="siegel-1921-eq-10" number="yes">
+                        P^* - P^{**} = R(x_1, \ldots, x_k),
+                    </md>
+                    <!-- Original: (11), two lines, the label on the first -->
+                    <md>
+                        <mrow xml:id="siegel-1921-eq-11" number="yes">\Sigma^{(\nu)} \left\{ P^*_{\lambda_1 \ldots \lambda_k}(\xi, \ldots, \xi) - P^{**}_{\lambda_1 \ldots \lambda_k}(\xi, \ldots, \xi) \right\} (x_1 - \xi)^{\lambda_1} \ldots (x_k - \xi)^{\lambda_k}</mrow>
+                        <mrow>= (x_\nu - \xi)^{r_\nu} F^{(\nu)}(x_1, \ldots, x_k)</mrow>
+                    </md>
+                    für <m>\nu = 1, \ldots, k</m>, wobei in <m>\Sigma^{(\nu)}</m> der
+                    Summationsbuchstabe <m>\lambda_\nu</m> die Werte
+                    <m>r_\nu, r_\nu + 1, \ldots, m_\nu + r_\nu</m>, dagegen <m>\lambda_\varrho</m>
+                    (<m>\varrho \neq \nu</m>) für <m>\varrho \lt \nu</m> die Werte
+                    <m>0, 1, \ldots, r_\varrho - 1</m>, für <m>\varrho \gt \nu</m> die Werte
+                    <m>0, 1, \ldots, m_\varrho + r_\varrho</m> durchläuft. Dann ist
+                    <m>F^{(\nu)}</m> ein Polynom und
+                    <xref ref="siegel-1921-eq-2" text="custom">(2)</xref> erfüllt.
+                </p>
+
+                <p>
+                    Es ist nun noch zu zeigen, daß auch
+                    <xref ref="siegel-1921-eq-9" text="custom">(9)</xref> durch geeignete Wahl
+                    von <m>a</m> erfüllt werden kann. Wegen
+                    <xref ref="siegel-1921-eq-4" text="custom">(4)</xref>,
+                    <xref ref="siegel-1921-eq-7" text="custom">(7)</xref>,
+                    <xref ref="siegel-1921-eq-8" text="custom">(8)</xref> reicht es hin, daß
+                    <md>
+                        \left(\frac{a}{c_2}\right)^{n_0 \prod\limits_{\nu=1}^{k} (m_\nu + r_\nu + 1)} \gt (3 c_5^r a)^{d n_0 r_1 \ldots r_k}
+                    </md>
+                    gilt, d. h. mit Rücksicht auf
+                    <xref ref="siegel-1921-eq-1" text="custom">(1)</xref> ist
+                    <md>
+                        a^{\vartheta} \gt c_2^{d + \vartheta} 3^d c_5^{d r}
+                    </md>
+                    <!-- The subscripts 2 and 3 of the constants cannot be told apart at this resolution (PDF 88-89; footnote 3 prints "c_2, c_3" with two identical-looking subscripts). c_2 is read here and in a/c_2 above; see the notes. -->
+                    hinreichend. Dies leistet aber sicher ein
+                    <!-- Original: (12) -->
+                    <md xml:id="siegel-1921-eq-12" number="yes">
+                        a = c_6^r.
+                    </md>
+                    Nach <xref ref="siegel-1921-eq-10" text="custom">(10)</xref> ist nun
+                    <md>
+                        \siegelhouse{R} \leqq 2a \lt (3 c_6)^r;
+                    </md>
+                    ferner ist für <m>\lambda = 1, 2, \ldots</m>
+                    <md>
+                        \siegelhouse{(x - \xi)^{\lambda}} \lt c_7^{\lambda},
+                    </md>
+                    also nach <xref ref="siegel-1921-eq-11" text="custom">(11)</xref> mit
+                    Rücksicht auf Ungleichung
+                    <xref ref="siegel-1921-eq-7" text="custom">(7)</xref>, die offenbar für alle
+                    <m>\lambda_1, \ldots, \lambda_k \geqq 0</m> gilt,
+                    <md>
+                        \siegelhouse{F^{(\nu)}(x_1, \ldots, x_k)} \lt 2 \prod_{\nu=1}^{k} (m_\nu + r_\nu + 1) c_5^r a c_7^{\sum\limits_{\nu=1}^{k} (m_\nu + r_\nu)} \qquad (\nu = 1, \ldots, k),
+                    </md>
+                    <!-- page 84 (PDF 90) -->
+                    also nach <xref ref="siegel-1921-eq-6" text="custom">(6)</xref> und
+                    <xref ref="siegel-1921-eq-12" text="custom">(12)</xref>
+                    <md>
+                        \siegelhouse{F^{(\nu)}} \lt c_8^r.
+                    </md>
+                    Wird noch <m>c_1 = \max(3 c_6, c_8)</m> gesetzt, so ist alles
+                    bewiesen<!-- Original: footnote 5 --><fn xml:id="siegel-1921-fn-5">Die Bedeutung des Hilfssatzes 1 liegt in der Abschätzung <xref ref="siegel-1921-eq-3" text="custom">(3)</xref>. Der erste Teil (Formel <xref ref="siegel-1921-eq-2" text="custom">(2)</xref>) ist fast trivial: Man betrachte irgendein Polynom <m>R(x_1, \ldots, x_k)</m> vom Grade <m>m_\nu + r_\nu</m> in <m>x_\nu</m> (<m>\nu = 1, \ldots, k</m>) mit ganzen Koeffizienten aus <m>K_0</m> und unterwerfe dieselben den Bedingungen (18) <!-- Original: (18), a numbered display in the footnote; PreTeXt allows no display (md) inside fn, so it is inline here in display style, with its label written before it. References to (18) point to this footnote. --><m>\displaystyle \left( \frac{\partial^{\lambda_1 + \cdots + \lambda_k} R(x_1, \ldots, x_k)}{\partial x_1^{\lambda_1} \ldots \partial x_k^{\lambda_k}} \right)_{x_1 = \xi, \ldots, x_k = \xi} = 0 \quad (\lambda_\nu = 0, \ldots, r_\nu - 1 \text{ für } \nu = 1, \ldots, k)</m>. Zugleich mit der links stehenden Zahl verschwinden die <m>d</m> in bezug auf <m>K_0</m> konjugierten Zahlen; und man erhält für die <m>\prod_{\nu=1}^{k} (m_\nu + r_\nu + 1)</m> unbekannten Koeffizienten <m>d r_1 \ldots r_k</m> homogene lineare Gleichungen. Wegen <xref ref="siegel-1921-eq-1" text="custom">(1)</xref> haben diese eine von der trivialen verschiedene Lösung; und wegen <xref ref="siegel-1921-fn-5" text="custom">(18)</xref> läßt sich dann der Taylorschen Entwicklung von <m>R</m> an der Stelle <m>x_1 = \xi, \ldots, x_k = \xi</m> die Form <xref ref="siegel-1921-eq-2" text="custom">(2)</xref> geben.</fn>.
+                </p>
+            </proof>
+        </lemma>
+
+        <p>
+            Fortan setze ich für <m>0 \leqq \varrho_\nu \leqq r_\nu</m>
+            <!-- Original: (13) -->
+            <md xml:id="siegel-1921-eq-13" number="yes">
+                F^{(\nu)}_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k) = \sum_{\lambda_\nu=0}^{\varrho_\nu} \binom{r_\nu}{\varrho_\nu - \lambda_\nu} (x_\nu - \xi)^{\lambda_\nu} \frac{\partial^{\varrho_1 + \cdots + \lambda_\nu + \cdots + \varrho_k} F^{(\nu)}(x_1, \ldots, x_k)}{\varrho_1! \ldots \lambda_\nu! \ldots \varrho_k! \, \partial x_1^{\varrho_1} \ldots \partial x_\nu^{\lambda_\nu} \ldots \partial x_k^{\varrho_k}},
+            </md>
+            <!-- Original: (14) -->
+            <md xml:id="siegel-1921-eq-14" number="yes">
+                R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k) = \frac{\partial^{\varrho_1 + \cdots + \varrho_k} R(x_1, \ldots, x_k)}{\varrho_1! \ldots \varrho_k! \, \partial x_1^{\varrho_1} \ldots \partial x_k^{\varrho_k}},
+            </md>
+            wo <m>F^{(\nu)}</m> und <m>R</m> die in
+            <xref ref="siegel-1921-lemma-1" text="custom">Hilfssatz 1</xref> bestimmten
+            Polynome bedeuten.
+        </p>
+
+        <!-- Original: Hilfssatz 2. -->
+        <lemma xml:id="siegel-1921-lemma-2">
+            <statement>
+                <p>
+                    Es gilt identisch in <m>x_1, \ldots, x_k</m>
+                    <!-- Original: (15) -->
+                    <md xml:id="siegel-1921-eq-15" number="yes">
+                        \sum_{\nu=1}^{k} (x_\nu - \xi)^{r_\nu - \varrho_\nu} F^{(\nu)}_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k) = R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k);
+                    </md>
+                    es ist für <m>\nu = 1, \ldots, k</m>
+                    <!-- Original: (16) -->
+                    <md xml:id="siegel-1921-eq-16" number="yes">
+                        |F^{(\nu)}_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)| \lt c_9^r \prod_{\mu=1}^{k} (1 + |x_\mu|)^{m_\mu + r_\mu};
+                    </md>
+                    es ist
+                    <!-- Original: (17) -->
+                    <md xml:id="siegel-1921-eq-17" number="yes">
+                        |R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)| \lt c_{10}^r \prod_{\mu=1}^{k} (1 + |x_\mu|)^{m_\mu + r_\mu}.
+                    </md>
+                    Dieselben Abschätzungen gelten für die Polynome mit konjugierten
+                    Koeffizienten.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    <xref ref="siegel-1921-eq-15" text="custom">(15)</xref> ergibt sich, wenn
+                    auf <xref ref="siegel-1921-eq-2" text="custom">(2)</xref> die Operation
+                    <md>
+                        \frac{\partial^{\varrho_1 + \cdots + \varrho_k}}{\varrho_1! \ldots \varrho_k! \, \partial x_1^{\varrho_1} \ldots \partial x_k^{\varrho_k}}
+                    </md>
+                    <!-- page 85 (PDF 91) -->
+                    ausgeübt und <xref ref="siegel-1921-eq-13" text="custom">(13)</xref>,
+                    <xref ref="siegel-1921-eq-14" text="custom">(14)</xref> beachtet wird.
+                    Ferner ist nach <xref ref="siegel-1921-eq-3" text="custom">(3)</xref> und
+                    <xref ref="siegel-1921-eq-14" text="custom">(14)</xref><fn xml:id="siegel-1921-corrected-2">The original prints <m>R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)|</m>, an apparent misprint. The closing bar and the inequality <xref ref="siegel-1921-eq-17"/>, which this line proves, require the absolute value.</fn>
+                    <md>
+                        <mrow>\siegelhouse{R_{\varrho_1 \ldots \varrho_k}} \lt c_1^r \prod_{\nu=1}^{k} \binom{m_\nu + r_\nu}{\varrho_\nu} \lt c_1^r 2^{\sum\limits_{\nu=1}^{k} (m_\nu + r_\nu)} \lt c_{10}^r,</mrow>
+                        <mrow>|R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)| \lt c_{10}^r \sum_{\lambda_1=0}^{m_1+r_1} \cdots \sum_{\lambda_k=0}^{m_k+r_k} |x_1^{\lambda_1} \ldots x_k^{\lambda_k}| \leqq c_{10}^r \prod_{\mu=1}^{k} (1 + |x_\mu|)^{m_\mu + r_\mu}.</mrow>
+                    </md>
+                    Endlich ist nach <xref ref="siegel-1921-eq-3" text="custom">(3)</xref> für
+                    beliebiges <m>\lambda_\nu</m>
+                    <md>
+                        <mrow>\left| \frac{\partial^{\varrho_1 + \cdots + \lambda_\nu + \cdots + \varrho_k} F^{(\nu)}(x_1, \ldots, x_k)}{\varrho_1! \ldots \lambda_\nu! \ldots \varrho_k! \, \partial x_1^{\varrho_1} \ldots \partial x_\nu^{\lambda_\nu} \ldots \partial x_k^{\varrho_k}} \right|</mrow>
+                        <mrow>\leqq c_1^r \binom{m_1 + r_1}{\varrho_1} \ldots \binom{m_\nu}{\lambda_\nu} \ldots \binom{m_k + r_k}{\varrho_k} (1 + |x_\nu|)^{m_\nu - \lambda_\nu} {\prod_{\alpha}}' (1 + |x_\alpha|)^{m_\alpha + r_\alpha},</mrow>
+                    </md>
+                    wo in <m>\Pi'</m> über alle <m>\alpha \neq \nu</m> zu multiplizieren ist;
+                    mit <xref ref="siegel-1921-eq-13" text="custom">(13)</xref> folgt dann
+                    <md>
+                        <mrow>|F^{(\nu)}_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)|</mrow>
+                        <mrow>\lt c_{11}^r {\prod_{\alpha}}' (1 + |x_\alpha|)^{m_\alpha + r_\alpha} \sum_{\lambda_\nu=0}^{m_\nu} \binom{r_\nu}{\varrho_\nu - \lambda_\nu} (|x_\nu| + c_{12})^{\lambda_\nu} (1 + |x_\nu|)^{m_\nu - \lambda_\nu}</mrow>
+                        <mrow>\lt c_{11}^r 2^{r_\nu} (1 + c_{12} + 2|x_\nu|)^{m_\nu} {\prod_{\alpha}}' (1 + |x_\alpha|)^{m_\alpha + r_\alpha} \lt c_9^r \prod_{\mu=1}^{k} (1 + |x_\mu|)^{m_\mu + r_\mu},</mrow>
+                    </md>
+                    q. e. d.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Hilfssatz 3. -->
+        <lemma xml:id="siegel-1921-lemma-3">
+            <statement>
+                <p>
+                    Es seien <m>g_1, \ldots, g_p</m> <m>p</m> Polynome in <m>k</m> Variablen
+                    <m>x_1, \ldots, x_k</m> mit Koeffizienten aus <m>K_0</m>. Dann ist die
+                    Anzahl der in bezug auf <m>K_0</m> linear
+                    unabhängigen<!-- Original: footnote 6 --><fn xml:id="siegel-1921-fn-6">Lineare Unabhängigkeit in bezug auf den Körper der Koeffizienten und lineare Unabhängigkeit in bezug auf den Körper aller Zahlen besagen dasselbe.</fn>
+                    unter ihnen gleich dem
+                    Range<!-- Original: footnote 7 --><fn xml:id="siegel-1921-fn-7">Hierunter ist der größte Grad (= Reihenanzahl) der nicht identisch verschwindenden Unterdeterminanten von <m>M</m> resp. die Zahl 0 zu verstehen.</fn>
+                    der Matrix <m>M</m>, deren Zeilen aus der Zeile
+                    <md>
+                        \left( \frac{\partial^{\nu_1 + \cdots + \nu_k} g_1}{\partial x_1^{\nu_1} \ldots \partial x_k^{\nu_k}} \ldots \frac{\partial^{\nu_1 + \cdots + \nu_k} g_p}{\partial x_1^{\nu_1} \ldots \partial x_k^{\nu_k}} \right)
+                    </md>
+                    entstehen, indem <m>\nu_1, \ldots \nu_k</m> alle Lösungen von
+                    <m>\nu_1 + \ldots + \nu_k \lt p</m> in ganzen Zahlen <m>\geqq 0</m>
+                    durchlaufen.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Es seien <m>x_{k+1}, x_{k+2}, \ldots</m> neue Unbestimmte; es bedeute
+                    <m>\Pi</m> die Operation
+                    <md>
+                        \Pi = x_2 \frac{\partial}{\partial x_1} + x_3 \frac{\partial}{\partial x_2} + \ldots + x_{k+1} \frac{\partial}{\partial x_k} + \ldots .
+                    </md>
+                    <!-- page 86 (PDF 92) -->
+                    Dann ist die Anzahl der linear unabhängigen Polynome gleich dem Range der
+                    Ostrowskischen<!-- Original: footnote 8 --><fn xml:id="siegel-1921-fn-8">A. Ostrowski, Über ein Analogon der Wronskischen Determinante bei Funktionen mehrerer Veränderlicher, <pubtitle>Math. Zeitschr.</pubtitle> 4 (1919), S. 223<ndash/>230.</fn>
+                    Determinante
+                    <md>
+                        \Omega = |\Pi^{\varkappa} g_\lambda| \qquad (\varkappa = 0, \ldots, p - 1; \ \lambda = 1, \ldots, p).
+                    </md>
+                    <!-- The mark of footnote 9 is printed inside the display, after the determinant and before the parenthesis; a display cannot hold a footnote, so it follows the display. -->
+                    <!-- Original: footnote 9 --><fn xml:id="siegel-1921-fn-9"><m>\Pi^1, \Pi^2, \ldots</m> bedeuten die Iterationen von <m>\Pi</m>; <m>\Pi^0 g</m> ist <m>g</m> selbst.</fn>
+                    In der Entwicklung einer nicht verschwindenden Unterdeterminante von
+                    <m>\Omega</m> (wenn es solche gibt) nach Potenzprodukten von
+                    <m>x_2, x_3, \ldots</m> treten aber als Koeffizienten die
+                    Unterdeterminanten von <m>M</m> auf. Der Rang von <m>M</m> ist daher
+                    mindestens gleich der Anzahl <m>p'</m> der linear unabhängigen Polynome.
+                </p>
+
+                <p>
+                    Ist nun <m>p' \lt p</m>, so seien <m>\varkappa_0, \ldots, \varkappa_{p'}</m>
+                    irgend <m>p' + 1</m> verschiedene Zahlen der Reihe <m>1, \ldots, p</m>.
+                    Dann besteht eine Gleichung
+                    <m>\sum\limits_{\mu=0}^{p'} c_\mu g_{\varkappa_\mu} = 0</m> mit konstanten
+                    Zahlen <m>c_0, \ldots, c_{p'}</m>, die nicht sämtlich 0 sind. Folglich ist
+                    auch
+                    <md>
+                        \sum_{\mu=0}^{p'} c_\mu \frac{\partial^{\nu_1 + \cdots + \nu_k} g_{\varkappa_\mu}}{\partial x_1^{\nu_1} \ldots \partial x_k^{\nu_k}} = 0;
+                    </md>
+                    so daß <m>M</m> vom Range <m>\leqq p'</m>, also genau vom Range <m>p'</m>
+                    ist.
+                </p>
+            </proof>
+        </lemma>
+
+        <!-- Original: Hilfssatz 4. -->
+        <lemma xml:id="siegel-1921-lemma-4">
+            <statement>
+                <p>
+                    Es seien <m>\zeta_1, \ldots, \zeta_k</m> <m>k</m> algebraische Zahlen der
+                    Grade <m>h_1, \ldots, h_k</m>; es sei <m>\max(h_1, \ldots, h_k) = h</m>. Es
+                    gibt zwei positive nur von <m>\xi, \vartheta, k</m> abhängige Zahlen
+                    <m>c_{13}, c_{14}</m> von folgender Eigenschaft: Ist
+                    <!-- Original: (19); the mark of footnote 10 is printed inside the display, after "(ν = 1, ..., k)" and before the comma; it follows the display here. -->
+                    <md xml:id="siegel-1921-eq-19">
+                        \log H(\zeta_\nu) \gt c_{13} h r \prod_{\beta=\nu+1}^{k} r_\beta^{2^{\beta - \nu - 1}} \qquad (\nu = 1, \ldots, k), \tag{19}
+                    </md>
+                    <!-- Original: footnote 10 --><fn xml:id="siegel-1921-fn-10">Für <m>\nu = k</m> bedeutet <m>\prod\limits_{\beta=\nu+1}^{k}</m> die Zahl 1.</fn>
+                    so existieren <m>k - 1</m> Zahlen
+                    <!-- Original: (20); the mark of footnote 11 is printed inside the display, at its end; it follows the display here. -->
+                    <md xml:id="siegel-1921-eq-20">
+                        \varrho_\nu \lt c_{14} r_{\nu+1} \prod_{\beta=\nu+2}^{k} r_\beta^{2^{\beta - \nu - 2}} \qquad (\nu = 1, \ldots, k - 1) \tag{20}
+                    </md>
+                    <!-- Original: footnote 11 --><fn xml:id="siegel-1921-fn-11">Für <m>\nu = k - 1</m> bedeutet <m>\prod\limits_{\beta=\nu+2}^{k}</m> die Zahl 1<!-- No full stop is printed; a speck stands after the 1 (PDF 92). --></fn>
+                    derart, daß
+                    <md>
+                        \left( \frac{\partial^{\varrho_1 + \cdots + \varrho_{k-1}} R(x_1, \ldots, x_k)}{\partial x_1^{\varrho_1} \ldots \partial x_{k-1}^{\varrho_{k-1}}} \right)_{x_1 = \zeta_1, \ldots, x_k = \zeta_k} \neq 0
+                    </md>
+                    ist. Eo ipso ist dann <m>\varrho_\nu \leqq m_\nu + r_\nu</m>.
+                </p>
+            </statement>
+            <proof>
+                <!-- page 87 (PDF 93) -->
+                <p>
+                    Ich setze für das Polynom <m>R</m> des
+                    <xref ref="siegel-1921-lemma-1" text="custom">Hilfssatzes 1</xref>
+                    <md>
+                        R(x_1, \ldots, x_k) = \sum_{\nu=0}^{m_k + r_k} S_\nu^{[1]}(x_1, \ldots, x_{k-1}) \cdot x_k^{\nu}.
+                    </md>
+                    Von den <m>m_k + r_k + 1</m> Polynomen <m>S_\nu^{[1]}</m> seien
+                    <m>t_k + 1</m> linear unabhängig, etwa
+                    <m>S_{\nu_0}^{[1]}, \ldots, S_{\nu_{t_k}}^{[1]}</m>. <m>R</m> ist nicht
+                    identisch 0; also
+                    <!-- Original: (21) -->
+                    <md xml:id="siegel-1921-eq-21">
+                        0 \leqq t_k \leqq m_k + r_k. \tag{21}
+                    </md>
+                </p>
+
+                <p>
+                    Nun gibt es <m>t_k + 1</m> Polynome <m>\varphi_\lambda^{[1]}(x_k)</m> mit
+                    Koeffizienten aus <m>K_0</m>, von denen keines identisch verschwindet, so
+                    daß
+                    <!-- Original: (22); the closing bracket of the superscript [0] is broken on the page (PDF 93) and looks like "!". -->
+                    <md xml:id="siegel-1921-eq-22">
+                        \Delta^{[0]} = R(x_1, \ldots, x_k) = \sum_{\lambda=0}^{t_k} S_{\nu_\lambda}^{[1]}(x_1, \ldots, x_{k-1}) \varphi_\lambda^{[1]}(x_k) \tag{22}
+                    </md>
+                    ist. Dann ist auch
+                    <md>
+                        \frac{\partial^{\alpha_1 + \cdots + \alpha_{k-1}} R(x_1, \ldots, x_k)}{\alpha_1! \ldots \alpha_{k-1}! \, \partial x_1^{\alpha_1} \ldots \partial x_{k-1}^{\alpha_{k-1}}} = \sum_{\lambda=0}^{t_k} \frac{\partial^{\alpha_1 + \cdots + \alpha_{k-1}} S_{\nu_\lambda}^{[1]}(x_1, \ldots, x_{k-1})}{\alpha_1! \ldots \alpha_{k-1}! \, \partial x_1^{\alpha_1} \ldots \partial x_{k-1}^{\alpha_{k-1}}} \varphi_\lambda^{[1]}(x_k).
+                    </md>
+                    Nach <xref ref="siegel-1921-lemma-3" text="custom">Hilfssatz 3</xref>
+                    existieren <m>t_k + 1</m> Lösungen
+                    <m>\alpha_1^{(\mu)}, \ldots, \alpha_{k-1}^{(\mu)}</m>
+                    (<m>\mu = 0, \ldots, t_k</m>) von
+                    <m>\alpha_1 + \ldots + \alpha_{k-1} \leqq t_k</m> in ganzen Zahlen
+                    <m>\geqq 0</m> derart, daß die Determinante
+                    <md>
+                        \Delta^{[1]} = \left| \frac{\partial^{\alpha_1^{(\mu)} + \cdots + \alpha_{k-1}^{(\mu)}} S_{\nu_\lambda}^{[1]}}{\alpha_1^{(\mu)}! \ldots \alpha_{k-1}^{(\mu)}! \, \partial x_1^{\alpha_1^{(\mu)}} \ldots \partial x_{k-1}^{\alpha_{k-1}^{(\mu)}}} \right| \qquad (\mu = 0, \ldots, t_k; \ \lambda = 0, \ldots, t_k)
+                    </md>
+                    nicht identisch 0 ist. Die Unterdeterminanten der Elemente in der ersten
+                    Spalte von <m>\Delta^{[1]}</m> nenne ich <m>\Delta_\mu^{[1]}</m>
+                    (<m>\mu = 0, \ldots, t_k</m>); dann ist
+                    <md>
+                        \sum_{\mu=0}^{t_k} \Delta_\mu^{[1]} \frac{\partial^{\alpha_1^{(\mu)} + \cdots + \alpha_{k-1}^{(\mu)}} R}{\alpha_1^{(\mu)}! \ldots \alpha_{k-1}^{(\mu)}! \, \partial x_1^{\alpha_1^{(\mu)}} \ldots \partial x_{k-1}^{\alpha_{k-1}^{(\mu)}}} = \Delta^{[1]}(x_1, \ldots, x_{k-1}) \varphi_0^{[1]}(x_k).
+                    </md>
+                </p>
+
+                <p>
+                    Das Polynom <m>\Delta^{[1]}</m> ist vom Grade
+                    <md>
+                        (t_k + 1)(m_\nu + r_\nu) \leqq (m_k + r_k + 1)(m_\nu + r_\nu)
+                    </md>
+                    in <m>x_\nu</m> (<m>\nu = 1, \ldots, k - 1</m>); jeder seiner Koeffizienten
+                    ist ganz, liegt in <m>K_0</m>, und genügt wegen
+                    <xref ref="siegel-1921-eq-3" text="custom">(3)</xref> der Ungleichung
+                    <md>
+                        \siegelhouse{\Delta^{[1]}} \lt (t_k + 1)! \, c_1^{r(t_k + 1)} 2^{(t_k + 1) \sum\limits_{\nu=1}^{k-1} (m_\nu + r_\nu)} \{(m_1 + r_1 + 1) \ldots (m_{k-1} + r_{k-1} + 1)\}^{t_k};
+                    </md>
+                    wegen <xref ref="siegel-1921-eq-1" text="custom">(1)</xref>,
+                    <xref ref="siegel-1921-eq-6" text="custom">(6)</xref>,
+                    <xref ref="siegel-1921-eq-21" text="custom">(21)</xref> folgt daraus
+                    <!-- Original: (23), two lines, the label on the first -->
+                    <md>
+                        <mrow xml:id="siegel-1921-eq-23">\siegelhouse{\Delta^{[1]}} \lt c_{15}^{r r_k} \{(m_1 + r_1 + 1) \ldots (m_k + r_k + 1)\}^{t_k} \tag{23}</mrow>
+                        <mrow>= c_{15}^{r r_k} \{(d + \vartheta) r_1 \ldots r_k\}^{t_k} \lt c_{16}^{r r_k}.</mrow>
+                    </md>
+                    <!-- The second line begins with "=" on the page (zoomed, PDF 93), not "<". -->
+                </p>
+
+                <!-- page 88 (PDF 94) -->
+                <p>
+                    Nun setze man
+                    <md>
+                        \Delta^{[1]}(x_1, \ldots, x_{k-1}) = \sum_{\nu=0}^{(t_k + 1)(m_{k-1} + r_{k-1})} S_\nu^{[2]}(x_1, \ldots, x_{k-2}) \cdot x_{k-1}^{\nu}.
+                    </md>
+                </p>
+
+                <p>
+                    Von den <m>(t_k + 1)(m_{k-1} + r_{k-1}) + 1</m> Polynomen
+                    <m>S_\nu^{[2]}(x_1, \ldots x_{k-2})</m> seien <m>t_{k-1} + 1</m> linear
+                    unabhängig, etwa <m>S_{\nu_0}^{[2]}, \ldots, S_{\nu_{t_{k-1}}}^{[2]}</m>.
+                </p>
+
+                <p>
+                    <m>\Delta^{[1]}</m> ist nicht identisch 0; also gilt wegen
+                    <xref ref="siegel-1921-eq-21" text="custom">(21)</xref>
+                    <!-- Original: (24) -->
+                    <md xml:id="siegel-1921-eq-24">
+                        0 \leqq t_{k-1} \leqq (t_k + 1)(m_{k-1} + r_{k-1}) \leqq (m_k + r_k + 1)(m_{k-1} + r_{k-1}). \tag{24}
+                    </md>
+                </p>
+
+                <p>
+                    Es existieren <m>t_{k-1} + 1</m> Polynome
+                    <m>\varphi_\lambda^{[2]}(x_{k-1})</m> mit Koeffizienten aus <m>K_0</m>, von
+                    denen keines identisch 0 ist, so daß
+                    <!-- Original: (25) -->
+                    <md xml:id="siegel-1921-eq-25">
+                        \Delta^{[1]}(x_1, \ldots, x_{k-1}) = \sum_{\lambda=0}^{t_{k-1}} S_{\nu_\lambda}^{[2]}(x_1, \ldots, x_{k-2}) \varphi_\lambda^{[2]}(x_{k-1}) \tag{25}
+                    </md>
+                    gilt. Nach <xref ref="siegel-1921-lemma-3" text="custom">Hilfssatz 3</xref>
+                    gibt es <m>t_{k-1} + 1</m> Lösungen
+                    <m>\beta_1^{(\mu)}, \ldots, \beta_{k-2}^{(\mu)}</m>
+                    (<m>\mu = 0, \ldots, t_{k-1}</m>) von
+                    <m>\beta_1 + \ldots + \beta_{k-2} \leqq t_{k-1}</m> in ganzen Zahlen
+                    <m>\geqq 0</m>, so daß die Determinante
+                    <md>
+                        \Delta^{[2]} = \left| \frac{\partial^{\beta_1^{(\mu)} + \cdots + \beta_{k-2}^{(\mu)}} S_{\nu_\lambda}^{[2]}}{\beta_1^{(\mu)}! \ldots \beta_{k-2}^{(\mu)}! \, \partial x_1^{\beta_1^{(\mu)}} \ldots \partial x_{k-2}^{\beta_{k-2}^{(\mu)}}} \right| \qquad (\mu = 0, \ldots, t_{k-1}; \ \lambda = 0, \ldots, t_{k-1})
+                    </md>
+                    nicht identisch verschwindet. Sind <m>\Delta_\mu^{[2]}</m>
+                    (<m>\mu = 0, \ldots, t_{k-1}</m>) die Unterdeterminanten der Elemente in der
+                    ersten Spalte von <m>\Delta^{[2]}</m>, so ist
+                    <md>
+                        \sum_{\mu=0}^{t_{k-1}} \Delta_\mu^{[2]} \frac{\partial^{\beta_1^{(\mu)} + \cdots + \beta_{k-2}^{(\mu)}} \Delta^{[1]}}{\beta_1^{(\mu)}! \ldots \beta_{k-2}^{(\mu)}! \, \partial x_1^{\beta_1^{(\mu)}} \ldots \partial x_{k-2}^{\beta_{k-2}^{(\mu)}}} = \Delta^{[2]}(x_1, \ldots, x_{k-2}) \varphi_0^{[2]}(x_{k-1}).
+                    </md>
+                    <!-- "Das Polynom" starts flush left on the page (PDF 94), with no indent: no new paragraph. -->
+                    Das Polynom <m>\Delta^{[2]}</m> ist vom Grade
+                    <md>
+                        (t_{k-1} + 1)(t_k + 1)(m_\nu + r_\nu) \leqq (m_{k-1} + r_{k-1} + 1)(m_k + r_k + 1)^2 (m_\nu + r_\nu)
+                    </md>
+                    in <m>x_\nu</m> (<m>\nu = 1, \ldots, k - 2</m>). Seine Koeffizienten sind
+                    ganze Zahlen aus <m>K_0</m>, für welche nach
+                    <xref ref="siegel-1921-eq-23" text="custom">(23)</xref> und
+                    <xref ref="siegel-1921-eq-24" text="custom">(24)</xref> die Ungleichung
+                    <md>
+                        <mrow>\siegelhouse{\Delta^{[2]}} \lt (t_{k-1} + 1)! \, c_{16}^{r r_k (t_{k-1} + 1)} 2^{(t_{k-1} + 1) \sum\limits_{\nu=1}^{k-2} (m_\nu + r_\nu)}</mrow>
+                        <mrow>\times \{(t_k + 1)^{k-2} (m_1 + r_1 + 1) \ldots (m_{k-2} + r_{k-2} + 1)\}^{t_{k-1}}</mrow>
+                        <mrow>\lt c_{17}^{r r_k^2 r_{k-1}} \{(t_k + 1)^{k-2} (m_1 + r_1 + 1) \ldots (m_k + r_k + 1)\}^{t_{k-1}} \lt c_{18}^{r r_k^2 r_{k-1}}</mrow>
+                    </md>
+                    <!-- The dots between (m_1 + r_1 + 1) and (m_k + r_k + 1) in the last line are worn (PDF 94: two dots visible); read as an ellipsis. -->
+                    gilt.
+                </p>
+
+                <p>
+                    Dieses Eliminationsverfahren setze man nun fort, indem man entsprechende
+                    Determinanten <m>\Delta^{[\nu]}(x_1, \ldots, x_{k-\nu})</m>, Polynome
+                    <m>\varphi_\lambda^{[\nu]}(x_{k-\nu+1})</m>, Zahlen <m>t_{k-\nu+1}</m> für
+                    <m>\nu = 3, \ldots, k - 1</m> einführt. Zuletzt erhält man eine Gleichung
+                    <!-- Original: (26) -->
+                    <md xml:id="siegel-1921-eq-26">
+                        \sum_{\mu=0}^{t_2} \Delta_\mu^{[k-1]} \frac{\partial^{\sigma_1^{(\mu)}} \Delta^{[k-2]}(x_1, x_2)}{\sigma_1^{(\mu)}! \, \partial x_1^{\sigma_1^{(\mu)}}} = \Delta^{[k-1]}(x_1) \varphi_0^{[k-1]}(x_2) \tag{26}
+                    </md>
+                    <!-- page 89 (PDF 95) -->
+                    mit
+                    <m>\sigma_1^{(\mu)} \leqq t_2 \leqq (m_2 + r_2) \prod\limits_{\nu=3}^{k} (m_\nu + r_\nu + 1)^{2^{\nu - 3}}</m>,
+                    wo <m>\Delta^{[k-1]}(x_1)</m> ein Polynom des Grades
+                    <md>
+                        <mrow>(t_2 + 1)(t_3 + 1) \ldots (t_k + 1)(m_1 + r_1)</mrow>
+                        <mrow>\leqq (m_2 + r_2 + 1)^{2^0} (m_3 + r_3 + 1)^{2^1} \ldots (m_k + r_k + 1)^{2^{k-2}} (m_1 + r_1)</mrow>
+                    </md>
+                    <!-- The last digit of the exponent 2^{k-2} cannot be told from a 3 at this resolution (PDF 95); see the notes. -->
+                    in <m>x_1</m> allein bedeutet. Alle Polynome <m>\Delta^{[k-\nu]}</m>
+                    (<m>\nu = 1, \ldots k</m>) haben ganze Koeffizienten aus <m>K_0</m> und
+                    genügen einer Ungleichung
+                    <!-- Original: (27); the mark of footnote 12 is printed inside the display, at its end; it follows the display here. -->
+                    <md xml:id="siegel-1921-eq-27">
+                        0 \lt \siegelhouse{\Delta^{[k-\nu]}} \lt c_{19}^{r \prod\limits_{\beta=\nu+1}^{k} r_\beta^{2^{\beta - \nu - 1}}} \tag{27}
+                    </md>
+                    <!-- Original: footnote 12 --><fn xml:id="siegel-1921-fn-12">Für <m>\nu = k</m> ist das wieder cum grano salis zu verstehen.</fn>
+                </p>
+
+                <p>
+                    Ich drücke jetzt <m>\Delta^{[k-1]}</m> mit Hilfe von
+                    <xref ref="siegel-1921-eq-26" text="custom">(26)</xref> und der analogen
+                    vorhergehenden Gleichungen sukzessive durch
+                    <m>\Delta^{[k-2]}, \Delta^{[k-3]}, \ldots, \Delta^{[1]}, \Delta^{[0]} = R</m>
+                    aus; dann ergibt sich eine Identität der Form
+                    <!-- Original: (28), two lines, the label on the first -->
+                    <md>
+                        <mrow xml:id="siegel-1921-eq-28">\sum_{\mu} C_\mu(x_1, \ldots, x_k) \frac{\partial^{\varrho_1^{(\mu)} + \cdots + \varrho_{k-1}^{(\mu)}} R(x_1, \ldots, x_k)}{\partial x_1^{\varrho_1^{(\mu)}} \ldots \partial x_{k-1}^{\varrho_{k-1}^{(\mu)}}} \tag{28}</mrow>
+                        <mrow>= \Delta^{[k-1]}(x_1) \varphi_0^{[k-1]}(x_2) \varphi_0^{[k-2]}(x_3) \ldots \varphi_0^{[1]}(x_k),</mrow>
+                    </md>
+                    wo die <m>C_\mu</m> gewisse Polynome bedeuten und über alle Kombinationen
+                    <m>\varrho_1^{(\mu)}, \ldots, \varrho_{k-1}^{(\mu)}</m> mit
+                    <m>0 \leqq \varrho_\nu^{(\mu)} \leqq t_{\nu+1} + t_{\nu+2} + \ldots + t_k</m>
+                    (<m>\nu = 1, \ldots, k - 1</m>) zu summieren ist. Wegen
+                    <md>
+                        t_\lambda \leqq (m_\lambda + r_\lambda) \prod_{\nu=\lambda+1}^{k} (m_\nu + r_\nu + 1)^{2^{\nu - \lambda - 1}}
+                    </md>
+                    ist dabei
+                    <md>
+                        \varrho_\nu^{(\mu)} \leqq \sum_{\lambda=\nu+1}^{k} \left\{ (m_\lambda + r_\lambda) \prod_{\beta=\lambda+1}^{k} (m_\beta + r_\beta + 1)^{2^{\beta - \lambda - 1}} \right\} \lt c_{14} r_{\nu+1} \prod_{\beta=\nu+2}^{k} r_\beta^{2^{\beta - \nu - 2}}.
+                    </md>
+                </p>
+
+                <p>
+                    Nun bedeute <m>\chi_\nu(z) = l_\nu z^{h_\nu} + \ldots = 0</m>
+                    (<m>l_\nu \gt 0</m>) die irreduzible Gleichung <m>h_\nu</m>-ten Grades für
+                    <m>\zeta_\nu</m> (<m>\nu = 1, \ldots, k</m>), deren Koeffizienten
+                    teilerfremde ganze rationale Zahlen sind. Dann ist
+                    <md>
+                        \max_{\lambda = 0, \ldots h_\nu} \left\{ l_\nu \binom{h_\nu}{\lambda} \siegelhouse{\zeta_\nu}^{\lambda} \right\} \geqq H(\zeta_\nu),
+                    </md>
+                    also, wenn <m>\max(1, \siegelhouse{\zeta_\nu}) = Z</m> gesetzt wird,
+                    <!-- The letter Z is printed upright here and below (PDF 95-96). -->
+                    <!-- Original: (29) -->
+                    <md xml:id="siegel-1921-eq-29">
+                        H(\zeta_\nu) \leqq l_\nu (2 Z)^h. \tag{29}
+                    </md>
+                    Die Koeffizienten von <m>\Delta^{[k-\nu]}</m> sind ganze Zahlen aus
+                    <m>K_0</m>. Das Produkt aller <m>n_0</m> zu <m>\Delta^{[k-\nu]}</m>
+                    konjugierten Polynome sei
+                    <m>N(\Delta^{[k-\nu]}) = D_\nu(x_1, \ldots, x_\nu)</m>; dann ist jeder
+                    Koeffizient von <m>D_\nu</m> ganz rational und nach
+                    <xref ref="siegel-1921-eq-27" text="custom">(27)</xref> absolut
+                    <!-- page 90 (PDF 96) -->
+                    <md>
+                        <mrow>\lt c_{19}^{n_0 r \prod\limits_{\beta=\nu+1}^{k} r_\beta^{2^{\beta - \nu - 1}}} \siegelhouse{\{(1 + x_1)^{m_1 + r_1} (1 + x_2)^{m_2 + r_2} \ldots (1 + x_\nu)^{m_\nu + r_\nu}\}^{(t_{\nu+1} + 1) \ldots (t_k + 1) n_0}}</mrow>
+                        <mrow>\lt c_{19}^{n_0 r \prod\limits_{\beta=\nu+1}^{k} r_\beta^{2^{\beta - \nu - 1}}} 2^{\sum\limits_{\alpha=1}^{\nu} (m_\alpha + r_\alpha)(t_{\nu+1} + 1) \ldots (t_k + 1) n_0} \lt c_{20}^{r \prod\limits_{\beta=\nu+1}^{k} r_\beta^{2^{\beta - \nu - 1}}} = M.</mrow>
+                    </md>
+                </p>
+
+                <p>
+                    Wäre nun <m>\Delta^{[k-\nu]}(x_1, \ldots, x_\nu)</m> identisch 0 für
+                    <m>x_\nu = \zeta_\nu</m>, so wäre das ganzrationalzahlige Polynom
+                    <m>D_\nu(x_1, \ldots, x_\nu)</m> teilbar durch das primitive irreduzible
+                    Polynom <m>\chi_\nu(x_\nu)</m> und der Quotient hätte nach dem Gaußschen
+                    Satze wieder ganze rationale Koeffizienten. Jeder Koeffizient
+                    <m>g \neq 0</m> in dem Faktor der höchsten Potenz von <m>x_\nu</m> in
+                    <m>D_\nu</m> wäre also insbesondere durch <m>l_\nu</m> teilbar, also wäre
+                    <md>
+                        l_\nu \leqq |g|.
+                    </md>
+                    <m>D_\nu</m> hat den Grad
+                    <m>\delta_\nu = n_0 (t_{\nu+1} + 1) \ldots (t_k + 1)(m_\nu + r_\nu)</m> in
+                    <m>x_\nu</m>. Aus <m>D_\nu(x_1, \ldots, x_{\nu-1}, \zeta_\nu) = 0</m> folgte
+                    dann
+                    <md>
+                        Z \leqq \delta_\nu \frac{M}{|g|} \leqq \delta_\nu \frac{M}{l_\nu},
+                    </md>
+                    also wegen <xref ref="siegel-1921-eq-29" text="custom">(29)</xref>
+                    <md>
+                        H(\zeta_\nu) \leqq l_\nu \left( 2 \delta_\nu \frac{M}{l_\nu} \right)^h \leqq (2 \delta_\nu M)^h \lt c_{21}^{h r \prod\limits_{\beta=\nu+1}^{k} r_\beta^{2^{\beta - \nu - 1}}},
+                    </md>
+                    gegen <xref ref="siegel-1921-eq-19" text="custom">(19)</xref> für
+                    hinreichend großes <m>c_{13} = c_{13}(\xi, \vartheta, k)</m>. Demnach ist
+                    <m>\Delta^{[k-\nu]}(x_1, \ldots, x_\nu)</m> (<m>\nu = 1, \ldots, k</m>)
+                    unter der Annahme <xref ref="siegel-1921-eq-19" text="custom">(19)</xref>
+                    für <m>x_\nu = \zeta_\nu</m> nicht identisch 0. Wegen
+                    <xref ref="siegel-1921-eq-22" text="custom">(22)</xref>,
+                    <xref ref="siegel-1921-eq-25" text="custom">(25)</xref> und der analogen
+                    Gleichungen für beliebiges <m>\nu</m> ist also bei jedem <m>\nu \gt 1</m>
+                    eine der Zahlen <m>\varphi_\lambda^{[k-\nu+1]}(\zeta_\nu)</m>
+                    (<m>\lambda = 0, \ldots, t_\nu</m>) von 0 verschieden. Die Bezeichnung sei so
+                    gewählt, daß <m>\varphi_0^{[k-\nu+1]}(\zeta_\nu)</m> diese Eigenschaft hat.
+                    Dann ist also die rechte Seite von
+                    <xref ref="siegel-1921-eq-28" text="custom">(28)</xref> an der Stelle
+                    <m>x_1 = \zeta_1, \ldots, x_k = \zeta_k</m> nicht 0. Mindestens ein Summand
+                    der linken Seite von
+                    <xref ref="siegel-1921-eq-28" text="custom">(28)</xref> ist also dort
+                    ebenfalls <m>\neq 0</m>; und folglich gibt es <m>k - 1</m> ganze Zahlen
+                    <m>\varrho_\nu^{(\mu)} = \varrho_\nu \geqq 0</m>
+                    (<m>\nu = 1, \ldots, k - 1</m>), die den Ungleichungen
+                    <xref ref="siegel-1921-eq-20" text="custom">(20)</xref> genügen, so daß
+                    <md>
+                        \left( \frac{\partial^{\varrho_1 + \cdots + \varrho_{k-1}} R(x_1, \ldots, x_k)}{\partial x_1^{\varrho_1} \ldots \partial x_{k-1}^{\varrho_{k-1}}} \right)_{x_1 = \zeta_1, \ldots, x_k = \zeta_k} \neq 0
+                    </md>
+                    ist.
+                </p>
+            </proof>
+        </lemma>
+
+        <p>
+            Fortan haben <m>\zeta_1, \ldots, \zeta_k</m>,
+            <m>\varrho_1, \ldots, \varrho_{k-1}</m> die Bedeutung des
+            <xref ref="siegel-1921-lemma-4" text="custom">Hilfssatzes 4</xref>. Der Symmetrie
+            halber setze ich noch <m>\varrho_k = 0</m>. Ferner sei wie früher
+            <md>
+                \chi_\nu(z) = l_\nu z^{h_\nu} + \ldots = 0 \qquad (l_\nu \gt 0)
+            </md>
+            die Gleichung für <m>\zeta_\nu</m>.
+        </p>
+
+        <!-- Original: Hilfssatz 5. -->
+        <lemma xml:id="siegel-1921-lemma-5">
+            <statement>
+                <p>
+                    Der Körper <m>K_0(\zeta_1, \ldots, \zeta_k)</m> sei vom Grade <m>h'</m>,
+                    so daß also <m>1 \leqq h' \leqq n_0 h_1 \ldots h_k</m> ist. Bedeuten
+                    <m>R^{(\lambda)}_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k)</m>
+                    die <m>h'</m> zu
+                    <m>R_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k)</m>
+                    konjugierten Zahlen (<m>\lambda = 1, \ldots, h'</m>), so ist
+                    <!-- Original: (30) -->
+                    <md xml:id="siegel-1921-eq-30">
+                        \prod_{\nu=1}^{k} l_\nu^{\frac{h'}{h_\nu}(m_\nu + r_\nu)} \left| \prod_{\lambda=1}^{h'} R^{(\lambda)}_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k) \right| \geqq 1. \tag{30}
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <!-- page 91 (PDF 97) -->
+                <p>
+                    Nach <xref ref="siegel-1921-lemma-4" text="custom">Hilfssatz 4</xref> ist
+                    die algebraische Zahl
+                    <m>R_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k) \neq 0</m>. Das
+                    Polynom <m>R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)</m> hat ganze
+                    Koeffizienten aus <m>K_0</m> und ist in <m>x_\nu</m> vom Grade
+                    <m>m_\nu + r_\nu - \varrho_\nu \geqq 0</m>. Entwickelt man
+                    <m>\prod\limits_{\lambda=1}^{h'} R^{(\lambda)}_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k)</m>,
+                    ohne die Gleichungen für <m>\zeta_1, \ldots, \zeta_k</m> zu benutzen, so
+                    tritt eine feste Konjugierte von <m>\zeta_\nu</m> höchstens in der
+                    <m>\frac{h'}{h_\nu}(m_\nu + r_\nu - \varrho_\nu)</m>-ten Potenz auf. Nach dem
+                    Satze von Kronecker ist daher die Zahl
+                    <md>
+                        \prod_{\nu=1}^{k} l_\nu^{\frac{h'}{h_\nu}(m_\nu + r_\nu - \varrho_\nu)} \prod_{\lambda=1}^{h'} R^{(\lambda)}_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k)
+                    </md>
+                    ganz, also a fortiori die linke Seite von
+                    <xref ref="siegel-1921-eq-30" text="custom">(30)</xref>; da diese aber
+                    andererseits rational und <m>\gt 0</m> ist, so ist sie <m>\geqq 1</m>.
+                </p>
+            </proof>
+        </lemma>
+
+        <p>
+            Fortan mache ich die Voraussetzung
+            <!-- Original: (31) -->
+            <md xml:id="siegel-1921-eq-31">
+                r_\nu \geqq c_{14} r_{\nu+1} \prod_{\beta=\nu+2}^{k} r_\beta^{2^{\beta - \nu - 2}} \qquad (\nu = 1, \ldots, k - 1), \tag{31}
+            </md>
+            wo <m>c_{14}</m> die Konstante aus
+            <xref ref="siegel-1921-lemma-4" text="custom">Hilfssatz 4</xref> bedeutet, so daß
+            also nach <xref ref="siegel-1921-eq-20" text="custom">(20)</xref>
+            <m>r_\nu \gt \varrho_\nu</m> ist. Ferner setze ich noch zur Abkürzung
+            <md>
+                H(\zeta_\nu) = H_\nu \qquad (\nu = 1, \ldots, k).
+            </md>
+        </p>
+
+        <!-- Original: Hilfssatz 6. -->
+        <lemma xml:id="siegel-1921-lemma-6">
+            <statement>
+                <p>
+                    Es seien die Ungleichungen
+                    <xref ref="siegel-1921-eq-19" text="custom">(19)</xref> und
+                    <xref ref="siegel-1921-eq-31" text="custom">(31)</xref> erfüllt. Dann gibt
+                    es ein positives <m>c_{22} = c_{22}(\xi, \vartheta, k)</m> derart, daß eine
+                    der <m>k</m> Zahlen
+                    <md>
+                        E_\lambda = c_{22}^{h' r} |\xi - \zeta_\lambda|^{r_\lambda - \varrho_\lambda} \prod_{\nu=1}^{k} H_\nu^{\frac{h'}{h_\nu}(m_\nu + r_\nu)} \qquad (\lambda = 1, \ldots, k)
+                    </md>
+                    größer als 1 ist.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Nach <xref ref="siegel-1921-eq-15" text="custom">(15)</xref> und
+                    <xref ref="siegel-1921-lemma-5" text="custom">Hilfssatz 5</xref> ist, wenn
+                    <m>R^{(1)}_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k) = R_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k)</m>
+                    gesetzt wird,
+                    <md>
+                        \prod_{\nu=1}^{k} l_\nu^{\frac{h'}{h_\nu}(m_\nu + r_\nu)} \left| \sum_{\nu=1}^{k} (\zeta_\nu - \xi)^{r_\nu - \varrho_\nu} F^{(\nu)}_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k) \right| \left| \prod_{\lambda=2}^{h'} R^{(\lambda)}_{\varrho_1 \ldots \varrho_k}(\zeta_1, \ldots, \zeta_k) \right| \geqq 1.
+                    </md>
+                    Wegen <m>\varrho_\nu \lt r_\nu</m> darf ich auf die linke Seite die
+                    Ungleichungen <xref ref="siegel-1921-eq-16" text="custom">(16)</xref> und
+                    <xref ref="siegel-1921-eq-17" text="custom">(17)</xref> anwenden; dann ist,
+                    wenn die Konjugierten zu <m>\zeta_\nu</m> mit <m>\zeta_\nu^{(\mu)}</m>
+                    (<m>\mu = 1, \ldots, h_\nu</m>) bezeichnet werden,
+                    <md>
+                        <mrow>\prod_{\nu=1}^{k} l_\nu^{\frac{h'}{h_\nu}(m_\nu + r_\nu)} c_9^r c_{10}^{(h' - 1) r} \left\{ \prod_{\nu=1}^{k} \prod_{\mu=2}^{h_\nu} (1 + |\zeta_\nu^{(\mu)}|)^{\frac{h'}{h_\nu}(m_\nu + r_\nu)} \right\} \left\{ \prod_{\nu=1}^{k} (1 + |\zeta_\nu|)^{\left(\frac{h'}{h_\nu} - 1\right)(m_\nu + r_\nu)} \right\}</mrow>
+                        <mrow>\times \left\{ \sum_{\nu=1}^{k} |\zeta_\nu - \xi|^{r_\nu - \varrho_\nu} \prod_{\beta=1}^{k} (1 + |\zeta_\beta|)^{m_\beta + r_\beta} \right\} \gt 1,</mrow>
+                        <mrow>c_{23}^{h' r} \prod_{\nu=1}^{k} \left\{ l_\nu^{\frac{h'}{h_\nu}(m_\nu + r_\nu)} \prod_{\mu=1}^{h_\nu} (1 + |\zeta_\nu^{(\mu)}|)^{\frac{h'}{h_\nu}(m_\nu + r_\nu)} \right\} \sum_{\nu=1}^{k} |\zeta_\nu - \xi|^{r_\nu - \varrho_\nu} \gt 1.</mrow>
+                    </md>
+                    <!-- page 92 (PDF 98) -->
+                    Folglich<!-- Original: footnote 13 --><fn xml:id="siegel-1921-fn-13">Von den <m>h_\nu</m> Zahlen <m>\zeta_\nu^{(1)}, \ldots \zeta_\nu^{(h_\nu)}</m> seien <m>a</m> absolut <m>\gt 2</m>, <m>b</m> absolut <m>\leqq 2</m> (<m>a + b = h_\nu</m>); ich nenne sie <m>\alpha_1, \ldots, \alpha_a</m>, <m>\beta_1, \ldots, \beta_b</m> (<m>a</m> oder <m>b</m> können auch 0 sein). Bedeutet <m>\alpha</m> eine der Zahlen <m>\alpha_1, \ldots, \alpha_a</m>, so ist für <m>|z| = 1</m> <!-- This and the next formula are displays in the original; a footnote cannot hold a display (md), so they are inline in display style. --><m>\displaystyle \frac{1 + |\alpha|}{|z - \alpha|} \leqq \frac{|\alpha| + 1}{|\alpha| - |z|} = 1 + \frac{2}{|\alpha| - 1} \lt 3</m>; ferner ist bei Integration über den Einheitskreis <m>\displaystyle \frac{1}{2\pi i} \int \frac{(z - \beta_1) \ldots (z - \beta_b)}{z^{b+1}} \, dz = 1</m>, also für einen Punkt <m>z_0</m> dieses Kreises <m>|(z_0 - \beta_1) \ldots (z_0 - \beta_b)| \geqq 1</m>; wegen <m>1 + |\beta| \leqq 3</m> folgt daher (32) <!-- Original: (32), a numbered display of two lines in the footnote; PreTeXt allows no display (md) inside fn, so it is inline here in display style, with its label written before it. The opening parenthesis of the label is not visible on the page (PDF 98). References to (32) point to this footnote. --><m>\displaystyle \prod_{\mu=1}^{h_\nu} (1 + |\zeta_\nu^{(\mu)}|) = \prod_{\varkappa=1}^{a} (1 + |\alpha_\varkappa|) \prod_{\lambda=1}^{b} (1 + |\beta_\lambda|) \leqq 3^a \prod_{\varkappa=1}^{a} |z_0 - \alpha_\varkappa| \cdot 3^b \leqq 3^{h_\nu} \prod_{\mu=1}^{h_\nu} |z_0 - \zeta_\nu^{(\mu)}| \leqq 3^{h_\nu} (h_\nu + 1) \frac{H(\zeta_\nu)}{l_\nu} \leqq 6^{h_\nu} \frac{H_\nu}{l_\nu}</m>.<!-- The small digit read as 3 in "< 3", "1 + |β| ≦ 3", "3^a", "3^b" and "3^{h_ν}" looks much like an 8 at this resolution (PDF 98); see the notes. --></fn>
+                    ist
+                    <md>
+                        <mrow>c_{23}^{h' r} \prod_{\nu=1}^{k} (6^{h_\nu} H_\nu)^{\frac{h'}{h_\nu}(m_\nu + r_\nu)} \sum_{\nu=1}^{k} |\zeta_\nu - \xi|^{r_\nu - \varrho_\nu} \gt 1,</mrow>
+                        <mrow>\sum_{\lambda=1}^{k} E_\lambda = c_{22}^{h' r} \prod_{\nu=1}^{k} H_\nu^{\frac{h'}{h_\nu}(m_\nu + r_\nu)} \sum_{\lambda=1}^{k} |\xi - \zeta_\lambda|^{r_\lambda - \varrho_\lambda} \gt k,</mrow>
+                    </md>
+                    q. e. d.
+                </p>
+            </proof>
+        </lemma>
+    </section>
+
+    <!-- Original: § 2. -->
+    <section xml:id="siegel-1921-section-2">
+        <title/>
+
+        <!-- Original: Satz 1. -->
+        <theorem xml:id="siegel-1921-theorem-1">
+            <statement>
+                <p>
+                    Es sei <m>\xi</m> eine algebraische Zahl des Grades <m>n \geqq 2</m>; es
+                    sei <m>\mathsf{P}</m> ein algebraischer Zahlkörper, in bezug auf welchen
+                    <m>\xi</m> vom Grade <m>d \geqq 2</m> ist; es sei
+                    <m>\alpha \gt \min\limits_{k = 1, \ldots d} k \sqrt[k]{d}</m>. Man ordne die
+                    Lösungen <m>\zeta^{(1)}, \zeta^{(2)}, \ldots</m> der Ungleichung
+                    <!-- The field P is printed in an upright sans-serif capital (PDF 98-102). A stray speck stands before "Grades" in the first line (PDF 98); not transcribed. -->
+                    <!-- Original: (33) -->
+                    <md xml:id="siegel-1921-eq-33">
+                        |\xi - \zeta| \leqq \frac{1}{H(\zeta)^{\alpha}} \qquad (\zeta \text{ primitive Zahl aus } \mathsf{P}) \tag{33}
+                    </md>
+                    nach wachsenden Höhen <m>H(\zeta)</m>:
+                    <md>
+                        H(\zeta^{(1)}) = H^{(1)} \leqq H(\zeta^{(2)}) = H^{(2)} \leqq \ldots .
+                    </md>
+                    Dann hat diese Ungleichung entweder nur endlich viele Lösungen oder es ist
+                    <!-- Original: (34) -->
+                    <md xml:id="siegel-1921-eq-34">
+                        \varlimsup_{\nu \to \infty} \frac{\log H^{(\nu+1)}}{\log H^{(\nu)}} = \infty. \tag{34}
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: Satz 2. -->
+        <theorem xml:id="siegel-1921-theorem-2">
+            <statement>
+                <p>
+                    Es sei <m>\xi</m> eine algebraische Zahl des Grades <m>n \geqq 2</m>; es
+                    sei <m>h</m> eine natürliche Zahl und
+                    <m>\alpha \gt \min\limits_{k = 1, \ldots, n} k h^{k-1} \sqrt[k]{n}</m>. Sind
+                    dann <m>\zeta^{(1)}, \zeta^{(2)}, \ldots</m> die nach wachsenden Höhen
+                    <m>H^{(1)}, H^{(2)}, \ldots</m> geordneten Lösungen von
+                    <!-- page 93 (PDF 99) -->
+                    <!-- Original: (35) -->
+                    <md xml:id="siegel-1921-eq-35">
+                        |\xi - \zeta| \leqq \frac{1}{H(\zeta)^{\alpha}} \qquad (\zeta \text{ vom Grade } \leqq h), \tag{35}
+                    </md>
+                    so ist deren Anzahl entweder endlich oder es gilt
+                    <xref ref="siegel-1921-eq-34" text="custom">(34)</xref>.
+                </p>
+            </statement>
+        </theorem>
+
+        <!-- Original: "Beweis zu Satz 1 und 2." -->
+        <proof>
+            <title>zu Satz 1 und 2</title>
+            <p>
+                Es bedeute <m>h</m> zugleich den Grad von <m>\mathsf{P}</m>. Es existiert
+                eine natürliche Zahl <m>c_{24} = c_{24}(\xi)</m>, so daß <m>c_{24} \xi</m>
+                ganz ist. Wegen
+                <m>\frac{H(\zeta)}{c_{24}^h} \leqq H(c_{24} \zeta) \leqq c_{24}^h H(\zeta)</m>
+                genügt es offenbar, die Behauptung für die ganze Zahl <m>c_{24} \xi</m> zu
+                beweisen. Ich darf mich beim Beweise also auf ganze <m>\xi</m> beschränken.
+            </p>
+
+            <p>
+                Es sei <m>\alpha = k \sqrt[k]{d} + \theta</m> bei
+                <xref ref="siegel-1921-theorem-1" text="custom">Satz 1</xref>, resp.
+                <m>\alpha = k h^{k-1} \sqrt[k]{n} + \theta</m> bei
+                <xref ref="siegel-1921-theorem-2" text="custom">Satz 2</xref>, wo <m>k</m>
+                eine Zahl der Reihe <m>1, \ldots, d</m> resp. <m>1, \ldots, n</m> bedeutet und
+                <m>\theta \gt 0</m> ist. Es genügt, <m>\theta \lt 1</m> anzunehmen. Es sei
+                <m>N</m> eine ganze rationale Zahl <m>\gt \frac{4 h^{k-1} k}{\theta}</m>; dann
+                ist
+                <!-- The page prints two thetas: the closed theta here, and the curly script theta for the quantity of (1) (PDF 99-100). -->
+                <!-- Original: (36) -->
+                <md xml:id="siegel-1921-eq-36">
+                    \alpha \gt k \sqrt[k]{d} + \frac{2k}{N} + \frac{\theta}{2} \qquad \text{resp.} \qquad \alpha \gt h^{k-1} \left( k \sqrt[k]{d} + \frac{2k}{N} \right) + \frac{\theta}{2}. \tag{36}
+                </md>
+            </p>
+
+            <p>
+                Es sei <m>r_k = N</m> und <m>r_1, r_2, \ldots, r_{k-1}</m> monoton fallend
+                <m>\geqq N</m>, sonst für den Augenblick noch beliebig. Es sei <m>m_\nu</m> die
+                kleinste natürliche Zahl, für welche die Ungleichung
+                <!-- Original: (37) -->
+                <md xml:id="siegel-1921-eq-37">
+                    \sqrt[k]{d} + \frac{1}{N} \leqq \frac{m_\nu + r_\nu + 1}{r_\nu} \lt \sqrt[k]{d} + \frac{2}{N} \qquad (\nu = 1, \ldots, k) \tag{37}
+                </md>
+                gilt; hierbei bedeute <m>d</m> im Falle des
+                <xref ref="siegel-1921-theorem-2" text="custom">Satzes 2</xref> die Zahl
+                <m>n</m>. Dann ist nach
+                <xref ref="siegel-1921-eq-37" text="custom">(37)</xref>
+                <md>
+                    <mrow>\left( \sqrt[k]{d} + \frac{2}{N} \right)^k - d \gt \prod_{\nu=1}^{k} \frac{m_\nu + r_\nu + 1}{r_\nu} - d = \vartheta \geqq \left( \sqrt[k]{d} + \frac{1}{N} \right)^k - d \gt 0,</mrow>
+                    <mrow>\sum_{\nu=1}^{k} \frac{m_\nu + r_\nu + 1}{r_\nu} \lt k \sqrt[k]{d} + \frac{2k}{N},</mrow>
+                </md>
+                also nach <xref ref="siegel-1921-eq-36" text="custom">(36)</xref>
+                <!-- Original: (38) -->
+                <md xml:id="siegel-1921-eq-38">
+                    \sum_{\nu=1}^{k} \frac{m_\nu + r_\nu + 1}{r_\nu} + \frac{\theta}{4} \lt \alpha - \frac{\theta}{4} \lt \alpha (1 - \delta)^2 \tag{38}
+                </md>
+                resp.
+                <!-- Original: (39) -->
+                <md xml:id="siegel-1921-eq-39">
+                    h^{k-1} \sum_{\nu=1}^{k} \frac{m_\nu + r_\nu + 1}{r_\nu} + \frac{\theta}{4} \lt \alpha - \frac{\theta}{4} \lt \alpha (1 - \delta)^2, \tag{39}
+                </md>
+                wo <m>\frac{\theta}{8 \alpha} = \delta</m> gesetzt ist.
+            </p>
+
+            <p>
+                Das <m>c_{22} = c_{22}(\xi, \vartheta, k)</m> des
+                <xref ref="siegel-1921-lemma-6" text="custom">Hilfssatzes 6</xref> kann, wie
+                ein Blick auf die Beweise zeigt, offenbar beibehalten werden, wenn
+                <m>\vartheta</m> durch eine größere Zahl <m>\lt 1</m> ersetzt wird. Wegen
+                <m>\vartheta \geqq \left( \sqrt[k]{d} + \frac{1}{N} \right)^k - d</m> kann
+                daher <m>c_{22}</m> von
+                <!-- page 94 (PDF 100) -->
+                <m>r_\nu</m> (<m>\nu = 1, \ldots k - 1</m>) unabhängig und nur von
+                <m>\xi, \theta, h, k</m> abhängig gewählt werden.
+            </p>
+
+            <p>
+                <xref ref="siegel-1921-eq-33" text="custom">(33)</xref> resp.
+                <xref ref="siegel-1921-eq-35" text="custom">(35)</xref> möge nun unendlich
+                viele Lösungen besitzen. Es seien <m>\zeta_1, \ldots, \zeta_k</m> von den
+                Graden <m>h_1, \ldots, h_k</m> <m>k</m> Lösungen derart, daß
+                <!-- Original: (40) -->
+                <md xml:id="siegel-1921-eq-40">
+                    c_{22}^{\frac{4 h^k}{\theta}} \lt H_1 \lt H_2 \lt \ldots \lt H_k \tag{40}
+                </md>
+                ist, wo zur Abkürzung <m>H(\zeta_\nu) = H_\nu</m> (<m>\nu = 1, \ldots, k</m>)
+                gesetzt ist. Ich setze nun
+                <!-- Original: (41) -->
+                <md xml:id="siegel-1921-eq-41">
+                    r_\nu = \left[ r_k \frac{\log H_k}{\log H_\nu} \right] \qquad (\nu = 1, \ldots, k - 1); \tag{41}
+                </md>
+                dann sind also <m>r_\nu</m> und <m>m_\nu</m> und folglich auch
+                <m>\vartheta</m> festgelegt, also auch die Konstanten <m>c_{13}</m>,
+                <m>c_{14}</m> des
+                <xref ref="siegel-1921-lemma-4" text="custom">Hilfssatzes 4</xref>; und ferner
+                ist
+                <md>
+                    \frac{\log H_\nu}{\log H_k} \leqq \frac{r_k}{r_\nu}.
+                </md>
+            </p>
+
+            <p>
+                Jetzt nehme ich per absurdum an, die linke Seite von
+                <xref ref="siegel-1921-eq-34" text="custom">(34)</xref>
+                <m>\varlimsup\limits_{\nu \to \infty} \frac{\log H^{(\nu+1)}}{\log H^{(\nu)}}</m>
+                sei eine endliche Zahl. Dann existiert ein <m>M</m> derart, daß für alle
+                <m>\nu \gt \nu_0</m> die Ungleichung
+                <!-- Original: (42) -->
+                <md xml:id="siegel-1921-eq-42">
+                    \frac{\log H^{(\nu+1)}}{\log H^{(\nu)}} \leqq M \tag{42}
+                </md>
+                gilt. Bedeutet <m>\tau</m> die größere der beiden Zahlen
+                <m>c_{13} h r_k^{2^{k-1}}</m> und
+                <m>\frac{1 + c_{14}}{\delta^2} r_k^{2^{k-2} - 1}</m>, so seien die Höhen
+                <m>H_1, \ldots, H_k</m> so gewählt, daß sie außer
+                <xref ref="siegel-1921-eq-40" text="custom">(40)</xref> noch den <m>k</m>
+                Ungleichungen
+                <!-- Original: (43) -->
+                <md xml:id="siegel-1921-eq-43">
+                    \log H_1 \gt (\tau M)^{4^k}, \tag{43}
+                </md>
+                <!-- Original: (44) -->
+                <md xml:id="siegel-1921-eq-44">
+                    \frac{1}{M} (\tau M)^{4^{k - \nu - 2}} \lt \frac{\log H_{\nu+1}}{\log H_\nu} \leqq (\tau M)^{4^{k - \nu - 2}} \qquad (\nu = 1, \ldots, k - 2), \tag{44}
+                </md>
+                <!-- Original: (45) -->
+                <md xml:id="siegel-1921-eq-45">
+                    \tau \lt \frac{\log H_k}{\log H_{k-1}} \leqq \tau M \tag{45}
+                </md>
+                genügen; das ist wegen
+                <xref ref="siegel-1921-eq-42" text="custom">(42)</xref> möglich. Aus
+                <xref ref="siegel-1921-eq-44" text="custom">(44)</xref> und
+                <xref ref="siegel-1921-eq-45" text="custom">(45)</xref> folgt dann für
+                <m>\lambda = 1, \ldots, k - 2</m>
+                <md>
+                    \frac{\log H_k}{\log H_\lambda} \leqq (\tau M)^{1 + 4^0 + \ldots + 4^{k - \lambda - 2}} = (\tau M)^{1 + \frac{4^{k - \lambda - 1} - 1}{3}} \leqq (\tau M)^{4^{k - \lambda - 1}},
+                </md>
+                und dies ist auch richtig für <m>\lambda = k - 1</m>. Daher ist für
+                <m>\nu = 0, \ldots, k - 3</m>
+                <!-- Original: (46), two lines, the label on the first -->
+                <md>
+                    <mrow xml:id="siegel-1921-eq-46">\prod_{\lambda=\nu+2}^{k} \left( \frac{\log H_k}{\log H_\lambda} \right)^{2^{\lambda - \nu - 2}} \leqq \prod_{\lambda=\nu+2}^{k-1} (\tau M)^{2^{2k - \lambda - \nu - 4}} \tag{46}</mrow>
+                    <mrow>= (\tau M)^{2^{k - \nu - 3} (2^{k - \nu - 2} - 1)} \lt (\tau M)^{4^{k - \nu - 2} - 1};</mrow>
+                </md>
+                <!-- page 95 (PDF 101) -->
+                also wegen <xref ref="siegel-1921-eq-44" text="custom">(44)</xref> für
+                <m>\nu = 1, \ldots, k - 3</m>
+                <!-- Original: (47) -->
+                <md xml:id="siegel-1921-eq-47">
+                    \frac{\log H_{\nu+1}}{\log H_\nu} \gt \tau \prod_{\lambda=\nu+2}^{k} \left( \frac{\log H_k}{\log H_\lambda} \right)^{2^{\lambda - \nu - 2}} \geqq \frac{1 + c_{14}}{\delta^2} \prod_{\lambda=\nu+2}^{k} \left( r_k \frac{\log H_k}{\log H_\lambda} \right)^{2^{\lambda - \nu - 2}}; \tag{47}
+                </md>
+                und nach <xref ref="siegel-1921-eq-44" text="custom">(44)</xref> und
+                <xref ref="siegel-1921-eq-45" text="custom">(45)</xref> gilt diese Formel auch
+                für <m>\nu = k - 2, k - 1</m>, wenn im letzteren Fall <m>\Pi</m> durch 1
+                ersetzt wird. Mit Hilfe von
+                <xref ref="siegel-1921-eq-41" text="custom">(41)</xref> ergibt sich demnach
+                <md>
+                    r_\nu + 1 \gt \frac{1 + c_{14}}{\delta^2} r_{\nu+1} \prod_{\lambda=\nu+2}^{k} r_\lambda^{2^{\lambda - \nu - 2}},
+                </md>
+                also auch
+                <!-- Original: (48) -->
+                <md xml:id="siegel-1921-eq-48">
+                    c_{14} r_{\nu+1} \prod_{\beta=\nu+2}^{k} r_\beta^{2^{\beta - \nu - 2}} \lt \delta^2 r_\nu \lt r_\nu \qquad (\nu = 1, \ldots, k - 1). \tag{48}
+                </md>
+            </p>
+
+            <p>
+                Ferner liefert <xref ref="siegel-1921-eq-46" text="custom">(46)</xref> für
+                <m>\nu = 0</m>
+                <md>
+                    \tau \frac{\log H_k}{\log H_1} \prod_{\beta=2}^{k} \left( \frac{\log H_k}{\log H_\beta} \right)^{2^{\beta - 2}} \lt \tau (\tau M)^{4^{k-2}} (\tau M)^{4^{k-2} - 1} \lt (\tau M)^{4^k},
+                </md>
+                so daß nach <xref ref="siegel-1921-eq-43" text="custom">(43)</xref>
+                <md>
+                    \log H_1 \gt c_{13} h r_k \frac{\log H_k}{\log H_1} \prod_{\beta=2}^{k} \left( r_k \frac{\log H_k}{\log H_\beta} \right)^{2^{\beta - 2}},
+                </md>
+                also a fortiori
+                <!-- Original: (19), the label printed again for the inequality (19) of Hilfssatz 4 -->
+                <md xml:id="siegel-1921-eq-19-again">
+                    \log H_\nu \gt c_{13} h r \prod_{\beta=\nu+1}^{k} r_\beta^{2^{\beta - \nu - 1}} \qquad (\nu = 1, \ldots, k) \tag{19}
+                </md>
+                gilt.
+            </p>
+
+            <p>
+                Es bedeute nun <m>K_0</m> den Körper <m>\mathsf{P}</m>, oder (bei
+                <xref ref="siegel-1921-theorem-2" text="custom">Satz 2</xref>) den Körper der
+                rationalen Zahlen <m>\Omega</m>. Die Voraussetzungen
+                <xref ref="siegel-1921-eq-19" text="custom">(19)</xref> und
+                <xref ref="siegel-1921-eq-31" text="custom">(31)</xref> des
+                <xref ref="siegel-1921-lemma-6" text="custom">Hilfssatzes 6</xref> sind
+                erfüllt, folglich ist in der Bezeichnung dieses Hilfssatzes für ein gewisses
+                <m>\lambda</m> der Reihe <m>1, \ldots, k</m>
+                <!-- Original: (49) -->
+                <md xml:id="siegel-1921-eq-49">
+                    \log E_\lambda \gt 0; \tag{49}
+                </md>
+                und hieraus wird ein Widerspruch folgen.
+            </p>
+
+            <p>
+                Aus <xref ref="siegel-1921-eq-20" text="custom">(20)</xref> und
+                <xref ref="siegel-1921-eq-48" text="custom">(48)</xref> erhalte ich für
+                <m>\nu = 1, \ldots, k - 1</m>
+                <!-- Original: (50) -->
+                <md xml:id="siegel-1921-eq-50">
+                    r_\nu - \varrho_\nu \gt (1 - \delta^2) r_\nu, \tag{50}
+                </md>
+                und dies gilt wegen <m>\varrho_k = 0</m> auch für <m>\nu = k</m>. Ferner ist
+                nach <xref ref="siegel-1921-eq-47" text="custom">(47)</xref>
+                <md>
+                    \frac{\log H_\nu}{\log H_k} \lt \delta^2 \qquad (\nu = 1, \ldots, k - 1),
+                </md>
+                also nach <xref ref="siegel-1921-eq-41" text="custom">(41)</xref>
+                <!-- Original: (51) -->
+                <md xml:id="siegel-1921-eq-51">
+                    r_\nu \gt r_k \frac{\log H_k}{\log H_\nu} - 1 \gt \frac{r_k}{\delta^2} - 1 \gt \frac{1}{\delta^2} - 1. \tag{51}
+                </md>
+            </p>
+
+            <!-- page 96 (PDF 102) -->
+            <p>
+                Ich setze <m>g = h</m> oder <m>= h_1 \ldots h_k \leqq h^k</m>, je nachdem
+                <xref ref="siegel-1921-theorem-1" text="custom">Satz 1</xref> oder
+                <xref ref="siegel-1921-theorem-2" text="custom">2</xref> vorliegt; dann ist
+                nach <xref ref="siegel-1921-eq-38" text="custom">(38)</xref> resp.
+                <xref ref="siegel-1921-eq-39" text="custom">(39)</xref>,
+                <xref ref="siegel-1921-eq-40" text="custom">(40)</xref> für
+                <m>\lambda = 1, \ldots, k</m>
+                <md>
+                    g \frac{\log c_{22}}{\log H_1} + g \sum_{\nu=1}^{k} \frac{m_\nu + r_\nu}{h_\nu r_\nu} \lt \alpha (1 - \delta) r_\lambda (1 - \delta) \frac{1}{r_\lambda},
+                </md>
+                also nach <xref ref="siegel-1921-eq-50" text="custom">(50)</xref>
+                <!-- Original: (52) -->
+                <md xml:id="siegel-1921-eq-52">
+                    g r \log c_{22} + g \sum_{\nu=1}^{k} \frac{m_\nu + r_\nu}{h_\nu} \, \frac{r \log H_1}{r_\nu} \lt \alpha (r_\lambda - \varrho_\lambda) \frac{1 - \delta}{1 + \delta} \, \frac{r \log H_1}{r_\lambda}. \tag{52}
+                </md>
+            </p>
+
+            <p>
+                Da nun nach <xref ref="siegel-1921-eq-41" text="custom">(41)</xref> und
+                <xref ref="siegel-1921-eq-51" text="custom">(51)</xref> für
+                <m>\nu = 1, \ldots, k - 1</m>
+                <md>
+                    <mrow>(1 - \delta^2) \log H_\nu \leqq (1 - \delta^2) \frac{r_k \log H_k}{r_\nu} \lt (1 - \delta^2) \left( 1 + \frac{1}{r} \right) \frac{r \log H_1}{r_\nu} \lt \frac{r \log H_1}{r_\nu}</mrow>
+                    <mrow>\lt \frac{1}{(1 - \delta^2) \left( 1 + \frac{1}{r_\nu} \right)} \, \frac{r \log H_1}{r_\nu} \leqq \frac{r_k \log H_k}{(1 - \delta^2)(r_\nu + 1)} \lt \frac{\log H_\nu}{1 - \delta^2}</mrow>
+                </md>
+                und für <m>\nu = k</m> ebenfalls
+                <md>
+                    (1 - \delta^2) \log H_k \lt (1 - \delta^2) \left( 1 + \frac{1}{r} \right) \frac{r \log H_1}{r_k} \lt \frac{r \log H_1}{r_k} \leqq \log H_k \lt \frac{\log H_k}{1 - \delta^2}
+                </md>
+                ist, so folgt aus <xref ref="siegel-1921-eq-52" text="custom">(52)</xref>
+                <!-- Original: (53) -->
+                <md xml:id="siegel-1921-eq-53">
+                    g r \log c_{22} + g \sum_{\nu=1}^{k} \frac{m_\nu + r_\nu}{h_\nu} (1 - \delta^2) \log H_\nu \lt \alpha (r_\lambda - \varrho_\lambda) \frac{\log H_\lambda}{(1 + \delta)^2}. \tag{53}
+                </md>
+            </p>
+
+            <p>
+                Der Körper <m>\mathsf{P}(\zeta_1, \ldots, \zeta_k)</m> resp.
+                <m>\Omega(\zeta_1, \ldots, \zeta_k)</m> ist nun vom Grade
+                <m>h' \leqq g</m>; wegen <m>0 \lt \delta \lt \frac{1}{2}</m> ist
+                <md>
+                    (1 - \delta^2)(1 + \delta)^2 \gt (1 - \delta^2)(1 + \delta) = 1 + \delta (1 - \delta - \delta^2) \gt 1;
+                </md>
+                ferner gilt <xref ref="siegel-1921-eq-33" text="custom">(33)</xref> resp.
+                <xref ref="siegel-1921-eq-35" text="custom">(35)</xref>. Daher liefert
+                <xref ref="siegel-1921-eq-53" text="custom">(53)</xref> für
+                <m>\lambda = 1, \ldots, k</m>
+                <md>
+                    <mrow>h' r \log c_{22} + \sum_{\nu=1}^{k} \frac{h'}{h_\nu} (m_\nu + r_\nu) \log H_\nu \lt (r_\lambda - \varrho_\lambda) \log \frac{1}{|\xi - \zeta_\lambda|},</mrow>
+                    <mrow>\log E_\lambda \lt 0,</mrow>
+                </md>
+                gegen <xref ref="siegel-1921-eq-49" text="custom">(49)</xref>.
+            </p>
+        </proof>
+
+        <!-- Original: Zusatz (run-in head "Zusatz.", unnumbered; no "Beweis" printed, so the argument follows as plain paragraphs) -->
+        <corollary xml:id="siegel-1921-corollary-zusatz">
+            <title>Zusatz</title>
+            <statement>
+                <p>
+                    Es ist leicht zu zeigen, daß
+                    <md>
+                        \varliminf_{\nu \to \infty} \frac{\log H^{(\nu+1)}}{\log H^{(\nu)}} \geqq \frac{1}{h^*} \alpha - 1
+                    </md>
+                    ist, wo <m>h^* = 1</m> bei
+                    <xref ref="siegel-1921-theorem-1" text="custom">Satz 1</xref>,
+                    <m>= h</m> bei
+                    <xref ref="siegel-1921-theorem-2" text="custom">Satz 2</xref> zu setzen
+                    ist.
+                </p>
+            </statement>
+        </corollary>
+
+        <p>
+            Gilt nämlich <xref ref="siegel-1921-eq-33" text="custom">(33)</xref> resp.
+            <xref ref="siegel-1921-eq-35" text="custom">(35)</xref> für zwei Zahlen
+            <m>\zeta_1, \zeta_2</m> mit <m>H_1 \leqq H_2</m>, so folgt
+            <!-- Original: (54) -->
+            <md xml:id="siegel-1921-eq-54">
+                |\zeta_1 - \zeta_2| \leqq \frac{1}{H_1^{\alpha}} + \frac{1}{H_2^{\alpha}}; \tag{54}
+            </md>
+            andererseits ist, wenn <m>l_1, l_2</m> die frühere Bedeutung haben,
+            <!-- Original: (55) -->
+            <md xml:id="siegel-1921-eq-55">
+                (l_1 l_2)^{h^*} |N(\zeta_1 - \zeta_2)| \geqq 1, \tag{55}
+            </md>
+            <!-- page 97 (PDF 103) -->
+            wo die Norm in dem aus <m>\zeta_1, \zeta_2</m> zusammengesetzten Körper genommen
+            ist. Wegen <xref ref="siegel-1921-fn-13" text="custom">(32)</xref> und
+            <xref ref="siegel-1921-eq-54" text="custom">(54)</xref> wird
+            <md>
+                <mrow>|N(\zeta_1 - \zeta_2)| \leqq \left( \frac{1}{H_1^{\alpha}} + \frac{1}{H_2^{\alpha}} \right) \prod_{\nu=1}^{h} (1 + |\zeta_1^{(\nu)}|)^{h^*} \prod_{\nu=1}^{h} (1 + |\zeta_2^{(\nu)}|)^{h^*}</mrow>
+                <mrow>\lt \frac{2}{H_1^{\alpha}} 6^{2 h h^*} \left( \frac{H_1 H_2}{l_1 l_2} \right)^{h^*},</mrow>
+            </md>
+            <!-- On the page (PDF 103) the opening bar before N is only a speck, and the star of the last exponent h^* is broken into a small circle; both read in their evident form. -->
+            also nach <xref ref="siegel-1921-eq-55" text="custom">(55)</xref>
+            <md>
+                <mrow>\frac{H_1 H_2}{H_1^{\frac{\alpha}{h^*}}} \gt \frac{1}{2 \cdot 6^{2h}} = c \gt 0,</mrow>
+                <mrow>\frac{\log H_2}{\log H_1} \gt \frac{\alpha}{h^*} - 1 + \frac{\log c}{\log H_1},</mrow>
+            </md>
+            woraus die Behauptung folgt.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="siegel-1921-section-3">
+        <title/>
+
+        <!-- Original: Hilfssatz 7. -->
+        <lemma xml:id="siegel-1921-lemma-7">
+            <statement>
+                <p>
+                    Es ist
+                    <md>
+                        \min_{k = 1, \ldots, d} k \sqrt[k]{d} \lt e \left( \log d + \frac{1}{2 \log d} \right).
+                    </md>
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Die Funktion <m>x d^{\frac{1}{x}}</m> (<m>x \gt 0</m>) hat das Minimum
+                    <m>e \log d</m> für <m>x = \log d</m> und wächst monoton für
+                    <m>x \gt \log d</m>. Ich wähle für <m>k</m> die natürliche Zahl des
+                    Intervalls <m>\log d \lt x \lt \log d + 1</m>,
+                    <md>
+                        k = [\log d] + 1;
+                    </md>
+                    dann ist
+                    <md>
+                        <mrow>k \sqrt[k]{d} \lt (1 + \log d) e^{\frac{\log d}{1 + \log d}} \lt e (1 + \log d) \left( 1 - \frac{1}{1 + \log d} + \frac{1}{2 (1 + \log d)^2} \right)</mrow>
+                        <mrow>= e \left( \log d + \frac{1}{2 (1 + \log d)} \right) \lt e \left( \log d + \frac{1}{2 \log d} \right).</mrow>
+                    </md>
+                </p>
+            </proof>
+        </lemma>
+
+        <p>
+            Aus <xref ref="siegel-1921-theorem-1" text="custom">Satz 1</xref> und
+            <xref ref="siegel-1921-lemma-7" text="custom">Hilfssatz 7</xref> folgt
+            unmittelbar
+        </p>
+
+        <!-- Original: Satz 3. -->
+        <theorem xml:id="siegel-1921-theorem-3">
+            <statement>
+                <p>
+                    Es sei <m>\xi</m> eine reelle algebraische Zahl vom Grade
+                    <m>n \geqq 2</m>; es sei
+                    <m>\alpha = e \left( \log n + \frac{1}{2 \log n} \right)</m><!-- Original: footnote 14 --><fn xml:id="siegel-1921-fn-14">Daraus folgt <m>\alpha \gt 2</m>. Für <m>\alpha = 2</m> gilt <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref> nicht; setzt man z. B. für quadratfreies <m>D \gt 3</m> <m>\xi = \sqrt{D}</m> und bedeutet <m>\varepsilon \gt 1</m> die Grundeinheit von <m>K(\sqrt{D})</m>, so sind die ganzen rationalen Zahlen <m>x_\nu = \varepsilon^{2\nu} + \varepsilon^{-2\nu}</m>, <m>y_\nu = \frac{\varepsilon^{2\nu} - \varepsilon^{-2\nu}}{\sqrt{D}}</m> (<m>\nu = 1, 2, \ldots</m>) Lösungen von <m>0 \lt \frac{x}{y} - \sqrt{D} = \frac{4}{y (x + y \sqrt{D})} \lt \frac{1}{y^2}</m> und es ist <m>\lim\limits_{\nu \to \infty} \frac{\log y_{\nu+1}}{\log y_\nu} = 1</m>.<!-- The mark between the formulas for x_ν and y_ν is a speck that may be a comma or a full stop (PDF 103); read as a comma. --></fn>.
+                    Die Lösungen der Ungleichung
+                    <!-- Original: (56) -->
+                    <md xml:id="siegel-1921-eq-56">
+                        \left| \xi - \frac{x}{y} \right| \leqq \frac{1}{y^{\alpha}} \tag{56}
+                    </md>
+                    <!-- page 98 (PDF 104) -->
+                    in ganzen rationalen Zahlen <m>x, y</m> (<m>y \gt 0</m>) seien
+                    <m>x_\nu, y_\nu</m> (<m>\nu = 1, 2, \ldots</m>;
+                    <m>y_1 \leqq y_2 \leqq \ldots</m>). Dann ist die Anzahl dieser Lösungen
+                    entweder endlich oder es ist
+                    <md>
+                        \varlimsup_{\nu \to \infty} \frac{\log y_{\nu+1}}{\log y_\nu} = \infty.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Ferner ergibt sich
+        </p>
+
+        <!-- Original: Satz 4. -->
+        <theorem xml:id="siegel-1921-theorem-4">
+            <statement>
+                <p>
+                    Es sei <m>U(x, y)</m> ein homogenes in <m>\Omega</m> irreduzibles Polynom
+                    <m>n</m>-ten Grades (<m>n \gt 2</m>) mit rationalen Koeffizienten. Es
+                    bedeute <m>V(x, y)</m> irgendein Polynom von der Dimension
+                    <m>\delta \lt n - \min\limits_{k = 1, \ldots, n} k \sqrt[k]{n}</m>. Die
+                    Lösungen der Diophantischen Gleichung
+                    <md>
+                        U(x, y) = V(x, y)
+                    </md>
+                    in ganzen rationalen Zahlen <m>x = x_\nu</m>, <m>y = y_\nu</m>
+                    (<m>\nu = 1, 2, \ldots</m>) seien nach wachsenden absoluten Beträgen der
+                    <m>y</m> geordnet:
+                    <md>
+                        |y_1| \leqq |y_2| \leqq \ldots
+                    </md>
+                    Dann ist deren Anzahl entweder endlich oder es ist
+                    <md>
+                        \varlimsup_{\nu \to \infty} \frac{\log |y_{\nu+1}|}{\log |y_\nu|} = \infty.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Es ist leicht einzusehen, daß die Lösungen <m>\frac{x}{y}</m> von
+            <xref ref="siegel-1921-eq-56" text="custom">(56)</xref> für <m>y \geqq 2</m> in
+            der Entwicklung von <m>\xi</m> in einen Kettenbruch als Näherungswerte
+            auftreten<!-- Original: footnote 15 --><fn xml:id="siegel-1921-fn-15">Es seien <m>\frac{P}{Q}, \frac{P'}{Q'}</m> zwei aufeinander folgende Näherungswerte, es sei <m>0 \lt Q \leqq y \lt Q'</m> und etwa <m>\frac{P}{Q} \lt \frac{P'}{Q'}</m>. Dann folgt <!-- The cases I. to IV. are each set on lines of their own in the footnote; a footnote holds no list or display in PreTeXt, so they run on here. --> I. aus <m>\frac{x}{y} \lt \frac{P}{Q}</m> die Ungleichung <m>\left| \xi - \frac{x}{y} \right| \gt \left| \frac{P}{Q} - \frac{x}{y} \right| \geqq \frac{1}{Q y} \geqq \frac{1}{y^2}</m>, II. aus <m>\frac{P}{Q} \lt \frac{x}{y} \lt \frac{P'}{Q'}</m> die Ungleichung <m>\frac{1}{Q y} \leqq \frac{x}{y} - \frac{P}{Q} \lt \frac{P'}{Q'} - \frac{P}{Q} = \frac{1}{Q Q'}</m>, also <m>Q' \lt y</m>, III. aus <m>\frac{P'}{Q'} \lt \frac{x}{y}</m> und <m>y^{\alpha - 1} \lt Q'</m> die Ungleichung <m>\left| \xi - \frac{x}{y} \right| \gt \frac{x}{y} - \frac{P'}{Q'} = \left( \frac{x}{y} - \frac{P}{Q} \right) - \left( \frac{P'}{Q'} - \frac{P}{Q} \right) \geqq \frac{1}{Q y} - \frac{1}{Q Q'} \geqq \frac{1}{y^2} \left( 1 - \frac{1}{y^{\alpha - 2}} \right) \gt \frac{1}{y^{\alpha}}</m> wegen <m>y \geqq 2</m>, <m>\alpha \gt 3</m>, IV. aus <m>\frac{P'}{Q'} \lt \frac{x}{y}</m> und <m>y^{\alpha - 1} \geqq Q'</m> die Ungleichung <m>\left| \xi - \frac{x}{y} \right| \gt \frac{x}{y} - \frac{P'}{Q'} \geqq \frac{1}{Q' y} \geqq \frac{1}{y^{\alpha}}</m>; folglich ist <m>\frac{x}{y} = \frac{P}{Q}</m>. Dasselbe ergibt sich aus der Annahme <m>\frac{P'}{Q'} \lt \frac{P}{Q}</m>.</fn>.
+            <!-- page 99 (PDF 105) -->
+            Es gibt aber unendlich viele Näherungswerte in der Kettenbruchentwicklung, die
+            keine Lösung von <xref ref="siegel-1921-eq-56" text="custom">(56)</xref> liefern;
+            es gilt nämlich folgender
+        </p>
+
+        <!-- Original: Satz 5. -->
+        <theorem xml:id="siegel-1921-theorem-5">
+            <statement>
+                <p>
+                    Es seien <m>\frac{P_1}{Q_1}, \frac{P_2}{Q_2}, \ldots</m> die
+                    Näherungswerte der Kettenbruchentwicklung einer reellen algebraischen Zahl
+                    <m>\xi</m> vom Grade <m>n \geqq 2</m>. Dann gibt es zu jeder natürlichen
+                    Zahl <m>m</m> ein <m>\nu = \nu(m)</m>, so daß jede der Zahlen
+                    <m>\frac{P_\lambda}{Q_\lambda}</m> für
+                    <m>\lambda = \nu + 1, \ldots, \nu + m</m> der Ungleichung
+                    <!-- Original: (57) -->
+                    <md xml:id="siegel-1921-eq-57">
+                        \left| \xi - \frac{P_\lambda}{Q_\lambda} \right| \gt \frac{1}{Q_\lambda^{\alpha}} \qquad \left( \alpha = e \left( \log n + \frac{1}{2 \log n} \right) \right) \tag{57}
+                    </md>
+                    genügt. Es gibt also auch unendlich viele solcher <m>\nu</m>; insbesondere
+                    gilt also <xref ref="siegel-1921-eq-57" text="custom">(57)</xref> für
+                    unendlich viele <m>\lambda</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Bekanntlich ist für hinreichend großes <m>\lambda</m>
+                    <md>
+                        \left| \xi - \frac{P_\lambda}{Q_\lambda} \right| \gt \frac{1}{Q_\lambda^{n+1}},
+                    </md>
+                    also wegen
+                    <md>
+                        \left| \xi - \frac{P_\lambda}{Q_\lambda} \right| \lt \frac{1}{Q_\lambda Q_{\lambda+1}}
+                    </md>
+                    <!-- Original: (58) -->
+                    <md xml:id="siegel-1921-eq-58">
+                        Q_{\lambda+1} \lt Q_\lambda^n. \tag{58}
+                    </md>
+                    Wäre nun <xref ref="siegel-1921-theorem-5" text="custom">Satz 5</xref>
+                    falsch, so gäbe es ein <m>m</m> derart, daß unter irgend <m>2m</m>
+                    konsekutiven Näherungsbrüchen <m>\frac{P_\lambda}{Q_\lambda}</m> zwei
+                    Lösungen <m>\frac{P_\varrho}{Q_\varrho}, \frac{P_\sigma}{Q_\sigma}</m>
+                    (<m>\varrho \lt \sigma</m>) von
+                    <md>
+                        \left| \xi - \frac{P_\lambda}{Q_\lambda} \right| \leqq \frac{1}{Q_\lambda^{\alpha}}
+                    </md>
+                    vorhanden sind. Aus <m>0 \lt \sigma - \varrho \lt 2m</m> folgte dann wegen
+                    <xref ref="siegel-1921-eq-58" text="custom">(58)</xref>
+                    <md>
+                        1 \lt \frac{\log Q_\sigma}{\log Q_\varrho} \lt n^{2m}
+                    </md>
+                    im Widerspruch zu
+                    <xref ref="siegel-1921-theorem-4" text="custom">Satz 4</xref><fn xml:id="siegel-1921-reading-1">The original prints <q>Satz 4</q>, perhaps a misprint for <q>Satz 3</q>. The argument gives infinitely many solutions of <xref ref="siegel-1921-eq-56" text="custom">(56)</xref> with <m>\log Q_\sigma / \log Q_\varrho &lt; n^{2m}</m> between successive ones, which contradicts the <m>\varlimsup = \infty</m> of Satz 3; Satz 4 concerns the equation <m>U(x, y) = V(x, y)</m> and does not apply. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/38" visual="the question on GitHub">See the question on GitHub</url></fn>.
+                </p>
+            </proof>
+        </theorem>
+
+        <p>
+            Berlin, 31. Dezember 1920.
+        </p>
+
+        <!-- Date line as printed, centred at the foot of the article: "(Eingegangen am 2. 1. 1921)", with no full stop. -->
+        <p>
+            (Eingegangen am 2. 1. 1921)
+        </p>
+    </section>
 </chapter>

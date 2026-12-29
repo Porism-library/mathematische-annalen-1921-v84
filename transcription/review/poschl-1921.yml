@@ -32,14 +32,8 @@ decisions:
     where: "§ 4, Sonderfall b)"
     reviewers: [claude]
     severity: meaning
-    verdict: question
-    source: page
-    printed: 'p = q + 0'
-    corrected: 'p = q \neq 0'
-    prints: '$p = q + 0$'
-    means: '$p = q \neq 0$'
-    reason: 'Case b) is Fall II, a double root, which must differ from zero because case a) has already treated $p = q = 0$.'
-    note: "the 300 dpi zoom shows a plain plus. 'p = q + 0' would just say p = q, which repeats Fall II and leaves case a) inside it. The ≠ reading is the only one that fits. The old 'As printed' comment has been removed. Left as printed: a second reviewer does not read the page so (The sign after q is not a plus. At 400 dpi it has two horizontal bars crossed by a vertical stroke, the old upright form of ≠. The real + in '+ B_1 ξ e^{2pξ}' on the same line has only one bar. So the page reads p = q ≠ 0: case II (double root) with p not zero, which keeps it apart from case a), p = q = 0. That is correct, so there is no misprint. The transcription should be changed to 'p = q \\neq 0'. That is a misreading of the scan, not a correction of the original)."
-    reading: 1
-    reader_note: The original prints $p = q + 0$, perhaps a misprint for $p = q \neq 0$. Case b) is Fall II, a double root, which must differ from zero because case a) has already treated $p = q = 0$.
-summary: "Checked all three findings on the scan. The title's full stop, which had been silently turned into a comma, is now as printed, with a comment. The argument in (9) prints ξ̄: the transcription now shows that, and the slip is passed on as misprint 1 (meaning ζ̄). The page's 'p = q + 0' in § 4 b) is passed on as misprint 2 (meaning p = q ≠ 0)."
+    verdict: fixed
+    cause: glyph
+    glyphs: ["+", "\\neq"]
+    note: "The sign after q has two bars crossed by an upright stroke, the old upright form of ≠; the plus signs on the same line have one bar. The page prints p = q ≠ 0, so it has no misprint here, and the transcription's 'q + 0' was a misreading. Settled on the full-size page image, 2026-12-29."
+summary: "Checked all three findings on the scan. The title's full stop, which had been silently turned into a comma, is now as printed, with a comment. The argument in (9) prints ξ̄: the transcription now shows that, and the slip is passed on as misprint 1 (meaning ζ̄). The sign in § 4 b) was a question and is now settled: the page prints p = q ≠ 0."

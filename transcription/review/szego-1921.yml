@@ -1,0 +1,73 @@
+entry: szego-1921
+decisions:
+  - pdf_page: 239
+    where: "Introduction, the article's main Theorem, second display (|a_0|^2 + |a_1|^2 + ...)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page shows a blank where the left bar before a_1 should be: an unprinted piece of type in a series that is the same everywhere else in the article. It does not change the mathematics, so under the standing rule the sensible reading is kept with a comment, which the file already has. This is not a slip that needs a note."
+  - pdf_page: 245
+    where: "§ 2, Parseval display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '|f(e^{i\theta})|^2\, d\theta = a_0 \bar{a}_\nu'
+    corrected: '|f(e^{i\theta})|^2 e^{i\nu\theta}\, d\theta = a_0 \bar{a}_\nu'
+    prints: '$\frac{1}{2\pi}\int_0^{2\pi} |f(e^{i\theta})|^2\, d\theta$'
+    means: '$\frac{1}{2\pi}\int_0^{2\pi} |f(e^{i\theta})|^2 e^{i\nu\theta}\, d\theta$'
+    reason: 'As printed the left side does not depend on $\nu$, but the right side does. The next sentence restates the formula as an instance of [[szego-1921-eq-1]], which has the factor $e^{i\nu\theta}$.'
+    note: "The page image shows no e^{iνθ} in the integrand. Inserting it is the only change that makes the two sides agree and matches (1). Nothing later relies on the printed form. The old 'As printed' comment has been removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 246
+    where: "§ 3, no. 1, last display"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '\lim_{n=\infty} \left|'
+    corrected: '\lim_{r=1} \left|'
+    prints: '$\lim_{n=\infty}$'
+    means: '$\lim_{r=1}$'
+    reason: 'Here $n$ is the summation index and the expression depends on $r$. The limit must be $r \to 1$, as in the first display of this subsection.'
+    note: "The page plainly prints n = ∞ under lim. The only sensible limit variable is r, and the first display of the subsection uses lim_{r=1}. The 'As printed' part of the comment has been removed; the note on the blurred upper limit is kept."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 248
+    where: "§ 3, no. 2, theorem on μ(α), left side of the cases display"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The glyph is a broken letter: a narrow stroke with no descender, which the transcriber zoomed at 800 dpi. The sentence just before defines μ(α), and the parallel display on PDF 242 begins with μ, so the context settles the reading. As a damaged glyph that does not change the sense, it is kept as μ with its existing comment. I could not re-zoom it in this session because Bash was unavailable. If someone holds that the type is a whole wrong ι sort and not a broken μ, it would need a misprint note."
+  - pdf_page: 248
+    where: "§ 3, no. 2, display |F(α)|^2 = ..., index of the second sum"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "'ν 0' shows a gap where the = did not print. The meaning is forced, by the first sum just beside it and by every other index in the article. Under the standing rule it is kept as ν = 0 with a comment, which the file already has."
+  - pdf_page: 248
+    where: "§ 3, no. 2, cases display, first case ('gehör')"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 3
+    source: page
+    printed: '\text{ gehör}'
+    corrected: '\text{ gehört}'
+    prints: '"gehör"'
+    means: '"gehört"'
+    note: "The page prints 'gehör' at the right margin, with the t missing. The same phrase on PDF 242 reads 'gehört'. This is a misspelled word. The old 'As printed' comment has been removed."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 240
+    pdf_pages: [240, 245]
+    where: "§ 1, definition of positive representation, second display; § 2, second display"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "|a_n|^2 ... with no + before the dots is a loose notation. The meaning is unambiguous, so it is not an errata-grade slip. Following the rules on slips of the original (inconsistent notation is not corrected), it is kept as printed with its comments."
+summary: "There were seven findings. Three are slips of the original, now marked for correction: the missing e^{iνθ} in the Parseval formula (PDF 245), lim_{n=∞} where lim_{r=1} is meant (PDF 246), and 'gehör' (PDF 248). The other four are rejected: unprinted pieces of type kept at their forced readings with comments, and a loose notation. I settled the findings on the 150 dpi page images. Bash was unavailable, so I could not run ./scan zoom; the μ/ι reading on PDF 248 relies on the transcriber's 800 dpi zoom."

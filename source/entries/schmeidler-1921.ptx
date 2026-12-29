@@ -1,8 +1,1081 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="schmeidler-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über die Singularitäten algebraischer Gebilde (Zweite Abhandlung)</title>
+    <!-- Title as printed: "Über die Singularitäten algebraischer Gebilde." with "(Zweite Abhandlung.)" on the next line. -->
+    <!-- Byline as printed: "Von Werner Schmeidler in Breslau." -->
     <author>Werner Schmeidler</author>
-    <p>
-        Not yet transcribed (printed pages 303-320).
-    </p>
+
+    <!-- Original: unnumbered heading "Einleitung." -->
+    <introduction xml:id="schmeidler-1921-einleitung">
+        <!-- The original heads this part "Einleitung."; PreTeXt's introduction holds no title, so the heading is not printed. -->
+        <!-- page 303 (PDF 309) -->
+        <p>
+            Als Fortsetzung meiner gleichbetitelten Arbeit (<pubtitle>Mathematische Annalen</pubtitle>
+            81, S. 223<ndash/>234)<!-- Original: footnote 1 --><fn xml:id="schmeidler-1921-fn-1">Wir
+            zitieren die Sätze dieser Arbeit einfach mit den dortigen Nummern.</fn> verfolgen die
+            nachfolgenden Zeilen insbesondere den Fall der <em>ebenen Kurven</em> und im Anschluß
+            daran den der <em>eingliedrigen Moduln mit endlicher Singularitätengruppe</em> weiter.
+            Das Hauptresultat für Kurven ist der Satz, daß die von M. Noether studierten
+            Vielfachheitsanzahlen, die für den gegebenen singulären Punkt vermöge quadratischer
+            Cremonatransformationen definiert werden<!-- Original: footnote 2 --><fn xml:id="schmeidler-1921-fn-2">Vgl.
+            z. B. <pubtitle>Math. Ann.</pubtitle> 9, S. 166<ndash/>182; 23, S. 311<ndash/>380.</fn>
+            und für viele Eigenschaften der Kurven (Reduktion des Geschlechtes durch eine
+            Singularität, Bestimmung der Schnittpunktsmultiplizität zweier Kurven usw.) von
+            Wichtigkeit sind, auch durch die <em>Restgruppe der Kurve</em> bestimmt sind und demgemäß
+            (Satz I<!-- XREF: Schmeidler, Über die Singularitäten algebraischer Gebilde (Erste Abhandlung), Math. Ann. 81, Satz I; not in this book -->)
+            bei umkehrbar ganzen rationalen Transformationen erhalten bleiben. Dieses Resultat
+            erläutert die Bedeutung des Begriffes der Restgruppe, die ja für ganz allgemeine Moduln
+            definiert ist, indem es zeigt, was im Spezialfalle darin enthalten ist. Überdies zeigt
+            sich, daß die Restgruppe sogar eine tiefere Charakteristik der Singularitäten liefert
+            als die Noetherschen Zahlen, da man Beispiele angeben kann, bei denen die Noetherschen
+            Zahlen übereinstimmen, die Singularitätengruppen aber nicht, noch weniger also
+            (Satz III<!-- XREF: Schmeidler, Erste Abhandlung, Math. Ann. 81, Satz III; not in this book -->)
+            die Restgruppen.
+        </p>
+
+        <p>
+            Aber noch in einer andern Hinsicht werden die Untersuchungen für ebene Kurven
+            verschärft: Der Auflösung des singulären Punktes in eine Reihe von
+            <q>benachbarten</q> Punkten, deren Vielfachheiten die <q>Zusammensetzung</q> des
+            singulären Punktes definieren, tritt hier eine Auflösung des
+            <!-- page 304 (PDF 310) -->
+            zugehörigen Bestandteils der <em>Singularitätengruppe</em> in eine Kette von
+            zugeordneten Singularitätengruppen an die Seite, deren jede die Vielfachheit des
+            zugehörigen benachbarten Punktes liefert.
+        </p>
+
+        <p>
+            Im zweiten Abschnitt werden diese Resultate auf den Fall eines beliebigen
+            eingliedrigen Moduls mit endlicher Singularitätengruppe, also z. B. einer Fläche mit
+            endlich vielen singulären Punkten, verallgemeinert. Weitere Verallgemeinerungen seien
+            für eine spätere Gelegenheit vorbehalten.<!-- The paper is damaged at the right edge (PDF 310): the end of "vorbehalten." is lost; read as the sense requires. -->
+        </p>
+
+        <p>
+            Eine prinzipielle Bemerkung zum Schluß: Die Theorie der Restgruppen, wie sie hier
+            entwickelt wird, bedeutet, wie z. B.
+            Satz I<!-- XREF: Schmeidler, Erste Abhandlung, Math. Ann. 81, Satz I; not in this book -->
+            zeigt, eine Bevorzugung der <em>ganzen</em> vor den allgemeinen rationalen Funktionen;
+            sie gehört in eine <em>affin</em>-rationale Geometrie, und im engsten Zusammenhange
+            damit steht die Bevorzugung der unhomogenen Schreibweise. Es liegt nahe, zu fragen, ob
+            nicht auch hier wie sonst meistens in der Geometrie die <em>projektive</em> Auffassung
+            und damit im Zusammenhang die <em>homogene</em> Schreibweise weiter führen würde. Diese
+            Frage ist aber zu verneinen. Beschränken wir uns nämlich auf solche Moduln, die keine
+            linearen Formen enthalten, d. h. auf solche Gebilde, die nicht in einem linearen
+            Unterraum von weniger Dimensionen liegen, so ergibt sich aus
+            Satz I<!-- XREF: Schmeidler, Erste Abhandlung, Math. Ann. 81, Satz I; not in this book -->
+            unschwer folgendes: <em>Zwei homogene Moduln derselben Variablenzahl haben dann und nur
+            dann isomorphe Restgruppen, wenn sie linear verwandt sind</em><!-- "linear" is also letter-spaced within the italic sentence (PDF 310). -->.
+            Dieses Resultat ist gewiß nicht uninteressant, insofern es zeigt, daß auch die
+            gewöhnliche <em>projektive Geometrie</em> in das Studium der Restgruppen eingeordnet
+            werden kann. Wir kommen aber so zu keiner <em>rationalen</em> Geometrie, und darin
+            liegt eine Rechtfertigung für die Beibehaltung des Unhomogenen.
+        </p>
+    </introduction>
+
+    <!-- Original: "I. Abschnitt." (PreTeXt numbers it 1) -->
+    <section xml:id="schmeidler-1921-abschnitt-1">
+        <title>Ebene Kurven</title>
+
+        <!-- Original: "§ 1." (PreTeXt numbers it 1.1) -->
+        <subsection xml:id="schmeidler-1921-paragraph-1">
+            <title>Die Auflösung zweier Singularitäten mit isomorpher Singularitätengruppe</title>
+
+            <p>
+                Es seien <m>F(x,y) = 0</m> und <m>G(z,t) = 0</m> zwei irreduzible oder wenigstens
+                von mehrfachen Bestandteilen freie Kurven, deren Singularitätengruppen isomorph
+                sind. Nach
+                Satz I<!-- XREF: Schmeidler, Erste Abhandlung, Math. Ann. 81, Satz I; not in this book -->
+                bestehen dann Relationen der Form:
+                <!-- On the right of (1)-(3) the coefficients beside Γ are Greek capitals Alpha and Beta, written \mathrm{A}, \mathrm{B}. In these displays they are slanted like Γ and look like the Latin A, B on the left (PDF 310, zoomed at 600 dpi); the text on PDF 315 sets them upright beside the italic Latin letters ("B, C, Β und Γ"; "A, B′, B″, Γ′, Γ″"), which settles them as Greek. -->
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="schmeidler-1921-eq-1" number="yes">F(h,k) = AG + B\frac{\partial G}{\partial z} + C\frac{\partial G}{\partial t}, \quad G(f,g) = \mathrm{A}F + \mathrm{B}\frac{\partial F}{\partial x} + \Gamma\frac{\partial F}{\partial y},</mrow>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="schmeidler-1921-eq-2" number="yes">\frac{\partial F}{\partial x}(h,k) = A'G + B'\frac{\partial G}{\partial z} + C'\frac{\partial G}{\partial t}, \quad \frac{\partial G}{\partial z}(f,g) = \mathrm{A}'F + \mathrm{B}'\frac{\partial F}{\partial x} + \Gamma'\frac{\partial F}{\partial y},</mrow>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="schmeidler-1921-eq-3" number="yes">\frac{\partial F}{\partial y}(h,k) = A''G + B''\frac{\partial G}{\partial z} + C''\frac{\partial G}{\partial t}, \quad \frac{\partial G}{\partial t}(f,g) = \mathrm{A}''F + \mathrm{B}''\frac{\partial F}{\partial x} + \Gamma''\frac{\partial F}{\partial y},</mrow>
+                </md>
+                <!-- Original: (4) -->
+                <md xml:id="schmeidler-1921-eq-4" number="yes">
+                    \left.\begin{aligned} f(h,k) \amp \equiv z \\ g(h,k) \amp \equiv t \end{aligned}\right. (\mathfrak{N}), \qquad
+                    \left.\begin{aligned} h(f,g) \amp \equiv x \\ k(f,g) \amp \equiv y \end{aligned}\right. (\mathfrak{M}).
+                </md>
+                <!-- page 305 (PDF 311) -->
+                Hierbei ist
+                <m>\mathfrak{M} = \left(F, \frac{\partial F}{\partial x}, \frac{\partial F}{\partial y}\right)</m>,
+                <m>\mathfrak{N} = \left(G, \frac{\partial G}{\partial z}, \frac{\partial G}{\partial t}\right)</m>,
+                und <m>f, g</m> sind Polynome in <m>x</m>, <m>y</m> und <m>h</m>, <m>k</m> Polynome
+                in <m>z</m>, <m>t</m>, die wir ohne Beschränkung der Allgemeinheit in der Gestalt
+                <!-- Original: (5) -->
+                <md xml:id="schmeidler-1921-eq-5" number="yes">
+                    \begin{aligned} f \amp = x + (2), \amp\qquad h \amp = z + (2), \\ g \amp = y + (2), \amp k \amp = t + (2) \end{aligned}
+                </md>
+                annehmen können. Es ist ferner keine Besonderheit, wenn wir annehmen, daß die
+                Nullpunkte der <m>(x,y)</m>-Ebene mit der <m>(z,t)</m>-Ebene einander zugeordnete
+                Singularitäten sind, die dann beide die gemeinsame Vielfachheit (vgl.
+                Satz V<!-- XREF: Schmeidler, Erste Abhandlung, Math. Ann. 81, Satz V; not in this book -->)
+                <m>r \geqq 2</m> haben mögen. <em>Wir denken uns die Achsen in beiden Ebenen so
+                gelegt, daß weder auf <m>x = 0</m> noch auf <m>z = 0</m> ein vom Nullpunkt
+                verschiedener singulärer Punkt von <m>F</m> bzw. <m>G</m> liegt.</em> Außerdem sei
+                weder <m>x = 0</m> noch <m>z = 0</m> Tangente im Nullpunkte.
+            </p>
+
+            <p>
+                Die Auflösung der Singularität <m>x = y = 0</m> nach Noether geschieht dann in der
+                Weise, daß man die Substitution
+                <!-- Original: (6) -->
+                <md xml:id="schmeidler-1921-eq-6" number="yes">
+                    \begin{aligned} x \amp = x_1, \\ y \amp = (c + y_1) x_1 \end{aligned}
+                </md>
+                auf <m>F(x,y)</m> ausübt und eine Bildkurve <m>F_1(x_1, y_1) = 0</m> erhält, so daß
+                <!-- Original: (7) -->
+                <md xml:id="schmeidler-1921-eq-7" number="yes">
+                    F(x_1, (c + y_1) x_1) = x_1^r F_1(x_1, y_1)
+                </md>
+                wird. Dies liefert weiterhin
+                <md>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="schmeidler-1921-eq-8" number="yes">\frac{\partial F}{\partial x}(x_1, (c + y_1) x_1) = r x_1^{r-1} F_1 + x_1^r \frac{\partial F_1}{\partial x_1} - (c + y_1) x_1^{r-1} \frac{\partial F_1}{\partial y_1},</mrow>
+                    <!-- Original: (9) -->
+                    <mrow xml:id="schmeidler-1921-eq-9" number="yes">\frac{\partial F}{\partial y}(x_1, (c + y_1) x_1) = x_1^{r-1} \frac{\partial F_1}{\partial y_1}.</mrow>
+                </md>
+            </p>
+
+            <p>
+                Die Konstante <m>c</m> ist dabei an sich willkürlich, von Interesse ist indessen nur
+                der Fall, daß <m>y - cx</m> ein Linearfaktor der Unterform von <m>F</m> ist. Handelt
+                es sich um einen einfachen Linearfaktor, so ist der Punkt <m>x_1 = y_1 = 0</m> ein
+                regulärer Punkt der Kurve <m>F_1 = 0</m>, die auf diesen Linearfaktor bezügliche
+                Auflösung der Singularität ist schon mit dem ersten Schritt vollendet. Im allgemeinen
+                wird <m>x_1 = y_1 = 0</m> für <m>F_1 = 0</m> eine Singularität einer gewissen
+                Vielfachheit <m>r_1 \leqq r</m> sein, die ihrerseits wieder zu neuen Bildkurven Anlaß
+                gibt, und so fort.
+            </p>
+
+            <p>
+                Der wesentliche Gedanke ist nun, daß wir neben den sukzessiven Vielfachheiten
+                <m>r_1, r_2, \ldots</m> sogleich auch die <em>Singularitätengruppen</em> der
+                Bildkurven <m>F_1 = 0</m>, <m>F_2 = 0, \ldots</m> in Betracht ziehen. Auf diese
+                Weise erhalten wir eine (übrigens <em>endliche</em>) Kette von
+                Singularitätengruppen, die der Auflösung der Singularität <m>x = y = 0</m> von
+                <m>F = 0</m> zugeordnet ist. Bevorzugt man auf der ersten oder irgendeiner späteren
+                Stufe einen anderen Linearfaktor
+                <!-- page 306 (PDF 312) -->
+                der betreffenden Unterform, so entsteht eine andere Kette; im ganzen erhält man auf
+                diese Weise nur endlich viele wesentlich verschiedene Ketten von je endlich vielen
+                <q>abgeleiteten</q> Singularitätengruppen.
+            </p>
+
+            <p>
+                Ganz analog verfahren wir jetzt in der <m>(z,t)</m>-Ebene mit <m>G = 0</m>.
+                <em>Wie verhalten sich die beiden Mengen von abgeleiteten Singularitätengruppen
+                zueinander, die wir so erhalten?</em> Wir werden sehen, daß wir unter etwas
+                schärferen Voraussetzungen als den bisher genannten nachweisen können, <em>daß sie
+                aus beziehungsweise isomorphen Gruppen bestehen.</em> In erster Linie werden wir
+                demnach die Isomorphie der Restgruppen von
+                <m>\mathfrak{M}_1 = \left(F_1, \frac{\partial F_1}{\partial x_1}, \frac{\partial F_1}{\partial y_1}\right)</m>
+                und
+                <m>\mathfrak{N}_1 = \left(G_1, \frac{\partial G_1}{\partial z_1}, \frac{\partial G_1}{\partial t_1}\right)</m>
+                nachzuweisen haben, wobei <m>F_1</m> und <m>G_1</m> zwei Bildkurven erster Stufe
+                bedeuten, die aus zwei einander entsprechenden Linearfaktoren (vgl.
+                Satz V, Folgerung<!-- XREF: Schmeidler, Erste Abhandlung, Math. Ann. 81, Satz V, Folgerung; not in this book -->)
+                der Unterformen <m>F^{(r)}</m> und <m>G^{(r)}</m> von <m>F</m> und <m>G</m> in der
+                obigen Weise hervorgegangen sind. Wir nehmen dabei zunächst an, daß die Exponenten
+                der beiden Linearfaktoren <m>\gt 1</m> seien; dann gehen sie bei unseren Annahmen
+                vermöge der Substitution <m>x = z</m>, <m>y = t</m> ineinander über. Den Fall
+                einfacher Faktoren werden wir später behandeln.
+            </p>
+
+            <p>
+                Den Nachweis der Isomorphie führen wir wiederum mit Hilfe von
+                Satz I<!-- XREF: Schmeidler, Erste Abhandlung, Math. Ann. 81, Satz I; not in this book -->;
+                die erste Aufgabe ist daher die Herstellung von Übergangspolynomen
+                <m>f_1(x_1, y_1)</m>, <m>g_1(x_1, y_1)</m>, <m>h_1(z_1, t_1)</m>,
+                <m>k_1(z_1, t_1)</m>. Zur Vereinfachung der Formeln nehmen wir in
+                <xref ref="schmeidler-1921-eq-6" text="custom">(6)</xref> bis
+                <xref ref="schmeidler-1921-eq-9" text="custom">(9)</xref> die Konstante
+                <m>c = 0</m>, worin keine Beschränkung der Allgemeinheit liegt. Die zu
+                <xref ref="schmeidler-1921-eq-6" text="custom">(6)</xref> entsprechende
+                Substitution lautet dann
+                <!-- Original: (10) -->
+                <md xml:id="schmeidler-1921-eq-10" number="yes">
+                    z = z_1, \qquad t = z_1 t_1.
+                </md>
+            </p>
+
+            <p>
+                Wir definieren nun
+                <md>
+                    <!-- Original: (11) -->
+                    <mrow xml:id="schmeidler-1921-eq-11" number="yes">f_1(x_1, y_1) = f(x_1, x_1 y_1) = x_1 \bar{f}(x_1, y_1), \quad g(x_1, x_1 y_1) = x_1 \bar{g}(x_1, y_1),</mrow>
+                    <!-- Original: (12) -->
+                    <mrow xml:id="schmeidler-1921-eq-12" number="yes">h_1(z_1, t_1) = h(z_1, z_1 t_1) = z_1 \bar{h}(z_1, t_1), \quad k(z_1, z_1 t_1) = z_1 \bar{k}(z_1, t_1),</mrow>
+                </md>
+                und suchen ein Polynom <m>g_1(x_1, y_1)</m>, das der Kongruenz
+                <!-- Original: (13) -->
+                <md xml:id="schmeidler-1921-eq-13" number="yes">
+                    \bar{g} \equiv g_1 \bar{f} \quad (x_1^\kappa \mathfrak{M}_1)
+                </md>
+                genügt; dabei bedeutet <m>\kappa</m> einen noch festzulegenden Exponenten. Diese
+                Kongruenz ist lösbar für jedes <m>\kappa</m>; denn wegen
+                <xref ref="schmeidler-1921-eq-5" text="custom">(5)</xref> ist
+                <m>\bar{f} = 1 + x_1 \bar{f}'</m> und daher für jede Nullstelle von <m>\bar{f}</m>
+                der Wert von <m>x_1 \neq 0</m><!-- The sign is the old not-equal sign, a plus-like stroke through the equals bars (PDF 312, zoomed at 600 dpi); written \neq. -->.
+                Hätte also <m>\bar{f}</m> eine Nullstelle mit <m>x_1^\kappa \mathfrak{M}_1</m>
+                gemeinsam, so wäre dies auch eine Nullstelle von <m>\mathfrak{M}_1</m>. Dann wäre
+                wegen <xref ref="schmeidler-1921-eq-7" text="custom">(7)</xref>,
+                <xref ref="schmeidler-1921-eq-8" text="custom">(8)</xref>,
+                <xref ref="schmeidler-1921-eq-9" text="custom">(9)</xref> und wegen
+                <xref ref="schmeidler-1921-eq-1" text="custom">(1)</xref>,
+                <xref ref="schmeidler-1921-eq-2" text="custom">(2)</xref>,
+                <xref ref="schmeidler-1921-eq-3" text="custom">(3)</xref> und
+                <xref ref="schmeidler-1921-eq-11" text="custom">(11)</xref>
+                <md>
+                    G(0, g) = 0, \quad \frac{\partial G}{\partial z}(0, g) = 0, \quad \frac{\partial G}{\partial t}(0, g) = 0,
+                </md>
+                wobei <m>g = g(x_1, x_1 y_1)</m> für das betreffende Wertsystem <m>(x_1, y_1)</m> zu
+                <!-- page 307 (PDF 313) -->
+                berechnen ist. Aus unserer Annahme, daß der Nullpunkt die einzige Singularität von
+                <m>G</m> auf <m>z = 0</m> ist, folgt dann <m>g = 0</m>; dies steht aber mit
+                <xref ref="schmeidler-1921-eq-4" text="custom">(4)</xref> im Widerspruch, weil
+                <m>h(0, 0) = 0</m> und andererseits <m>x = x_1 \neq 0</m> ist. Aus diesen Gründen ist
+                <m>(x_1^\kappa \mathfrak{M}_1, \bar{f})</m> der Einheitsmodul, und daher ist die
+                Kongruenz <xref ref="schmeidler-1921-eq-13" text="custom">(13)</xref> lösbar.
+            </p>
+
+            <p>
+                Genau entsprechend bestimmen wir <m>k_1(z_1, t_1)</m> mit Hilfe der Kongruenz
+                <!-- Original: (14) -->
+                <md xml:id="schmeidler-1921-eq-14" number="yes">
+                    \bar{k} \equiv k_1 \bar{h} \quad (z_1^\kappa \mathfrak{N}_1).
+                </md>
+            </p>
+
+            <!-- Original: unheaded statement, set in italic (PDF 313) -->
+            <claim xml:id="schmeidler-1921-claim-relations">
+                <statement>
+                    <p>
+                        Für die so bestimmten Polynome <m>f_1</m>, <m>g_1</m>, <m>h_1</m>,
+                        <m>k_1</m> behaupten wir nun, wenn <m>\kappa \geqq r - 1</m> gewählt wird,
+                        zunächst die Relationen:
+                        <!-- The original sets (15)-(17) with one right brace before (𝔑₁) and another before (𝔐₁), each covering all three lines; the modulus is repeated on each line here. -->
+                        <md>
+                            <!-- Original: (15) -->
+                            <mrow xml:id="schmeidler-1921-eq-15" number="yes">\frac{\partial F_1}{\partial y_1}(h_1, k_1) \amp \equiv 0 \quad (\mathfrak{N}_1), \amp \frac{\partial G_1}{\partial t_1}(f_1, g_1) \amp \equiv 0 \quad (\mathfrak{M}_1),</mrow>
+                            <!-- Original: (16) -->
+                            <mrow xml:id="schmeidler-1921-eq-16" number="yes">z_1 F_1(h_1, k_1) \amp \equiv 0 \quad (\mathfrak{N}_1), \amp x_1 G_1(f_1, g_1) \amp \equiv 0 \quad (\mathfrak{M}_1),</mrow>
+                            <!-- Original: (17) -->
+                            <mrow xml:id="schmeidler-1921-eq-17" number="yes">z_1^2 \frac{\partial F_1}{\partial x_1}(h_1, k_1) \amp \equiv 0 \quad (\mathfrak{N}_1), \amp x_1^2 \frac{\partial G_1}{\partial z_1}(f_1, g_1) \amp \equiv 0 \quad (\mathfrak{M}_1).</mrow>
+                        </md>
+                    </p>
+                </statement>
+            </claim>
+
+            <p>
+                Zum Beweise von <xref ref="schmeidler-1921-eq-15" text="custom">(15)</xref> führen
+                wir in <xref ref="schmeidler-1921-eq-3" text="custom">(3)</xref> die Substitution
+                <xref ref="schmeidler-1921-eq-10" text="custom">(10)</xref> aus. Wir finden wegen
+                <xref ref="schmeidler-1921-eq-12" text="custom">(12)</xref> und
+                <xref ref="schmeidler-1921-eq-14" text="custom">(14)</xref>
+                <md>
+                    \frac{\partial F}{\partial y}(h_1, h_1 k_1 + z_1^\kappa N_1) = A''_* G(z_1, z_1 t_1) + B''_* \frac{\partial G}{\partial z}(z_1, z_1 t_1) + C''_* \frac{\partial G}{\partial t}(z_1, z_1 t_1),
+                </md>
+                wobei der Index <m>*</m> bedeutet, daß die Substitution einzusetzen ist, und
+                <m>N_1 \equiv 0 \; (\mathfrak{N}_1)</m> ist. Nach
+                <xref ref="schmeidler-1921-eq-7" text="custom">(7)</xref>,
+                <xref ref="schmeidler-1921-eq-8" text="custom">(8)</xref>,
+                <xref ref="schmeidler-1921-eq-9" text="custom">(9)</xref> ergibt sich
+                <md>
+                    \begin{aligned} h_1^{r-1} \frac{\partial F_1}{\partial y_1}(h_1, k_1) \equiv{} \amp (A''_* z_1 + r B''_*) z_1^{r-1} G_1 + B''_* z_1^r \frac{\partial G_1}{\partial z_1} \\ \amp + [C''_* - t_1 B''_*] z_1^{r-1} \frac{\partial G_1}{\partial t_1} \end{aligned} \quad (z_1^\kappa \mathfrak{N}_1)
+                </md>
+                und daraus wegen <xref ref="schmeidler-1921-eq-12" text="custom">(12)</xref> nach
+                Division mit <m>z_1^{r-1}</m> und Multiplikation mit
+                <m>\bar{\bar{h}}^{r-1}</m>, wo
+                <m>\bar{h} \bar{\bar{h}} \equiv 1 \; (z_1^\kappa \mathfrak{N}_1)</m> ist, (die
+                Existenz von <m>\bar{\bar{h}}</m> folgt, weil analog wie oben
+                <m>(x_1^\kappa \mathfrak{M}_1, \bar{f})</m> auch
+                <m>(z_1^\kappa \mathfrak{N}_1, \bar{h})</m> der Einheitsmodul ist)
+                <!-- Original: (18) -->
+                <md xml:id="schmeidler-1921-eq-18" number="yes">
+                    \begin{aligned} \frac{\partial F_1}{\partial y_1}(h_1, k_1) \equiv{} \amp (A''_* z_1 + r B''_*) \bar{\bar{h}}^{r-1} G_1 + z_1 B''_* \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial z_1} \\ \amp + (C''_* - t_1 B''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial t_1} \end{aligned} \quad (z_1^{\kappa - r + 1} \mathfrak{N}_1),
+                </md>
+                also die Behauptung <xref ref="schmeidler-1921-eq-15" text="custom">(15)</xref>.
+                Ganz analog finden wir
+                <!-- Original: (19) -->
+                <md xml:id="schmeidler-1921-eq-19" number="yes">
+                    \begin{aligned} z_1 F_1(h_1, k_1) \equiv{} \amp (A_* z_1 + r B_*) \bar{\bar{h}}^r G_1 + z_1 B_* \bar{\bar{h}}^r \frac{\partial G_1}{\partial z_1} \\ \amp + (C_* - t_1 B_*) \bar{\bar{h}}^r \frac{\partial G_1}{\partial t_1} \end{aligned} \quad (z_1^{\kappa - r + 1} \mathfrak{N}_1),
+                </md>
+                <!-- page 308 (PDF 314) -->
+                also die Behauptung <xref ref="schmeidler-1921-eq-16" text="custom">(16)</xref>.
+                Endlich ergibt sich
+                <md>
+                    \begin{aligned} h_1^r \frac{\partial F_1}{\partial x_1}(h_1, k_1) \equiv{} \amp - r h_1^{r-1} F_1(h_1, k_1) + k_1 h_1^{r-1} \frac{\partial F_1}{\partial y_1}(h_1, k_1) \\ \amp + (A'_* z_1 + r B'_*) z_1^{r-1} G_1 + z_1^r B'_* \frac{\partial G_1}{\partial z_1} + (C'_* - t_1 B'_*) z_1^{r-1} \frac{\partial G_1}{\partial t_1} \end{aligned} \quad (z_1^\kappa \mathfrak{N}_1),
+                </md>
+                also<fn xml:id="schmeidler-1921-corrected-1">The original prints <m>\bar{h}^r</m>, an apparent misprint. Display (20) arises from the preceding congruence by division by <m>z_1^{r-2}</m> and multiplication by <m>\bar{\bar{h}}^r</m>, which multiplies every term alike; the first and third lines carry <m>\bar{\bar{h}}^r</m>.</fn>
+                <!-- Original: (20) -->
+                <md xml:id="schmeidler-1921-eq-20" number="yes">
+                    \begin{aligned} z_1^2 \frac{\partial F_1}{\partial x_1}(h_1, k_1) \equiv{} \amp [(A'_* z_1^2 + r z_1 B'_*) + (k_1 z_1^2 A''_* + k_1 r z_1 B''_*) - (r A_* z_1 + r^2 B_*) \bar{\bar{h}}] \bar{\bar{h}}^r G_1 \\ \amp + [z_1^2 B'_* + k_1 z_1^2 B''_* - r z_1 B_* \bar{\bar{h}}] \bar{\bar{h}}^r \frac{\partial G_1}{\partial z_1} \\ \amp + [(z_1 C'_* - z_1 t_1 B'_*) + (k_1 z_1 C''_* - k_1 t_1 z_1 B''_*) - (r C_* - r t_1 B_*) \bar{\bar{h}}] \bar{\bar{h}}^r \frac{\partial G_1}{\partial t_1} \end{aligned} \quad (z_1^{\kappa - r + 2} \mathfrak{N}_1)
+                    <!-- The exponent of z_1 at the left, the 2 of z_1^2 inside the brackets and the 2 of the modulus are small figures that could be 2 or 3; read as 2, the same shape as the 2 of r^2 in the first line. -->
+                </md>
+                und damit die Behauptung <xref ref="schmeidler-1921-eq-17" text="custom">(17)</xref>.
+                <mdash/> Analoge Gleichungen ergeben sich für <m>G_1(h_1, k_1)</m> usw.<fn xml:id="schmeidler-1921-reading-1">The original prints <q>Analoge Gleichungen ergeben sich für <m>G_1(h_1, k_1)</m></q>. Since <m>G_1</m> is a function of <m>z_1, t_1</m>, the analogous equations presumably concern <m>G_1(f_1, g_1)</m>, as in the right-hand columns of (15) to (17). We keep the printed text. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/36" visual="the question on GitHub">See the question on GitHub</url></fn><!-- The page prints "G_1(h_1, k_1)" clearly (PDF 314); by analogy with (15)-(17) one might expect G_1(f_1, g_1). Kept as printed. -->
+            </p>
+
+            <p>
+                Ehe wir nun zu der für den Isomorphiebeweis notwendigen Verschärfung dieser
+                Relationen übergehen, <em>beweisen wir für <m>\kappa \geqq r - 1</m> und
+                <m>\kappa \geqq 2</m> die zu <xref ref="schmeidler-1921-eq-4" text="custom">(4)</xref>
+                analogen Beziehungen</em>:
+                <!-- The original sets the modulus (𝔑₁) once between the two lines of the left column and (𝔐₁) once between those of the right; it is repeated on each line here. -->
+                <md>
+                    <!-- Original: (21) -->
+                    <mrow xml:id="schmeidler-1921-eq-21" number="yes">f_1(h_1, k_1) \amp \equiv z_1 \quad (\mathfrak{N}_1), \amp h_1(f_1, g_1) \amp \equiv x_1 \quad (\mathfrak{M}_1),</mrow>
+                    <!-- Original: (22) -->
+                    <mrow xml:id="schmeidler-1921-eq-22" number="yes">g_1(h_1, k_1) \amp \equiv t_1 \quad (\mathfrak{N}_1), \amp k_1(f_1, g_1) \amp \equiv y_1 \quad (\mathfrak{M}_1).</mrow>
+                </md>
+                Offenbar ist nämlich nach <xref ref="schmeidler-1921-eq-4" text="custom">(4)</xref>,
+                <xref ref="schmeidler-1921-eq-7" text="custom">(7)</xref> bis
+                <xref ref="schmeidler-1921-eq-9" text="custom">(9)</xref>,
+                <xref ref="schmeidler-1921-eq-12" text="custom">(12)</xref> und
+                <xref ref="schmeidler-1921-eq-14" text="custom">(14)</xref>
+                <md>
+                    f(h_1, h_1 k_1) \equiv z_1 \; (z_1^{r-1} \mathfrak{N}_1),
+                </md>
+                also gilt nach <xref ref="schmeidler-1921-eq-11" text="custom">(11)</xref> die
+                Behauptung <xref ref="schmeidler-1921-eq-21" text="custom">(21)</xref>, sogar
+                mod <m>(z_1^{r-1} \mathfrak{N}_1)</m>. Ferner ist analog
+                <md>
+                    <mrow>g(h_1, h_1 k_1) \amp \equiv z_1 t_1 \; (z_1^{r-1} \mathfrak{N}_1),</mrow>
+                    <mrow>h_1 \bar{g}(h_1, k_1) \amp \equiv z_1 t_1 \; (z_1^{r-1} \mathfrak{N}_1),</mrow>
+                    <mrow>\bar{h} \bar{g}(h_1, k_1) \amp \equiv t_1 \; (z_1^{r-2} \mathfrak{N}_1).</mrow>
+                    <!-- The bar over g in the third line is short and faint (PDF 314); read as \bar{g}, as in the line above. -->
+                </md>
+                Nun ist nach <xref ref="schmeidler-1921-eq-13" text="custom">(13)</xref> und
+                <xref ref="schmeidler-1921-eq-15" text="custom">(15)</xref>,
+                <xref ref="schmeidler-1921-eq-16" text="custom">(16)</xref>,
+                <xref ref="schmeidler-1921-eq-17" text="custom">(17)</xref>
+                <md>
+                    \bar{g}(h_1, k_1) \equiv g_1(h_1, k_1) \bar{f}(h_1, k_1) \; (z_1^{\kappa - 2} \mathfrak{N}_1),
+                </md>
+                daher gilt
+                <!-- Original: (23) -->
+                <md xml:id="schmeidler-1921-eq-23" number="yes">
+                    g_1(h_1, k_1) \cdot \bar{f}(h_1, k_1) \bar{h} \equiv t_1 \; (\mathfrak{N}_1).
+                </md>
+                Andererseits ist wegen <xref ref="schmeidler-1921-eq-11" text="custom">(11)</xref>
+                und der mod <m>(z_1^{r-1} \mathfrak{N}_1)</m> gültigen Kongruenz
+                <xref ref="schmeidler-1921-eq-21" text="custom">(21)</xref>
+                <md>
+                    f_1(h_1, k_1) = h_1 \bar{f}(h_1, k_1) \equiv z_1 \; (z_1^{r-1} \mathfrak{N}_1),
+                </md>
+                also
+                <md>
+                    \bar{h} \bar{f}(h_1, k_1) \equiv 1 \; (\mathfrak{N}_1).
+                </md>
+                Daher folgt aus <xref ref="schmeidler-1921-eq-23" text="custom">(23)</xref> die
+                Behauptung <xref ref="schmeidler-1921-eq-22" text="custom">(22)</xref>. <mdash/> Ein
+                Überblick über diese letzten Betrachtungen zeigt, daß durch genügend große Wahl von
+                <m>\kappa</m>
+                <!-- page 309 (PDF 315) -->
+                (<m>\kappa \geqq r + \mu</m>) die Koeffizienten von
+                <m>\frac{\partial F_1}{\partial x_1}</m>, <m>\frac{\partial F_1}{\partial y_1}</m>,
+                <m>\frac{\partial G_1}{\partial z_1}</m>, <m>\frac{\partial G_1}{\partial t_1}</m> in
+                <xref ref="schmeidler-1921-eq-21" text="custom">(21)</xref>,
+                <xref ref="schmeidler-1921-eq-22" text="custom">(22)</xref> einen beliebig großen
+                Untergrad <m>\mu</m> erhalten können, wenn nur in
+                <xref ref="schmeidler-1921-eq-4" text="custom">(4)</xref> die entsprechenden
+                Koeffizienten von <m>\frac{\partial F}{\partial x}</m>,
+                <m>\frac{\partial F}{\partial y}</m>, <m>\frac{\partial G}{\partial z}</m>,
+                <m>\frac{\partial G}{\partial t}</m> Polynome vom Untergrad <m>\geqq \mu</m> sind.
+            </p>
+        </subsection>
+
+        <!-- Original: "§ 2." (PreTeXt numbers it 1.2) -->
+        <subsection xml:id="schmeidler-1921-paragraph-2">
+            <title>Beweis der Isomorphie der abgeleiteten Singularitätengruppen für zwei Kurven mit isomorpher Restgruppe</title>
+
+            <p>
+                Wir kommen nun zu der Verschärfung der Relationen
+                <xref ref="schmeidler-1921-eq-16" text="custom">(16)</xref> und
+                <xref ref="schmeidler-1921-eq-17" text="custom">(17)</xref>, die für den
+                Isomorphiebeweis notwendig ist. Wir erreichen diese, indem wir jetzt außer den
+                Voraussetzungen <xref ref="schmeidler-1921-eq-1" text="custom">(1)</xref>,
+                <xref ref="schmeidler-1921-eq-2" text="custom">(2)</xref>,
+                <xref ref="schmeidler-1921-eq-3" text="custom">(3)</xref>, die nur besagen, daß die
+                <em>Singularitätengruppen</em> von <m>F</m> und <m>G</m> isomorph sind, noch gewisse
+                Annahmen über die Koeffizientenpolynome in
+                <xref ref="schmeidler-1921-eq-1" text="custom">(1)</xref> und
+                <xref ref="schmeidler-1921-eq-4" text="custom">(4)</xref> einführen, die z. B.
+                erfüllt sind, wenn die <em>Restgruppen</em> von <m>F</m> und <m>G</m> isomorph sind.
+            </p>
+
+            <p>
+                Zu diesem Ende sei eine ganze Zahl <m>\mu \geqq 2</m> so gewählt, daß, für welchen
+                Linearfaktor der Unterform von <m>F, F_1, \ldots</m> auch die Auflösung durchgeführt
+                werde, nach spätestens <m>\mu - 1</m> Schritten ein regulärer Punkt der betreffenden
+                Bildkurve erreicht, die Auflösung also vollendet ist, und daß Gleiches für <m>G</m>
+                gilt. Eine solche Zahl <m>\mu</m> gibt es wegen der Endlichkeit des
+                Auflösungsprozesses; wir behalten uns aber ihre Vergrößerung noch vor. Wir wählen
+                ferner stets <m>\kappa \geqq r + \mu</m>. <em>Dann soll unsere Annahme jetzt die
+                sein, daß die Polynome <m>B</m>, <m>C</m>, <m>\mathrm{B}</m> und <m>\Gamma</m> in
+                <xref ref="schmeidler-1921-eq-1" text="custom">(1)</xref> und die entsprechenden
+                Polynome in <xref ref="schmeidler-1921-eq-4" text="custom">(4)</xref> sämtlich vom
+                Untergrad <m>\geqq \mu</m> seien</em><!-- Original: footnote 3 --><fn xml:id="schmeidler-1921-fn-3">Es
+                läßt sich unter den früheren Voraussetzungen <em>beweisen</em>, daß <m>B</m> und
+                <m>\mathrm{B}</m> vom Untergrad <m>\geqq 1</m> sind. Dies genügt bereits zur
+                Verschärfung von <xref ref="schmeidler-1921-eq-16" text="custom">(16)</xref>.</fn>.
+                Wir werden dann für die konstanten Glieder <m>a_0</m>, <m>b'_0</m>, <m>b''_0</m>,
+                <m>c'_0</m>, <m>c''_0</m> von <m>A</m>, <m>B'</m>, <m>B''</m>, <m>C'</m>,
+                <m>C''</m> beweisen, daß <m>a_0 = b'_0 = c''_0</m>, <m>b''_0 = c'_0 = 0</m> ist, und
+                daß analoge Gleichungen für die Konstanten von <m>\mathrm{A}</m>,
+                <m>\mathrm{B}'</m>, <m>\mathrm{B}''</m>, <m>\Gamma'</m>, <m>\Gamma''</m> gelten. Ist
+                dies geschehen, so zeigt die Gleichung
+                <xref ref="schmeidler-1921-eq-19" text="custom">(19)</xref>, daß der Faktor
+                <m>z_1</m> rechts und links fortgelassen werden kann, so daß sich
+                <md>
+                    F_1(h_1, k_1) \equiv 0 \; (\mathfrak{N}_1), \qquad G_1(f_1, g_1) \equiv 0 \; (\mathfrak{M}_1)
+                </md>
+                ergibt. Ebenso ersieht man aus
+                <xref ref="schmeidler-1921-eq-20" text="custom">(20)</xref> wegen
+                <m>\mu \geqq 2</m>, daß der Faktor <m>z_1^2</m> rechts und links fortfallen kann, so
+                daß auch
+                <md>
+                    \frac{\partial F_1}{\partial x_1}(h_1, k_1) \equiv 0 \; (\mathfrak{N}_1), \qquad \frac{\partial G_1}{\partial z_1}(f_1, g_1) \equiv 0 \; (\mathfrak{M}_1)
+                </md>
+                wird. Damit ist aber die Isomorphie der Restgruppen von <m>\mathfrak{M}_1</m> und
+                <m>\mathfrak{N}_1</m> unter unsern Annahmen bewiesen.
+            </p>
+
+            <p>
+                <em>Unsere Annahmen sind offenbar für jedes <m>\mu</m> erfüllt für den Fall, daß die
+                Restgruppen von <m>F</m> und <m>G</m> isomorph sind.</em>
+            </p>
+
+            <p>
+                <!-- page 310 (PDF 316) -->
+                Zum Beweise der obigen Relationen differentiieren wir
+                <xref ref="schmeidler-1921-eq-1" text="custom">(1)</xref> und finden mod <m>G</m>
+                bis auf Glieder <m>(\mu - 1)</m>-ter und höherer Dimension<fn xml:id="schmeidler-1921-corrected-2">The original prints <m>\equiv A h_t \frac{\partial G}{\partial z} + A h_z \frac{\partial G}{\partial t}</m>, an apparent misprint. Differentiating (1) gives <m>F_x h_z + F_y k_z \equiv A G_z</m> and <m>F_x h_t + F_y k_t \equiv A G_t</m>, and solving for <m>F_y</m> gives the minus sign, which the next display also has.</fn>
+                <md>
+                    \begin{aligned} \frac{\partial F}{\partial x}(h,k) \begin{vmatrix} h_z \amp k_z \\ h_t \amp k_t \end{vmatrix} \amp \equiv A k_t \frac{\partial G}{\partial z} - A k_z \frac{\partial G}{\partial t} \\ \frac{\partial F}{\partial y}(h,k) \begin{vmatrix} h_z \amp k_z \\ h_t \amp k_t \end{vmatrix} \amp \equiv - A h_t \frac{\partial G}{\partial z} + A h_z \frac{\partial G}{\partial t} \end{aligned} \quad (G, (\mu - 1)).                </md>
+                Aus den Kongruenzen <xref ref="schmeidler-1921-eq-4" text="custom">(4)</xref> findet
+                man ferner durch Differentiation<fn xml:id="schmeidler-1921-corrected-3">The original prints <q>Differentation</q>, an apparent typo.</fn> für die Determinante
+                <m>\begin{vmatrix} h_z \amp k_z \\ h_t \amp k_t \end{vmatrix}</m> mod
+                <m>(\mathfrak{N}, (\mu - 1))</m> eine Reziproke <m>R</m> mit der Konstanten 1;
+                daher gelten die Kongruenzen<fn xml:id="schmeidler-1921-corrected-4">The original prints <m>- A R k_t \frac{\partial G}{\partial z}</m>, an apparent misprint. This line is the second line of the previous display multiplied by the reciprocal <m>R</m> of the determinant, so the coefficient of <m>\frac{\partial G}{\partial z}</m> is <m>-A R h_t</m>.</fn>
+                <md>
+                    \begin{aligned} \frac{\partial F}{\partial x}(h,k) \amp \equiv \phantom{-{}} A R k_t \frac{\partial G}{\partial z} - A R k_z \frac{\partial G}{\partial t} + \frac{\partial F}{\partial x}(h,k) N \\ \frac{\partial F}{\partial y}(h,k) \amp \equiv - A R h_t \frac{\partial G}{\partial z} + A R h_z \frac{\partial G}{\partial t} + \frac{\partial F}{\partial y}(h,k) N \end{aligned} \quad (G, (\mu - 1)),                </md>
+                wobei <m>N \equiv 0 \; (\mathfrak{N})</m> ist. Ist nun <m>\mu</m> hinreichend groß,
+                so sind die Glieder <m>(\mu - 1)</m>-ter und höherer Dimension
+                <m>\equiv LQ \; (\mathfrak{N})</m>, wobei <m>(\mathfrak{N}, Q)</m> der zum
+                Nullpunkt gehörende Primärteiler von <m>\mathfrak{N}</m> und der Untergrad von
+                <m>L</m> so groß ist, daß <m>L</m> selbst zu <m>(\mathfrak{N}, Q)</m> gehört. Aus
+                <xref ref="schmeidler-1921-eq-2" text="custom">(2)</xref>,
+                <xref ref="schmeidler-1921-eq-3" text="custom">(3)</xref> folgt dann
+                <m>LQ \equiv 0 \; (\mathfrak{N})</m>, und da <m>Q</m> in den vom Nullpunkte
+                verschiedenen Singularitäten von <m>G</m> nicht verschwindet, so muß <m>L</m> zu den
+                betreffenden Primärteilern gehören; also gehört <m>L</m> zu <m>\mathfrak{N}</m>.
+                Beachtet man noch, daß <m>Q</m> vom Untergrad <m>\geqq 1</m> ist, und schreibt die
+                obigen Kongruenzen in der Form
+                <xref ref="schmeidler-1921-eq-2" text="custom">(2)</xref>,
+                <xref ref="schmeidler-1921-eq-3" text="custom">(3)</xref>, so zeigt sich, daß
+                <m>b'_0 = c''_0 = a_0</m>, <m>b''_0 = c'_0 = 0</m><!-- The 0 is broken in the print (PDF 316). -->
+                wird, also die Behauptung gilt.
+            </p>
+
+            <p>
+                <em>Wir können nun aber auch leicht zeigen, daß bei genügend großen <m>\mu</m>
+                analoge Bedingungen wie für <m>F</m> und <m>G</m>, so auch für <m>F_1</m> und
+                <m>G_1</m> gelten.</em> Zunächst liefern
+                <xref ref="schmeidler-1921-eq-18" text="custom">(18)</xref>,
+                <xref ref="schmeidler-1921-eq-19" text="custom">(19)</xref>,
+                <xref ref="schmeidler-1921-eq-20" text="custom">(20)</xref> Gleichungen der Form
+                <!-- Original: (24) -->
+                <md xml:id="schmeidler-1921-eq-24" number="yes">
+                    \left\{ \begin{aligned} F_1(h_1, k_1) \amp = A_1 G_1 + B_1 \frac{\partial G_1}{\partial z_1} + C_1 \frac{\partial G_1}{\partial t_1}, \\ \frac{\partial F_1}{\partial x_1}(h_1, k_1) \amp = A'_1 G_1 + B'_1 \frac{\partial G_1}{\partial z_1} + C'_1 \frac{\partial G_1}{\partial t_1}, \\ \frac{\partial F_1}{\partial y_1}(h_1, k_1) \amp = A''_1 G_1 + B''_1 \frac{\partial G_1}{\partial z_1} + C''_1 \frac{\partial G_1}{\partial t_1}. \end{aligned} \right.
+                    <!-- In the second line the numerator of the fraction after B'_1 is printed with a glyph like δ (PDF 316); read as ∂, as everywhere else. -->
+                </md>
+                Die Polynome <m>B_1</m>, <m>C_1</m> (und analog die entsprechenden
+                <m>\mathrm{B}_1</m>, <m>\Gamma_1</m>) sind nach
+                <xref ref="schmeidler-1921-eq-19" text="custom">(19)</xref> gewiß vom Untergrad
+                <m>\geqq \mu - 1</m>. Wählen wir nun <m>\mu</m> von vornherein so groß, daß bei
+                einer bestimmten Kette von abgeleiteten Singularitätengruppen die Zahl
+                <m>\mu - 1</m> dieselbe Rolle für <m>F_1</m> und <m>G_1</m> spielt wie <m>\mu</m>
+                für <m>F</m> und <m>G</m>, so sieht man mit Hilfe der Schlußbemerkung von
+                <xref ref="schmeidler-1921-paragraph-1" text="custom">§ 1</xref>, daß die beiden
+                Bildkurven <m>F_1</m> und <m>G_1</m> wieder genau ebenso behandelt werden können wie
+                <m>F</m> und <m>G</m> selbst und so fort, wodurch wir auf eine ganze Kette von
+                paarweise isomorphen abgeleiteten Singularitätengruppen kommen.
+                <!-- page 311 (PDF 317) -->
+                Die Zahl <m>\mu</m> muß dabei eventuell bei jedem Schritt von neuem erhöht werden;
+                wegen der Endlichkeit gibt es aber ein <m>\mu</m>, das für die ganze Kette
+                ausreicht.
+            </p>
+        </subsection>
+
+        <!-- Original: "§ 3." (PreTeXt numbers it 1.3) -->
+        <subsection xml:id="schmeidler-1921-paragraph-3">
+            <title>Das Verhalten der übrigen Singularitäten der Kurve bei der Auflösung. Der Hauptsatz</title>
+            <!-- The heading is printed on two lines: "Das Verhalten der übrigen Singularitäten der Kurve bei der Auflösung." / "Der Hauptsatz." -->
+
+            <p>
+                Wir betrachten einen beliebigen vom Punkte <m>x = y = 0</m> verschiedenen singulären
+                Punkt <m>P</m> der Kurve <m>F = 0</m>; für diesen ist nach unserer Annahme
+                <m>x \neq 0</m>. Die Gleichungen
+                <xref ref="schmeidler-1921-eq-7" text="custom">(7)</xref>,
+                <xref ref="schmeidler-1921-eq-8" text="custom">(8)</xref>,
+                <xref ref="schmeidler-1921-eq-9" text="custom">(9)</xref> zeigen dann, daß der
+                entsprechende Punkt <m>P_1</m> von <m>F_1</m> ebenfalls singulär ist. Dem Punkte
+                <m>P</m> entspricht ein gewisser Primärteiler
+                <m>\mathfrak{P} = \left(F, \frac{\partial F}{\partial x}, \frac{\partial F}{\partial y}, P(x,y)\right)</m>
+                von <m>\mathfrak{M}</m>, wobei <m>P(x,y)</m> ein Polynom ist, das in den andern
+                singulären Punkten, also auch im Nullpunkte, von Null verschieden ist. Analog bilden
+                wir den zu <m>P_1</m> gehörenden Primärteiler
+                <m>\mathfrak{P}_1 = \left(F_1, \frac{\partial F_1}{\partial x_1}, \frac{\partial F_1}{\partial y_1}, P_1(x_1, y_1)\right)</m>
+                <em>und behaupten nun die Isomorphie der Restgruppen von <m>\mathfrak{P}</m> und
+                <m>\mathfrak{P}_1</m></em>. Dies besagt alsdann, daß bei der Auflösung des einen
+                singulären Punktes der singuläre Charakter der übrigen erhalten bleibt.
+            </p>
+
+            <p>
+                Zum Beweise haben wir die Existenz von Übergangspolynomen von <m>\mathfrak{P}</m> zu
+                <m>\mathfrak{P}_1</m> und umgekehrt zu zeigen. Für den Übergang von
+                <m>\mathfrak{P}</m> zu <m>\mathfrak{P}_1</m> benutzen wir die Substitution
+                <xref ref="schmeidler-1921-eq-6" text="custom">(6)</xref> und ersehen aus
+                <xref ref="schmeidler-1921-eq-7" text="custom">(7)</xref>,
+                <xref ref="schmeidler-1921-eq-8" text="custom">(8)</xref>,
+                <xref ref="schmeidler-1921-eq-9" text="custom">(9)</xref>, daß die aus <m>F</m>,
+                <m>\frac{\partial F}{\partial x}</m>, <m>\frac{\partial F}{\partial y}</m>
+                entstehenden Polynome zu <m>\mathfrak{P}_1</m> gehören. Es gibt nun bekanntlich ein
+                Polynom <m>Q(x,y)</m>, so daß <m>P + Q \equiv 1</m>,
+                <m>PQ \equiv 0 \; (\mathfrak{M})</m>. Setzen wir
+                <m>P(x_1, x_1 y_1) = P'_1</m>, <m>Q(x_1, x_1 y_1) = Q'_1</m>, so folgt durch
+                Einsetzen von <xref ref="schmeidler-1921-eq-6" text="custom">(6)</xref>
+                <m>P'_1 + Q'_1 \equiv 1</m>, <m>P'_1 Q'_1 \equiv 0 \; (\mathfrak{M}_1)</m>; ferner
+                ist <m>P'_1 = 0</m> im Punkte <m>P_1</m>, in den andern singulären Punkten
+                <m>\neq 0</m>. Diese Bedingungen bestimmen nun aber die Restklasse von <m>P'_1</m>
+                mod <m>\mathfrak{M}_1</m> eindeutig, und da es auch für <m>P_1</m> ein <m>Q_1</m>
+                gibt, so daß <m>P_1 + Q_1 \equiv 1</m>,
+                <m>P_1 Q_1 \equiv 0 \; (\mathfrak{M}_1)</m> ist, so muß
+                <!-- Original: (25) -->
+                <md xml:id="schmeidler-1921-eq-25" number="yes">
+                    P'_1 \equiv P_1 \; (\mathfrak{M}_1)
+                </md>
+                sein, also <m>P'_1 \equiv 0 \; (\mathfrak{P}_1)</m>.
+            </p>
+
+            <p>
+                Um nun zweitens die inversen Substitutionen zu bestimmen, bedenken wir, daß
+                <m>(\mathfrak{P}, x)</m> der Einheitsmodul ist, so daß die Kongruenz
+                <!-- Original: (26) -->
+                <md xml:id="schmeidler-1921-eq-26" number="yes">
+                    x \rho(x, y) \equiv 1 \; (\mathfrak{P})
+                    <!-- The relation sign is worn (PDF 317): two bars are clear, a third is faint; read as \equiv, as in the same relation on PDF 318. -->
+                </md>
+                eine Lösung besitzt. Setzen wir nun
+                <!-- Original: (27) -->
+                <md xml:id="schmeidler-1921-eq-27" number="yes">
+                    \begin{aligned} x_1 \amp = x, \\ y_1 \amp = y \rho \end{aligned}
+                </md>
+                <!-- page 312 (PDF 318) -->
+                in <m>\mathfrak{P}_1</m> ein, so wird nach
+                <xref ref="schmeidler-1921-eq-7" text="custom">(7)</xref> wegen
+                <xref ref="schmeidler-1921-eq-26" text="custom">(26)</xref>
+                <!-- Original: (28) -->
+                <md xml:id="schmeidler-1921-eq-28" number="yes">
+                    \begin{gathered} x^r F_1(x, y\rho) = F(x, xy\rho) \equiv F(x, y) \equiv 0 \; (\mathfrak{P}), \\ F_1(x, y\rho) \equiv 0 \; (\mathfrak{P}). \end{gathered}
+                </md>
+                Ebenso folgt aus <xref ref="schmeidler-1921-eq-9" text="custom">(9)</xref>
+                <!-- Original: (29) -->
+                <md xml:id="schmeidler-1921-eq-29" number="yes">
+                    \frac{\partial F_1}{\partial y_1}(x, y\rho) \equiv 0 \; (\mathfrak{P})
+                </md>
+                und alsdann aus <xref ref="schmeidler-1921-eq-8" text="custom">(8)</xref>
+                <!-- Original: (30) -->
+                <md xml:id="schmeidler-1921-eq-30" number="yes">
+                    \frac{\partial F_1}{\partial x_1}(x, y\rho) \equiv 0 \; (\mathfrak{P}).
+                </md>
+                Ferner ist nach <xref ref="schmeidler-1921-eq-25" text="custom">(25)</xref>,
+                <xref ref="schmeidler-1921-eq-28" text="custom">(28)</xref>,
+                <xref ref="schmeidler-1921-eq-29" text="custom">(29)</xref>,
+                <xref ref="schmeidler-1921-eq-30" text="custom">(30)</xref>
+                <md>
+                    P_1(x, y\rho) \equiv P'_1(x, y\rho) = P(x, xy\rho) \equiv P(x, y) \equiv 0 \; (\mathfrak{P}).
+                </md>
+                Schließlich sind die Substitutionen
+                <xref ref="schmeidler-1921-eq-6" text="custom">(6)</xref> und
+                <xref ref="schmeidler-1921-eq-27" text="custom">(27)</xref> invers, da ja
+                <xref ref="schmeidler-1921-eq-26" text="custom">(26)</xref> gilt und die daraus
+                abgeleitete Relation <m>x_1 \rho(x_1, x_1 y_1) \equiv 1 \; (\mathfrak{P}_1)</m>.
+                Hiermit ist die Isomorphie bewiesen.
+            </p>
+
+            <p>
+                Wir sind nun auch imstande, den oben ausgeschlossenen Fall von lauter einfachen
+                linearen Faktoren der Unterformen von <m>F</m> und <m>G</m> zu erledigen. Es ist ja
+                klar, daß die Nullpunkte von <m>F_1</m> und <m>G_1</m> dann <em>reguläre</em> Punkte
+                werden, die zur Singularitätengruppe überhaupt keinen Beitrag liefern; die
+                Singularitätengruppen von <m>F_1</m> und <m>G_1</m> sind daher, wie wir jetzt sehen,
+                auch in diesem Falle isomorph, und Entsprechendes gilt für irgendeine der späteren
+                Stufen.
+            </p>
+
+            <p>
+                Wir sind also im ganzen zu folgendem Resultat gelangt:
+            </p>
+
+            <!-- Original: unheaded statement set in italic (PDF 318), the "Hauptsatz" of the heading of § 3 -->
+            <theorem xml:id="schmeidler-1921-theorem-hauptsatz">
+                <statement>
+                    <p>
+                        Die Auflösung eines singulären Punktes <m>P</m> einer algebraischen Kurve
+                        <m>F = 0</m> mittels quadratischer Cremonatransformationen der Form
+                        <xref ref="schmeidler-1921-eq-6" text="custom">(6)</xref> führt zu einer
+                        endlichen Anzahl von Bildkurven <m>F_1 = 0</m>, <m>F_2 = 0, \ldots</m>,
+                        deren Singularitätengruppen <m>\mathfrak{A}_1, \mathfrak{A}_2, \ldots</m> der
+                        Restgruppe von <m>F</m> in dem Sinne zugeordnet sind, daß für eine Kurve
+                        <m>G = 0</m> mit isomorpher Restgruppe die entsprechenden Bildkurven
+                        <m>G_1 = 0</m>, <m>G_2 = 0, \ldots</m> Singularitätengruppen
+                        <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots</m> besitzen, die zu den Gruppen
+                        <m>\mathfrak{A}_1, \mathfrak{A}_2, \ldots</m> respektive isomorph sind. Dabei
+                        bleiben ferner die Bestandteile, die den anderweitigen Singularitäten von
+                        <m>F = 0</m> bzw. <m>G = 0</m> entsprechen, bei allen Abbildungen isomorph
+                        erhalten, so daß dem Punkte <m>P</m> selbst neben der zugehörigen einfachen
+                        Untergruppe der Singularitätengruppe <m>\mathfrak{A}</m> von <m>F</m> die
+                        Kette der zugehörigen einfachen Untergruppen von
+                        <m>\mathfrak{A}_1, \mathfrak{A}_2, \ldots</m> als Charakteristikum der
+                        Singularität zugeordnet werden kann. Diese Charakterisierung der
+                        Singularität ist dann <em>invariant</em> gegenüber umkehrbar ganz
+                        rationalen Transformationen der Kurve.<!-- "invariant" is letter-spaced within the italic statement (PDF 318). -->
+                    </p>
+                </statement>
+            </theorem>
+
+            <p>
+                Alle Invarianten dieser Singularitätengruppen bleiben dann natürlich ebenfalls bei
+                diesen Transformationen erhalten. Insbesondere folgt (vgl.
+                <!-- page 313 (PDF 319) -->
+                Satz V<!-- XREF: Schmeidler, Erste Abhandlung, Math. Ann. 81, Satz V; not in this book -->),
+                daß die Vielfachheiten <m>r_i</m> der Nullpunkte in zwei entsprechenden Kurven
+                <m>F_i</m> und <m>G_i</m> dieselben sein müssen. Diese Zahlen <m>r_i</m> definieren
+                nach M. Noether bekanntlich die <q>Zusammensetzung</q> des singulären Punktes; es
+                zeigt sich also, daß die obige Charakterisierung diese Zusammensetzung mit liefert.
+                <em>Zugleich zeigt sich, daß diese Zahlen gegenüber beliebigen umkehrbar ganz
+                rationalen Transformationen invariant sind.</em>
+            </p>
+
+            <p>
+                Wir wollen nun umgekehrt an einem Beispiel sehen, daß die Vielfachheiten
+                übereinstimmen können, ohne daß die zugehörige Kette von Singularitätengruppen
+                eindeutig bestimmt ist, so daß diese also eine tiefergehende Charakteristik liefert.
+                Zu diesem Zwecke setzen wir <m>F(x,y) = y^r + H(x,y)</m>, wobei
+                <m>H(x,y) = x^{r+1} + \ldots</m> eine homogene Form <m>(r+1)</m>-ten Grades mit
+                lauter verschiedenen Linearfaktoren ist. Letztere Bedingung hat zur Folge, daß die
+                Kurve <m>F = 0</m> von der unendlich fernen Geraden in <m>n</m> getrennten, also
+                regulären Punkten getroffen wird<!-- Original: footnote 4 --><fn xml:id="schmeidler-1921-fn-4">An
+                sich ist eine Singularität der Kurve im Unendlichen von unserm Standpunkte aus
+                belanglos. Es ist aber von Interesse, festzustellen, daß man überall, auch im
+                Unendlichen, für zwei Kurven das gleiche Verhalten im Noetherschen Sinne vorschreiben
+                kann, ohne damit die Singularitätengruppen eindeutig zu bestimmen. <mdash/> Ich
+                möchte hier mit besonderem Danke an Herrn Geheimrat Noether bemerken, daß
+                ursprünglich im Text ein anderes Beispiel stand, in dem beide Kurven sich, wie mir
+                Herr Noether mitteilte, durch ihr Verhalten im Unendlichen unterscheiden ließen.
+                Daraufhin habe ich das Beispiel durch das obige ersetzt.</fn>. Die einzige
+                Singularität der Kurve ist dann der Nullpunkt, denn wegen
+                <m>\frac{\partial F}{\partial x} = \frac{\partial H}{\partial x}</m>,
+                <m>\frac{\partial F}{\partial y} = r y^{r-1} + \frac{\partial H}{\partial y}</m> ist
+                <m>H = -rF + y\frac{\partial F}{\partial y} + x\frac{\partial F}{\partial x}</m> und
+                damit <m>y^r \equiv 0 \; (\mathfrak{M})</m>; also ist für eine Singularität
+                <m>y = 0</m>, und damit <m>x = 0</m>.
+            </p>
+
+            <p>
+                Wir setzen nun
+            </p>
+
+            <p>
+                1. <m>H = x^{r+1} - y^{r+1}</m>, also <m>F = y^r + x^{r+1} - y^{r+1}</m>, was den
+                Bedingungen genügt. Dann ist <m>y^{r-1} \equiv 0</m>, <m>x^r \equiv 0</m> und alle
+                Produkte <m>x^\alpha y^\beta</m> (<m>\alpha \leqq r - 1</m>,
+                <m>\beta \leqq r - 2</m>) bilden eine Basis der Singularitätengruppe, <em>deren
+                Ordnung demnach <m>= r(r-1)</m> ist.</em>
+            </p>
+
+            <p>
+                2. <m>r = 5</m> und
+                <m>H = (x^4 - y^4)(x^2 - 2y^2) = x^6 - 2x^4y^2 - x^2y^4 + 2y^6</m>, also
+                <m>F = y^5 + x^6 - 2x^4y^2 - x^2y^4 + 2y^6</m>, was ebenfalls den Bedingungen
+                genügt. Wir behaupten wieder, daß alle Polynome durch die Potenzprodukte
+                <m>x^\alpha y^\beta</m> (<m>\alpha \leqq 4</m>, <m>\beta \leqq 3</m>) nach
+                <m>\mathfrak{M}</m> linear dargestellt werden können. In der Tat sind wegen
+                <m>\frac{\partial F}{\partial y} \equiv 5y^4 - 4x^4y - 4x^2y^3</m> die Potenz
+                <m>y^4</m> und wegen
+                <m>x\frac{\partial F}{\partial y} \equiv 5xy^4 - 4x^5y - 4x^3y^3</m>,
+                <m>y\frac{\partial F}{\partial x} \equiv 6x^5y - 8x^3y^3</m>, also
+                <m>15xy^4 - 28x^3y^3 \equiv 0</m> die Produkte <m>xy^4</m> und <m>x^5y</m> durch
+                jene Potenzprodukte darstellbar; wir sehen ferner, daß <m>x^2y^4</m> ebenfalls
+                darstellbar ist und <m>x^3y^4 \equiv 0</m> wird. Aus
+                <m>\frac{\partial F}{\partial x} \equiv 6x^5 - 8x^3y^2 - 2xy^4</m> folgt dann die
+                <!-- page 314 (PDF 320) -->
+                Darstellbarkeit von <m>x^5</m>, aus
+                <m>x\frac{\partial F}{\partial x} \equiv 6x^6 - 8x^4y^2 - 2x^2y^4</m> diejenige von
+                <m>x^6</m>. <m>x^5y^3</m> wird <m>\equiv 0</m> und <m>x^6y</m> wird wegen
+                <m>H \equiv 0</m> durch <m>x^4y^3</m> allein darstellbar. Daher wird
+                <m>x^6y^2 \equiv 0</m> und ebenso <m>x^7 \equiv 0</m>, so daß alle Produkte 8-ter
+                Dimension verschwinden.<!-- The exponents of x^5y^3 and x^6y^2 are small and worn (PDF 320, zoomed at 600 dpi); read so, both of dimension 8 as the sentence requires. -->
+                Die Behauptung ist damit bewiesen, die Ordnung also
+                <m>\leqq r(r-1) = 20</m>. <em>Sie ist aber in Wirklichkeit <m>\lt 20</m></em>,
+                weil zwischen den 20 Potenzprodukten die Relation
+                <m>5x^4y^2 + 12x^4y^3 \equiv 0</m> besteht. In der Tat ist
+                <m>6H - x\frac{\partial F}{\partial x} \equiv -4x^4y^2 - 4x^2y^4</m>, also
+                <m>x^2y^4 + x^4y^2 \equiv 0</m> und
+                <m>x^2\frac{\partial F}{\partial y} \equiv 5x^2y^4 - 4x^6y - 4x^4y^3</m>, oder
+                <m>5x^4y^2 + 4x^6y + 4x^4y^3 \equiv 0</m>. Andererseits ist
+                <m>4yH \equiv 4x^6y - 8x^4y^3 \equiv 0</m>, also durch Subtraktion
+                <m>5x^4y^2 + 12x^4y^3 \equiv 0</m>.
+            </p>
+
+            <p>
+                Setzt man nun in 1. ebenfalls <m>r = 5</m>, so erhält man
+                <m>F = y^5 + x^6 - y^6</m>, also eine Kurve, die ebenso wie in 2. im Nullpunkte eine
+                gewöhnliche 5fache Spitze hat, so daß für beide Kurven schon die erste Bildkurve
+                regulär wird. Die Vielfachheiten stimmen daher überein, die Singularitätengruppen
+                sind aber nicht isomorph.
+            </p>
+        </subsection>
+    </section>
+
+    <!-- Original: "II. Abschnitt." (PreTeXt numbers it 2) -->
+    <section xml:id="schmeidler-1921-abschnitt-2">
+        <title>Verallgemeinerung auf beliebige eingliedrige Moduln mit endlicher Singularitätengruppe</title>
+
+        <p>
+            Wir denken uns ein Polynom in <m>n</m> Variablen <m>F(x_1 \ldots x_n)</m> gegeben, so
+            daß der Modul
+            <m>\mathfrak{M} = \left(F, \frac{\partial F}{\partial x_1} \ldots \frac{\partial F}{\partial x_n}\right)</m>
+            eine <em>endliche</em> Restgruppe, das Gebilde <m>F = 0</m> also nur eine
+            <em>endliche</em> Anzahl von singulären Stellen besitzt. Wir wollen den
+            <xref ref="schmeidler-1921-theorem-hauptsatz" text="custom">Hauptsatz</xref> auf
+            diesen Fall verallgemeinern. Es wird genügen, die Rechnungen für <m>n = 3</m>
+            durchzuführen, da die weitere Verallgemeinerung auf der Hand liegen wird. Wir führen
+            der Reihe nach die verallgemeinerten Formeln auf und erläutern sie durch Text nur da,
+            wo es nötig zu sein scheint. Gegeben sind zwei Polynome <m>F(x,y,z)</m> und
+            <m>G(u,v,w)</m>.
+            <!-- Original: (1)' -->
+            <md xml:id="schmeidler-1921-eq-1p">
+                \begin{gathered} F(h, h', h'') = AG + B\frac{\partial G}{\partial u} + C\frac{\partial G}{\partial v} + D\frac{\partial G}{\partial w}, \\ G(f, f', f'') = \mathrm{A}F + \mathrm{B}\frac{\partial F}{\partial x} + \Gamma\frac{\partial F}{\partial y} + \Delta\frac{\partial F}{\partial z}, \end{gathered} \tag*{(1)'}
+            </md>
+            <!-- Original: (2)' -->
+            <md xml:id="schmeidler-1921-eq-2p">
+                \begin{gathered} \frac{\partial F}{\partial x}(h, h', h'') = A'G + B'\frac{\partial G}{\partial u} + C'\frac{\partial G}{\partial v} + D'\frac{\partial G}{\partial w}, \\ \frac{\partial G}{\partial u}(f, f', f'') = \mathrm{A}'F + \mathrm{B}'\frac{\partial F}{\partial x} + \Gamma'\frac{\partial F}{\partial y} + \Delta'\frac{\partial F}{\partial z}, \end{gathered} \tag*{(2)'}
+            </md>
+            <!-- Original: (3)' -->
+            <md xml:id="schmeidler-1921-eq-3p">
+                \text{usw.} \tag*{(3)'}
+            </md>
+            <!-- page 315 (PDF 321) -->
+            <!-- Original: (4)' -->
+            <md xml:id="schmeidler-1921-eq-4p">
+                \left\{ \begin{aligned} f(h, h', h'') \amp \equiv u, \amp\qquad h(f, f', f'') \amp \equiv x, \\ f'(h, h', h'') \amp \equiv v \quad (\mathfrak{N}), \amp h'(f, f', f'') \amp \equiv y \quad (\mathfrak{M}), \\ f''(h, h', h'') \amp \equiv w, \amp h''(f, f', f'') \amp \equiv z, \end{aligned} \right. \tag*{(4)'}
+            </md>
+            <!-- Original: (5)' -->
+            <md xml:id="schmeidler-1921-eq-5p">
+                \left\{ \begin{aligned} f \amp = x + (2), \amp\qquad h \amp = u + (2), \\ f' \amp = y + (2), \amp h' \amp = v + (2), \\ f'' \amp = z + (2), \amp h'' \amp = w + (2). \end{aligned} \right. \tag*{(5)'}
+            </md>
+            Es seien wieder die Nullpunkte zugeordnete Singularitäten der gemeinsamen
+            Vielfachheit <m>r</m>. Es liege weder auf <m>x = 0</m> noch auf <m>u = 0</m> ein vom
+            Nullpunkte verschiedener singulärer Punkt von <m>F</m> bzw. <m>G</m>.
+            <!-- Original: (6)' -->
+            <md xml:id="schmeidler-1921-eq-6p">
+                \left\{ \begin{aligned} x \amp = x_1, \\ y \amp = (c + y_1) x_1, \\ z \amp = (d + z_1) x_1, \end{aligned} \right. \tag*{(6)'}
+            </md>
+            <!-- Original: (7)' -->
+            <md xml:id="schmeidler-1921-eq-7p">
+                F(x_1, (c + y_1) x_1, (d + z_1) x_1) = x_1^r F_1(x_1, y_1, z_1), \tag*{(7)'}
+            </md>
+            <!-- Original: (8)' -->
+            <md xml:id="schmeidler-1921-eq-8p">
+                \begin{aligned} \amp \frac{\partial F}{\partial x}(x_1, (c + y_1) x_1, (d + z_1) x_1) \\ \amp \quad = r x_1^{r-1} F_1 + x_1^r \frac{\partial F_1}{\partial x_1} - x_1^{r-1} (c + y_1) \frac{\partial F_1}{\partial y_1} - x_1^{r-1} (d + z_1) \frac{\partial F_1}{\partial z_1}, \end{aligned} \tag*{(8)'}
+            </md>
+            <!-- Original: (9)' -->
+            <md xml:id="schmeidler-1921-eq-9p">
+                \begin{gathered} \frac{\partial F}{\partial y}(x_1, (c + y_1) x_1, (d + z_1) x_1) = x_1^{r-1} \frac{\partial F_1}{\partial y_1}, \\ \frac{\partial F}{\partial z}(x_1, (c + y_1) x_1, (d + z_1) x_1) = x_1^{r-1} \frac{\partial F_1}{\partial z_1}. \end{gathered} \tag*{(9)'}
+            </md>
+        </p>
+
+        <p>
+            Die Konstanten <m>c</m> und <m>d</m> sind an sich willkürlich. Da aber
+            <m>F = F^{(r)} + (r+1)</m> und
+            <md>
+                F_1(x_1, y_1, z_1) = F^{(r)}(1, c, d) + \frac{\partial F^{(r)}}{\partial y}(1, c, d) y_1 + \frac{\partial F^{(r)}}{\partial z}(1, c, d) z_1 + x_1(\ldots) + (2)
+            </md>
+            ist, so ist nur der Fall von Interesse, daß neben <m>F^{(r)}(1, c, d) = 0</m> auch
+            <m>\frac{\partial F^{(r)}}{\partial y}(1, c, d) = 0</m>,
+            <m>\frac{\partial F^{(r)}}{\partial z}(1, c, d) = 0</m> ist; d. h. der Punkt
+            <m>1, c, d</m> muß auf einem <em>Doppelstrahl</em> des Tangentialkegels
+            <m>F^{(r)} = 0</m> von <m>F</m> im Nullpunkte liegen. Gibt es keinen solchen, so führt
+            die Auflösung schon beim ersten Schritt zu einem regulären Bildpunkte; diesen Fall
+            schließen wir zunächst aus. Wenn wir nun die analogen Prozesse mit <m>G</m>
+            vornehmen, so ist dem Strahl <m>x : y : z = 1 : c : d</m> der Strahl
+            <m>u : v : w = 1 : c : d</m> eindeutig zugeordnet und ist ebenfalls ein Doppelstrahl
+            von <m>G^{(r)}</m>. Es gelten also die Formeln
+            <xref ref="schmeidler-1921-eq-6p" text="custom">(6)'</xref> bis
+            <xref ref="schmeidler-1921-eq-9p" text="custom">(9)'</xref> ganz analog auch für
+            <m>G</m>. Wir nehmen ferner ohne Beschränkung der Allgemeinheit <m>c = d = 0</m> an,
+            setzen also
+            <!-- Original: (10)' -->
+            <md xml:id="schmeidler-1921-eq-10p">
+                \left\{ \begin{aligned} u \amp = u_1, \\ v \amp = v_1 u_1, \\ w \amp = w_1 u_1, \end{aligned} \right. \tag*{(10)'}
+            </md>
+            <!-- page 316 (PDF 322) -->
+            <!-- Original: (11)' -->
+            <md xml:id="schmeidler-1921-eq-11p">
+                \left\{ \begin{aligned} f(x_1, x_1 y_1, x_1 z_1) \amp = x_1 \bar{f}(x_1, y_1, z_1) = f_1(x_1, y_1, z_1); \\ f'(x_1, x_1 y_1, x_1 z_1) \amp = x_1 \bar{f}'(x_1, y_1, z_1); \\ f''(x_1, x_1 y_1, x_1 z_1) \amp = x_1 \bar{f}''(x_1, y_1, z_1); \end{aligned} \right. \tag*{(11)'}
+            </md>
+            <!-- Original: (12)' -->
+            <md xml:id="schmeidler-1921-eq-12p">
+                \left\{ \begin{aligned} h(u_1, u_1 v_1, u_1 w_1) \amp = u_1 \bar{h}(u_1, v_1, w_1) = h_1(u_1, v_1, w_1); \\ h'(u_1, u_1 v_1, u_1 w_1) \amp = u_1 \bar{h}'(u_1, v_1, w_1); \\ h''(u_1, u_1 v_1, u_1 w_1) \amp = u_1 \bar{h}''(u_1, v_1, w_1). \end{aligned} \right. \tag*{(12)'}
+                <!-- The first comma in h(u_1, u_1 v_1, ...) of the first line has a speck above it and looks like a semicolon (PDF 322); read as a comma. -->
+            </md>
+            Wir definieren ferner <m>f'_1</m>, <m>f''_1</m> durch die Kongruenzen
+            <!-- Original: (13)' -->
+            <md xml:id="schmeidler-1921-eq-13p">
+                \left.\begin{aligned} \bar{f}' \amp \equiv f'_1 \bar{f} \\ \bar{f}'' \amp \equiv f''_1 \bar{f} \end{aligned}\right. (x_1^\kappa \mathfrak{M}_1), \qquad \mathfrak{M}_1 = \left(F_1, \frac{\partial F_1}{\partial x_1}, \frac{\partial F_1}{\partial y_1}, \frac{\partial F_1}{\partial z_1}\right). \tag*{(13)'}
+            </md>
+            Die Lösbarkeit beider Kongruenzen für jedes <m>\kappa</m> beweist man analog wie
+            oben. Ebenso sei:
+            <!-- Original: (14)' -->
+            <md xml:id="schmeidler-1921-eq-14p">
+                \left.\begin{aligned} \bar{h}' \amp \equiv h'_1 \bar{h} \\ \bar{h}'' \amp \equiv h''_1 \bar{h} \end{aligned}\right. (u_1^\kappa \mathfrak{N}_1), \qquad \mathfrak{N}_1 = \left(G_1, \frac{\partial G_1}{\partial u_1}, \frac{\partial G_1}{\partial v_1}, \frac{\partial G_1}{\partial w_1}\right). \tag*{(14)'}
+            </md>
+            Dann gilt für <m>\kappa \geqq r - 1</m><fn xml:id="schmeidler-1921-corrected-5">The original prints <m>\kappa \leqq r - 1</m>, an apparent misprint. The congruences (18)' and (19)' hold modulo <m>u_1^{\kappa - r + 1}\mathfrak{N}_1</m>, which needs <m>\kappa \geqq r - 1</m>, the condition stated for the same relations in Abschnitt I.</fn>
+            <!-- The original sets (15)'-(17)' as four lines (two for (15)') with one right brace before (𝔑₁) and another before (𝔐₁), each covering all four lines; the label (15)' stands between its two lines. Here each label has its own display, and the modulus is written on each line. -->
+            <!-- Original: (15)' -->
+            <md xml:id="schmeidler-1921-eq-15p">
+                \begin{aligned} \frac{\partial F_1}{\partial y_1}(h_1, h'_1, h''_1) \amp \equiv 0 \quad (\mathfrak{N}_1), \amp\qquad \frac{\partial G_1}{\partial v_1}(f_1, f'_1, f''_1) \amp \equiv 0 \quad (\mathfrak{M}_1), \\ \frac{\partial F_1}{\partial z_1}(h_1, h'_1, h''_1) \amp \equiv 0 \quad (\mathfrak{N}_1), \amp \frac{\partial G_1}{\partial w_1}(f_1, f'_1, f''_1) \amp \equiv 0 \quad (\mathfrak{M}_1), \end{aligned} \tag*{(15)'}
+            </md>
+            <!-- Original: (16)' -->
+            <md xml:id="schmeidler-1921-eq-16p">
+                u_1 F_1(h_1, h'_1, h''_1) \equiv 0 \quad (\mathfrak{N}_1), \qquad x_1 G_1(f_1, f'_1, f''_1) \equiv 0 \quad (\mathfrak{M}_1), \tag*{(16)'}
+            </md>
+            <!-- Original: (17)' -->
+            <md xml:id="schmeidler-1921-eq-17p">
+                u_1^2 \frac{\partial F_1}{\partial x_1}(h_1, h'_1, h''_1) \equiv 0 \quad (\mathfrak{N}_1), \qquad x_1^2 \frac{\partial G_1}{\partial u_1}(f_1, f'_1, f''_1) \equiv 0 \quad (\mathfrak{M}_1). \tag*{(17)'}
+            </md>
+            Ausführlicher geschrieben findet man:<fn xml:id="schmeidler-1921-corrected-6">The original prints <m>\bar{h}^{r-1}</m>, an apparent misprint. Every term of (18)' is multiplied by <m>\bar{\bar{h}}^{r-1}</m>, as the other terms of the display and the corresponding term of <xref ref="schmeidler-1921-eq-18"/> show.</fn>
+            <!-- Original: (18)' -->
+            <md xml:id="schmeidler-1921-eq-18p">
+                \left\{ \begin{aligned} \frac{\partial F_1}{\partial y_1}(h_1, h'_1, h''_1) \equiv{} \amp (A''_* u_1 + r B''_*) \bar{\bar{h}}^{r-1} G_1 + u_1 B''_* \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial u_1} \\ \amp + (C''_* - v_1 B''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial v_1} + (D''_* - w_1 B''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial w_1} \quad (u_1^{\kappa - r + 1} \mathfrak{N}_1), \\ \frac{\partial F_1}{\partial z_1}(h_1, h'_1, h''_1) \equiv{} \amp (A'''_* u_1 + r B'''_*) \bar{\bar{h}}^{r-1} G_1 + u_1 B'''_* \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial u_1} \\ \amp + (C'''_* - v_1 B'''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial v_1} + (D'''_* - w_1 B'''_*) \bar{\bar{h}}^{r-1} \frac{\partial G_1}{\partial w_1} \quad (u_1^{\kappa - r + 1} \mathfrak{N}_1); \end{aligned} \right. \tag*{(18)'}            </md>
+            <!-- Original: (19)' -->
+            <md xml:id="schmeidler-1921-eq-19p">
+                \begin{aligned} u_1 F_1(h_1, h'_1, h''_1) \equiv{} \amp (A_* u_1 + r B_*) \bar{\bar{h}}^r G_1 + u_1 B_* \bar{\bar{h}}^r \frac{\partial G_1}{\partial u_1} \\ \amp + (C_* - v_1 B_*) \bar{\bar{h}}^r \frac{\partial G_1}{\partial v_1} + (D_* - w_1 B_*) \bar{\bar{h}}^r \frac{\partial G_1}{\partial w_1} \quad (u_1^{\kappa - r + 1} \mathfrak{N}_1). \end{aligned} \tag*{(19)'}
+            </md>
+            Hierbei bedeutet <m>A_*</m> usw. das Polynom <m>A(u_1, v_1 u_1, w_1 u_1)</m> usw.,
+            <m>\bar{\bar{h}}</m> eine Lösung von
+            <m>\bar{h} \bar{\bar{h}} \equiv 1 \; (u_1^\kappa \mathfrak{N}_1)</m>. Ferner gilt:
+            <!-- page 317 (PDF 323) -->
+            <!-- Original: (20)' -->
+            <md xml:id="schmeidler-1921-eq-20p">
+                \left\{ \begin{aligned} u_1^2 \frac{\partial F_1}{\partial x_1}(h_1, h'_1, h''_1) \equiv{} \amp [(A'_* u_1 + r B'_*) u_1 + (A''_* u_1 + r B''_*) h'_1 u_1 \\ \amp + (A'''_* u_1 + r B'''_*) h''_1 u_1 - (A_* u_1 + r B_*) r \bar{\bar{h}}] \bar{\bar{h}}^r G_1 \\ \amp + [u_1 B'_* + h'_1 u_1 B''_* + h''_1 u_1 B'''_* - r \bar{\bar{h}} B_*] u_1 \bar{\bar{h}}^r \frac{\partial G_1}{\partial u_1} \\ \amp + [(C'_* - v_1 B'_*) u_1 + (C''_* - v_1 B''_*) h'_1 u_1 \\ \amp + (C'''_* - v_1 B'''_*) h''_1 u_1 - (C_* - v_1 B_*) r \bar{\bar{h}}] \bar{\bar{h}}^r \frac{\partial G_1}{\partial v_1} \\ \amp + [(D'_* - w_1 B'_*) u_1 + (D''_* - w_1 B''_*) h'_1 u_1 \\ \amp + (D'''_* - w_1 B'''_*) h''_1 u_1 - (D_* - w_1 B_*) r \bar{\bar{h}}] \bar{\bar{h}}^r \frac{\partial G_1}{\partial w_1} \\ \amp \qquad (u_1^{\kappa - r + 2} \mathfrak{N}_1); \end{aligned} \right. \tag*{(20)'}
+                <!-- The exponent of u_1 at the left and the 2 in the modulus are small figures read as 2, as in (20) (PDF 323). -->
+            </md>
+            <!-- The original sets (21)' on the first of three lines and (22)' against the second and third, with the moduli (𝔑₁) and (𝔐₁) once, on the middle line; here (21)' and (22)' are separate displays and the modulus is written on each line. -->
+            <!-- Original: (21)' -->
+            <md xml:id="schmeidler-1921-eq-21p">
+                f_1(h_1, h'_1, h''_1) \equiv u_1 \quad (\mathfrak{N}_1), \qquad h_1(f_1, f'_1, f''_1) \equiv x_1 \quad (\mathfrak{M}_1), \tag*{(21)'}
+            </md>
+            <!-- Original: (22)' -->
+            <md xml:id="schmeidler-1921-eq-22p">
+                \begin{aligned} f'_1(h_1, h'_1, h''_1) \amp \equiv v_1 \quad (\mathfrak{N}_1), \amp\qquad h'_1(f_1, f'_1, f''_1) \amp \equiv y_1 \quad (\mathfrak{M}_1), \\ f''_1(h_1, h'_1, h''_1) \amp \equiv w_1 \quad (\mathfrak{N}_1), \amp h''_1(f_1, f'_1, f''_1) \amp \equiv z_1 \quad (\mathfrak{M}_1). \end{aligned} \tag*{(22)'}
+            </md>
+        </p>
+
+        <p>
+            In den letzten Gleichungen
+            <xref ref="schmeidler-1921-eq-21p" text="custom">(21)'</xref> und
+            <xref ref="schmeidler-1921-eq-22p" text="custom">(22)'</xref> werden die Koeffizienten
+            von <m>\frac{\partial F_1}{\partial x_1}, \ldots, \frac{\partial G_1}{\partial w_1}</m>
+            sämtlich vom Untergrad <m>\geqq \mu</m>, wenn <m>\kappa \geqq r + \mu</m> ist und in
+            <xref ref="schmeidler-1921-eq-4p" text="custom">(4)'</xref> die entsprechenden
+            Polynome vom Untergrad <m>\geqq \mu</m> sind.
+        </p>
+
+        <p>
+            Für den Beweis der Isomorphie brauchen wir jetzt den Nachweis, daß das
+            Auflösungsverfahren nach einer endlichen Anzahl von Schritten abbricht; es wird sogar
+            eine Zahl <m>\mu</m> geben, so daß für <em>jeden</em> der i. a. kontinuierlich vielen
+            Doppelstrahlen das Auflösungsverfahren nach spätestens <m>\mu - 1</m> Schritten
+            abbricht. Diesen Nachweis verschieben wir auf später. Hat <m>\mu</m> für <m>G</m>
+            dieselbe Bedeutung, <em>so setzen wir <m>\kappa \geqq r + \mu</m> und machen jetzt
+            die Annahme, daß <m>B, C, D, \mathrm{B}, \Gamma, \Delta</m> sowie die entsprechenden
+            Polynome in <xref ref="schmeidler-1921-eq-4p" text="custom">(4)'</xref> sämtlich
+            vom Untergrade <m>\geqq \mu \geqq 2</m> seien.</em> Wir werden dann für die
+            Konstanten <m>a_0, b'_0, b''_0, b'''_0, c'_0, c''_0, c'''_0, d'_0, d''_0, d'''_0</m>
+            von <m>A \ldots D'''</m> die Beziehungen <m>a_0 = b'_0 = c''_0 = d'''_0</m>,
+            <m>b''_0 = b'''_0 = c'_0 = c'''_0 = d'_0 = d''_0 = 0</m> beweisen, und analoge
+            Gleichungen für die Konstanten von <m>\mathrm{A}, \ldots, \Delta'''</m><!-- The A here is printed italic, like the Latin A (PDF 323, zoomed at 600 dpi); with Δ''' it stands for the Greek series, so it is written \mathrm{A}, as in (1)'. -->.
+            Dann zeigt <xref ref="schmeidler-1921-eq-19p" text="custom">(19)'</xref>, daß
+            rechts und links der Faktor <m>u_1</m>, und
+            <xref ref="schmeidler-1921-eq-20p" text="custom">(20)'</xref>, daß rechts und links
+            der Faktor <m>u_1^2</m> fortgelassen werden kann. <em>Damit ist die Isomorphie der
+            Singularitätengruppen von <m>F_1</m> und <m>G_1</m> unter unseren Annahmen
+            bewiesen.</em>
+        </p>
+
+        <p>
+            <em>Diese Annahmen sind erfüllt für den Fall, daß die Restgruppen von <m>F</m> und
+            <m>G</m> isomorph sind.</em>
+        </p>
+
+        <p>
+            Zum Beweise der Behauptungen über die Konstanten differentiieren wir
+            <xref ref="schmeidler-1921-eq-1p" text="custom">(1)</xref><!-- Printed "(1)" without the prime; it refers to (1)' of this Abschnitt. -->
+            und finden bis auf Glieder <m>(\mu - 1)</m>-ter und höherer Dimension.
+            <!-- page 318 (PDF 324) -->
+            <md>
+                <mrow>\frac{\partial F}{\partial x}(h, h', h'') \begin{vmatrix} h_u \amp h'_u \amp h''_u \\ h_v \amp h'_v \amp h''_v \\ h_w \amp h'_w \amp h''_w \end{vmatrix} \amp \equiv A \begin{vmatrix} h'_v \amp h''_v \\ h'_w \amp h''_w \end{vmatrix} G_u + A \begin{vmatrix} h'_w \amp h''_w \\ h'_u \amp h''_u \end{vmatrix} G_v + A \begin{vmatrix} h'_u \amp h''_u \\ h'_v \amp h''_v \end{vmatrix} G_w</mrow>
+                <mrow>\frac{\partial F}{\partial y}(h, h', h'') \begin{vmatrix} h_u \amp h'_u \amp h''_u \\ h_v \amp h'_v \amp h''_v \\ h_w \amp h'_w \amp h''_w \end{vmatrix} \amp \equiv A \begin{vmatrix} h''_v \amp h_v \\ h''_w \amp h_w \end{vmatrix} G_u + A \begin{vmatrix} h''_w \amp h_w \\ h''_u \amp h_u \end{vmatrix} G_v + A \begin{vmatrix} h''_u \amp h_u \\ h''_v \amp h_v \end{vmatrix} G_w \quad (G, (\mu - 1))</mrow>
+                <mrow>\frac{\partial F}{\partial z}(h, h', h'') \begin{vmatrix} h_u \amp h'_u \amp h''_u \\ h_v \amp h'_v \amp h''_v \\ h_w \amp h'_w \amp h''_w \end{vmatrix} \amp \equiv A \begin{vmatrix} h_v \amp h'_v \\ h_w \amp h'_w \end{vmatrix} G_u + A \begin{vmatrix} h_w \amp h'_w \\ h_u \amp h'_u \end{vmatrix} G_v + A \begin{vmatrix} h_u \amp h'_u \\ h_v \amp h'_v \end{vmatrix} G_w</mrow>
+            </md>
+            Aus <xref ref="schmeidler-1921-eq-4p" text="custom">(4)'</xref> folgt die Existenz
+            eines Polynoms <m>R</m>, so daß<fn xml:id="schmeidler-1921-corrected-7">The original prints <m>h_v \; h_v \; h''_v</m>, an apparent misprint. The determinant is the functional determinant of <m>h, h', h''</m>, written in full in the three preceding congruences, whose middle column is <m>h'_u, h'_v, h'_w</m>.</fn>
+            <md>
+                R \begin{vmatrix} h_u \amp h'_u \amp h''_u \\ h_v \amp h'_v \amp h''_v \\ h_w \amp h'_w \amp h''_w \end{vmatrix} \equiv 1 \quad (\mathfrak{N}, (\mu - 1))            </md>
+            ist, woraus sich die Konstante von <m>R</m> zu 1 bestimmt. Dann sieht man ebenso wie
+            früher ein, daß man die obigen Gleichungen in der Form
+            <xref ref="schmeidler-1921-eq-2p" text="custom">(2)'</xref>,
+            <xref ref="schmeidler-1921-eq-3p" text="custom">(3)'</xref> schreiben kann, und daß
+            dabei die Bedingungen für die Konstanten <m>a_0 \ldots</m> sämtlich erfüllt sind.
+        </p>
+
+        <p>
+            Analog wie oben zeigt man ferner, daß für <m>F_1</m> und <m>G_1</m> genau dieselben
+            Bedingungen erfüllt sind wie für <m>F</m> und <m>G</m>, und daher der
+            Isomorphiebeweis auch auf die zweite Stufe fortgesetzt werden kann usw. Wegen der
+            Endlichkeit jeder einzelnen Kette gibt es stets ein <m>\mu</m>, das den Beweis bis zur
+            letzten Stufe durchzuführen gestattet.
+        </p>
+
+        <p>
+            Die Überlegungen des
+            <xref ref="schmeidler-1921-paragraph-3" text="custom">§ 3</xref> übertragen sich
+            ohne weiteres auf den vorliegenden Fall, da die Darstellung des Singularitätenmoduls
+            als kleinstes gemeinsames Vielfaches von teilerfremden Primärteilern unabhängig von
+            der Variablenzahl gilt. Der Charakter eines vom Nullpunkte verschiedenen singulären
+            Punktes wird also bei der Auflösung des Nullpunktes nicht modifiziert. Dies liefert
+            ferner auch für die oben ausgeschlossenen Fälle, in denen der Bildpunkt
+            <em>regulär</em> ist, die Isomorphie, so daß diese jetzt unter allen Umständen
+            nachgewiesen ist.
+        </p>
+
+        <p>
+            Wir kommen nun noch zu dem Nachweis, daß das Verfahren nach einer beschränkten
+            Anzahl von Schritten abbricht<!-- Original: footnote 5 --><fn xml:id="schmeidler-1921-fn-5">Das
+            Folgende schließt an die Darstellung für zwei Variable bei Weierstraß,
+            <pubtitle>Werke</pubtitle> 4, Kap. 1, an.</fn>.
+        </p>
+
+        <p>
+            Um dies zu zeigen, betrachten wir ein Polynom <m>S</m> etwa in <m>x</m> allein, das
+            für alle singulären Punkte verschwindet und zwar je in solcher Vielfachheit, daß es
+            zum Modul <m>\mathfrak{M} = (F, F_x, F_y, F_z)</m> gehört. Es genügt
+            <!-- page 319 (PDF 325) -->
+            dazu gewiß, wenn die betreffende Vielfachheit gleich der Ordnung des zugehörigen
+            einfachen Bestandteils der Singularitätengruppe ist. Insbesondere sei
+            <m>S = x^\lambda S_0</m>, wobei <m>S_0(0) \neq 0</m> ist. <em>Dann wollen wir zeigen,
+            daß die Anzahl der Schritte, die bis zur völligen Auflösung, also bis zu regulären
+            Bildpunkten führen, stets <m>\leqq \lambda(r - 1)</m> ist.</em>
+        </p>
+
+        <p>
+            Zu diesem Zwecke beachten wir folgendes: Wenn gezeigt werden kann, daß die
+            Untergrade <m>r, r_1, \ldots</m> stets nach höchstens <m>\lambda</m> Schritten um
+            mindestens 1 abgenommen haben müssen, so ist die Behauptung bewiesen. Die
+            aufeinanderfolgenden Substitutionen sind alle von der Gestalt
+            <xref ref="schmeidler-1921-eq-6p" text="custom">(6)'</xref> bzw. lineare
+            Kombinationen davon. Liegt nun eine Folge von solchen Substitutionen vor, so können
+            wir die Bezeichnungsweise so wählen, daß die erste Substitution
+            <md>
+                \begin{aligned} x \amp = (g + \ldots) x_1 \\ y \amp = (h + \ldots) x_1 \\ z \amp = (k + \ldots) x_1 \end{aligned}
+            </md>
+            wird, wo die Konstanten <m>g, h, k \neq 0</m> sind. Ebenso kann erreicht werden, daß
+            in allen folgenden Substitutionen
+            <md>
+                <mrow>x_1 = (g_1 + \ldots) x_2, \quad x_2 = (g_2 + \ldots) x_3, \ldots, \quad x_{\rho-1} = (g_{\rho-1} + \ldots) x_\rho</mrow>
+                <mrow>\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot</mrow>
+            </md>
+            <m>g_1, g_2, \ldots, g_{\rho-1} \neq 0</m> ist. Dann wird
+            <md>
+                \begin{aligned} x \amp = (g g_1 \ldots g_{\rho-1} + \ldots) x_\rho, \\ y \amp = (h g_1 \ldots g_{\rho-1} + \ldots) x_\rho, \\ z \amp = (k g_1 \ldots g_{\rho-1} + \ldots) x_\rho, \end{aligned}
+            </md>
+            so daß wir durch Einsetzen in <m>S(x)</m> finden
+            <md>
+                S(x) = x_\rho^\lambda S_\rho(x_\rho, y_\rho, z_\rho).
+            </md>
+            Andererseits ist <m>S = PF + QF_x + TF_y + UF_z</m>; aus dieser Darstellung folgt mit
+            Hilfe von <xref ref="schmeidler-1921-eq-7p" text="custom">(7)'</xref>,
+            <xref ref="schmeidler-1921-eq-8p" text="custom">(8)'</xref>,
+            <xref ref="schmeidler-1921-eq-9p" text="custom">(9)'</xref>, wenn bei allen
+            <m>\rho</m> Schritten der Untergrad <m>r</m> erhalten bleibt, daß <m>S</m> durch
+            <m>x_1^{r-1}</m>, durch <m>x_2^{2(r-1)} \ldots</m> durch
+            <m>x_\rho^{\rho(r-1)}</m> teilbar ist. Also ist <m>\rho(r - 1) \leqq \lambda</m> d. h.
+            a fortiori <m>\rho \leqq \lambda</m>. <mdash/> Es ist klar, daß dieser Beweis sich
+            unverändert auf den Fall von <m>n</m> Variablen überträgt.
+        </p>
+
+        <p>
+            Überblicken wir nun noch einmal die Beweise dieses Abschnitts, so tritt deutlich
+            hervor, daß in allen die Anzahl 3 der Variablen unwesentlich ist und durch <m>n</m>
+            ersetzt werden kann. Eine Variable ist davon bei den Beweisen durchgängig
+            ausgezeichnet, die andern sind gleichberechtigt. Wir erhalten folgendes allgemeine
+            Resultat:
+        </p>
+
+        <!-- Original: unheaded statement set in italic (PDF 325-326), the generalization of the Hauptsatz -->
+        <theorem xml:id="schmeidler-1921-theorem-allgemein">
+            <statement>
+                <p>
+                    Die Auflösung eines singulären Punktes <m>P</m> einer
+                    <m>(n-1)</m>-dimensionalen algebraischen Fläche <m>F = 0</m> mit endlich vielen
+                    Singularitäten im <m>n</m>-dimensionalen Raum mit Hilfe gewisser quadratischer
+                    Cremonatransformationen
+                    <!-- page 320 (PDF 326) -->
+                    führt bei jedem der i. a. unendlich vielen möglichen Arten des Verfahrens auf
+                    eine beschränkte Anzahl von Bildflächen <m>F_1 = 0</m>,
+                    <m>F_2 = 0, \ldots</m>, deren Singularitätengruppen
+                    <m>\mathfrak{A}_1, \mathfrak{A}_2, \ldots</m> der Restgruppe von <m>F</m> in dem
+                    Sinne zugeordnet werden können, daß für eine Fläche <m>G = 0</m> mit
+                    isomorpher Restgruppe das analoge Verfahren auf Bildflächen <m>G_1 = 0</m>,
+                    <m>G_2 = 0, \ldots</m> führt, die respektive Singularitätengruppen
+                    <m>\mathfrak{B}_1, \mathfrak{B}_2, \ldots</m> besitzen, von denen
+                    <m>\mathfrak{A}_i</m> zu <m>\mathfrak{B}_i</m> isomorph ist. Dabei bleiben ferner
+                    die Bestandteile der Singularitätengruppen, die den anderweitigen
+                    Singularitäten von <m>F = 0</m> bzw. <m>G = 0</m> entsprechen, bei allen
+                    Abbildungen isomorph erhalten, so daß dem Punkte <m>P</m> selbst neben der
+                    zugehörigen einfachen Untergruppe der Singularitätengruppe <m>\mathfrak{A}</m>
+                    von <m>F</m> alle Ketten der einfachen Untergruppen von
+                    <m>\mathfrak{A}_1, \mathfrak{A}_2, \ldots</m> als Charakteristikum<!-- The k of "Charakteristikum" is broken in the print (PDF 326). -->
+                    der Singularität zugeordnet werden können. Diese Charakterisierung ist dann
+                    invariant gegenüber umkehrbar ganz rationalen Transformationen von
+                    <m>F = 0</m>.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Speziell sind natürlich auch hier wieder die Untergrade der Bildflächen Invarianten
+            gegenüber solchen Transformationen.
+        </p>
+
+        <!-- Place and date as printed, at the foot of the article: "Kiel, den 15. Januar 1921." (letter-spaced "Kiel") -->
+        <p>
+            Kiel, den 15. Januar 1921.
+        </p>
+
+        <!-- Date line as printed, centred: "(Eingegangen am 27. 1. 1921.)" -->
+        <p>
+            (Eingegangen am 27. 1. 1921.)
+        </p>
+    </section>
 </chapter>

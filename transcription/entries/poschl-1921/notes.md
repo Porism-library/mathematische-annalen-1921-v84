@@ -27,9 +27,8 @@ run-in head).
 
 ## Looks wrong in the original (kept as printed)
 
-- PDF 154, § 4 b): "p = q + 0". At 600 dpi the middle sign is a plain plus, the same as the
-  other plus signs on the line. The sense (Fall II, a double root that is not zero) calls
-  for "p = q ≠ 0". Kept, with an `As printed` comment.
+- PDF 154, § 4 b): settled on 2026-12-29: the middle sign is ≠ in its old upright form, with two
+  bars where the plus signs on the line have one. The entry has p = q ≠ 0, as printed.
 
 ## Judgments for the reviewer
 
