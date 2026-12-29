@@ -1,8 +1,419 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="poschl-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Ebene Bipotentiale, die nur von einer Veränderlichen abhängen</title>
+    <!-- Title as printed, without its final period. The mark after "Bipotentiale" is a full stop at 300 dpi (no tail); a comma is meant, but slips of punctuation stay as printed. -->
+    <title>Ebene Bipotentiale. die nur von einer Veränderlichen abhängen</title>
+    <!-- Byline as printed: "Von Theodor Pöschl in Prag." -->
     <author>Theodor Pöschl</author>
-    <p>
-        Not yet transcribed (printed pages 143-148).
-    </p>
+
+    <!-- page 143 (PDF 149) -->
+    <!-- Original: 1. Kennzeichnung des Problems. -->
+    <section xml:id="poschl-1921-section-1">
+        <title>Kennzeichnung des Problems</title>
+
+        <p>
+            Im folgenden bezeichne ich jede Lösung der biharmonischen Differentialgleichung
+            <m>\Delta\Delta U = 0</m>, wobei <m>\Delta U = U_{xx} + U_{yy}</m>, in der Ebene kurz
+            als <em>Bipotential</em> und nenne dieses <em>eigentlich</em>, wenn es nicht zugleich auch
+            der Potentialgleichung <m>\Delta U = 0</m> genügt, also nicht zugleich Potential ist.
+            Wenn man diese Bipotentialgleichung <m>\Delta\Delta U = 0</m> auf ebene Polarkoordinaten
+            transformiert, so sind, wie seit langem bekannt ist, <m>r^2</m> und <m>r^2 \log r</m> bzw.
+            <m>\cos 2\varphi</m> und <m>\sin 2\varphi</m> zwei solche Lösungen dieser Gleichung, und zwar
+            <em>eigentliche</em> Bipotentiale, die nur von je einer dieser Veränderlichen abhängen.
+            Ebenso habe ich kürzlich<!-- Original: footnote 1 --><fn xml:id="poschl-1921-fn-1"><pubtitle>Math. Zeitschrift</pubtitle> 11 (1921).<!-- The volume number 11 is bold in the original. --></fn>
+            gelegentlich des Problems der Spannungsverteilung in einer dünnen Scheibe, die ein elliptisches Loch besitzt
+            und von Kräften in ihrer Ebene gezogen wird, bemerkt, daß auch im
+            Falle der elliptischen Koordinaten <m>\xi</m> und <m>\eta</m> solche nur von je einer dieser
+            Veränderlichen abhängige Bipotentiale existieren, und zwar sind diese
+            <m>\poschlSin 2\xi</m> und <m>\sin 2\eta</m>. Die den Cartesischen Koordinaten entsprechenden
+            eigentlichen Bipotentiale lauten bekanntlich <m>x^2</m>, <m>x^3</m> bzw. <m>y^2</m>, <m>y^3</m>.
+        </p>
+
+        <p>
+            Es erhebt sich nun naturgemäß die auch für die Anwendungen nicht
+            unwichtige Frage, alle Potentialfunktionen <m>\xi = \xi(x, y)</m>, <m>\eta = \eta(x, y)</m> von
+            <m>x</m> und <m>y</m> anzugeben, für welche solche eigentliche, nur von einer Veränderlichen
+            abhängige Bipotentiale existieren, oder etwas anders ausgedrückt,
+            es sind alle eigentlichen Bipotentiale zu bestimmen, die von einem Potential abhängen.
+        </p>
+
+        <p>
+            Eine verwandte Problemstellung für räumliche (dreidimensionale)
+            Potentiale hat T. Levi-Civita<!-- Original: footnote 2 --><fn xml:id="poschl-1921-fn-2">Tipi di potenziali che si possono far dipendere da due sole coordinate, <pubtitle>Memorie di Torino</pubtitle> (2) 49 (1899).<!-- The volume number 49 is bold in the original. --></fn>
+            behandelt, indem er die der Gleichung
+            <!-- page 144 (PDF 150) -->
+            <m>\Delta U = U_{xx} + U_{yy} + U_{zz} = 0</m> genügenden Lösungstypen bestimmte, die
+            nur von zwei Veränderlichen abhängig gemacht werden können.
+        </p>
+    </section>
+
+    <!-- Original: 2. Ansatz und Integration. -->
+    <section xml:id="poschl-1921-section-2">
+        <title>Ansatz und Integration</title>
+
+        <p>
+            Es sei <m>z = x + iy</m>, <m>\zeta = \xi + i\eta</m> und <m>z = f(\zeta)</m>. Führt man in dem
+            Ausdruck <m>\Delta U = U_{xx} + U_{yy}</m> für <m>x</m> und <m>y</m> die neuen Veränderlichen <m>\xi</m>
+            und <m>\eta</m> auf Grund der eben angeschriebenen Abhängigkeit ein, so folgt
+            <!-- Original: (1) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-1" number="yes">\Delta U = \lambda \cdot \Delta^* U,</mrow>
+            </md>
+            wobei bekanntlich
+            <!-- Original: (2) -->
+            <!-- The closing modulus bar after (ζ) is faint in the scan. -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-2" number="yes">\lambda \equiv \lambda(\xi, \eta) = \frac{1}{|f'(\zeta)|^2}</mrow>
+            </md>
+            ist und <m>\Delta^* U = U_{\xi\xi} + U_{\eta\eta}</m> gesetzt ist.
+        </p>
+
+        <p>
+            Dementsprechend geht die Bipotentialgleichung <m>\Delta\Delta U = 0</m> über in
+            <!-- Original: (3) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-3" number="yes">\Delta\Delta U = \lambda \left\{ \lambda \Delta^* \Delta^* U + 2 \left( \lambda_\xi \frac{\partial \Delta^* U}{\partial \xi} + \lambda_\eta \frac{\partial \Delta^* U}{\partial \eta} \right) + \Delta^* \lambda \cdot \Delta^* U \right\} = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Sei nun <m>U = U(\xi)</m> eine Lösung dieser Gleichung, die nur von <m>\xi</m> allein
+            abhängt, und setzen wir <m>U_{\xi\xi} = X(\xi)</m>, so genügt <m>X</m> der Gleichung
+            <!-- Original: (4) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-4" number="yes">X'' + 2 \frac{\lambda_\xi}{\lambda} X' + \frac{\lambda_{\xi\xi} + \lambda_{\eta\eta}}{\lambda} X = 0</mrow>
+            </md>
+            und diese Gleichung geht unter Berücksichtigung des Umstandes, daß
+            <m>\log \lambda</m> selbst ein Potential, also <m>\Delta \log \lambda = 0</m>, oder
+            <md>
+                <mrow>\frac{\lambda_{\xi\xi} + \lambda_{\eta\eta}}{\lambda} = \left( \frac{\lambda_\xi}{\lambda} \right)^2 + \left( \frac{\lambda_\eta}{\lambda} \right)^2</mrow>
+            </md>
+            ist und unter Einführung von <m>\log \lambda = u</m> über in
+            <!-- Original: (5) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-5" number="yes">X'' + 2 u_\xi X' + (u_\xi^2 + u_\eta^2) X = 0.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Wir können nun voraussetzen, daß <m>X</m> von <m>0</m> verschieden ist, denn
+            <m>X = 0</m> würde <m>U = A\xi + B</m>, also einem Potential entsprechen. Wenn daher
+            <!-- Original: (6) -->
+            <!-- The fraction bar does not print in the scan (worn); the fraction is clear from the layout. -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-6" number="yes">\frac{X'}{X} = -\varphi</mrow>
+            </md>
+            gesetzt wird, so folgt zunächst
+            <!-- Original: (7) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-7" number="yes">\frac{X''}{X} = \varphi^2 - \varphi'</mrow>
+            </md>
+            und Gl. <xref ref="poschl-1921-eq-5"/> wird
+            <!-- Original: (8) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-8" number="yes">\varphi' = \varphi^2 - 2\varphi u_\xi + u_\xi^2 + u_\eta^2.</mrow>
+            </md>
+        </p>
+
+        <p>
+            Aus dieser Gleichung und aus <m>\Delta u = 0</m> ist nun durch Differenzieren
+            eine von <m>u</m> unabhängige Bedingungsgleichung für <m>\varphi</m> zu gewinnen. Für die
+            Ausführung dieses Vorganges empfiehlt sich die Einführung von Minimalkoordinaten
+            <!-- page 145 (PDF 151) -->
+            an Stelle von <m>\xi</m> und <m>\eta</m>, indem wir wieder zur Variablen <m>\zeta</m>
+            zurückkehren; wir setzen hierzu<fn xml:id="poschl-1921-corrected-1">The original prints <m>\bar{w}(\bar{\xi})</m>, an apparent misprint. The second line of <xref ref="poschl-1921-eq-9"/> is the complex conjugate of the first, <m>w(\zeta)</m>, and <xref ref="poschl-1921-eq-11"/> differentiates <m>\bar{w}</m> with respect to <m>\bar{\zeta}</m>.</fn>
+            <!-- Original: (9) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-9" number="yes">\left\{ \begin{aligned} u_\xi - i u_\eta \amp = w(\zeta), \\ u_\xi + i u_\eta \amp = \bar{w}(\bar{\zeta}), \end{aligned} \right.</mrow>
+            </md>
+            damit wird <m>\varphi(\xi) = \varphi\left( \frac{\zeta + \bar{\zeta}}{2} \right)</m> und
+            <!-- Original: (10) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-10" number="yes">\varphi' = (\varphi - w)(\varphi - \bar{w}) = P \cdot \overline{P},</mrow>
+            </md>
+            wenn noch zur Abkürzung <m>\varphi - w = P</m>, <m>\varphi - \bar{w} = \overline{P}</m> eingeführt wird. Auf
+            diese Gleichung <xref ref="poschl-1921-eq-10"/> üben wir nun die Operationen
+            <m>2 \frac{\partial}{\partial \zeta}</m> und <m>2 \frac{\partial}{\partial \bar{\zeta}}</m><!-- The bar over the second ζ runs into the fraction rule in the scan; read as ζ̄. -->
+            aus und führen für die Ableitungen der Größen <m>P</m> die weiteren Bezeichnungen ein:
+            <!-- Original: (11) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-11" number="yes">\left\{ \begin{aligned} P_1 \amp = 2 \frac{\partial P}{\partial \zeta} = \varphi' - 2 w', \\ \overline{P}_1 \amp = 2 \frac{\partial \overline{P}}{\partial \bar{\zeta}} = \varphi' - 2 \bar{w}', \end{aligned} \right.</mrow>
+            </md>
+            wobei die Striche (<m>'</m>) wie bisher Ableitungen nach den vollen Argumenten
+            der betreffenden Funktionen bedeuten. Dann folgt
+            <!-- Original: (12) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-12" number="yes">\varphi'' = \varphi' P + P_1 \overline{P} = \varphi' \overline{P} + \overline{P}_1 P</mrow>
+            </md>
+            und durch nochmalige Anwendung von
+            <m>2 \frac{\partial}{\partial \zeta}</m> oder <m>2 \frac{\partial}{\partial \bar{\zeta}}</m>:<!-- Both fraction rules here are worn in the scan, and the bar over the second ζ cannot be told from the rule; read as in the same pair of operators above. -->
+            <!-- Original: (13) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-13" number="yes">\varphi''' = \varphi'^2 + \varphi'' P + \varphi'' \overline{P} + P_1 \overline{P}_1</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>\varphi''' - \varphi'^2 = \varphi'' (P + \overline{P}) + P_1 \overline{P}_1</mrow>
+            </md>
+            und daraus durch Multiplikation mit <m>\varphi' = P \overline{P}</m>:
+            <!-- Original: (14) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-14" number="yes">\varphi' \varphi''' - \varphi'^3 = \varphi' \varphi'' (P + \overline{P}) + P \overline{P} P_1 \overline{P}_1.</mrow>
+            </md>
+            Subtrahiert man hiervon die durch Multiplikation der beiden Gleichungen <xref ref="poschl-1921-eq-12"/>
+            hervorgehende Gleichung
+            <!-- Original: (15) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-15" number="yes">\varphi''^2 - \varphi' \varphi'' (P + \overline{P}) + \varphi'^3 = P \overline{P} P_1 \overline{P}_1,</mrow>
+            </md>
+            so erhält man für <m>\varphi</m> die gesuchte Gleichung
+            <md>
+                <mrow>\varphi' \varphi''' - 2 \varphi'^3 - \varphi''^2 = 0</mrow>
+            </md>
+            oder
+            <md>
+                <mrow>\frac{\varphi'''}{\varphi'} - \left( \frac{\varphi''}{\varphi'} \right)^2 = 2 \varphi'.</mrow>
+            </md>
+            Diese Gleichung gibt integriert
+            <!-- The fraction bar does not print in the scan (worn). -->
+            <md>
+                <mrow>\frac{\varphi''}{\varphi'} = 2 \varphi - a</mrow>
+            </md>
+            <!-- page 146 (PDF 152) -->
+            und nochmals integriert
+            <!-- Original: (16) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-16" number="yes">\varphi' = \varphi^2 - a \varphi + b,</mrow>
+            </md>
+            worin <m>a</m> und <m>b</m> willkürliche reelle Konstante bedeuten.
+        </p>
+
+        <p>
+            Geht man von <m>\varphi</m> mittels der ersten Gleichung <xref ref="poschl-1921-eq-6"/> wieder zu <m>X</m> über,
+            so folgt für <m>X</m> die lineare Differentialgleichung mit konstanten Koeffizienten
+            <!-- Original: (17) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-17" number="yes">X'' + a X' + b X = 0.</mrow>
+            </md>
+            Weiter ergibt sich durch Division der ersten Gleichung <xref ref="poschl-1921-eq-12"/> und <xref ref="poschl-1921-eq-10"/>
+            <md>
+                <mrow>\frac{\varphi''}{\varphi'} - P = \frac{P_1}{P}</mrow>
+            </md>
+            und durch Einsetzen von <m>P</m> und <m>P_1</m>:
+            <md>
+                <mrow>(2\varphi - a)(\varphi - w) - (\varphi - w)^2 \amp = \varphi' - 2 w'</mrow>
+                <mrow>\amp = \varphi^2 - a \varphi + b - 2 w'</mrow>
+            </md>
+            oder
+            <!-- Original: (18) -->
+            <!-- The minus sign before "aw" prints with a slightly wavy stroke (worn type). -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-18" number="yes">2 w' = w^2 - a w + b.</mrow>
+            </md>
+            Führt man eine neue Funktion <m>\omega(\zeta)</m> ein durch die Substitution
+            <!-- Original: (19) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-19" number="yes">w = -2 \frac{d \log \omega}{d \zeta},</mrow>
+            </md>
+            so folgt für <m>\omega</m> die gleichfalls lineare Gleichung
+            <!-- Original: (20) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-20" number="yes">\omega'' + \frac{a}{2} \omega' + \frac{b}{4} \omega = 0.</mrow>
+            </md>
+            Aus den Gleichungen <xref ref="poschl-1921-eq-9"/> und <xref ref="poschl-1921-eq-19"/> folgt nun, daß
+            <md>
+                <mrow>u = \mathfrak{R} \int w \, d\zeta = \mathfrak{R} \log \frac{1}{\omega^2} = \log \frac{1}{|\omega^2|},</mrow>
+            </md>
+            andererseits ist nach Gleichung <xref ref="poschl-1921-eq-2"/>
+            <md>
+                <mrow>u = \log \lambda = \log \frac{1}{|f'(\zeta)|^2},</mrow>
+            </md>
+            somit können wir setzen
+            <md>
+                <mrow>f'(\zeta) = \omega,</mrow>
+            </md>
+            also
+            <!-- Original: (21) -->
+            <md>
+                <mrow xml:id="poschl-1921-eq-21" number="yes">x + iy = f(\zeta) = \int \omega \, d\zeta + C,</mrow>
+            </md>
+            womit das vorgelegte Problem im wesentlichen gelöst ist. Es erübrigt
+            nur die möglichen besonderen Formen dieser Funktion <m>f(\zeta)</m> anzugeben.
+        </p>
+    </section>
+
+    <!-- Original: 3. Die Lösungen. -->
+    <section xml:id="poschl-1921-section-3">
+        <title>Die Lösungen</title>
+
+        <p>
+            Werden die Wurzeln der zu Gleichung <xref ref="poschl-1921-eq-20"/> gehörigen charakteristischen
+            Gleichung mit <m>p</m> und <m>q</m> bezeichnet, so sind die Wurzeln der zu Gleichung <xref ref="poschl-1921-eq-17"/>
+            gehörigen <m>2p</m> und <m>2q</m> und je nach der Beschaffenheit dieser Wurzeln, die
+            von den willkürlichen Konstanten <m>a</m> und <m>b</m> abhängen, haben wir folgende
+            drei Fälle zu unterscheiden:
+        </p>
+
+        <!-- page 147 (PDF 153) -->
+        <!-- Original: run-in "I." -->
+        <paragraphs xml:id="poschl-1921-case-I">
+            <title>I</title>
+            <p>
+                <m>p</m> und <m>q</m> sind reell und voneinander verschieden, also <m>\frac{a^2}{4} - b \gt 0</m>,
+                dann ist das vollständige Integral von <xref ref="poschl-1921-eq-20"/>
+                <!-- Original: (22) -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-22" number="yes">\omega = f'(\zeta) = A e^{p\zeta} + B e^{q\zeta}</mrow>
+                </md>
+                und wir erhalten aus <xref ref="poschl-1921-eq-21"/>
+                <!-- Original: (23) -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-23" number="yes">x + iy = f(\zeta) = \frac{A}{p} e^{p\zeta} + \frac{B}{q} e^{q\zeta},</mrow>
+                </md>
+                wenn <m>A</m> und <m>B</m> zwei neue komplexe Integrationskonstanten sind und die
+                unwesentliche additive Konstante fortgelassen wird. Die zugehörigen
+                eigentlichen Bipotentiale sind als Lösungen der Gleichung <xref ref="poschl-1921-eq-17"/> gegeben
+                durch
+                <!-- Original: (24) -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-24" number="yes">U_{\xi\xi} = X = A_1 e^{2p\xi} + B_1 e^{2q\xi},</mrow>
+                </md>
+                wobei die Konstanten <m>A_1</m> und <m>B_1</m> reell anzunehmen sind. Diese Konstanten
+                <m>A, B</m> und <m>A_1, B_1</m> sind nicht sämtlich willkürlich, es besteht vielmehr zwischen
+                ihnen, wie man durch Rückeinsetzen in die Gleichung <xref ref="poschl-1921-eq-10"/> erhält, die
+                Beziehung
+                <!-- Original: (25) -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-25" number="yes">A_1 B \bar{B} + B_1 A \bar{A} = 0 \quad \text{oder} \quad \frac{A_1}{B_1} = -\frac{A \bar{A}}{B \bar{B}}.</mrow>
+                </md>
+            </p>
+            <p>
+                Tatsächlich sind für die Lösung nur die Verhältnisse und nicht die
+                Konstanten selbst von Bedeutung.
+            </p>
+        </paragraphs>
+
+        <!-- Original: run-in "II." -->
+        <paragraphs xml:id="poschl-1921-case-II">
+            <title>II</title>
+            <p>
+                <m>p = q = -\frac{a}{4}</m>, reell, also <m>\frac{a^2}{4} - b = 0</m>. Hierfür ist das vollständige
+                Integral von Gleichung <xref ref="poschl-1921-eq-20"/>:
+                <!-- Original: (26) -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-26" number="yes">\omega = f'(\zeta) = (A + B\zeta) e^{p\zeta}</mrow>
+                </md>
+                und daraus
+                <!-- Original: (27) -->
+                <!-- The fraction rules of the two 1/p are worn in the scan. -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-27" number="yes">f(\zeta) = \frac{1}{p} \left[ A + B \left( \zeta - \frac{1}{p} \right) \right] e^{p\zeta};</mrow>
+                </md>
+                die zugehörigen Bipotentiale sind gegeben durch
+                <!-- Original: (28) -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-28" number="yes">X = U_{\xi\xi} = (A_1 + B_1 \xi) e^{2p\xi},</mrow>
+                </md>
+                wobei <m>A_1</m> und <m>B_1</m> reell sind und zwischen den Konstanten jetzt die Beziehung
+                bestehen muß
+                <!-- Original: (29) -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-29" number="yes">2 A_1 B \bar{B} - B_1 (A \bar{B} + B \bar{A}) = 0.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+
+        <!-- Original: run-in "III." -->
+        <paragraphs xml:id="poschl-1921-case-III">
+            <title>III</title>
+            <p>
+                <m>\frac{a^2}{4} - b \lt 0</m>, also <m>p</m> und <m>q</m> konjugiert komplex, also <m>q = \bar{p}</m>. In
+                diesem Falle ist <m>\omega</m> wieder von der Form <xref ref="poschl-1921-eq-22"/> und auch die Gleichungen
+                <xref ref="poschl-1921-eq-23"/> und <xref ref="poschl-1921-eq-24"/> bleiben der Form nach in Geltung. Damit jedoch die
+                Bipotentiale reell ausfallen, müssen auch <m>A_1</m> und <m>B_1</m> in <xref ref="poschl-1921-eq-24"/> zueinander
+                konjugiert sein, also <m>B_1 = \bar{A}_1</m>.
+            </p>
+            <!-- page 148 (PDF 154) -->
+            <p>
+                Wir erhalten also
+                <!-- Original: (30) -->
+                <!-- The variable in both exponents is too small in the scan to tell ζ from ξ by shape; read as ζ, the form (22) the text refers to. -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-30" number="yes">\omega = A e^{p\zeta} + B e^{\bar{p}\zeta}</mrow>
+                </md>
+                und
+                <!-- Original: (31) -->
+                <!-- The variable in both exponents is too small in the scan to tell ξ from ζ by shape; read as ξ, the form (24) the text refers to. -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-31" number="yes">X = A_1 e^{2p\xi} + \bar{A}_1 e^{2\bar{p}\xi}.</mrow>
+                </md>
+                Durch Rückeinsetzen in die Gleichung <xref ref="poschl-1921-eq-10"/> ergibt sich jetzt die folgende
+                Beziehung zwischen den Konstanten
+                <!-- Original: (32) -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-32" number="yes">A_1 B \bar{A} + \bar{A}_1 A \bar{B} = 0.</mrow>
+                </md>
+                Setzt man darin
+                <md>
+                    <mrow>A_1 = A_1^* + i B_1^*,</mrow>
+                </md>
+                und
+                <md>
+                    <mrow>A = \alpha + i\beta, \qquad B = \gamma + i\delta,</mrow>
+                </md>
+                so schreibt sich die vorstehende Gleichung auch so
+                <!-- Original: (32') -->
+                <md>
+                    <mrow xml:id="poschl-1921-eq-32prime">\frac{A_1^*}{B_1^*} = \frac{\alpha\delta - \beta\gamma}{\alpha\gamma + \beta\delta}. \tag{32'}</mrow>
+                </md>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: 4. Sonderfälle. -->
+    <section xml:id="poschl-1921-section-4">
+        <title>Sonderfälle</title>
+
+        <p>
+            a) <m>p = 0</m>, <m>q = 0</m>, dann ist <m>a = 0</m>, <m>b = 0</m>, und man erhält <m>X'' = 0</m>,
+            also <m>X = U_{\xi\xi} = 6 A \xi + 2 B</m> und <m>U = A \xi^3 + B \xi^2</m>, d. i. der Fall der
+            Cartesischen Koordinaten.
+        </p>
+
+        <p>
+            b) <m>p = q \neq 0</m>, <m>X = A_1 e^{2p\xi} + B_1 \xi e^{2p\xi}</m>
+            (Fall <xref ref="poschl-1921-case-II" text="custom">II</xref>). Wird darin <m>\xi = \log r</m>
+            gesetzt, so folgen <m>r^2</m> und <m>r^2 \log r</m> als die eigentlichen Bipotentiale, die den
+            Polarkoordinaten in der Ebene entsprechen.
+        </p>
+
+        <p>
+            c) <m>p + q = 0</m>, <m>A + B = 0</m> (s. Fall <xref ref="poschl-1921-case-I" text="custom">I</xref>), dann kommt <m>A_1 + B_1 = 0</m> und
+            <md>
+                <mrow>f(\zeta) = \frac{2A}{p} \poschlCof p\zeta, \qquad X = 2 A_1 \poschlSin 2p\xi, \qquad U = \frac{A_1}{2p^2} \poschlSin 2p\xi</mrow>
+            </md>
+            und dies ist der eingangs erwähnte Fall der elliptischen Koordinaten.
+        </p>
+
+        <p>
+            In diesen drei Sonderfällen existieren gleichzeitig mit diesen von <m>\xi</m>
+            allein abhängigen, wie leicht zu erkennen, auch von der zweiten Veränderlichen
+            <m>\eta</m> allein abhängige Bipotentiale, was im allgemeinen nicht der Fall
+            zu sein braucht.
+        </p>
+
+        <!-- Date line as printed, set at the foot of the article: "(Eingegangen am 21. 3. 1921.)" -->
+        <p>
+            (Eingegangen am 21. 3. 1921.)
+        </p>
+
+        <!-- Set in small type in the original. "Zusatz bei der Korrektur." is a spaced run-in head; it stays words of the paragraph. -->
+        <p>
+            Zusatz bei der Korrektur. In seiner Arbeit über <q>Spiralförmige Bewegungen
+            zäher Flüssigkeiten</q>, <pubtitle>Jahresb. d. D. Math.-Ver.</pubtitle> 25 (1916), löste Herr
+            G. Hamel das analoge Problem für die Differentialgleichung, der die Stromfunktion
+            für stationäre ebene Strömungen genügt, und die sich nur durch die Trägheitsglieder
+            von <m>\Delta\Delta u = 0</m> unterscheidet; das dabei gewonnene Ergebnis ist als Sonderfall im obigen
+            enthalten. Ich sage Herrn Hamel für diesen Hinweis besten Dank.<!-- The volume number 25 is bold in the original. -->
+        </p>
+    </section>
 </chapter>

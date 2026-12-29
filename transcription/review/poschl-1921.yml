@@ -1,0 +1,39 @@
+entry: poschl-1921
+decisions:
+  - pdf_page: 149
+    where: "article title, after \"Bipotentiale\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the mark is a round full stop on the baseline with no tail. The sense wants a comma, but conventions.md keeps slips of punctuation as printed, with a comment. The title now has the full stop, and the comment says so."
+  - pdf_page: 151
+    where: "§ 2, display (9), second line, argument of w̄"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the barred argument has the stacked shape of ξ (the same as ξ in φ(ξ) on the next line), not the single curl of ζ in w(ζ) just above it. The transcription had silently mended it to ζ̄. It now prints \\bar{\\xi}, as on the page, and the slip is handled as misprint 1 below."
+  - pdf_page: 151
+    where: "§ 2, display (9), second line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: '\bar{w}(\bar{\xi})'
+    corrected: '\bar{w}(\bar{\zeta})'
+    prints: '$\bar{w}(\bar{\xi})$'
+    means: '$\bar{w}(\bar{\zeta})$'
+    reason: 'The second line of [[poschl-1921-eq-9]] is the complex conjugate of the first, $w(\zeta)$, and [[poschl-1921-eq-11]] differentiates $\bar{w}$ with respect to $\bar{\zeta}$.'
+    note: "the zoomed glyph is ξ with a bar. The conjugate of u_ξ − i u_η = w(ζ) is w̄(ζ̄), and ξ̄ = ξ is real, so it cannot be the argument. Only ζ̄ works."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 154
+    where: "§ 4, Sonderfall b)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["+", "\\neq"]
+    note: "The sign after q has two bars crossed by an upright stroke, the old upright form of ≠; the plus signs on the same line have one bar. The page prints p = q ≠ 0, so it has no misprint here, and the transcription's 'q + 0' was a misreading. Settled on the full-size page image, 2026-12-29."
+summary: "Checked all three findings on the scan. The title's full stop, which had been silently turned into a comma, is now as printed, with a comment. The argument in (9) prints ξ̄: the transcription now shows that, and the slip is passed on as misprint 1 (meaning ζ̄). The sign in § 4 b) was a question and is now settled: the page prints p = q ≠ 0."
