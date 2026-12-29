@@ -1,0 +1,23 @@
+entry: muhlendyck-1921
+decisions:
+  - pdf_page: 236
+    where: "display (9), the exponent of alpha_0 in the numerators of A_1, A_2, A_3"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At full zoom the numerator exponents have the same shape as the squares on alpha_0 in the denominators directly below, which must be 2 (the denominator is the square of the sum of squares). The 3-like look comes from the bold face, and it shows on the denominator squares too. The mathematics agrees: soma coordinates are homogeneous, so A_i has to be homogeneous of degree 0, and that holds only with alpha_0^2 (4 = 4). With 3 the map would not be well defined. The transcription's 2 is right. Its existing UNREADABLE comment already records the doubt and the reasoning, and I left it unchanged."
+  - pdf_page: 237
+    where: "first paragraph, \"vereinfacht wird, Wir setzen\""
+    reviewers: []
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'vereinfacht wird,'
+    corrected: 'vereinfacht wird.'
+    prints: '"wird, Wir"'
+    means: '"wird. Wir"'
+    reason: 'A new sentence begins with the capitalised "Wir".'
+    note: "At 300 dpi the page clearly prints a comma, followed by a wide space and a capitalised 'Wir' that opens a new sentence. Only a full stop fits, and nothing else changes. notes.md listed it as looking wrong. I took out the old 'As printed' comment and put CORRECTED 1 in its place."
+summary: "The one finding (the exponent of alpha_0 in (9)) is rejected: the glyph has the same shape as the denominators' squares, and homogeneity forces 2, which the transcription already has. One slip of the original, a comma for a full stop before 'Wir' on PDF 237, is put forward for correction as CORRECTED 1."

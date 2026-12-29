@@ -1,8 +1,235 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="muhlendyck-1921" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Über eine Beziehung zwischen dreidimensionalen Somenmannigfaltigkeiten und Vektorfeldern</title>
+    <!-- Byline as printed: "Von O. Mühlendyck in Daaden (Rheinland)." -->
     <author>O. Mühlendyck</author>
+
+    <!-- page 228 (PDF 234) -->
+    <!-- The original sets all mathematics, in the text and in the displays, in bold type: typography, not kept. -->
     <p>
-        Not yet transcribed (printed pages 228-231).
+        Wir schicken einige Bemerkungen voraus über die dreidimensionalen
+        Somenmannigfaltigkeiten, die Somen-<m>M_3</m>, wie wir zur Abkürzung sagen.
+    </p>
+
+    <p>
+        Als Koordinaten eines Somas werden acht homogene Größen <m>\alpha_0</m>, <m>\alpha_1</m>,
+        <m>\alpha_2</m>, <m>\alpha_3</m>, <m>\beta_0</m>, <m>\beta_1</m>, <m>\beta_2</m>, <m>\beta_3</m>
+        gewählt<!-- Original: footnote 1 --><fn xml:id="muhlendyck-1921-fn-1">Study, Grundlagen und Ziele der analytischen Kinematik, <pubtitle>Sitzungsber. der Berl. Math. Ges.</pubtitle> 12 (1913).<!-- "Math." has a broken a on the page; the last digit of the year is worn and reads as 3 (the library's text layer has 1913, Tesseract 1918). --></fn>,
+        die die Bedingungen erfüllen:
+        <!-- Original: (1).  The sign at the end of the second line is the old not-equal sign, which looks like "+" (=|= with a vertical stroke); written \neq, as in the other entries of the book. -->
+        <md xml:id="muhlendyck-1921-eq-1" number="yes">
+            \left\{\begin{array}{l}
+            \alpha_0 \beta_0 + \alpha_1 \beta_1 + \alpha_2 \beta_2 + \alpha_3 \beta_3 = 0, \\
+            \alpha_0^2 + \alpha_1^2 + \alpha_2^2 + \alpha_3^2 \neq 0.
+            \end{array}\right.
+        </md>
+    </p>
+
+    <p>
+        Es liege eine Somen-<m>M_3</m> in Parameterdarstellung vor:
+        <!-- Original: (2) -->
+        <md xml:id="muhlendyck-1921-eq-2" number="yes">
+            \left\{\begin{array}{l}
+            \alpha_i = \alpha_i(u, v, w) \\
+            \beta_i = \beta_i(u, v, w)
+            \end{array}\right. \qquad (i = 0, 1, 2, 3).
+        </md>
+        Die Parameter <m>u, v, w</m> müssen wesentlich sein in bezug auf die Verhältnisse
+        der Somenkoordinaten. Wir betrachten eine Stelle regulären Verhaltens
+        <m>(u, v, w)</m> der Somen-<m>M_3</m>, d. h. eine Stelle, an der die für die
+        Verhältnisse der Somenkoordinaten gebildeten Funktionaldeterminanten nicht
+        sämtlich verschwinden. Das zu der Stelle <m>(u, v, w)</m> gehörige Soma wird
+        in ein unendlich benachbartes Soma <m>(u + du, v + dv, w + dw)</m> durch eine
+        Schraubung übergeführt, zu der der Drehungswinkel <m>2\,d\theta</m>, die
+        Schiebungsgröße <m>2\,dH</m> und die Steigung <m>S = \frac{dH}{d\theta}</m> gehört.
+        Für die Steigung ergibt sich der Ausdruck
+        <!-- Original: (3) -->
+        <md xml:id="muhlendyck-1921-eq-3" number="yes">
+            S = \frac{Q_{11}\, du^2 + Q_{22}\, dv^2 + Q_{33}\, dw^2 + 2\, Q_{23}\, dv\, dw + 2\, Q_{31}\, dw\, du + 2\, Q_{12}\, du\, dv}{P_{11}\, du^2 + P_{22}\, dv^2 + P_{33}\, dw^2 + 2\, P_{23}\, dv\, dw + 2\, P_{31}\, dw\, du + 2\, P_{12}\, du\, dv},
+        </md>
+        <!-- page 229 (PDF 235) -->
+        wo
+        <md>
+            <mrow>P_{11} = \sum \alpha_i^2 \sum \left(\frac{\partial \alpha_i}{\partial u}\right)^2 - \left(\sum \alpha_i \frac{\partial \alpha_i}{\partial u}\right)^2,</mrow>
+            <mrow>P_{23} = \sum \alpha_i^2 \sum \frac{\partial \alpha_i}{\partial v} \frac{\partial \alpha_i}{\partial w} - \sum \alpha_i \frac{\partial \alpha_i}{\partial v} \sum \alpha_i \frac{\partial \alpha_i}{\partial w},</mrow>
+            <mrow>Q_{11} = \sum \alpha_i^2 \sum \frac{\partial \alpha_i}{\partial u} \frac{\partial \beta_i}{\partial u},</mrow>
+            <mrow>Q_{23} = \frac{1}{2} \sum \alpha_i^2 \sum \left(\frac{\partial \alpha_i}{\partial v} \frac{\partial \beta_i}{\partial w} + \frac{\partial \alpha_i}{\partial w} \frac{\partial \beta_i}{\partial v}\right),</mrow>
+            <mrow>\ldots \ldots \ldots \ldots \ldots \ldots</mrow>
+        </md>
+    </p>
+
+    <p>
+        Man erhält die durch Punkte angedeuteten Ausdrücke aus den hingeschriebenen, indem
+        man <m>1, 2, 3</m> und gleichzeitig auch <m>u, v, w</m> zyklisch vertauscht.
+    </p>
+
+    <p>
+        Der Ausdruck für <m>S</m> an der Stelle <m>(u, v, w)</m> nimmt bei veränderlichem
+        <m>du, dv, dw</m> im allgemeinen drei Extremwerte an. Diese werden die
+        Hauptsteigungen der Somen <m>M_3</m><!-- Printed without the hyphen here ("Somen M_3"), unlike elsewhere in the article. --> an der Stelle <m>(u, v, w)</m> genannt. Die
+        Summe der Hauptsteigungen werde als mittlere Steigung bezeichnet. Es ergibt sich für
+        die mittlere Steigung <m>M</m> der Somen-<m>M_3</m> an der Stelle <m>(u, v, w)</m>
+        zunächst der Wert
+        <!-- Original: (4) -->
+        <md xml:id="muhlendyck-1921-eq-4" number="yes">
+            M = \frac{\begin{vmatrix} Q_{11} \amp P_{12} \amp P_{13} \\ Q_{21} \amp P_{22} \amp P_{23} \\ Q_{31} \amp P_{32} \amp P_{33} \end{vmatrix} + \begin{vmatrix} P_{11} \amp Q_{12} \amp P_{13} \\ P_{21} \amp Q_{22} \amp P_{23} \\ P_{31} \amp Q_{32} \amp P_{33} \end{vmatrix} + \begin{vmatrix} P_{11} \amp P_{12} \amp Q_{13} \\ P_{21} \amp P_{22} \amp Q_{23} \\ P_{31} \amp P_{32} \amp Q_{33} \end{vmatrix}}{\begin{vmatrix} P_{11} \amp P_{12} \amp P_{13} \\ P_{21} \amp P_{22} \amp P_{23} \\ P_{31} \amp P_{32} \amp P_{33} \end{vmatrix}} \quad \left(\begin{array}{l} P_{kl} = P_{lk}, \\ Q_{kl} = Q_{lk}, \\ k, l = 1, 2, 3 \end{array}\right).
+        </md>
+        Hieraus erhält man durch Umformung den aus vierreihigen Determinanten bestehenden
+        Ausdruck
+        <!-- Original: (5) -->
+        <md xml:id="muhlendyck-1921-eq-5" number="yes">
+            M = \frac{\left| \beta \frac{\partial \alpha}{\partial u} \frac{\partial \alpha}{\partial v} \frac{\partial \alpha}{\partial w} \right| + \left| \alpha \frac{\partial \beta}{\partial u} \frac{\partial \alpha}{\partial v} \frac{\partial \alpha}{\partial w} \right| + \left| \alpha \frac{\partial \alpha}{\partial u} \frac{\partial \beta}{\partial v} \frac{\partial \alpha}{\partial w} \right| + \left| \alpha \frac{\partial \alpha}{\partial u} \frac{\partial \alpha}{\partial v} \frac{\partial \beta}{\partial w} \right|}{\left| \alpha \frac{\partial \alpha}{\partial u} \frac{\partial \alpha}{\partial v} \frac{\partial \alpha}{\partial w} \right|},
+        </md>
+        wo
+        <md>
+            \left| \beta \frac{\partial \alpha}{\partial u} \frac{\partial \alpha}{\partial v} \frac{\partial \alpha}{\partial w} \right| = \begin{vmatrix} \beta_0 \amp \frac{\partial \alpha_0}{\partial u} \amp \frac{\partial \alpha_0}{\partial v} \amp \frac{\partial \alpha_0}{\partial w} \\ \beta_1 \amp \frac{\partial \alpha_1}{\partial u} \amp \frac{\partial \alpha_1}{\partial v} \amp \frac{\partial \alpha_1}{\partial w} \\ \beta_2 \amp \frac{\partial \alpha_2}{\partial u} \amp \frac{\partial \alpha_2}{\partial v} \amp \frac{\partial \alpha_2}{\partial w} \\ \beta_3 \amp \frac{\partial \alpha_3}{\partial u} \amp \frac{\partial \alpha_3}{\partial v} \amp \frac{\partial \alpha_3}{\partial w} \end{vmatrix},
+        </md>
+        <md>
+            \ldots \ldots \ldots \ldots \ldots
+        </md>
+    </p>
+
+    <p>
+        Für das Folgende kommen Somen-<m>M_3</m> von der mittleren Steigung Null in Betracht.
+        Darunter verstehen wir solche Somen-<m>M_3</m>, bei denen
+        <!-- page 230 (PDF 236) -->
+        die mittlere Steigung überall <mdash/> von Ausnahmestellen abgesehen <mdash/> den
+        bestimmten Wert Null hat. Notwendig und hinreichend für eine solche Somen-<m>M_3</m>
+        sind folgende Bedingungen: Erstens darf
+        <m>\left| \alpha \frac{\partial \alpha}{\partial u} \frac{\partial \alpha}{\partial v} \frac{\partial \alpha}{\partial w} \right|</m>
+        nicht überall verschwinden, d. h. die Somen-<m>M_3</m> muß
+        aplanar<!-- Original: footnote 2 --><fn xml:id="muhlendyck-1921-fn-2">Über den Begriff <q>aplanar</q> vgl. Study, <pubtitle>Geometrie der Dynamen</pubtitle>, Leipzig 1903, S. 562.</fn>
+        sein; zweitens muß überall
+        <!-- Original: (6) -->
+        <md xml:id="muhlendyck-1921-eq-6" number="yes">
+            \left| \beta \frac{\partial \alpha}{\partial u} \frac{\partial \alpha}{\partial v} \frac{\partial \alpha}{\partial w} \right| + \left| \alpha \frac{\partial \beta}{\partial u} \frac{\partial \alpha}{\partial v} \frac{\partial \alpha}{\partial w} \right| + \left| \alpha \frac{\partial \alpha}{\partial u} \frac{\partial \beta}{\partial v} \frac{\partial \alpha}{\partial w} \right| + \left| \alpha \frac{\partial \alpha}{\partial u} \frac{\partial \alpha}{\partial v} \frac{\partial \beta}{\partial w} \right| = 0
+        </md>
+        erfüllt sein.
+    </p>
+
+    <p>
+        Nun wenden wir uns zu den Vektorfeldern. Ein Vektor <m>(A_1, A_2, A_3)</m> gehe von
+        dem Raumpunkt <m>(x, y, z)</m> aus. Der Vektor zusammen mit dem Raumpunkt werde als
+        ortsgebundener Vektor bezeichnet. Eine dreidimensionale Mannigfaltigkeit
+        ortsgebundener Vektoren, bei der auch die Mannigfaltigkeit der Punkte, von denen die
+        Vektoren ausgehen, dreidimensional ist, heißt Vektorfeld. Man pflegt ein Vektorfeld
+        analytisch darzustellen in der Form:
+        <!-- Original: (7) -->
+        <md xml:id="muhlendyck-1921-eq-7" number="yes">
+            A_i = A_i(x, y, z) \qquad (i = 1, 2, 3).
+        </md>
+        Im folgenden kommen quellenfreie Vektorfelder in Frage, die bekanntlich durch
+        <!-- Original: (8) -->
+        <md xml:id="muhlendyck-1921-eq-8" number="yes">
+            \frac{\partial A_1}{\partial x} + \frac{\partial A_2}{\partial y} + \frac{\partial A_3}{\partial z} = 0
+        </md>
+        charakterisiert sind.
+    </p>
+
+    <p>
+        Wir kommen jetzt zum Zweck der Arbeit, dem Beweis folgenden Satzes:
+    </p>
+
+    <!-- Original: the theorem is printed in italics, with no heading. -->
+    <theorem xml:id="muhlendyck-1921-theorem">
+        <statement>
+            <p>
+                Man kann die Somen so auf die ortsgebundenen Vektoren abbilden, daß den
+                dreidimensionalen Somenmannigfaltigkeiten von der mittleren Steigung Null
+                umkehrbar-eindeutig die quellenfreien Vektorfelder zugeordnet werden.
+            </p>
+        </statement>
+    </theorem>
+
+    <p>
+        Die Abbildung kann bewirkt werden durch folgende Gleichungen:
+        <!-- Original: (9) -->
+        <!-- UNREADABLE: PDF page 236, (9): the exponent of alpha_0 in the three numerators is too small and blurred at this scan's resolution to tell 2 from 3 (the library's text layer has 3 in the first two lines); 2 is written, the reading under which the map is homogeneous of degree 0 in the eight soma coordinates. A reviewer should check it. -->
+        <!-- The mark after the first line shows only a dot at the height of the second line's comma, its tail worn: read as a comma. -->
+        <md xml:id="muhlendyck-1921-eq-9" number="yes">
+            \left\{\begin{array}{ll}
+            x = \frac{\alpha_1}{\alpha_0}, \amp A_1 = \frac{\alpha_0^2 (\alpha_0 \beta_1 - \beta_0 \alpha_1)}{(\alpha_0^2 + \alpha_1^2 + \alpha_2^2 + \alpha_3^2)^2}, \\[1ex]
+            y = \frac{\alpha_2}{\alpha_0}, \amp A_2 = \frac{\alpha_0^2 (\alpha_0 \beta_2 - \beta_0 \alpha_2)}{(\alpha_0^2 + \alpha_1^2 + \alpha_2^2 + \alpha_3^2)^2}, \\[1ex]
+            z = \frac{\alpha_3}{\alpha_0}, \amp A_3 = \frac{\alpha_0^2 (\alpha_0 \beta_3 - \beta_0 \alpha_3)}{(\alpha_0^2 + \alpha_1^2 + \alpha_2^2 + \alpha_3^2)^2}.
+            \end{array}\right.
+        </md>
+    </p>
+
+    <p>
+        Man sieht, daß die Gleichungen jedem Soma, das nicht der Mannigfaltigkeit
+        <m>\alpha_0 = 0</m> angehört, einen ortsgebundenen Vektor zuordnen.
+    </p>
+
+    <p>
+        Die Gleichungen geben uns einen Fingerzeig, welche Spezialisierung
+        <!-- page 231 (PDF 237) -->
+        wir in der Darstellungsform <xref ref="muhlendyck-1921-eq-2" text="custom">(2)</xref>
+        einer Somen-<m>M_3</m> vornehmen müssen, damit unser Beweis
+        vereinfacht wird.<fn xml:id="muhlendyck-1921-corrected-1">The original prints <q>wird, Wir</q>, an apparent typo. A new sentence begins with the capitalised <q>Wir</q>.</fn> Wir setzen
+        <!-- Original: (10) -->
+        <md xml:id="muhlendyck-1921-eq-10" number="yes">
+            \left\{\begin{array}{l}
+            \alpha_0 = 1, \\
+            \beta_i = \beta_i(\alpha_1, \alpha_2, \alpha_3)
+            \end{array}\right. \qquad (i = 0, 1, 2, 3)
+        </md>
+        als Gleichungen einer Somen-<m>M_3</m> von der mittleren Steigung Null an. Das ist
+        zulässig, ohne daß der Beweis eingeschränkt wird, da die Somen-<m>M_3</m> von der
+        mittleren Steigung Null aplanar sind. Für <xref ref="muhlendyck-1921-eq-10" text="custom">(10)</xref>
+        müssen die Kriterien einer Somen-<m>M_3</m> von der mittleren Steigung Null erfüllt
+        sein. Da die Aplanarität ohne weiteres durch die Form der Gleichungen gewährleistet
+        ist, so bleibt nur die Bedingung <xref ref="muhlendyck-1921-eq-6" text="custom">(6)</xref>
+        zu erfüllen, die die einfache Gestalt annimmt:
+        <!-- Original: (11) -->
+        <md xml:id="muhlendyck-1921-eq-11" number="yes">
+            \beta_0 + \frac{\partial \beta_1}{\partial \alpha_1} + \frac{\partial \beta_2}{\partial \alpha_2} + \frac{\partial \beta_3}{\partial \alpha_3} - \alpha_1 \frac{\partial \beta_0}{\partial \alpha_1} - \alpha_2 \frac{\partial \beta_0}{\partial \alpha_2} - \alpha_3 \frac{\partial \beta_0}{\partial \alpha_3} = 0.
+        </md>
+        Der Somen-<m>M_3</m> <xref ref="muhlendyck-1921-eq-10" text="custom">(10)</xref> wird,
+        wie man aus <xref ref="muhlendyck-1921-eq-9" text="custom">(9)</xref> ersieht, ein
+        Vektorfeld zugeordnet, für das wir unter Berücksichtigung von
+        <xref ref="muhlendyck-1921-eq-11" text="custom">(11)</xref> die Beziehung erhalten:
+        <md>
+            \frac{\partial A_1}{\partial x} + \frac{\partial A_2}{\partial y} + \frac{\partial A_3}{\partial z} = \frac{\beta_0 + \frac{\partial \beta_1}{\partial \alpha_1} + \frac{\partial \beta_2}{\partial \alpha_2} + \frac{\partial \beta_3}{\partial \alpha_3} - \alpha_1 \frac{\partial \beta_0}{\partial \alpha_1} - \alpha_2 \frac{\partial \beta_0}{\partial \alpha_2} - \alpha_3 \frac{\partial \beta_0}{\partial \alpha_3}}{(1 + \alpha_1^2 + \alpha_2^2 + \alpha_3^2)^2} = 0,
+        </md>
+        d. h. das Vektorfeld ist quellenfrei. Jeder Somen-<m>M_3</m> von der mittleren
+        Steigung Null wird somit ein quellenfreies Vektorfeld zugeordnet.
+    </p>
+
+    <p>
+        Aus den Gleichungen <xref ref="muhlendyck-1921-eq-9" text="custom">(9)</xref> folgt
+        <!-- Original: (12) -->
+        <md xml:id="muhlendyck-1921-eq-12" number="yes">
+            \left\{\begin{array}{l}
+            \alpha_0 = 1, \quad \alpha_1 = x, \quad \alpha_2 = y, \quad \alpha_3 = z, \\
+            \beta_0 = -(1 + x^2 + y^2 + z^2)(x A_1 + y A_2 + z A_3), \\
+            \beta_1 = (1 + x^2 + y^2 + z^2)[(1 + y^2 + z^2) A_1 - x y A_2 - x z A_3], \\
+            \beta_2 = (1 + x^2 + y^2 + z^2)[- y x A_1 + (1 + z^2 + x^2) A_2 - y z A_3], \\
+            \beta_3 = (1 + x^2 + y^2 + z^2)[- z x A_1 - z y A_2 + (1 + x^2 + y^2) A_3].
+            \end{array}\right.
+        </md>
+    </p>
+
+    <p>
+        Hieraus erkennt man, daß auf Grund unserer Abbildung jedem ortsgebundenen Vektor, der
+        nicht von der Kugel <m>x^2 + y^2 + z^2 + 1 = 0</m> ausgeht, ein Soma entspricht.
+    </p>
+
+    <p>
+        Es liege jetzt ein quellenfreies Vektorfeld vor, dargestellt in der Form
+        <xref ref="muhlendyck-1921-eq-7" text="custom">(7)</xref>. Dann muß die Bedingung
+        <xref ref="muhlendyck-1921-eq-8" text="custom">(8)</xref> erfüllt sein. Dem Vektorfeld
+        entspricht zufolge <xref ref="muhlendyck-1921-eq-12" text="custom">(12)</xref> eine
+        Somen-<m>M_3</m> und zwar eine aplanare, dargestellt mit Hilfe der Parameter
+        <m>x, y, z</m>. Da die Somen-<m>M_3</m> außerdem die Bedingung
+        <xref ref="muhlendyck-1921-eq-6" text="custom">(6)</xref> erfüllt, was man unter
+        Beachtung von <xref ref="muhlendyck-1921-eq-8" text="custom">(8)</xref> leicht bestätigt,
+        so ist sie eine Somen-<m>M_3</m> von der mittleren Steigung Null. Die Zuordnung
+        zwischen den Somen-<m>M_3</m> von der mittleren<!-- A speck on the page between "mittleren" and "Steigung"; not a mark of the text. --> Steigung Null und den quellenfreien
+        Vektorfeldern ist also in der Tat umkehrbar-eindeutig.
+    </p>
+
+    <!-- Date line as printed, set at the foot of the article: "(Eingegangen am 19. 1. 1921.)" -->
+    <p>
+        (Eingegangen am 19. 1. 1921.)
     </p>
 </chapter>
