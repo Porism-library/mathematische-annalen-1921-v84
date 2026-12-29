@@ -1,0 +1,49 @@
+entry: polya-1921
+decisions:
+  - pdf_page: 161
+    where: "§ 4, display (13_2), the relation before {0 / 1 (mod 2)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The sign is worn on the page; the middle bar barely shows. The transcriber read it as ≡ on a 600-dpi zoom, matching (1), (18) and cases 2), 3). The mod 2 makes the sense the same either way, so this is not a question. Kept \\equiv and added a source comment saying what the page shows. ./scan zoom could not be run in this session (Bash was denied), so I checked this on the 150-dpi page only."
+  - pdf_page: 161
+    where: "§ 4, before (13_0): \"Es ist mit den unter 1 erklärten Bezeichnungen\""
+    reviewers: []
+    severity: minor
+    verdict: question
+    source: page
+    printed: 'mit den unter <xref ref="polya-1921-article-1" text="custom">1</xref>'
+    corrected: 'mit den unter <xref ref="polya-1921-article-2" text="custom">2</xref>'
+    prints: '"unter 1"'
+    means: '"unter 2"'
+    reason: 'The probabilities $P_m(x_1, x_2, \ldots, x_d)$ used in (13_0) and (13_2) are defined in section 2; section 1 defines no such notation.'
+    note: "The page clearly prints \"unter 1\". The only notation (13_0) and (13_2) use, P_m, is introduced in § 2, so 2 is the only reference that fits. The transcriber's notes.md already flagged this. I removed the old \"As printed\" comment. Left as printed: the correction changes markup, not only what is printed."
+  - pdf_page: 162
+    where: "§ 4, second display after (13_2), denominator of the p-line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    correction: 2
+    source: page
+    printed: '{1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 + \ldots}.'
+    corrected: '{1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 - \ldots}.'
+    prints: '$1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 + \ldots$'
+    means: '$1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 - \ldots$'
+    reason: 'Summing the geometric series in the $\omega_k z^k$ gives the same denominator as in the line above, which ends in a minus sign, as does [[polya-1921-equation-14-0]].'
+    note: "The page shows \"+ ...\". The denominator comes from summing 1 + S + S^2 + ... with S = ω_1 z + ω_2 z^2 + ..., so it is 1 − S, as in the first line and in (14_0). I removed the old \"As printed\" comment."
+    confirmed: a second reviewer, not shown this correction, arrived at it too
+  - pdf_page: 162
+    where: "§ 5, display lim Ω_n = ... < 1 für d = 3, 4. 5, ...."
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"3, 4. 5, ....\" with a full stop after 4. The transcription had silently made it a comma. Per conventions.md, a punctuation slip stays as printed with a comment, so the full stop is restored and a comment added."
+  - pdf_page: 163
+    where: "§ 6, display (18), after the brace 0) 2) / 1) 3)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page shows a raised full stop after \"1) 3)\". Added it after the brace."
+summary: "Four findings plus one slip I found myself. I restored the full stop after (18) and the printed \"4. 5\" in § 5. I kept ≡ in (13_2) and added a comment saying the sign is worn. Two slips go to correction: the \"+ ...\" denominator on PDF 162 and \"unter 1\" for \"unter 2\" on PDF 161. Bash was unavailable, so I could not run ./scan zoom; every decision rests on the 150-dpi page images and the transcriber's earlier high-resolution reading."
