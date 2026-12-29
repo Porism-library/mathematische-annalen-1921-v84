@@ -10,6 +10,7 @@
         <macros>
             \newcommand{\hilbbr}[2]{\genfrac{[}{]}{0pt}{}{#1}{#2}}
             \newcommand{\nedercossin}{\genfrac{}{}{0pt}{}{\cos}{\sin}}
+            \newcommand{\siegelhouse}[1]{\left\lceil #1 \right\rceil}
         </macros>
     </docinfo>
 
