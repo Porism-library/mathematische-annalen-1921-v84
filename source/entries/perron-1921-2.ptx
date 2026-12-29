@@ -1,8 +1,798 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="perron-1921-2" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The title is printed with a closing full stop, left out here. -->
     <title>Lineare Differentialgleichungen unendlich hoher Ordnung mit ganzen rationalen Koeffizienten</title>
+    <!-- Byline as printed: "Von Oskar Perron in Heidelberg." -->
     <author>Oskar Perron</author>
-    <p>
-        Not yet transcribed (printed pages 31-42).
-    </p>
+    <!-- The old not-equal sign (a plus-like sign with a stroke, "a_0 + b_{\mu 0} + 0") is written \neq throughout. -->
+
+    <!-- page 31 (PDF 37) -->
+    <!-- Original: § 1. -->
+    <section xml:id="perron-1921-2-section-aufgabe">
+        <title>Die Aufgabe und Zusammenstellung der Resultate</title>
+
+        <p>
+            Die von Herrn Hilb in zwei gleichbetitelten Arbeiten<!-- Original: footnote 1 --><fn xml:id="perron-1921-2-fn-1">Die
+            erste steht <pubtitle>Math. Annalen</pubtitle> 82 (1920), S. 1<ndash/>39;
+            <xref ref="hilb-1921" text="custom">die zweite</xref> geht der gegenwärtigen
+            Arbeit unmittelbar voran.</fn> untersuchte Differentialgleichung unendlich hoher
+            Ordnung soll im folgenden auf neue Art behandelt werden. Dabei wird die
+            Laplacesche Transformation nicht benutzt, und die bei ihrer Verwendung
+            auftretenden Ausnahmefälle werden restlos und einheitlich miterledigt. Die
+            Methode ist ganz elementar und setzt auch von der allgemeinen Theorie der
+            unendlichen Matrices nichts voraus. Auf eine dritte Art hat Herr Helge von Koch in
+            einer Arbeit, die während der Drucklegung der gegenwärtigen erschienen ist, das
+            Problem angegriffen<!-- Original: footnote 2 --><fn xml:id="perron-1921-2-fn-2">H. von
+            Koch: Sur les équations différentielles linéaires d'ordre infini.
+            <pubtitle>Arkiv för Matematik, Astronomi och Fysik</pubtitle> 16 (1921).</fn>.
+        </p>
+
+        <p>
+            Ist <m>f(x)</m> eine ganze (rationale oder transzendente) Funktion, so läßt sich in
+            wenigen Zeilen beweisen, daß der Ausdruck
+            <md>
+                \limsup_{\nu=\infty} \sqrt[\nu]{|f^{(\nu)}(x)|}
+            </md>
+            für alle <m>x</m> den gleichen Wert hat<!-- Original: footnote 3 --><fn xml:id="perron-1921-2-fn-3">Vgl.
+            die Einleitung der ersten Hilbschen Arbeit<!-- XREF: Hilb, Math. Annalen 82 (1920), S. 1-39, not in this book -->.</fn>.
+            Wir nennen ihn die <em>Stufe</em> der Funktion <m>f(x)</m>. Die Stufe kann auch
+            <m>\infty</m> sein; doch beschäftigen wir uns in dieser Arbeit nur mit Funktionen
+            endlicher Stufe.
+        </p>
+
+        <p xml:id="perron-1921-2-saetze-a-f">
+            Man erkennt sofort die Richtigkeit der folgenden Sätze:
+            <!-- Original: lettered statements A.-F., in upright type, cited later as "die Sätze D und F" -->
+            <ol marker="A.">
+                <li xml:id="perron-1921-2-satz-a">
+                    Ist <m>f(x)</m> von der Stufe <m>q</m>, so sind auch alle Ableitungen
+                    <m>f^{(\mu)}(x)</m> von der Stufe <m>q</m>.
+                </li>
+                <!-- page 32 (PDF 38) -->
+                <li xml:id="perron-1921-2-satz-b">
+                    Sind <m>f_1(x)</m>, <m>f_2(x)</m> zwei Funktionen, deren Stufen
+                    <m>\leqq q</m> sind, so ist <m>a_1 f_1(x) + a_2 f_2(x)</m> ebenfalls höchstens
+                    von der Stufe <m>q</m>.
+                </li>
+                <li xml:id="perron-1921-2-satz-c">
+                    Ist <m>f(x)</m> von der Stufe <m>q</m>, so ist <m>f(ax)</m> von der Stufe
+                    <m>|a|q</m>.
+                </li>
+                <li xml:id="perron-1921-2-satz-d">
+                    Ist <m>f_1(x)</m> von der Stufe <m>q_1</m>, <m>f_2(x)</m> von der Stufe
+                    <m>q_2</m>, so ist das Produkt <m>f_1(x) f_2(x)</m> höchstens von der Stufe
+                    <m>q_1 + q_2</m>.
+                </li>
+                <li xml:id="perron-1921-2-satz-e">
+                    Die ganzen rationalen Funktionen sind von der Stufe Null.
+                </li>
+                <li xml:id="perron-1921-2-satz-f">
+                    Die Funktion <m>e^{\sigma x}</m> ist von der Stufe <m>|\sigma|</m>.
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            Nach diesen Vorbemerkungen stellen wir im Anschluß an Herrn Hilb folgende
+            <em>Aufgabe</em><!-- Original: footnote 4 --><fn xml:id="perron-1921-2-fn-4">Um den
+            Vergleich mit der <xref ref="hilb-1921" text="custom">zweiten Hilbschen
+            Arbeit</xref> zu erleichtern, habe ich mich ihr in der Bezeichnung möglichst
+            angeschlossen. Doch schien mir eine Indexverschiebung zweckmäßig, derzufolge meine
+            <m>g_\nu(x)</m>, <m>h_\lambda(z)</m>, <m>\alpha_{\nu\lambda}</m> mit den Hilbschen
+            <m>g_{\nu+1}(x)</m>, <m>h_{\lambda+1}(z)</m>, <m>\alpha_{\nu+1,\,\lambda+1}</m>
+            identisch werden; außerdem ist meine Anzahl <m>n</m> die Hilbsche Anzahl
+            <m>n + p</m>.</fn>:
+        </p>
+
+        <p>
+            In der Differentialgleichung unendlich hoher Ordnung
+            <!-- Original: (1) -->
+            <md xml:id="perron-1921-2-equation-1" number="yes">
+                \sum_{\nu=0}^{\infty} g_\nu(x)\, y^{(\nu)} = f(x)
+            </md>
+            sei <m>f(x)</m> eine ganze Funktion höchstens von der Stufe <m>q</m>. Die
+            <m>g_\nu(x)</m> seien Polynome vom höchstens <m>p</m>-ten Grad
+            <!-- Original: (2) -->
+            <md xml:id="perron-1921-2-equation-2" number="yes">
+                g_\nu(x) = \alpha_{\nu 0} + \alpha_{\nu 1} x + \ldots + \alpha_{\nu p} x^p \qquad (\nu = 0, 1, 2, \ldots),
+            </md>
+            und zwar mindestens eines <em>genau</em> vom <m>p</m>-ten
+            Grad<!-- Original: footnote 5 --><fn xml:id="perron-1921-2-fn-5">Es ist nicht
+            ausgeschlossen, daß <m>g_\nu(x)</m> für alle hinreichend großen <m>\nu</m> identisch
+            verschwindet, so daß die Differentialgleichung
+            <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref> nur von endlicher
+            Ordnung ist. Auch für Differentialgleichungen endlicher Ordnung sind die Resultate
+            dieser Arbeit neu und nicht trivial.</fn>. Dabei seien die Koeffizienten
+            <m>\alpha_{\nu\lambda}</m> so beschaffen, daß die <m>p + 1</m> Funktionen
+            <!-- Original: (3) -->
+            <md xml:id="perron-1921-2-equation-3" number="yes">
+                h_\lambda(z) = \sum_{\nu=0}^{\infty} \alpha_{\nu\lambda} z^\nu \qquad (\lambda = 0, 1, \ldots, p)
+            </md>
+            für <m>|z| \leqq q</m> regulär sind (die Konvergenzradien also <em>größer</em> als
+            <m>q</m>). Die Funktion <m>h_p(z)</m> verschwindet, da mindestens ein
+            <m>g_\nu(x)</m> genau vom <m>p</m>-ten Grad ist, nicht identisch; die Anzahl ihrer
+            Nullstellen im Bereich <m>|z| \leqq q</m> sei <m>n</m> (mehrfache mehrfach gezählt).
+            Gesucht sind Integrale der Differentialgleichung
+            <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref>, die ganze Funktionen
+            höchstens von der Stufe <m>q</m> sind.
+        </p>
+
+        <p>
+            Zunächst mögen die Ergebnisse in zwei Sätzen formuliert werden. Der erste bezieht
+            sich auf die <em>homogene</em> Differentialgleichung, d. h. bei der
+            <m>f(x) = 0</m> ist.
+        </p>
+
+        <!-- Original: Satz 1. -->
+        <theorem xml:id="perron-1921-2-theorem-1">
+            <statement>
+                <p>
+                    Die homogene Differentialgleichung unendlich hoher Ordnung hat genau
+                    <m>n - p + s</m> linear unabhängige Integrale, deren Stufe <m>\leqq q</m>
+                    ist.
+                    <!-- page 33 (PDF 39) -->
+                    Dabei bedeutet <m>s</m> die Anzahl der linear unabhängigen im Bereich
+                    <m>|z| \leqq q</m> regulären Integrale der linearen
+                    Hilfsdifferentialgleichung <m>p</m>-ter Ordnung:
+                    <md xml:id="perron-1921-2-hilfsdifferentialgleichung">
+                        \sum_{\lambda=0}^{p} h_\lambda(z) \frac{d^\lambda \varphi(z)}{dz^\lambda} = 0.
+                    </md>
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Naturgemäß ist <m>0 \leqq s \leqq p</m>, so daß mindestens <m>n - p</m> und höchstens
+            <m>n</m> Integrale vorhanden sind. Der zweite Satz bezieht sich auf die inhomogene
+            Differentialgleichung und lautet<!-- Original: footnote 6 --><fn xml:id="perron-1921-2-fn-6">Diesen
+            Satz hatte ich bei der ursprünglichen (am 22. 3. 1921 bei der Redaktion
+            eingegangenen) Fassung meines Manuskriptes als Vermutung ausgesprochen; der Beweis
+            war mir nur mit gewissen Einschränkungen gelungen. Auch
+            <xref ref="perron-1921-2-theorem-1" text="custom">Satz 1</xref> hatte ich nur dahin
+            formuliert und bewiesen, daß mindestens <m>n - p</m> und höchstens <m>n</m> Integrale
+            vorhanden sind. Als ich bald darauf den ganzen Beweis beider Sätze fand, habe ich
+            mein Manuskript von der Redaktion zurückerbeten und entsprechend abgeändert.
+            Mittlerweile hatte ich Herrn Hilb von meinem ursprünglichen Manuskript Kenntnis
+            gegeben, und es ist ihm gelungen, durch eine Verschmelzung seiner und meiner Methode
+            gleichzeitig mit mir ans selbe Ziel zu gelangen (vgl.
+            <xref ref="hilb-1921-2" text="custom">seine dritte Mitteilung</xref>). Unsere
+            Beweise der beiden Sätze stimmen in den meisten Zwischenstationen überein: doch
+            werden die einzelnen Teilstrecken auf verschiedenen Wegen durchlaufen.
+            (25. 4. 1921.) <mdash/> Herr von Koch führt a. a. O. statt meiner
+            Hilfsdifferentialgleichung die dazu adjungierte ein. Er gelangt, soviel ich sehe,
+            ebenfalls zum <xref ref="perron-1921-2-theorem-2" text="custom">Satz 2</xref>,
+            während er an Stelle von
+            <xref ref="perron-1921-2-theorem-1" text="custom">Satz 1</xref> nur findet, daß
+            mindestens <m>n - p</m> Integrale vorhanden sind.</fn>:
+        </p>
+
+        <!-- Original: Satz 2. -->
+        <theorem xml:id="perron-1921-2-theorem-2">
+            <statement>
+                <p>
+                    Die Differentialgleichung
+                    <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref> hat dann und
+                    nur dann bei
+                    <!-- "jeder" is letter-spaced in the italic statement. -->
+                    <em>jeder</em> Wahl der Funktion <m>f(x)</m>, deren Stufe <m>\leqq q</m>
+                    ist, Integrale <m>y</m>, deren Stufe <m>\leqq q</m> ist, wenn die
+                    betreffende homogene Differentialgleichung genau <m>n - p</m> Integrale hat,
+                    d. h. nach <xref ref="perron-1921-2-theorem-1" text="custom">Satz 1</xref>,
+                    wenn die dort angegebene Hilfsdifferentialgleichung kein im ganzen Bereich
+                    <m>|z| \leqq q</m> reguläres Integral hat.
+                </p>
+                <p>
+                    Das allgemeine Integral <m>y</m> hat dann die Form
+                    <md>
+                        y = y_0 + C_1 y_1 + \ldots + C_{n-p} y_{n-p},
+                    </md>
+                    wo <m>y_0</m> ein beliebiges Partikulärintegral ist, und
+                    <m>y_1, \ldots, y_{n-p}</m> die Integrale der homogenen
+                    Differentialgleichung sind, die aber im Fall <m>n = p</m> natürlich
+                    wegfallen. <m>C_1, \ldots, C_{n-p}</m> sind willkürliche Konstanten.
+                </p>
+            </statement>
+        </theorem>
+
+        <p>
+            Der zweite Teil von
+            <xref ref="perron-1921-2-theorem-2" text="custom">Satz 2</xref> bedarf, wenn alles
+            andere bewiesen ist, natürlich keines Beweises mehr; er ist nur der Vollständigkeit
+            halber hergesetzt.
+        </p>
+
+        <p xml:id="perron-1921-2-schlussbemerkung">
+            Beim Beweis der beiden Sätze genügt es offenbar, sich auf den Fall <m>q = 1</m> zu
+            beschränken, da der allgemeine Fall, wie man sofort sieht, aus diesem hervorgeht,
+            indem man <m>x</m> durch <m>qx</m> ersetzt.
+        </p>
+    </section>
+
+    <!-- page 34 (PDF 40) -->
+    <!-- Original: § 2. -->
+    <section xml:id="perron-1921-2-section-hilfssatz">
+        <title>Ein Hilfssatz über Summengleichungen</title>
+
+        <p>
+            Die Grundlage meiner Methode ist der folgende Hilfssatz, den ich kürzlich auf ganz
+            elementare Weise bewiesen habe<!-- Original: footnote 7 --><fn xml:id="perron-1921-2-fn-7"><xref ref="perron-1921" text="custom">Über
+            Summengleichungen und Poincarésche Differenzengleichungen</xref>. Dieser Band, S. 1.
+            Der Hilfssatz ist der dortige
+            <!-- A speck stands between "Satz" and "2" on the page (PDF 40). -->
+            <xref ref="perron-1921-theorem-summengleichung" text="custom">Satz 2</xref>; sein
+            Beweis ist in den §§
+            <xref ref="perron-1921-section-allgemeine-transformation" text="custom">1</xref>,
+            <xref ref="perron-1921-section-weitere-transformation" text="custom">3</xref>,
+            <xref ref="perron-1921-section-allgemeine-loesung" text="custom">4</xref>
+            enthalten,
+            <xref ref="perron-1921-section-homogene-summengleichung" text="custom">§ 2</xref>
+            ist dafür entbehrlich.</fn>:
+        </p>
+
+        <!-- Original: Hilfssatz. (unnumbered in print) -->
+        <lemma xml:id="perron-1921-2-hilfssatz">
+            <statement>
+                <p>
+                    Die Koeffizienten der Summengleichung
+                    <md>
+                        \sum_{\nu=0}^{\infty} (a_\nu + b_{\mu\nu})\, x_{\mu+\nu} = c_\mu \qquad (\mu = 0, 1, 2, \ldots)
+                    </md>
+                    mögen die Bedingungen erfüllen:
+                    <!-- Original: (I) to (V), labels at the left margin; one brace joins (II) and (III) to "ϑ < 1". -->
+                    <md>
+                        <mrow xml:id="perron-1921-2-equation-I">a_0 + b_{\mu 0} \neq 0 \qquad (\mu = 0, 1, 2, \ldots), \tag{I}</mrow>
+                        <mrow xml:id="perron-1921-2-equation-II-III">\left. \begin{array}{l} |a_\nu| \leqq G\, \vartheta^{\nu} \\ |b_{\mu\nu}| \leqq k_\mu\, \vartheta^{\nu} \end{array} \right\} \vartheta \lt 1, \tag*{(II), (III)}</mrow>
+                        <mrow xml:id="perron-1921-2-equation-IV">\lim_{\mu=\infty} k_\mu = 0, \tag{IV}</mrow>
+                        <mrow xml:id="perron-1921-2-equation-V">\limsup_{\mu=\infty} \sqrt[\mu]{|c_\mu|} \leqq 1, \tag{V}</mrow>
+                    </md>
+                    so daß jedenfalls die Funktion
+                    <!-- Original: (VI) -->
+                    <md xml:id="perron-1921-2-equation-VI">
+                        F(z) = \sum_{\nu=0}^{\infty} a_\nu z^\nu \tag{VI}
+                    </md>
+                    im Bereich <m>|z| \leqq 1</m> regulär ist. Ist <m>n\, (\geqq 0)</m> die Anzahl
+                    ihrer Nullstellen in diesem Bereich (mehrfache mehrfach gezählt), so enthält
+                    die allgemeine Lösung der Summengleichung mit der Nebenbedingung
+                    <md>
+                        \limsup_{\nu=\infty} \sqrt[\nu]{|x_\nu|} \leqq 1
+                    </md>
+                    genau <m>n</m> willkürliche Konstanten <m>C_\kappa</m> und hat die Form
+                    <md>
+                        x_\nu = x_{\nu 0} + \sum_{\kappa=1}^{n} C_\kappa\, x_{\nu\kappa}.
+                    </md>
+                </p>
+                <p>
+                    Ist <m>M</m> ein genügend großer Index, so gibt es eine und nur eine
+                    derartige Lösung, für welche die <m>n</m> Unbekannten
+                    <m>x_M, x_{M+1}, \ldots, x_{M+n-1}</m> vorgegebene Werte haben.
+                </p>
+            </statement>
+        </lemma>
+
+        <p>
+            Hiernach hat insbesondere die <em>homogene</em> Summengleichung
+            <md>
+                \sum_{\nu=0}^{\infty} (a_\nu + b_{\mu\nu})\, x_{\mu+\nu} = 0 \qquad (\mu = 0, 1, 2, \ldots)
+            </md>
+            <!-- page 35 (PDF 41) -->
+            genau <m>n</m> linear unabhängige Lösungen <m>x_\nu</m> mit der Nebenbedingung
+            <md>
+                \limsup_{\nu=\infty} \sqrt[\nu]{|x_\nu|} \leqq 1.
+            </md>
+            Wir bezeichnen diese (falls nicht <m>n = 0</m> ist) mit
+            <m>x_{\nu 1}, \ldots, x_{\nu n}</m> und können sie etwa dadurch festlegen, daß wir
+            für einen hinreichend großen, aber festen Index <m>M</m>
+            <md>
+                \begin{pmatrix}
+                x_{M1}, \amp x_{M+1,1}, \amp \ldots, \amp x_{M+n-1,1} \\
+                x_{M2}, \amp x_{M+1,2}, \amp \ldots, \amp x_{M+n-1,2} \\
+                \cdots \amp \cdots \amp \cdots \amp \cdots \\
+                x_{Mn}, \amp x_{M+1,n}, \amp \ldots, \amp x_{M+n-1,n}
+                \end{pmatrix}
+                =
+                \begin{pmatrix}
+                1 \amp 0 \amp 0 \amp \ldots \amp 0 \\
+                0 \amp 1 \amp 0 \amp \ldots \amp 0 \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                0 \amp 0 \amp 0 \amp \ldots \amp 1
+                \end{pmatrix}
+            </md>
+            setzen.
+        </p>
+    </section>
+
+    <!-- Original: § 3. -->
+    <section xml:id="perron-1921-2-section-beweis">
+        <title>Beweis der beiden Sätze</title>
+
+        <p>
+            Nach der Schlußbemerkung des
+            <xref ref="perron-1921-2-section-aufgabe" text="custom">§ 1</xref> dürfen wir
+            <m>q = 1</m> setzen. In der Differentialgleichung
+            <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref> ist dann die ganze
+            Funktion <m>f(x)</m> höchstens von der Stufe 1; wenn also
+            <!-- Original: (4) -->
+            <md xml:id="perron-1921-2-equation-4" number="yes">
+                f(x) = \sum_{\nu=0}^{\infty} \frac{d_\nu}{\nu!}\, x^\nu
+            </md>
+            gesetzt wird, so ist
+            <!-- Original: (5) -->
+            <md xml:id="perron-1921-2-equation-5" number="yes">
+                \limsup_{\nu=\infty} \sqrt[\nu]{|d_\nu|} \leqq 1.
+            </md>
+            Gesucht werden Integrale <m>y</m>
+            <!-- Original: (6) -->
+            <md xml:id="perron-1921-2-equation-6" number="yes">
+                y = \sum_{\nu=0}^{\infty} \frac{D_\nu}{\nu!}\, x^\nu
+            </md>
+            der Differentialgleichung
+            <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref>, deren Stufe
+            ebenfalls <m>\leqq 1</m> ist, so daß
+            <!-- Original: (7) -->
+            <md xml:id="perron-1921-2-equation-7" number="yes">
+                \limsup_{\nu=\infty} \sqrt[\nu]{|D_\nu|} \leqq 1
+            </md>
+            sein muß. Da ferner die <m>p + 1</m> Funktionen <m>h_\lambda(z)</m> für
+            <m>|z| \leqq 1</m> regulär vorausgesetzt sind, ist
+            <!-- Original: (8) -->
+            <md xml:id="perron-1921-2-equation-8" number="yes">
+                |\alpha_{\nu\lambda}| \leqq G\, \vartheta^{\nu} \qquad (\vartheta \lt 1).
+            </md>
+        </p>
+
+        <p>
+            Setzt man jetzt das Integral
+            <xref ref="perron-1921-2-equation-6" text="custom">(6)</xref> in die
+            Differentialgleichung <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref>
+            ein, so darf man wieder nach Potenzen von <m>x</m> ordnen. Dadurch erhält man zur
+            Berechnung der Koeffizienten <m>D_\nu</m> das Gleichungssystem:
+            <!-- Original: (9); the page sets the mark of footnote 8 inside the display, after "(λ = 0, 1, ..., p−1)" and before the closing comma. -->
+            <md xml:id="perron-1921-2-equation-9" number="yes">
+                \sum_{\nu=0}^{\infty} \gamma_{\nu\lambda} D_\nu = d_\lambda \qquad (\lambda = 0, 1, \ldots, p-1),
+            </md>
+            <!-- Original: footnote 8 --><fn xml:id="perron-1921-2-fn-8">Für <m>p = 0</m> fallen
+            die Gleichungen <xref ref="perron-1921-2-equation-9" text="custom">(9)</xref>
+            natürlich weg.</fn>
+            <!-- page 36 (PDF 42) -->
+            <!-- Original: (10) -->
+            <md xml:id="perron-1921-2-equation-10" number="yes">
+                \sum_{\nu=0}^{\infty} (a_\nu + b_{\mu\nu})\, D_{\mu+\nu} = c_\mu \qquad (\mu = 0, 1, 2, \ldots),
+            </md>
+            wobei die <m>\gamma_{\nu\lambda}</m>, <m>a_\nu</m>, <m>b_{\mu\nu}</m>, <m>c_\mu</m>
+            die folgende Bedeutung haben:
+            <!-- Original: (11) -->
+            <md xml:id="perron-1921-2-equation-11" number="yes">
+                \gamma_{\nu\lambda} = \Bigl( \alpha_{\nu\lambda} + \frac{\alpha_{\nu-1,\,\lambda-1}}{1!} + \ldots + \frac{\alpha_{\nu-\lambda,\,0}}{\lambda!} \Bigr) \lambda!,
+            </md>
+            <!-- Original: (12) -->
+            <md xml:id="perron-1921-2-equation-12" number="yes">
+                a_\nu = \alpha_{\nu p},
+            </md>
+            <!-- Original: (13); the page sets the mark of footnote 9 inside the display, after "(für ν ≧ 1)" and before the closing comma. -->
+            <md xml:id="perron-1921-2-equation-13" number="yes">
+                \left\{ \begin{array}{l}
+                b_{\mu 0} = 0, \\
+                b_{\mu\nu} = \dfrac{\alpha_{\nu-1,\,p-1}}{\mu+1} + \dfrac{\alpha_{\nu-2,\,p-2}}{(\mu+1)(\mu+2)} + \ldots + \dfrac{\alpha_{\nu-p,\,0}}{(\mu+1)(\mu+2)\ldots(\mu+p)} \quad (\text{für } \nu \geqq 1),
+                \end{array} \right.
+            </md>
+            <!-- Original: footnote 9 --><fn xml:id="perron-1921-2-fn-9">Falls <m>p = 0</m>, ist
+            <m>b_{\mu\nu} = 0</m> zu setzen.</fn>
+            <!-- Original: (14) -->
+            <md xml:id="perron-1921-2-equation-14" number="yes">
+                c_\mu = \frac{\mu!}{(\mu+p)!}\, d_{\mu+p}.
+            </md>
+            Soweit die hier auftretenden <m>\alpha</m> einen negativen ersten Index haben, sind
+            sie durch Null zu ersetzen.
+        </p>
+
+        <p>
+            Hiernach ist wegen <xref ref="perron-1921-2-equation-8" text="custom">(8)</xref>
+            <md>
+                |a_\nu| \leqq G\, \vartheta^{\nu}, \qquad |b_{\mu\nu}| \leqq \frac{p\, G\, \vartheta^{\nu-p}}{\mu+1},
+            </md>
+            und wegen <xref ref="perron-1921-2-equation-14" text="custom">(14)</xref> und
+            <xref ref="perron-1921-2-equation-5" text="custom">(5)</xref>
+            <md>
+                \limsup_{\mu=\infty} \sqrt[\mu]{|c_\mu|} \leqq 1.
+            </md>
+            Die Summengleichung
+            <xref ref="perron-1921-2-equation-10" text="custom">(10)</xref> erfüllt somit gerade
+            die Bedingungen unseres Hilfssatzes, wenn wir noch voraussetzen, daß
+            <m>\alpha_{0p} \neq 0</m> ist. <em>Diese Voraussetzung soll vorläufig gemacht
+            werden</em>, wobei man beachte, daß sie von der Transformation, welche den
+            allgemeinen Fall auf den Fall <m>q = 1</m> zurückführt, unabhängig ist.
+        </p>
+
+        <p>
+            Nun untersuchen wir zunächst die <em>homogene</em> Differentialgleichung; sei also
+            <m>f(x) = 0</m>, daher <m>d_\mu = 0</m>, <m>c_\mu = 0</m>. Dann ist die
+            Summengleichung <xref ref="perron-1921-2-equation-10" text="custom">(10)</xref>
+            ebenfalls homogen und sie hat nach unserem Hilfssatz genau <m>n</m> linear
+            unabhängige Lösungen <m>D_\nu</m> mit der Nebenbedingung
+            <xref ref="perron-1921-2-equation-7" text="custom">(7)</xref>, weil ja jetzt
+            <md>
+                F(z) = \sum_{\nu=0}^{\infty} a_\nu z^\nu = \sum_{\nu=0}^{\infty} \alpha_{\nu p} z^\nu = h_p(z)
+            </md>
+            ist, also nach Voraussetzung <m>n</m> Nullstellen im Bereich <m>|z| \leqq 1</m> hat.
+            Diese <m>n</m> Lösungen seien, falls nicht <m>n = 0</m>
+            ist<!-- Original: footnote 10 --><fn xml:id="perron-1921-2-fn-10">Für <m>n = 0</m> hat
+            <xref ref="perron-1921-2-equation-10" text="custom">(10)</xref> mit
+            <m>c_\mu = 0</m> nur die triviale Lösung <m>D_\nu = 0</m>. Also gibt es auch keine
+            Integrale der homogenen Differentialgleichung außer <m>y = 0</m>. Damit ist für
+            <m>n = 0</m> der <xref ref="perron-1921-2-theorem-1" text="custom">Satz 1</xref>
+            bereits bewiesen, da in diesem Fall offenbar <m>s = p</m> ist.</fn>,
+            <m>D_{\nu 1}, \ldots, D_{\nu n}</m>; wir können sie dadurch festlegen, daß wir nach
+            Wahl eines genügend großen Index <m>M</m>
+            <!-- page 37 (PDF 43) -->
+            <!-- Original: (15) -->
+            <md xml:id="perron-1921-2-equation-15" number="yes">
+                \begin{pmatrix}
+                D_{M1}, \amp D_{M+1,1}, \amp \ldots, \amp D_{M+n-1,1} \\
+                D_{M2}, \amp D_{M+1,2}, \amp \ldots, \amp D_{M+n-1,2} \\
+                \cdots \amp \cdots \amp \cdots \amp \cdots \\
+                D_{Mn}, \amp D_{M+1,n}, \amp \ldots, \amp D_{M+n-1,n}
+                \end{pmatrix}
+                =
+                \begin{pmatrix}
+                1 \amp 0 \amp 0 \amp \ldots \amp 0 \\
+                0 \amp 1 \amp 0 \amp \ldots \amp 0 \\
+                \cdot \amp \cdot \amp \cdot \amp \cdot \amp \cdot \\
+                0 \amp 0 \amp 0 \amp \ldots \amp 1
+                \end{pmatrix}
+            </md>
+            setzen. Die allgemeine Lösung der (homogen gemachten) Summengleichung
+            <xref ref="perron-1921-2-equation-10" text="custom">(10)</xref> mit der
+            Nebenbedingung <xref ref="perron-1921-2-equation-7" text="custom">(7)</xref> ist
+            dann
+            <!-- Original: (16) -->
+            <md xml:id="perron-1921-2-equation-16" number="yes">
+                D_\nu = \sum_{\kappa=1}^{n} C_\kappa D_{\nu\kappa},
+            </md>
+            wo <m>C_1, \ldots, C_n</m> willkürliche Konstanten sind.
+        </p>
+
+        <p>
+            Nun sind aber noch die <m>p</m> Gleichungen
+            <xref ref="perron-1921-2-equation-9" text="custom">(9)</xref> zu
+            befriedigen<!-- Original: footnote 11 --><fn xml:id="perron-1921-2-fn-11">Der Fall
+            <m>p = 0</m> erübrigt sich. Denn weil dann offenbar auch <m>s = 0</m> ist,
+            <!-- The mark after "ist" looks like a full stop on the page (PDF 43); read as a comma, which the sentence requires. -->
+            weil außerdem die Gleichungen
+            <xref ref="perron-1921-2-equation-9" text="custom">(9)</xref> wegfallen, also keine
+            Bedingungen mehr zu befriedigen sind, ist
+            <xref ref="perron-1921-2-theorem-1" text="custom">Satz 1</xref> für diesen Fall durch
+            die vorausgehenden Betrachtungen schon erledigt.</fn>, die jetzt ebenfalls homogen
+            sind (<m>d_\lambda = 0</m>). Setzt man in diese für <m>D_\nu</m> den Ausdruck
+            <xref ref="perron-1921-2-equation-16" text="custom">(16)</xref> ein, so ist die
+            entstehende Reihe wegen <xref ref="perron-1921-2-equation-7" text="custom">(7)</xref>
+            absolut konvergent, und man erhält zur Berechnung der <m>n</m> Konstanten
+            <m>C_1, \ldots, C_n</m> die <m>p</m> linearen homogenen Gleichungen
+            <!-- Original: (17) -->
+            <md xml:id="perron-1921-2-equation-17" number="yes">
+                \sum_{\kappa=1}^{n} \omega_{\lambda\kappa} C_\kappa = 0 \qquad (\lambda = 0, 1, \ldots\, p-1),
+            </md>
+            wobei
+            <!-- Original: (18) -->
+            <md xml:id="perron-1921-2-equation-18" number="yes">
+                \omega_{\lambda\kappa} = \sum_{\nu=0}^{\infty} \gamma_{\nu\lambda} D_{\nu\kappa}.
+            </md>
+        </p>
+
+        <p>
+            Im nächsten Paragraphen werden wir die Koeffizientenmatrix des Gleichungssystems
+            <xref ref="perron-1921-2-equation-17" text="custom">(17)</xref>
+            <!-- Original: (19) -->
+            <md xml:id="perron-1921-2-equation-19" number="yes">
+                \begin{Vmatrix}
+                \omega_{01}, \amp \omega_{02}, \amp \ldots, \amp \omega_{0n} \\
+                \omega_{11}, \amp \omega_{12}, \amp \ldots, \amp \omega_{1n} \\
+                \cdots \amp \cdots \amp \cdots \amp \cdots \\
+                \omega_{p-1,1}, \amp \omega_{p-1,2}, \amp \ldots, \amp \omega_{p-1,n}
+                \end{Vmatrix}
+            </md>
+            untersuchen und zeigen, daß ihr Rang gleich <m>p - s</m> ist, wo <m>s</m> die in
+            <xref ref="perron-1921-2-theorem-1" text="custom">Satz 1</xref> angegebene Bedeutung
+            hat. Nehmen wir das vorläufig als bewiesen an, so bleiben von den Konstanten
+            <m>C_\kappa</m> noch <m>n - p + s</m> willkürlich. So groß ist also die Anzahl der
+            linear unabhängigen Integrale
+            <xref ref="perron-1921-2-equation-6" text="custom">(6)</xref>, und damit ist
+            <xref ref="perron-1921-2-theorem-1" text="custom">Satz 1</xref>
+            bewiesen.<!-- Original: footnote 12 --><fn xml:id="perron-1921-2-fn-12">Zunächst nur
+            unter der Voraussetzung <m>\alpha_{0p} \neq 0</m>, von der wir uns aber in
+            <xref ref="perron-1921-2-section-befreiung" text="custom">§ 5</xref> befreien
+            werden.</fn>
+        </p>
+
+        <p>
+            Wir wenden uns jetzt zu der <em>inhomogenen</em> Differentialgleichung
+            <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref>.
+            <!-- page 38 (PDF 44) -->
+            Dann hat die allgemeine Lösung der Summengleichung
+            <xref ref="perron-1921-2-equation-10" text="custom">(10)</xref> nach unserem
+            Hilfssatz die Form
+            <md>
+                D_\nu = D_{\nu 0} + \sum_{\kappa=1}^{n} C_\kappa D_{\nu\kappa}.
+            </md>
+            Setzt man das in <xref ref="perron-1921-2-equation-9" text="custom">(9)</xref> ein,
+            so ergeben sich für die <m>n</m> Konstanten <m>C_\kappa</m> wieder <m>p</m> lineare
+            Gleichungen mit der Koeffizientenmatrix
+            <xref ref="perron-1921-2-equation-19" text="custom">(19)</xref><!-- Original: footnote 13 --><fn xml:id="perron-1921-2-fn-13">Die
+            Fälle <m>n = 0</m> und <m>p = 0</m> erledigen sich wieder ohne weiteres.</fn>.
+            Sie sind bekanntlich dann und nur dann bei <em>beliebiger</em> Wahl der Werte auf der
+            rechten Seite auflösbar, wenn der Rang <m>p - s</m> gleich <m>p</m> ist, also für
+            <m>s = 0</m>. Damit ist auch
+            <xref ref="perron-1921-2-theorem-2" text="custom">Satz 2</xref>
+            bewiesen<!-- A second footnote mark is printed here, after "bewiesen", with no footnote of its own on the page: its digits are smudged (13 or 12, PDF 44). The page's one footnote, 13, is attached to the first mark, after "(19)"; this second mark is not printed. -->.
+        </p>
+    </section>
+
+    <!-- Original: § 4. -->
+    <section xml:id="perron-1921-2-section-rang">
+        <title>Der Rang der Matrix (19)</title>
+
+        <p>
+            Es muß jetzt gezeigt werden, daß der Rang der Matrix
+            <xref ref="perron-1921-2-equation-19" text="custom">(19)</xref> gleich
+            <m>p - s</m> ist. Zu dem Zweck betrachten wir wieder die homogen gemachten
+            Gleichungen <xref ref="perron-1921-2-equation-9" text="custom">(9)</xref>,
+            <xref ref="perron-1921-2-equation-10" text="custom">(10)</xref>, wo also
+            <m>d_\lambda = 0</m>, <m>c_\mu = 0</m> ist, und fragen, wie viele lineare
+            Verbindungen der <m>p</m> Gleichungen
+            <xref ref="perron-1921-2-equation-9" text="custom">(9)</xref> durch alle <m>n</m>
+            Lösungen von <xref ref="perron-1921-2-equation-10" text="custom">(10)</xref>
+            befriedigt werden. Sind <m>P_0, P_1, \ldots, P_{p-1}</m> die Koeffizienten einer
+            solchen linearen Verbindung, so handelt es sich also darum, ob die Gleichung
+            <md>
+                \sum_{\lambda=0}^{p-1} \Bigl( \sum_{\nu=0}^{\infty} \gamma_{\nu\lambda} D_\nu \Bigr) P_\lambda = 0
+            </md>
+            für alle <m>n</m> Lösungen <m>D_\nu = D_{\nu\kappa}</m>
+            (<m>\kappa = 1, 2, \ldots, n</m>) erfüllt ist, ob also das Gleichungssystem besteht:
+            <!-- Original: (20) -->
+            <md xml:id="perron-1921-2-equation-20" number="yes">
+                \sum_{\lambda=0}^{p-1} \omega_{\lambda\kappa} P_\lambda = 0 \qquad (\kappa = 1, 2, \ldots, n),
+            </md>
+            wo <m>\omega_{\lambda\kappa}</m> wieder die in
+            <xref ref="perron-1921-2-equation-18" text="custom">(18)</xref> angegebene Bedeutung
+            hat.
+        </p>
+
+        <p>
+            Nun bestimmen wir gewisse Größen <m>P_p, P_{p+1}, \ldots</m> rekursorisch aus dem
+            Gleichungssystem
+            <!-- Original: (21) -->
+            <md xml:id="perron-1921-2-equation-21" number="yes">
+                \sum_{\lambda=0}^{p-1} \gamma_{\nu\lambda} P_\lambda = -\sum_{\mu=0}^{\nu} (a_{\nu-\mu} + b_{\mu,\,\nu-\mu}) \frac{(\mu+p)!}{\mu!}\, P_{p+\mu},
+            </md>
+            was wegen <m>a_0 + b_{\nu 0} = \alpha_{0p} \neq 0</m> möglich ist. Setzt man hier für
+            <m>\gamma_{\nu\lambda}</m>, <m>a_{\nu-\mu}</m>, <m>b_{\mu,\,\nu-\mu}</m> die Werte aus
+            <xref ref="perron-1921-2-equation-11" text="custom">(11)</xref>,
+            <xref ref="perron-1921-2-equation-12" text="custom">(12)</xref>,
+            <xref ref="perron-1921-2-equation-13" text="custom">(13)</xref> ein, so geht
+            <xref ref="perron-1921-2-equation-21" text="custom">(21)</xref> über in:
+            <!-- Original: (21a) -->
+            <md>
+                <mrow xml:id="perron-1921-2-equation-21a">\sum_{\mu=0}^{p+\nu} [\alpha_{\nu-\mu,\,0} + \alpha_{\nu-\mu+1,\,1}\, \mu + \alpha_{\nu-\mu+2,\,2}\, \mu(\mu-1) + \ldots \amp \tag{21a}</mrow>
+                <mrow>\amp + \alpha_{\nu-\mu+p,\,p}\, \mu(\mu-1)\ldots(\mu-p+1)]\, P_\mu = 0</mrow>
+                <mrow>\amp (\nu = 0, 1, 2, \ldots).</mrow>
+            </md>
+            <!-- page 39 (PDF 45) -->
+            Diese Gleichung besagt aber, daß die Funktion
+            <!-- Original: (22) -->
+            <md xml:id="perron-1921-2-equation-22" number="yes">
+                \varphi(z) = \sum_{\mu=0}^{\infty} P_\mu z^\mu
+            </md>
+            ein Integral der in
+            <xref ref="perron-1921-2-theorem-1" text="custom">Satz 1</xref> eingeführten
+            linearen Hilfsdifferentialgleichung <m>p</m>-ter Ordnung
+            <!-- Original: (23) -->
+            <md xml:id="perron-1921-2-equation-23" number="yes">
+                \sum_{\lambda=0}^{p} h_\lambda(z) \frac{d^\lambda \varphi(z)}{dz^\lambda} = 0
+            </md>
+            ist. Da die Gleichung
+            <xref ref="perron-1921-2-equation-23" text="custom">(23)</xref> genau <m>s</m> für
+            <m>|z| \leqq 1</m> reguläre Integrale haben soll, kann man die Größen
+            <m>P_0, P_1, \ldots, P_{p-1}</m> auf <m>s</m> unabhängige Arten so wählen, daß der
+            Konvergenzradius der Reihe
+            <xref ref="perron-1921-2-equation-22" text="custom">(22)</xref> größer als 1 wird,
+            also
+            <!-- Original: (24) -->
+            <md xml:id="perron-1921-2-equation-24" number="yes">
+                \limsup_{\mu=\infty} \sqrt[\mu]{|P_\mu|} \lt 1.
+            </md>
+            Dann zeigt sich aber, daß die Gleichungen
+            <xref ref="perron-1921-2-equation-20" text="custom">(20)</xref> erfüllt sind, die
+            daher mindestens <m>s</m> linear unabhängige Lösungen haben. In der Tat verbürgt die
+            Ungleichung <xref ref="perron-1921-2-equation-24" text="custom">(24)</xref> die
+            absolute Konvergenz der nachstehenden Doppelreihe, so daß die vorgenommene
+            Gliederumstellung erlaubt ist, und man erhält:
+            <md>
+                <mrow xml:id="perron-1921-2-gleichungskette">\sum_{\lambda=0}^{p-1} \omega_{\lambda\kappa} P_\lambda \amp = \sum_{\lambda=0}^{p-1} \Bigl( \sum_{\nu=0}^{\infty} \gamma_{\nu\lambda} D_{\nu\kappa} \Bigr) P_\lambda \amp \amp \text{(nach (18))}</mrow>
+                <mrow>\amp = \sum_{\nu=0}^{\infty} \Bigl( \sum_{\lambda=0}^{p-1} \gamma_{\nu\lambda} P_\lambda \Bigr) D_{\nu\kappa} \amp \amp</mrow>
+                <mrow>\amp = -\sum_{\nu=0}^{\infty} \sum_{\mu=0}^{\nu} (a_{\nu-\mu} + b_{\mu,\,\nu-\mu}) \frac{(\mu+p)!}{\mu!}\, P_{p+\mu} D_{\nu\kappa} \amp \amp \text{(nach (21))}</mrow>
+                <mrow>\amp = -\sum_{\mu=0}^{\infty} \Bigl( \sum_{\nu=0}^{\infty} (a_\nu + b_{\mu\nu}) D_{\mu+\nu,\,\kappa} \Bigr) \frac{(\mu+p)!}{\mu!}\, P_{p+\mu} = 0, \amp \amp</mrow>
+            </md>
+            da ja die innere Summe verschwindet. Da die Gleichungen
+            <xref ref="perron-1921-2-equation-20" text="custom">(20)</xref> somit mindestens
+            <m>s</m> linear unabhängige Lösungen haben, ist der Rang des Koeffizientensystems,
+            also auch der Rang der Matrix
+            <xref ref="perron-1921-2-equation-19" text="custom">(19)</xref>
+            <em>höchstens</em> <m>p - s</m>.
+        </p>
+
+        <p>
+            Um zu zeigen, daß er auch <em>mindestens</em> <m>p - s</m> ist, betrachten wir die
+            Differentialgleichung
+            <!-- Original: (25) -->
+            <md xml:id="perron-1921-2-equation-25" number="yes">
+                \frac{d^{M+n}}{dz^{M+n}} \Bigl( \sum_{\lambda=0}^{p} h_\lambda(z) \frac{d^\lambda \varphi(z)}{dz^\lambda} \Bigr) = 0,
+            </md>
+            wo <m>M</m> die seitherige Bedeutung hat (vgl.
+            <xref ref="perron-1921-2-equation-15" text="custom">(15)</xref>). Die Gleichung
+            <xref ref="perron-1921-2-equation-25" text="custom">(25)</xref> ist linear homogen
+            und von der Ordnung <m>M + n + p</m>. Ihre Koeffizienten sind im Bereich
+            <m>|z| \leqq 1</m> regulär, und der Koeffizient der höchsten Ableitung hat daselbst
+            <!-- page 40 (PDF 46) -->
+            <m>n</m> Nullstellen; also hat die Gleichung mindestens <m>M + p</m> Integrale, die
+            für <m>|z| \leqq 1</m> regulär sind<!-- Original: footnote 14 --><fn xml:id="perron-1921-2-fn-14">Nach
+            Satz 2<!-- XREF: Perron, Math. Annalen 70 (1911), Satz 2, not in this book --> meiner
+            Arbeit: <q>Über diejenigen Integrale linearer Differentialgleichungen, welche sich an
+            einer Unbestimmtheitsstelle bestimmt verhalten</q>, <pubtitle>Math. Annalen</pubtitle>
+            70 (1911), S. 1<ndash/>32. Einen erheblichen Teil meines Beweises hat kürzlich Herr
+            Hilb in einer gleichbetitelten Arbeit wesentlich vereinfacht,
+            <pubtitle>Math. Annalen</pubtitle> 82 (1921), S. 40 und 41.</fn>. Für diese
+            Integrale <m>\varphi(z)</m> wird der Ausdruck
+            <md>
+                \sum_{\lambda=0}^{p} h_\lambda(z) \frac{d^\lambda \varphi(z)}{dz^\lambda}
+            </md>
+            ein Polynom vom höchstens <m>(M + n - 1)</m>-ten Grad. Durch lineare Verbindung
+            erhält man noch mindestens <m>p</m> Integrale, für die das Polynom den Faktor
+            <m>z^M</m> hat. Solche <m>p</m> Integrale seien
+            <m>\varphi_1(z), \ldots, \varphi_p(z)</m>. Dann ist also
+            <!-- Original: (26) -->
+            <md xml:id="perron-1921-2-equation-26" number="yes">
+                \sum_{\lambda=0}^{p} h_\lambda(z) \frac{d^\lambda \varphi_\varrho(z)}{dz^\lambda} = \sum_{\nu=M}^{M+n-1} B_{\nu\varrho} z^\nu \qquad (\varrho = 1, 2, \ldots, p),
+            </md>
+            wo die <m>B_{\nu\varrho}</m> gewisse Konstanten sind. Der Rang der Matrix
+            <!-- Original: (27) -->
+            <md xml:id="perron-1921-2-equation-27" number="yes">
+                \begin{Vmatrix}
+                B_{M1}, \amp B_{M+1,1}, \amp \ldots, \amp B_{M+n-1,1} \\
+                B_{M2}, \amp B_{M+1,2}, \amp \ldots, \amp B_{M+n-1,2} \\
+                \cdots \amp \cdots \amp \cdots \amp \cdots \\
+                B_{Mp}, \amp B_{M+1,p}, \amp \ldots, \amp B_{M+n-1,p}
+                \end{Vmatrix}
+            </md>
+            ist <m>\geqq p - s</m>; denn andernfalls könnte man durch lineare Verbindung der
+            <m>p</m> Gleichungen
+            <xref ref="perron-1921-2-equation-26" text="custom">(26)</xref> mehr als <m>s</m>
+            Integrale der homogenen Gleichung
+            <xref ref="perron-1921-2-equation-23" text="custom">(23)</xref> herleiten, während
+            diese doch bloß <m>s</m> hat. Setzt man
+            <!-- Original: (28) -->
+            <md xml:id="perron-1921-2-equation-28" number="yes">
+                \varphi_\varrho(z) = \sum_{\nu=0}^{\infty} P_{\nu\varrho} z^\nu \qquad (\varrho = 1, 2, \ldots, p)
+            </md>
+            und führt das in
+            <xref ref="perron-1921-2-equation-26" text="custom">(26)</xref> ein, so ergibt sich
+            analog zu <xref ref="perron-1921-2-equation-21a" text="custom">(21a)</xref>:
+            <md>
+                <mrow>\sum_{\mu=0}^{p+\nu} [\alpha_{\nu-\mu,\,0} + \alpha_{\nu-\mu+1,\,1}\, \mu + \alpha_{\nu-\mu+2,\,2}\, \mu(\mu-1) + \ldots \amp</mrow>
+                <mrow>\amp + \alpha_{\nu-\mu+p,\,p}\, \mu(\mu-1)\ldots(\mu-p+1)]\, P_{\mu\varrho} = B_{\nu\varrho},</mrow>
+            </md>
+            wobei <m>B_{\nu\varrho}</m> für <m>\nu \lt M</m> und <m>\nu \gt M + n - 1</m> durch
+            0 zu ersetzen ist. Analog zu
+            <xref ref="perron-1921-2-equation-21" text="custom">(21)</xref> kann man statt der
+            letzten Gleichung auch schreiben:
+            <!-- Original: (29) -->
+            <md xml:id="perron-1921-2-equation-29" number="yes">
+                \sum_{\lambda=0}^{p-1} \gamma_{\nu\lambda} P_{\lambda\varrho} = -\sum_{\mu=0}^{\nu} (a_{\nu-\mu} + b_{\mu,\,\nu-\mu}) \frac{(\mu+p)!}{\mu!}\, P_{p+\mu,\,\varrho} + B_{\nu\varrho}.
+            </md>
+        </p>
+
+        <p>
+            Multipliziert man <xref ref="perron-1921-2-equation-29" text="custom">(29)</xref>
+            mit <m>D_{\nu\kappa}</m> und summiert nach <m>\nu</m> von 0 bis <m>\infty</m>,
+            <!-- page 41 (PDF 47) -->
+            so verschwindet genau wie vorhin
+            <xref ref="perron-1921-2-gleichungskette" text="custom">S. 39</xref> rechts wieder
+            die Doppelreihe und man erhält:
+            <md>
+                \sum_{\nu=0}^{\infty} \Bigl( \sum_{\lambda=0}^{p-1} \gamma_{\nu\lambda} P_{\lambda\varrho} \Bigr) D_{\nu\kappa} = \sum_{\nu=M}^{M+n-1} B_{\nu\varrho} D_{\nu\kappa}.
+            </md>
+            Hier ist aber die rechte Seite wegen
+            <xref ref="perron-1921-2-equation-15" text="custom">(15)</xref> gleich
+            <m>B_{M+\kappa-1,\,\varrho}</m>, und die linke Seite gleich
+            <m>\sum\limits_{\lambda=0}^{p-1} \omega_{\lambda\kappa} P_{\lambda\varrho}</m>, wie
+            man aus den zwei ersten Zeilen der Gleichungskette auf
+            <xref ref="perron-1921-2-gleichungskette" text="custom">S. 39</xref> ersieht. Also
+            <!-- Original: (30) -->
+            <md xml:id="perron-1921-2-equation-30" number="yes">
+                \sum_{\lambda=0}^{p-1} \omega_{\lambda\kappa} P_{\lambda\varrho} = B_{M+\kappa-1,\,\varrho} \qquad \begin{pmatrix} \kappa = 1, 2, \ldots, n \\ \varrho = 1, 2, \ldots, p \end{pmatrix}.
+            </md>
+        </p>
+
+        <p>
+            Da der Rang der Matrix
+            <xref ref="perron-1921-2-equation-27" text="custom">(27)</xref>
+            <m>\geqq p - s</m> gefunden wurde, sind die <m>(p - s)</m>-reihigen Determinanten
+            dieser Matrix nicht alle Null. Diese Determinanten setzen sich aber wegen
+            <xref ref="perron-1921-2-equation-30" text="custom">(30)</xref> nach bekannten
+            Determinantensätzen linear homogen zusammen aus gewissen <m>(p - s)</m>-reihigen
+            Determinanten der Matrix
+            <xref ref="perron-1921-2-equation-19" text="custom">(19)</xref>, die also auch nicht
+            alle verschwinden können. Somit ist auch der Rang der Matrix
+            <xref ref="perron-1921-2-equation-19" text="custom">(19)</xref>
+            <m>\geqq p - s</m>. W. z. b. w.
+        </p>
+    </section>
+
+    <!-- Original: § 5. -->
+    <section xml:id="perron-1921-2-section-befreiung">
+        <title>Nachträgliche Befreiung von einer einschränkenden Voraussetzung</title>
+
+        <p>
+            In den beiden letzten Paragraphen sind die Sätze
+            <xref ref="perron-1921-2-theorem-1" text="custom">1</xref> und
+            <xref ref="perron-1921-2-theorem-2" text="custom">2</xref> unter der einschränkenden
+            Annahme bewiesen, daß <m>\alpha_{0p} \neq 0</m> ist. Um uns jetzt von dieser
+            Einschränkung zu befreien, machen wir die Substitution
+            <!-- Original: (31) -->
+            <md xml:id="perron-1921-2-equation-31" number="yes">
+                y = e^{\sigma x}\, Y,
+            </md>
+            wodurch die Differentialgleichung
+            <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref> übergeht in die
+            folgende:
+            <!-- Original: (32); the σ in the last numerator carries a speck like a diaeresis (PDF 47). -->
+            <md xml:id="perron-1921-2-equation-32" number="yes">
+                \sum_{\nu=0}^{\infty} \Bigl( \frac{h_0^{(\nu)}(\sigma)}{\nu!} + \frac{h_1^{(\nu)}(\sigma)}{\nu!}\, x + \ldots + \frac{h_p^{(\nu)}(\sigma)}{\nu!}\, x^p \Bigr) Y^{(\nu)} = f(x)\, e^{-\sigma x}.
+            </md>
+            Das ist eine Differentialgleichung der gleichen Bauart wie
+            <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref>. An die Stelle der
+            Funktion <m>f(x)</m>, deren Stufe <m>\leqq q</m> sein sollte, ist die Funktion
+            <m>f(x)\, e^{-\sigma x}</m> getreten, deren Stufe dann <m>\leqq q + |\sigma|</m> ist
+            (vgl. <xref ref="perron-1921-2-saetze-a-f" text="custom">S. 32</xref> die Sätze
+            <xref ref="perron-1921-2-satz-d" text="custom">D</xref> und
+            <xref ref="perron-1921-2-satz-f" text="custom">F</xref>). An die Stelle von
+            <m>\alpha_{0p}</m> ist <m>h_p(\sigma)</m>, endlich an die Stelle der Funktionen
+            <md>
+                h_\lambda(z) = \sum_{\nu=0}^{\infty} \alpha_{\nu\lambda} z^\nu
+            </md>
+            sind die Funktionen
+            <md>
+                \psi_\lambda(z) = \sum_{\nu=0}^{\infty} \frac{h_\lambda^{(\nu)}(\sigma)}{\nu!}\, z^\nu = h_\lambda(\sigma + z)
+            </md>
+            <!-- page 42 (PDF 48) -->
+            getreten, die im Bereich <m>|z| \leqq q + |\sigma|</m> regulär sind, sofern nur
+            <m>|\sigma|</m> klein genug gewählt ist. Auch hat dann die Funktion
+            <m>\psi_p(z) = h_p(\sigma + z)</m> im Bereich <m>|z| \leqq q + |\sigma|</m> genau
+            <m>n</m> Nullstellen. Nun kann man offenbar <m>\sigma</m> absolut beliebig klein und
+            so wählen, daß <m>h_p(\sigma) \neq 0</m> ist. Für die Differentialgleichung
+            <xref ref="perron-1921-2-equation-32" text="custom">(32)</xref> ist dann die
+            einschränkende Voraussetzung erfüllt, die wir in den beiden letzten Paragraphen
+            machen mußten. Für sie gelten daher die betreffenden Existenzsätze, wobei die Stufe
+            der Integrale <m>Y</m> höchstens <m>q + |\sigma|</m> ist. Diesen Integralen
+            <m>Y</m> entsprechen aber vermöge
+            <xref ref="perron-1921-2-equation-31" text="custom">(31)</xref> Integrale <m>y</m>
+            von <xref ref="perron-1921-2-equation-1" text="custom">(1)</xref>, deren Stufe
+            <m>\leqq q + 2|\sigma|</m> ist. Da aber <m>|\sigma|</m> beliebig klein sein darf,
+            ist die Stufe der Integrale <m>y</m> sogar <m>\leqq q</m>. In der Tat kann man z. B.
+            im Fall des Satzes <xref ref="perron-1921-2-theorem-1" text="custom">1</xref>
+            folgendermaßen schließen:
+        </p>
+
+        <p>
+            Es gibt genau <m>n - p + s</m> Integrale <m>Y_1, \ldots, Y_{n-p+s}</m>, deren Stufe
+            <m>\leqq q + 2|\sigma|</m> ist. Wenn eines darunter wäre, dessen Stufe
+            <m>\gt q</m>, etwa gleich <m>q + \tau</m> ist, so würden weniger als
+            <m>n - p + s</m> Integrale übrigbleiben, deren Stufe <m>\lt q + \tau</m> ist. In
+            Wahrheit gibt es aber doch <m>n - p + s</m> solche Integrale, da man ja
+            <m>|\sigma|</m> auch entsprechend kleiner, insbesondere
+            <m>|\sigma| \lt \frac{\tau}{2}</m> wählen kann.
+        </p>
+
+        <p>
+            (Eingegangen am 22. 3. 1921.)
+        </p>
+    </section>
 </chapter>
