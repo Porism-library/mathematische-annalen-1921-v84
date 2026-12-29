@@ -1,0 +1,44 @@
+entry: perron-1921-2
+decisions:
+  - pdf_page: 39
+    where: "footnote 6, \"gleichzeitig mit mir ans selbe Ziel zu gelangen\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"ans selbe Ziel\" (an das), which is correct German; not OCR damage for \"aus\""
+  - pdf_page: 41
+    where: "footnote 8 (to display (9)), first word"
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    correction: 1
+    source: page
+    printed: 'Fur <m>p = 0</m>'
+    corrected: 'Für <m>p = 0</m>'
+    prints: '"Fur"'
+    means: '"Für"'
+    note: "the zoom shows \"Fur\" with no umlaut, while \"natürlich\" in the same line has its dots; the transcription had silently mended it. Text restored to the printed \"Fur\" with <!-- CORRECTED 1 --> after the footnote"
+  - pdf_page: 43
+    where: "footnote 11, \"auch s = 0 ist. weil außerdem\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the zoom shows a clear full stop after \"ist\". The conventions keep slips of punctuation as printed, with a comment, so the comma is now a full stop and the comment says the slip is kept as printed"
+  - pdf_page: 44
+    where: "end of § 3, \"Damit ist auch Satz 2 bewiesen\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "the second mark's digits are smudged at the largest zoom (300 dpi cap) and look no different from the 13 after \"(19)\". It has no footnote of its own on the page. The standing rule for a doubled footnote mark applies: the footnote goes with the first mark, and the existing comment records the second. An xref to footnote 12 would mean asserting a reading the scan does not give, and neither reading changes the mathematics"
+  - pdf_page: 48
+    where: "§ 5, \"Es gibt genau n - p + s Integrale y_1, ..., y_{n-p+s}\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["Y", "y"]
+    note: "the zoom shows lowercase italic y with descenders, unlike the capital Y two lines above; these are the integrals of (1), whose Stufe is ≦ q + 2|σ|"
+summary: "Fixed Y→y in the closing argument of § 5 (PDF 48). Restored the printed full stop in footnote 11 (PDF 43), per the punctuation-slip convention. Restored the printed \"Fur\" in footnote 8 (PDF 41) and marked it as misprint 1. Rejected \"ans\" (correct German) and the smudged second footnote mark on PDF 44 (the doubled-mark rule settles it)."
