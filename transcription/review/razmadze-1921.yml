@@ -1,0 +1,10 @@
+entry: razmadze-1921
+decisions:
+  - pdf_page: 121
+    where: "last display on page 115 (before 'oder'), first integrand, argument of N"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The full-size photograph (zoom n-eps-photo-closer) shows a z in the first N( ): a flat top stroke, a straight diagonal and a flat foot, the same shape as the z in phi'(z) beside it, in M(z)phi(z) at the start of the display (z-first-integrand-sample) and in 'während z' in the text (eps-text-sample2). It does not look like the epsilon of '+ε∫' or of the limit x+ε in the same display (eps-display-sample), which is a rounded double bowl open on the right with no straight strokes. The decision rests on the photograph. The page prints N(z), as the transcription has it, so there is no slip and nothing changes."
+summary: "One finding, a possible printed N(ε) for N(z) at the foot of page 115. The full-size photograph shows a plain z, the same shape as the z's around it and unlike the ε's, so the finding is rejected. The transcription is unchanged."
