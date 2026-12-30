@@ -82,10 +82,9 @@ heading recorded in a comment.
 
 ## Glyph judgments a reviewer should check
 
-- PDF 296: the letter differentiated in "∂?_i/∂Q''_k = 0" and "∂?_i/∂P''_k = 1 oder 0" has,
-  at 900 dpi, the closed loop of this page's φ rather than the open cup of its ψ, so it is
-  written `\varphi`; the argument (P'_i = ψ_i, then ψ_i = P''_i + a_i) needs ψ. Comments in
-  the file. **This changes the mathematics: please look.**
+- PDF 296: the letter differentiated in "∂?_i/∂Q''_k = 0" and "∂?_i/∂P''_k = 1 oder 0" is ψ,
+  as the argument needs (P'_i = ψ_i, then ψ_i = P''_i + a_i). First read as φ; corrected
+  2026-12-30 from the full-size photograph.
 - PDF 285, (2b'): the last λ_i has a faint top stroke that at 300 dpi looked like a dot
   (λ̇); at 590 dpi it is a plain λ. Written λ_i.
 - PDF 291: the p_l in the long display carry no ring (1200 dpi), although S = S(q, p̊);

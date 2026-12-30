@@ -783,16 +783,16 @@
                 <md>
                     <mrow>\frac{\partial}{\partial Q''_k} \Bigl(\psi_i - P''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_i}\Bigr) = \frac{\partial}{\partial Q''_i} \Bigl(\psi_k - P''_k + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_k}\Bigr)</mrow>
                 </md>
-                Ist <m>i \leqq s</m>, so bleibt nur<fn xml:id="kneser-1921-reading-2">The original prints <m>\partial \varphi_i / \partial Q''_k = 0</m>, perhaps a misprint for <m>\partial \psi_i / \partial Q''_k = 0</m>. For <m>i \leqq s</m> nothing depends on <m>Q''_i</m>, so the condition reduces to <m>\partial \psi_i/\partial Q''_k = 0</m>, which is what gives <q><m>P'_1, \ldots, P'_s</m> hängen nur von den <m>P''</m> ab</q>, since <m>P'_i = \psi_i</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/24" visual="the question on GitHub">See the question on GitHub</url></fn>
+                Ist <m>i \leqq s</m>, so bleibt nur
                 <md>
-                    <mrow>\frac{\partial \varphi_i}{\partial Q''_k} = 0,</mrow>
+                    <mrow>\frac{\partial \psi_i}{\partial Q''_k} = 0,</mrow>
                 </md>
                 d. h. <m>P'_1, \ldots, P'_s</m> hängen nur von den <m>P''</m> ab. Weiter wird<fn xml:id="kneser-1921-corrected-12">The original prints <m>\frac{\partial}{\partial Q''_i} \sum_{l} \frac{\partial \varphi_l}{\partial P''_k}</m>, an apparent misprint. The coefficient of <m>dP''_k</m> in the differential above is <m>\sum_l \psi_l\, \partial \varphi_l/\partial P''_k</m>, and exactness equates the cross derivatives of the two coefficients.</fn>
                 <md>
                     <mrow>\frac{\partial}{\partial P''_k} \Bigl(\psi_i - P''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_i}\Bigr) = \frac{\partial}{\partial Q''_i} \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial P''_k},</mrow>
                 </md>
                 d. h. für <m>i \leqq s</m> ist
-                <m>\frac{\partial \varphi_i}{\partial P''_k} = 1</m><fn xml:id="kneser-1921-reading-3">The original prints <m>\partial \varphi_i / \partial P''_k = 1</m>, perhaps a misprint for <m>\partial \psi_i / \partial P''_k = 1</m>. For <m>i \leqq s</m> the display gives <m>\partial \psi_i/\partial P''_k - \delta_{ik} = 0</m>, from which <m>\psi_i = P''_i + a_i</m> follows. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/24" visual="the question on GitHub">See the question on GitHub</url></fn>
+                <m>\frac{\partial \psi_i}{\partial P''_k} = 1</m>
                 oder 0, je nachdem ob <m>i = k</m> oder <m>i \neq k</m> ist;
                 <md>
                     <mrow>\psi_i = P''_i + a_i,</mrow>
