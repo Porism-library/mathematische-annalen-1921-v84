@@ -204,16 +204,9 @@ decisions:
     where: "§ 5, display ∂φ_i/∂Q''_k = 0 after \"Ist i ≦ s, so bleibt nur\""
     reviewers: [claude]
     severity: meaning
-    verdict: question
-    source: page
-    printed: '\frac{\partial \varphi_i}{\partial Q''''_k} = 0'
-    corrected: '\frac{\partial \psi_i}{\partial Q''''_k} = 0'
-    prints: '$\partial \varphi_i / \partial Q''''_k = 0$'
-    means: '$\partial \psi_i / \partial Q''''_k = 0$'
-    reason: 'For $i \leqq s$ nothing depends on $Q''''_i$, so the condition reduces to $\partial \psi_i/\partial Q''''_k = 0$, which is what gives "$P''_1, \ldots, P''_s$ hängen nur von den $P''''$ ab", since $P''_i = \psi_i$.'
-    note: "the 300-dpi zoom shows the loop of φ (the ψ of the display above is an open cup); the reduction of the exactness condition for i ≤ s gives ∂ψ_i/∂Q''_k = 0 Left as printed: a second reviewer does not read the page so (The 400 dpi crop shows ∂ψ_i/∂Q''_k = 0, not φ. The glyph matches the ψ_i in the bracket above, not the ∂φ_l beside it. ψ is also correct: 'd. h. P'_1, ..., P'_s hängen nur von den P'' ab' needs P'_i = ψ_i to be free of Q''. The φ is a transcription error, not a misprint)."
-    reading: 2
-    reader_note: The original prints $\partial \varphi_i / \partial Q''_k = 0$, perhaps a misprint for $\partial \psi_i / \partial Q''_k = 0$. For $i \leqq s$ nothing depends on $Q''_i$, so the condition reduces to $\partial \psi_i/\partial Q''_k = 0$, which is what gives "$P'_1, \ldots, P'_s$ hängen nur von den $P''$ ab", since $P'_i = \psi_i$.
+    verdict: fixed
+    cause: misread
+    note: "The letter is ψ, an open cup with a stem, like the ψ_i of the displays around it and unlike the looped φ_l beside them. Our misreading, not a slip of the original: the note that said so is taken out. Checked again on the full-size photograph, 2026-12-30."
   - pdf_page: 296
     where: "§ 5, display after \"Weiter wird\", right-hand side"
     reviewers: [claude]
@@ -232,16 +225,9 @@ decisions:
     where: "§ 5, \"d. h. für i ≦ s ist ∂φ_i/∂P''_k = 1 oder 0\""
     reviewers: [claude]
     severity: meaning
-    verdict: question
-    source: page
-    printed: '\frac{\partial \varphi_i}{\partial P''''_k} = 1'
-    corrected: '\frac{\partial \psi_i}{\partial P''''_k} = 1'
-    prints: '$\partial \varphi_i / \partial P''''_k = 1$'
-    means: '$\partial \psi_i / \partial P''''_k = 1$'
-    reason: 'For $i \leqq s$ the display gives $\partial \psi_i/\partial P''''_k - \delta_{ik} = 0$, from which $\psi_i = P''''_i + a_i$ follows.'
-    note: "the zoom shows φ, as in the display above; the conclusion ψ_i = P''_i + a_i needs ∂ψ_i/∂P''_k = δ_ik Left as printed: a second reviewer does not read the page so (The page prints ∂ψ_i/∂P''_k = 1 or 0, not φ. ψ is right: it gives the following ψ_i = P''_i + a_i. The φ is a transcription error, not a misprint)."
-    reading: 3
-    reader_note: The original prints $\partial \varphi_i / \partial P''_k = 1$, perhaps a misprint for $\partial \psi_i / \partial P''_k = 1$. For $i \leqq s$ the display gives $\partial \psi_i/\partial P''_k - \delta_{ik} = 0$, from which $\psi_i = P''_i + a_i$ follows.
+    verdict: fixed
+    cause: misread
+    note: "The letter is ψ, an open cup with a stem, like the ψ_i of the displays around it and unlike the looped φ_l beside them. Our misreading, not a slip of the original: the note that said so is taken out. Checked again on the full-size photograph, 2026-12-30."
   - pdf_page: 298
     where: "§ 6, display defining the Lagrange brackets [w_k, w_i]"
     reviewers: [claude]
