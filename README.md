@@ -1,4 +1,4 @@
-# Mathematische Annalen, Band 84
+# Mathematische Annalen, Volume 84
 
 1921
 
