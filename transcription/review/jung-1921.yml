@@ -12,7 +12,8 @@ decisions:
     where: "§ 1, italic statement 'daß sich jede Funktion aus R ... zerlegen läßt'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'jede Funktion aus <m>R</m>'
     corrected: 'jede Funktion aus <m>T</m>'
@@ -95,7 +96,8 @@ decisions:
     where: "§ 10, after (115): 'Ferner ist (113) auch die i-te Kolonne von ḡ_1.'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'Ferner ist <xref ref="jung-1921-eq-113" text="custom">(113)</xref>'
     corrected: 'Ferner ist <xref ref="jung-1921-eq-114" text="custom">(114)</xref>'
@@ -138,7 +140,8 @@ decisions:
     where: "§ 12, line before the display (P, Q)_0 = …: 'Nach (47), Nr. 7 wird'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'Nach <xref ref="jung-1921-eq-47" text="custom">(47)</xref>, Nr.'
     corrected: 'Nach <xref ref="jung-1921-eq-45" text="custom">(45)</xref>, Nr.'

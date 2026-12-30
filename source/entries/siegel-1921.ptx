@@ -1329,7 +1329,7 @@
                         1 \lt \frac{\log Q_\sigma}{\log Q_\varrho} \lt n^{2m}
                     </md>
                     im Widerspruch zu
-                    <xref ref="siegel-1921-theorem-4" text="custom">Satz 4</xref><fn xml:id="siegel-1921-reading-1">The original prints <q>Satz 4</q>, perhaps a misprint for <q>Satz 3</q>. The argument gives infinitely many solutions of <xref ref="siegel-1921-eq-56" text="custom">(56)</xref> with <m>\log Q_\sigma / \log Q_\varrho &lt; n^{2m}</m> between successive ones, which contradicts the <m>\varlimsup = \infty</m> of Satz 3; Satz 4 concerns the equation <m>U(x, y) = V(x, y)</m> and does not apply. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/38" visual="the question on GitHub">See the question on GitHub</url></fn>.
+                    <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref><fn xml:id="siegel-1921-corrected-3">The original prints <q>Satz 4</q>, an apparent misprint. The argument contradicts the <m>\varlimsup = \infty</m> of <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref>; Satz 4 concerns the equation <m>U(x, y) = V(x, y)</m>.</fn>.
                 </p>
             </proof>
         </theorem>

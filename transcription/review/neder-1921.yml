@@ -25,7 +25,8 @@ decisions:
     where: "Abschnitt II, § 2, proof of Satz I, last sentence"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: '<m>\mathfrak{T}(x)</m><!-- CORRECTED 2 --> nach dem Dirichletschen Kriterium'
     corrected: '<m>\mathfrak{T}_0(x)</m><!-- CORRECTED 2 --> nach dem Dirichletschen Kriterium'

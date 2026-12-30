@@ -11,7 +11,8 @@ decisions:
     where: "Footnote 10, Landau, Sitzungsberichte Wien"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: '71, Abt. IIa (1912)'
     corrected: '121, Abt. IIa (1912)'
