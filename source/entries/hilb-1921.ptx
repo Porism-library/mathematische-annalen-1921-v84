@@ -911,7 +911,7 @@
                     <mrow>\amp = \left[ \sum_{s=1}^{\nu-1} (-1)^{s-1} \frac{d^{\nu-s-1} e^{xz}}{dz^{\nu-s-1}}\, \frac{d^{s-1}}{dz^{s-1}} \left( \frac{z^{k-1} \Psi(z)}{h_{p+1}(z)} \right) \right]</mrow>
                     <mrow>\amp \quad + (-1)^{\nu-1} \int\limits_C e^{xz}\, \frac{d^{\nu-1}}{dz^{\nu-1}} \left( z^{k-1} \frac{\Psi(z)}{h_{p+1}(z)} \right) dz,</mrow>
                 </md>
-                wobei in <m>[\;]</m> die Differenz der Werte<fn xml:id="hilb-1921-corrected-7">The original prints <q>der Wert</q>, an apparent typo.</fn> im Endpunkt und Anfangspunkt von
+                wobei in <m>[\;]</m> die Differenz der Werte<fn xml:id="hilb-1921-corrected-7">The original prints <q>der Wert</q>, an apparent typo for <q>der Werte</q>.</fn> im Endpunkt und Anfangspunkt von
                 <m>C</m> zu nehmen ist. Setzt man <m>T</m> in
                 <xref ref="hilb-1921-eq-87" text="custom">(87)</xref> ein und sieht zunächst von
                 dem Beitrage der <m>[\;]</m> ab, so wird

@@ -362,7 +362,7 @@
 
         <p>
             Es ist mit den unter <xref ref="polya-1921-article-2" text="custom">2</xref>
-            erklärten Bezeichnungen<fn xml:id="polya-1921-corrected-2">The original prints <q>unter 1</q>, an apparent misprint. The probabilities used here are defined in section 2; section 1 defines no such notation.</fn>
+            erklärten Bezeichnungen<fn xml:id="polya-1921-corrected-2">The original prints <q>unter 1</q>, an apparent misprint for <q>unter 2</q>. The probabilities used here are defined in section 2; section 1 defines no such notation.</fn>
             <!-- Original: (13_0); the opening brackets of (13_0) and (13_2) are lost in the inner margin (PDF 161). The subscripts 0, 2 (and 1, 3 on PDF 165) are the cases 0) to 3) of 6. -->
             <md xml:id="polya-1921-equation-13-0">
                 \pi_n = P_{2n}(0, 0, \ldots, 0), \tag{$13_0$}

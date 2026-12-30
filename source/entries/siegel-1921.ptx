@@ -1329,7 +1329,7 @@
                         1 \lt \frac{\log Q_\sigma}{\log Q_\varrho} \lt n^{2m}
                     </md>
                     im Widerspruch zu
-                    <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref><fn xml:id="siegel-1921-corrected-3">The original prints <q>Satz 4</q>, an apparent misprint. The argument contradicts the <m>\varlimsup = \infty</m> of <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref>; Satz 4 concerns the equation <m>U(x, y) = V(x, y)</m>.</fn>.
+                    <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref><fn xml:id="siegel-1921-corrected-3">The original prints <q>Satz 4</q>, an apparent misprint for <q>Satz 3</q>. The argument contradicts the <m>\varlimsup = \infty</m> of <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref>; Satz 4 concerns the equation <m>U(x, y) = V(x, y)</m>.</fn>.
                 </p>
             </proof>
         </theorem>
