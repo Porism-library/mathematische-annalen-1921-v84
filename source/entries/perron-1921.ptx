@@ -565,7 +565,7 @@
                 \limsup_{\nu=\infty} \sqrt[\nu]{|x_\nu|} \leqq \zeta \lt \zeta_2, \qquad
                 \limsup_{\nu=\infty} \sqrt[\nu]{|y_\nu|} \leqq \zeta \lt \zeta_2
             </md>
-            eine Zahl <m>C</m> so, daß<fn xml:id="perron-1921-corrected-1">The original prints <m>z_\mu</m> without bars, an apparent misprint. The right-hand side is an absolute value.</fn>
+            eine Zahl <m>C</m> so, daß<fn xml:id="perron-1921-corrected-1">The original prints <m>z_\mu</m> without bars, an apparent misprint for <m>|z_\mu|</m>. The right-hand side is an absolute value.</fn>
             <!-- Original: (35); printed "z_\mu = |x_\mu - y_\mu|", without bars round z_\mu (PDF 15) -->
             <md xml:id="perron-1921-equation-35">
                 |z_\mu| = |x_\mu - y_\mu| \leqq C \zeta_2^\mu \qquad \text{für } \mu \geqq M \tag{35}

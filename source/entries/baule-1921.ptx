@@ -301,7 +301,7 @@
             Wir schreiten nunmehr dazu, die Differentialgleichungen für die Raumkurven
             <m>1 : \varrho = \text{konst.}</m>, <m>1 : \tau = 0</m> aufzustellen. Nach
             <xref ref="baule-1921-section-kruemmung-windung" text="custom">§ 1</xref> haben wir dazu
-            die Christoffelschen Symbole <m>\Gamma^i_{rs}</m> nötig.<fn xml:id="baule-1921-corrected-1">The original prints <m>g_{ik}</m>, an apparent misprint. Raising the index of <m>\Gamma_{rs,k}</m> needs the contravariant <m>g^{ik}</m>, and the same formula on the next page prints <m>\Sigma g^{ik} \Gamma_{rs,k}</m>.</fn>
+            die Christoffelschen Symbole <m>\Gamma^i_{rs}</m> nötig.<fn xml:id="baule-1921-corrected-1">The original prints <m>g_{ik}</m>, an apparent misprint for <m>g^{ik}</m>. Raising the index of <m>\Gamma_{rs,k}</m> needs the contravariant <m>g^{ik}</m>, and the same formula on the next page prints <m>\Sigma g^{ik} \Gamma_{rs,k}</m>.</fn>
             <!-- A speck stands over the second Gamma. -->
             <md>
                 \Gamma^i_{rs} = \sum g^{ik}\, \Gamma_{rs, k}.
@@ -366,7 +366,7 @@
 
         <p>
             Die Rechnung wird zeigen, daß wir von den <m>A, B, \ldots, S</m> zur Lösung der Aufgabe
-            nur <m>D, G, H</m> und <m>O</m> zu kennen brauchen. Diese sind:<fn xml:id="baule-1921-corrected-2">The original prints <m>\alpha_{31,12}\, s</m>, an apparent misprint. The term comes from <m>\mathfrak{A}_{33}</m>, which holds <m>\alpha_{23,31} c + \alpha_{23,12} s</m>, and it reappears as <m>\frac{\alpha}{2}[\alpha_{23,31} c + \alpha_{23,12} s]</m> in <xref ref="baule-1921-equation-13"/> and <xref ref="baule-1921-equation-17"/>.</fn>
+            nur <m>D, G, H</m> und <m>O</m> zu kennen brauchen. Diese sind:<fn xml:id="baule-1921-corrected-2">The original prints <m>\alpha_{31,12}\, s</m>, an apparent misprint for <m>\alpha_{23, 12} s</m>. The term comes from <m>\mathfrak{A}_{33}</m>, which holds <m>\alpha_{23,31} c + \alpha_{23,12} s</m>, and it reappears as <m>\frac{\alpha}{2}[\alpha_{23,31} c + \alpha_{23,12} s]</m> in <xref ref="baule-1921-equation-13"/> and <xref ref="baule-1921-equation-17"/>.</fn>
             <!-- Original: (11) -->
             <md xml:id="baule-1921-equation-11" number="yes">
                 \left\{ \begin{aligned}
@@ -446,7 +446,7 @@
                 \end{aligned} \right.
             </md>
             <!-- page 209 (PDF 215) -->
-            und damit<fn xml:id="baule-1921-corrected-3">The original prints <m>\alpha' \alpha''</m>, an apparent misprint. The determinant is built from the products of <xref ref="baule-1921-equation-15"/>, which gives <m>(1,3) = \alpha' \alpha''' + \cdots</m>, and <xref ref="baule-1921-equation-17"/> uses <m>(\alpha' \alpha''')^2</m>.</fn><fn xml:id="baule-1921-corrected-4">The original prints <m>\alpha' \alpha''</m>, an apparent misprint. The matrix is symmetric, and <xref ref="baule-1921-equation-15"/> gives <m>(1,3) = (3,1) = \alpha' \alpha''' + \cdots</m>.</fn><fn xml:id="baule-1921-corrected-5">The original prints <m>\{\alpha''' + (\beta''' + G' + D + \ldots) + \ldots\}</m>, an apparent misprint. The entry copies <m>(3,3)</m> from <xref ref="baule-1921-equation-15"/>, which has the factor <m>\varrho</m>, as does <m>\xi^1_{(3)}</m> in <xref ref="baule-1921-equation-14"/>.</fn>
+            und damit<fn xml:id="baule-1921-corrected-3">The original prints <m>\alpha' \alpha''</m>, an apparent misprint for <m>\alpha' \alpha'''</m>. The determinant is built from the products of <xref ref="baule-1921-equation-15"/>, which gives <m>(1,3) = \alpha' \alpha''' + \cdots</m>, and <xref ref="baule-1921-equation-17"/> uses <m>(\alpha' \alpha''')^2</m>.</fn><fn xml:id="baule-1921-corrected-4">The original prints <m>\alpha' \alpha''</m>, an apparent misprint for <m>\alpha' \alpha'''</m>. The matrix is symmetric, and <xref ref="baule-1921-equation-15"/> gives <m>(1,3) = (3,1) = \alpha' \alpha''' + \cdots</m>.</fn><fn xml:id="baule-1921-corrected-5">The original prints <m>\{\alpha''' + (\beta''' + G' + D + \ldots) + \ldots\}</m>, an apparent misprint for <m>\{\alpha'''+(\beta'''+G'+D+\ldots)\varrho+\ldots\}</m>. The entry copies <m>(3,3)</m> from <xref ref="baule-1921-equation-15"/>, which has the factor <m>\varrho</m>, as does <m>\xi^1_{(3)}</m> in <xref ref="baule-1921-equation-14"/>.</fn>
             <!-- Original: (16).  Only the closing parenthesis of the label is on the scan (the left margin is cut); the run fixes it as (16).  No right-hand bar of the determinant is visible. -->
             <md xml:id="baule-1921-equation-16" number="yes">
                 D = \left| \begin{matrix}
@@ -739,7 +739,7 @@
                 g_{ik}\, \xi^i \xi^k = \text{Extr.}
             </md>
             <!-- page 213 (PDF 219) -->
-            d. h. aus den Gleichungen<fn xml:id="baule-1921-corrected-6">The original prints <m>R_{ik} \xi^i \xi^k = 0</m>, an apparent misprint. The axis points lie on the ellipsoid <xref ref="baule-1921-equation-ellipsoid" text="custom">this formula</xref>, <m>R_{ik} \xi^i \xi^k = 1</m>, and the normalisation <m>\xi^1 = 1/\sqrt{\alpha_{11}}</m> in <xref ref="baule-1921-equation-35" text="custom">(35)</xref> satisfies it; with <m>= 0</m> the first line would give <m>g_{ik} \xi^i \xi^k = 0</m>.</fn>
+            d. h. aus den Gleichungen<fn xml:id="baule-1921-corrected-6">The original prints <m>R_{ik} \xi^i \xi^k = 0</m>, an apparent misprint for <m>R_{ik}\xi^i\xi^k=1</m>. The axis points lie on the ellipsoid <xref ref="baule-1921-equation-ellipsoid" text="custom">this formula</xref>, <m>R_{ik} \xi^i \xi^k = 1</m>, and the normalisation <m>\xi^1 = 1/\sqrt{\alpha_{11}}</m> in <xref ref="baule-1921-equation-35" text="custom">(35)</xref> satisfies it; with <m>= 0</m> the first line would give <m>g_{ik} \xi^i \xi^k = 0</m>.</fn>
             <!-- Original: (29) -->
             <md xml:id="baule-1921-equation-29">
                 \begin{aligned}
@@ -759,7 +759,7 @@
             Achsen so legen, daß sie im Nullpunkt mit den Achsen des Krümmungsellipsoides
             zusammenfallen. Es ist dann, wenn die Glieder zweiter Ordnung in den <m>y_i</m> mit
             <m>(y^2)</m> bezeichnet werden, im Nullpunkt wegen
-            <xref ref="baule-1921-equation-22" text="custom">(22)</xref><fn xml:id="baule-1921-corrected-7">The original prints <m>g_{ik} = 1 + (y^2) + \cdots</m>, an apparent misprint. In Riemannian normal coordinates the diagonal elements are <m>1 + \cdots</m> and the others <m>0 + \cdots</m>, as the second line says, matching <m>R_{ii}</m> and <m>R_{ik}</m> in <xref ref="baule-1921-equation-31" text="custom">(31)</xref>.</fn>
+            <xref ref="baule-1921-equation-22" text="custom">(22)</xref><fn xml:id="baule-1921-corrected-7">The original prints <m>g_{ik} = 1 + (y^2) + \cdots</m>, an apparent misprint for <m>g_{ii}=1+(y^2)+\cdots</m>. In Riemannian normal coordinates the diagonal elements are <m>1 + \cdots</m> and the others <m>0 + \cdots</m>, as the second line says, matching <m>R_{ii}</m> and <m>R_{ik}</m> in <xref ref="baule-1921-equation-31" text="custom">(31)</xref>.</fn>
             <!-- Original: (31) -->
             <md xml:id="baule-1921-equation-31">
                 \begin{aligned}
@@ -776,7 +776,7 @@
             </md>
             und es wird die Gleichung
             <!-- The page prints no label (30); the citation evidently means the unlabelled display |g_ik - lambda R_ik| = 0 above. -->
-            <xref ref="baule-1921-equation-lambda" text="custom">(30)</xref> für <m>\lambda</m><fn xml:id="baule-1921-corrected-8">The original prints <m>1 + \lambda \alpha_{22}</m>, an apparent misprint. The determinant is <m>|g_{ik} - \lambda R_{ik}|</m>, as in the first row, and only the minus sign gives <m>\lambda_2 = 1/\alpha_{22}</m> in <xref ref="baule-1921-equation-33" text="custom">(33)</xref>.</fn><fn xml:id="baule-1921-corrected-9">The original prints <m>1 + \lambda \alpha_{33}</m>, an apparent misprint. The determinant is <m>|g_{ik} - \lambda R_{ik}|</m>, and only the minus sign gives <m>\lambda_3 = 1/\alpha_{33}</m> in <xref ref="baule-1921-equation-33" text="custom">(33)</xref>.</fn>
+            <xref ref="baule-1921-equation-lambda" text="custom">(30)</xref> für <m>\lambda</m><fn xml:id="baule-1921-corrected-8">The original prints <m>1 + \lambda \alpha_{22}</m>, an apparent misprint for <m>1 - \lambda \alpha_{22}</m>. The determinant is <m>|g_{ik} - \lambda R_{ik}|</m>, as in the first row, and only the minus sign gives <m>\lambda_2 = 1/\alpha_{22}</m> in <xref ref="baule-1921-equation-33" text="custom">(33)</xref>.</fn><fn xml:id="baule-1921-corrected-9">The original prints <m>1 + \lambda \alpha_{33}</m>, an apparent misprint for <m>1 - \lambda \alpha_{33}</m>. The determinant is <m>|g_{ik} - \lambda R_{ik}|</m>, and only the minus sign gives <m>\lambda_3 = 1/\alpha_{33}</m> in <xref ref="baule-1921-equation-33" text="custom">(33)</xref>.</fn>
             <!-- A comma (not a semicolon) after the second entry of the first row, as on the page. -->
             <md>
                 \begin{vmatrix}

@@ -753,7 +753,7 @@
                         \end{aligned}
                     </md>
                     unter der ferneren Voraussetzung
-                    <m>|\lambda + \mu f'(\alpha)| \lt f'(\alpha) \lt f'(\beta)</m> ist<fn xml:id="van-der-corput-1921-corrected-1">The original prints <m>\frac{|a_m|}{m}</m>, an apparent misprint. The sum runs over negative <m>m</m> as well and bounds a modulus. The last display of the proof, from which (35) is read off, and <xref ref="van-der-corput-1921-eq-41"/> both have <m>\frac{|a_m|}{|m|}</m>.</fn>
+                    <m>|\lambda + \mu f'(\alpha)| \lt f'(\alpha) \lt f'(\beta)</m> ist<fn xml:id="van-der-corput-1921-corrected-1">The original prints <m>\frac{|a_m|}{m}</m>, an apparent misprint for <m>\frac{|a_m|}{|m|}</m>. The sum runs over negative <m>m</m> as well and bounds a modulus. The last display of the proof, from which (35) is read off, and <xref ref="van-der-corput-1921-eq-41"/> both have <m>\frac{|a_m|}{|m|}</m>.</fn>
                     <!-- Original: (35), one label for both lines, set beside a brace -->
                     <md xml:id="van-der-corput-1921-eq-35" number="yes">
                         \begin{aligned}
@@ -793,7 +793,7 @@
                     <m>|m + \mu| \cdot |f'(\beta) - f'(\alpha)|</m> zu ersetzen. Hieraus folgt, mit
                     Rücksicht auf <xref ref="van-der-corput-1921-eq-37" text="custom">(37)</xref>,
                     daß die linke Seite von
-                    <xref ref="van-der-corput-1921-eq-34" text="custom">(34)</xref> höchstens<fn xml:id="van-der-corput-1921-corrected-2">The original prints <m>\frac{a_m}{\sqrt{|m + \mu|}}</m>, an apparent misprint. Each term comes from <m>|a_m|</m> times the bound of Satz 2 in <xref ref="van-der-corput-1921-eq-36"/>, and the line it is estimated by has <m>\frac{|a_m|}{\sqrt{|m|}}</m>. The <m>a_m</m> may be complex, so without the bars the inequality has no meaning.</fn>
+                    <xref ref="van-der-corput-1921-eq-34" text="custom">(34)</xref> höchstens<fn xml:id="van-der-corput-1921-corrected-2">The original prints <m>\frac{a_m}{\sqrt{|m + \mu|}}</m>, an apparent misprint for <m>\frac{|a_m|}{\sqrt{|m + \mu|}}</m>. Each term comes from <m>|a_m|</m> times the bound of Satz 2 in <xref ref="van-der-corput-1921-eq-36"/>, and the line it is estimated by has <m>\frac{|a_m|}{\sqrt{|m|}}</m>. The <m>a_m</m> may be complex, so without the bars the inequality has no meaning.</fn>
                     <md>
                         <mrow>\amp 4 \frac{|f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} |a_m| \sqrt{|m + \mu|} + \frac{4}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} \frac{|a_m|}{\sqrt{|m + \mu|}}</mrow>
                         <mrow>\amp + \frac{|f'(\beta) - f'(\alpha)|}{\sqrt{\varrho}} \sum_{|m + \mu| \gt \frac{1}{\varrho}} |a_m| \sqrt{|m + \mu|}</mrow>
@@ -825,7 +825,7 @@
                     <m>\frac{19}{2} \sqrt{\frac{3}{2}} \lt \frac{47}{4}</m> und
                     <m>\frac{19}{2} \sqrt{2} \lt \frac{27}{2}</m> finden, daß die linke Seite von
                     <xref ref="van-der-corput-1921-eq-35" text="custom">(35)</xref> höchstens den
-                    Wert hat<fn xml:id="van-der-corput-1921-corrected-3">The original prints <m>\frac{\sqrt{|m|}}{|a_m|}</m>, an apparent misprint. The line above has <m>\frac{|a_m|}{\sqrt{|m + \mu|}}</m> in this place, and the result is <xref ref="van-der-corput-1921-eq-35"/>, which has <m>\frac{|a_m|}{\sqrt{|m|}}</m>.</fn>
+                    Wert hat<fn xml:id="van-der-corput-1921-corrected-3">The original prints <m>\frac{\sqrt{|m|}}{|a_m|}</m>, an apparent misprint for <m>\frac{|a_m|}{\sqrt{|m|}}</m>. The line above has <m>\frac{|a_m|}{\sqrt{|m + \mu|}}</m> in this place, and the result is <xref ref="van-der-corput-1921-eq-35"/>, which has <m>\frac{|a_m|}{\sqrt{|m|}}</m>.</fn>
                     <md>
                         <mrow>\amp \frac{19}{2} \cdot \frac{f'(\beta)}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} |a_m| \sqrt{|m + \mu|} + \frac{19}{2} \cdot \frac{|\lambda|}{\sqrt{\varrho}} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} \frac{|a_m|}{\sqrt{|m + \mu|}}</mrow>
                         <mrow>\amp + \frac{1}{f'(\alpha) - |\lambda + \mu f'(\alpha)|} \sum_{|m + \mu| \leqq \frac{1}{\varrho}} \frac{|a_m|}{|m|} + \frac{f'(\beta)}{\sqrt{\varrho}} \sum_{|m + \mu| \gt \frac{1}{\varrho}} |a_m| \sqrt{|m + \mu|}</mrow>
@@ -1253,7 +1253,7 @@
                     <!-- page 72 (PDF 78) -->
                     Wenn <m>-\frac{1}{2} \leqq \mu \leqq \frac{1}{2}</m>, <m>\mu \neq 0</m>,
                     <m>0 \lt f'(\alpha) \lt f'(\beta)</m> ist, gibt es eine nur von <m>\mu</m>
-                    abhängige Konstante <m>c_2</m> mit der Eigenschaft<fn xml:id="van-der-corput-1921-corrected-4">The original prints <m>e^{2\pi i f(n) - \psi(f(n))}</m>, an apparent misprint. The constant <m>c_2</m> depends on <m>\mu \neq 0</m>, and the proof uses <xref ref="van-der-corput-1921-eq-56" text="custom">(56)</xref>, <xref ref="van-der-corput-1921-eq-57" text="custom">(57)</xref> with <m>\lambda = 0</m>, and <xref ref="van-der-corput-1921-eq-59" text="custom">(59)</xref>, all with <m>e^{2\pi i \mu f(n)}</m>. Part 3 of the proof of Satz 6 applies the result in the form <m>e^{2\pi i \mu (f(n) - \chi(f(n)))}</m>.</fn>
+                    abhängige Konstante <m>c_2</m> mit der Eigenschaft<fn xml:id="van-der-corput-1921-corrected-4">The original prints <m>e^{2\pi i f(n) - \psi(f(n))}</m>, an apparent misprint for <m>e^{2\pi i (\mu f(n) - \psi(f(n)))}</m>. The constant <m>c_2</m> depends on <m>\mu \neq 0</m>, and the proof uses <xref ref="van-der-corput-1921-eq-56" text="custom">(56)</xref>, <xref ref="van-der-corput-1921-eq-57" text="custom">(57)</xref> with <m>\lambda = 0</m>, and <xref ref="van-der-corput-1921-eq-59" text="custom">(59)</xref>, all with <m>e^{2\pi i \mu f(n)}</m>. Part 3 of the proof of Satz 6 applies the result in the form <m>e^{2\pi i \mu (f(n) - \chi(f(n)))}</m>.</fn>
                     <md>
                         \left| \sum_{\alpha \lt n \lt \beta} e^{2\pi i (\mu f(n) - \psi(f(n)))} \right| \lt c_2 \left( \frac{f'(\beta)}{\sqrt[3]{\varrho^2}} + \frac{1}{f'(\alpha)} \right).
                     </md>
@@ -1839,7 +1839,7 @@
                 </p>
 
                 <p>
-                    Falls <m>U_\tau = 2^{-\tau} x^{\frac{1}{f + h}}</m><fn xml:id="van-der-corput-1921-corrected-7">The original prints <m>U_\tau = 2^{-\tau} x^{\frac{1}{f + 2h}}</m>, an apparent misprint. The abscissa of <m>P_\tau</m> is <m>\bigl[ 2^{-\tau} x^{\frac{1}{f + h}} \bigr] - \frac{1}{2}</m>. Later the proof takes <m>U_{t-1} \gt x^{\frac{1}{f + 2h}}</m> from <xref ref="van-der-corput-1921-eq-65" text="custom">(65)</xref>, which holds only with the exponent <m>\frac{1}{f + h}</m>.</fn> und
+                    Falls <m>U_\tau = 2^{-\tau} x^{\frac{1}{f + h}}</m><fn xml:id="van-der-corput-1921-corrected-7">The original prints <m>U_\tau = 2^{-\tau} x^{\frac{1}{f + 2h}}</m>, an apparent misprint for <m>U_\tau = 2^{-\tau} x^{\frac{1}{f + h}}</m>. The abscissa of <m>P_\tau</m> is <m>\bigl[ 2^{-\tau} x^{\frac{1}{f + h}} \bigr] - \frac{1}{2}</m>. Later the proof takes <m>U_{t-1} \gt x^{\frac{1}{f + 2h}}</m> from <xref ref="van-der-corput-1921-eq-65" text="custom">(65)</xref>, which holds only with the exponent <m>\frac{1}{f + h}</m>.</fn> und
                     <m>U_\tau^f V_\tau^h = x</m> (<m>1 \leqq \tau \leqq t</m>) gesetzt wird, bilden
                     die Zahlen <m>U_\tau^{p + \frac{1}{2}} V_\tau^{q + \frac{1}{2}}</m>
                     (<m>1 \leqq \tau \leqq t</m>) eine geometrische Reihe, deren Summe

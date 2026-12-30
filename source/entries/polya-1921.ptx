@@ -408,7 +408,7 @@
             gibt die Wahrscheinlichkeit dafür an, daß der herumirrende Punkt in der
             Zeitstrecke <m>2n - 2 \lt t \leqq 2n</m> den Knotenpunkt
             <m>a_1, a_2, \ldots, a_d</m> das 1te, 2te, 3te, <m>\ldots</m> Mal passiert. Die
-            rechten Seiten dieser Formeln lassen sich noch etwas anders schreiben<fn xml:id="polya-1921-corrected-1">The original prints <m>1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 + \ldots</m>, an apparent misprint. Summing the geometric series in the <m>\omega_k z^k</m> gives the same denominator as in the line above, which ends in a minus sign, as does <xref ref="polya-1921-equation-14-0" text="custom">(<m>14_0</m>)</xref>.</fn>
+            rechten Seiten dieser Formeln lassen sich noch etwas anders schreiben<fn xml:id="polya-1921-corrected-1">The original prints <m>1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 + \ldots</m>, an apparent misprint for <m>1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 - \ldots</m>. Summing the geometric series in the <m>\omega_k z^k</m> gives the same denominator as in the line above, which ends in a minus sign, as does <xref ref="polya-1921-equation-14-0" text="custom">(<m>14_0</m>)</xref>.</fn>
             <md>
                 <mrow>1 + \pi_1 z + \pi_2 z^2 + \pi_3 z^3 + \ldots \amp = \frac{1}{1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 - \ldots},</mrow>
                 <mrow>p_1 z + p_2 z^2 + p_3 z^3 + \ldots \amp = \frac{w_1 z + w_2 z^2 + w_3 z^3 + \ldots}{1 - \omega_1 z - \omega_2 z^2 - \omega_3 z^3 - \ldots}.</mrow>

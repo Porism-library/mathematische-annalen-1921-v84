@@ -110,7 +110,7 @@
                 werden; dagegen kann verschiedenen Werten <m>q</m> der gleiche Zustand
                 entsprechen. Der Einfachheit halber soll nur der Fall der
                 <q>winkelartigen</q> Koordinate <m>q_i</m> betrachtet werden, in dem zu den
-                Werten <m>q_1, \ldots, q_{i-1}, q_i + 1, q_{i+1}, \ldots, q_n</m><fn xml:id="kneser-1921-corrected-1">The original prints <m>q_{+1}</m>, an apparent misprint. The list <m>q_1, \ldots, q_{i-1}, q_i + 1, \ldots, q_n</m> changes only the <m>i</m>-th coordinate, so the next term is <m>q_{i+1}</m>.</fn>
+                Werten <m>q_1, \ldots, q_{i-1}, q_i + 1, q_{i+1}, \ldots, q_n</m><fn xml:id="kneser-1921-corrected-1">The original prints <m>q_{+1}</m>, an apparent misprint for <m>q_{i+1}</m>. The list <m>q_1, \ldots, q_{i-1}, q_i + 1, \ldots, q_n</m> changes only the <m>i</m>-th coordinate, so the next term is <m>q_{i+1}</m>.</fn>
                 derselbe Zustand des Systems <m>\mathfrak{S}</m> gehört wie zu den Werten
                 <m>q_1, \ldots, q_i, \ldots, q_n</m>. Ein Beispiel hierfür ist das Azimut
                 bei Polarkoordinaten eines Punktes, das noch mit <m>2\pi</m> zu dividieren
@@ -198,14 +198,14 @@
                 Koordinatensystem die Geschwindigkeiten <m>\dot{q}_1, \ldots, \dot{q}_n</m>
                 sich als reguläre Funktionen der Größen <m>q, p</m> darstellen, wenn diese
                 die Werte des Gültigkeitsgebiets annehmen. Das ist z. B. der Fall, wenn
-                <m>L</m> ein Polynom zweiten Grades in <m>\dot{q}_1, \ldots, \dot{q}_n</m><fn xml:id="kneser-1921-corrected-2">The original prints <m>\dot{q}_1, \ldots, q_n</m>, an apparent misprint. The Lagrangian is a polynomial in the velocities, listed as <m>\dot{q}_1, \ldots, \dot{q}_n</m> two lines earlier.</fn>
+                <m>L</m> ein Polynom zweiten Grades in <m>\dot{q}_1, \ldots, \dot{q}_n</m><fn xml:id="kneser-1921-corrected-2">The original prints <m>\dot{q}_1, \ldots, q_n</m>, an apparent misprint for <m>\dot{q}_1, \ldots, \dot{q}_n</m>. The Lagrangian is a polynomial in the velocities, listed as <m>\dot{q}_1, \ldots, \dot{q}_n</m> two lines earlier.</fn>
                 mit definitem quadratischem Teil ist. Die Variationsforderung hat dann die
                 kanonische Form
                 <!-- Original: (3) -->
                 <md>
                     <mrow xml:id="kneser-1921-eq-3">\delta \int \Bigl(\sum_{k} p_k \dot{q}_k - H(q, p)\Bigr)\, dt = 0; \tag{3}</mrow>
                 </md>
-                die Variationsgleichungen sind<fn xml:id="kneser-1921-corrected-3">The original prints <m>\dot{q}_i = H_{r_i}</m>, an apparent misprint. Here <m>H = H(q, p)</m> no longer contains the <m>r</m>, and the canonical equations of (3) are <m>\dot{q}_i = H_{p_i}</m>, <m>\dot{p}_i = -H_{q_i}</m>.</fn>
+                die Variationsgleichungen sind<fn xml:id="kneser-1921-corrected-3">The original prints <m>\dot{q}_i = H_{r_i}</m>, an apparent misprint for <m>\dot{q}_i = H_{p_i}</m>. Here <m>H = H(q, p)</m> no longer contains the <m>r</m>, and the canonical equations of (3) are <m>\dot{q}_i = H_{p_i}</m>, <m>\dot{p}_i = -H_{q_i}</m>.</fn>
                 <!-- Original: (3') -->
                 <md>
                     <mrow xml:id="kneser-1921-eq-3p">\dot{q}_i = H_{p_i}, \qquad \dot{p}_i = - H_{q_i}. \tag{3'}</mrow>
@@ -327,7 +327,7 @@
                 <m>q</m> definiert, die offenbar nur von <m>q_1, \ldots, q_i</m> abhängt. Daß
                 <m>p_i</m> von <m>q_i</m> allein abhängt, zeigt sich so. Weiß man, daß
                 <m>p_1</m> nur von <m>q_1</m>, <m>p_2</m> nur von <m>q_2, \ldots, p_{i-1}</m>
-                nur von <m>q_{i-1}</m> abhängt, so ist für jedes <m>k \leqq l \leqq i</m><fn xml:id="kneser-1921-corrected-4">The original prints <m>H_{p_k p_l}/H_{p_k}</m>, an apparent misprint. The bracket is the derivative of <m>H_{q_k}/H_{p_k}</m> with respect to <m>p_l</m>, whose first term is <m>H_{q_k p_l}/H_{p_k}</m>; only then does the right side vanish by <xref ref="kneser-1921-eq-6" text="custom">(6)</xref>.</fn>
+                nur von <m>q_{i-1}</m> abhängt, so ist für jedes <m>k \leqq l \leqq i</m><fn xml:id="kneser-1921-corrected-4">The original prints <m>H_{p_k p_l}/H_{p_k}</m>, an apparent misprint for <m>H_{q_k p_l}/H_{p_k}</m>. The bracket is the derivative of <m>H_{q_k}/H_{p_k}</m> with respect to <m>p_l</m>, whose first term is <m>H_{q_k p_l}/H_{p_k}</m>; only then does the right side vanish by <xref ref="kneser-1921-eq-6" text="custom">(6)</xref>.</fn>
                 <!-- Original: (7) -->
                 <!-- In the last fraction the page prints the k of H_{p_k p_l} on the line ("H_{pk p_l}"), set here as a subscript. -->
                 <md>
@@ -528,10 +528,10 @@
                 Funktion der <m>q</m> und <m>P</m> nach <m>P_i</m>, dann als Funktion der
                 <m>q</m> und <m>p</m> nach <m>q_k</m> bzw. <m>p_k</m><!-- The k of p_k is a blot on the page (PDF 291). -->,
                 und <m>P_i</m> als Funktion der <m>q</m> und <m>p</m> differenziert wird.
-                Setzt man <m>q_i = \mathring{q}_i</m><fn xml:id="kneser-1921-corrected-5">The original prints <m>q_i = q_i</m>, an apparent misprint. Only at <m>q_i = \mathring{q}_i</m> is <m>S' = 0</m>, and the next sentence speaks of <q>der Stelle <m>q_i = \mathring{q}_i</m></q>.</fn>,
+                Setzt man <m>q_i = \mathring{q}_i</m><fn xml:id="kneser-1921-corrected-5">The original prints <m>q_i = q_i</m>, an apparent misprint for <m>q_i = \mathring{q}_i</m>. Only at <m>q_i = \mathring{q}_i</m> is <m>S' = 0</m>, and the next sentence speaks of <q>der Stelle <m>q_i = \mathring{q}_i</m></q>.</fn>,
                 so ist <m>S' = 0</m> für alle Werte <m>P</m> oder <m>\mathring{p}</m>; daher
                 verschwinden an dieser Stelle die Elemente des linken unteren
-                Teilquadrates. Die Elemente des linken oberen Teilquadrates<fn xml:id="kneser-1921-corrected-6">The original prints <q>linken unteren</q>, an apparent typo. The sentence concerns <m>\partial^2 S'/\partial P_i \partial q_k</m>, the upper left block of the determinant; the lower left block has just been shown to vanish.</fn> bleiben an der
+                Teilquadrates. Die Elemente des linken oberen Teilquadrates<fn xml:id="kneser-1921-corrected-6">The original prints <q>linken unteren</q>, an apparent typo for <q>linken oberen</q>. The sentence concerns <m>\partial^2 S'/\partial P_i \partial q_k</m>, the upper left block of the determinant; the lower left block has just been shown to vanish.</fn> bleiben an der
                 Stelle <m>q_i = \mathring{q}_i</m> ungeändert, wenn man die Reihenfolge der
                 Differentiationen umkehrt: es ist
                 <!-- The p_l in this display carry no ring on the page (PDF 291, zoomed at 1200 dpi). -->
@@ -566,7 +566,7 @@
                 <m>Q</m> jedes Wertsystem annehmen, und zwar ist nur von den Wertsystemen
                 die Rede, die durch Fortsetzung im Reellen erreichbar sind. Es genügt, dies
                 von den Werten <m>0 \leqq Q_i \leqq 1</m> zu beweisen; denn wenn die Werte
-                <m>Q_i = a_i</m><fn xml:id="kneser-1921-corrected-7">The original prints <m>Q_i = a</m>, an apparent misprint. The values are then shifted to <m>Q_i = a_i + m_i</m>.</fn>
+                <m>Q_i = a_i</m><fn xml:id="kneser-1921-corrected-7">The original prints <m>Q_i = a</m>, an apparent misprint for <m>Q_i = a_i</m>. The values are then shifted to <m>Q_i = a_i + m_i</m>.</fn>
                 angenommen werden, so werden es auch die Werte <m>Q_i = a_i + m_i</m> mit
                 ganzzahligen <m>m_i</m>. Man führe auf der Kurve <m>H = \alpha</m> in der
                 <m>q_i</m>-<m>p_i</m>-Ebene einen Parameter <m>R_i</m> ein, der sich stetig
@@ -579,7 +579,7 @@
                     <mrow>(\delta_{ik} = 1, \text{ wenn } i = k, \quad \delta_{ik} = 0, \text{ wenn } i \neq k),</mrow>
                 </md>
                 so daß <m>R_i - Q_i</m> eindeutige stetige periodische Funktionen der
-                <m>R</m> und als solche beschränkt sind. Ist also durchweg<fn xml:id="kneser-1921-corrected-8">The original prints <m>R_i - Q_i| &lt; M</m>, an apparent misprint. The bound on the bounded functions <m>R_i - Q_i</m> is on their absolute value, as the cube <m>-(M+1) \leqq R_i \leqq M+1</m> requires.</fn>
+                <m>R</m> und als solche beschränkt sind. Ist also durchweg<fn xml:id="kneser-1921-corrected-8">The original prints <m>R_i - Q_i| &lt; M</m>, an apparent misprint for <m>|R_i - Q_i| &lt; M</m>. The bound on the bounded functions <m>R_i - Q_i</m> is on their absolute value, as the cube <m>-(M+1) \leqq R_i \leqq M+1</m> requires.</fn>
                 <md>
                     <mrow>|R_i - Q_i| \lt M,</mrow>
                 </md>
@@ -600,7 +600,7 @@
                 nach den <m>q, p</m> überall 1 ist, können die <m>q, p</m> in der Umgebung
                 jedes Wertsystems der <m>Q</m> als reguläre Funktionen der <m>Q</m> (bei
                 festen <m>P</m>) dargestellt werden. Eine in der Umgebung jedes Punktes des
-                einfach zusammenhängenden Bereichs aller reellen<fn xml:id="kneser-1921-corrected-9">The original prints <q>rellen</q>, an apparent typo.</fn>
+                einfach zusammenhängenden Bereichs aller reellen<fn xml:id="kneser-1921-corrected-9">The original prints <q>rellen</q>, an apparent typo for <q>reellen</q>.</fn>
                 <m>Q</m> eindeutige Funktion ist aber überhaupt im Reellen eindeutig: so hat
                 man <m>q, p</m> als im Reellen durchweg reguläre Funktionen der <m>Q</m>. Nun
                 konnte man durch Fortsetzung im Reellen bei Rückkehr zu denselben Werten
@@ -720,7 +720,7 @@
                 sind die Nullstellen der abzählbar unendlich vielen nicht identisch
                 verschwindenden analytischen Funktionen
                 <m>m_1 \mathfrak{N}_1 + \ldots + m_s \mathfrak{N}_s</m> und
-                <m>m_1 \mathfrak{N}'_1 + \ldots + m_{s'} \mathfrak{N}'_{s'}</m><fn xml:id="kneser-1921-corrected-10">The original prints <m>m_{s'} \mathfrak{N}_{s'}</m>, an apparent misprint. The second function is formed from the mean motions <m>\mathfrak{N}'_1, \ldots, \mathfrak{N}'_{s'}</m> of the second coordinate system.</fn>
+                <m>m_1 \mathfrak{N}'_1 + \ldots + m_{s'} \mathfrak{N}'_{s'}</m><fn xml:id="kneser-1921-corrected-10">The original prints <m>m_{s'} \mathfrak{N}_{s'}</m>, an apparent misprint for <m>m_{s'} \mathfrak{N}'_{s'}</m>. The second function is formed from the mean motions <m>\mathfrak{N}'_1, \ldots, \mathfrak{N}'_{s'}</m> of the second coordinate system.</fn>
                 (mit allen ganzzahligen Werten <m>m</m>, außer
                 <m>m_1 = m_2 = \ldots = 0</m>). Sie bilden die Vereinigungsmenge von abzählbar
                 unendlich vielen Mengen des Maßes Null, die selbst das Maß Null hat.
@@ -765,7 +765,7 @@
                 <m>Q_{s+1}, \ldots, Q_n</m>, <m>P_1, \ldots, P_n</m>. Da die <m>Q'</m> stetig
                 von den <m>Q, P</m> abhängen, sind die ganzen Zahlen <m>\alpha_{ik}</m>
                 überall dieselben. Führt man daher <m>Q'', P''</m> ein durch die kanonische
-                Transformation<fn xml:id="kneser-1921-corrected-11">The original prints <m>P_i = \sum_{i=1}^{s} \alpha_{ik} P''_k</m>, an apparent misprint. The free index is <m>i</m>, so the sum runs over <m>k</m>, as in the same formula on the next page.</fn>
+                Transformation<fn xml:id="kneser-1921-corrected-11">The original prints <m>P_i = \sum_{i=1}^{s} \alpha_{ik} P''_k</m>, an apparent misprint for <m>P_i = \sum_{k=1}^{s} \alpha_{ik} P''_k</m>. The free index is <m>i</m>, so the sum runs over <m>k</m>, as in the same formula on the next page.</fn>
                 <md>
                     <mrow>Q''_k = \sum_{i=1}^{s} \alpha_{ik} Q_i, \qquad P_i = \sum_{k=1}^{s} \alpha_{ik} P''_k \qquad (i, k = 1, \ldots, s)</mrow>
                     <mrow>Q''_i = Q_i, \qquad P''_i = P_i \qquad (i = s + 1, \ldots, n),</mrow>
@@ -787,7 +787,7 @@
                 <md>
                     <mrow>\frac{\partial \psi_i}{\partial Q''_k} = 0,</mrow>
                 </md>
-                d. h. <m>P'_1, \ldots, P'_s</m> hängen nur von den <m>P''</m> ab. Weiter wird<fn xml:id="kneser-1921-corrected-12">The original prints <m>\frac{\partial}{\partial Q''_i} \sum_{l} \frac{\partial \varphi_l}{\partial P''_k}</m>, an apparent misprint. The coefficient of <m>dP''_k</m> in the differential above is <m>\sum_l \psi_l\, \partial \varphi_l/\partial P''_k</m>, and exactness equates the cross derivatives of the two coefficients.</fn>
+                d. h. <m>P'_1, \ldots, P'_s</m> hängen nur von den <m>P''</m> ab. Weiter wird<fn xml:id="kneser-1921-corrected-12">The original prints <m>\frac{\partial}{\partial Q''_i} \sum_{l} \frac{\partial \varphi_l}{\partial P''_k}</m>, an apparent misprint for <m>\frac{\partial}{\partial Q''_i} \sum_{l} \psi_l \frac{\partial \varphi_l}{\partial P''_k}</m>. The coefficient of <m>dP''_k</m> in the differential above is <m>\sum_l \psi_l\, \partial \varphi_l/\partial P''_k</m>, and exactness equates the cross derivatives of the two coefficients.</fn>
                 <md>
                     <mrow>\frac{\partial}{\partial P''_k} \Bigl(\psi_i - P''_i + \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial Q''_i}\Bigr) = \frac{\partial}{\partial Q''_i} \sum_{l=1}^{n} \psi_l \frac{\partial \varphi_l}{\partial P''_k},</mrow>
                 </md>
@@ -930,7 +930,7 @@
                 <xref ref="kneser-1921-vorschrift-D" text="custom"><m>(\mathfrak{D})</m></xref>
                 angewandt werden kann. Damit <m>\Sigma p\, dq</m> ein vollständiges
                 Differential ist (und dies ist bei Einstein nicht bewiesen), müssen die
-                Größen<fn xml:id="kneser-1921-corrected-13">The original prints <m>\frac{\partial p_l}{\partial w_i} \frac{\partial q_k}{\partial w_k}</m>, an apparent misprint. Expanding the left side term by term gives <m>\sum_l \partial p_l/\partial w_i \cdot \partial q_l/\partial w_k</m>; the summation index is <m>l</m>.</fn>
+                Größen<fn xml:id="kneser-1921-corrected-13">The original prints <m>\frac{\partial p_l}{\partial w_i} \frac{\partial q_k}{\partial w_k}</m>, an apparent misprint for <m>\frac{\partial p_l}{\partial w_i} \frac{\partial q_l}{\partial w_k}</m>. Expanding the left side term by term gives <m>\sum_l \partial p_l/\partial w_i \cdot \partial q_l/\partial w_k</m>; the summation index is <m>l</m>.</fn>
                 <md>
                     <mrow>\frac{\partial}{\partial w_i} \sum_{l=1}^{n} p_l \frac{\partial q_l}{\partial w_k} - \frac{\partial}{\partial w_k} \sum_{l=1}^{n} p_l \frac{\partial q_l}{\partial w_i} = \sum_{l} \Bigl(\frac{\partial p_l}{\partial w_i} \frac{\partial q_l}{\partial w_k} - \frac{\partial p_l}{\partial w_k} \frac{\partial q_l}{\partial w_i}\Bigr) = [w_k, w_i],</mrow>
                 </md>

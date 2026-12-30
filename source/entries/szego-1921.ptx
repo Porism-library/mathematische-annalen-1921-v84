@@ -541,7 +541,7 @@
                 \lim_{r=1} f(re^{i\theta}) = f(e^{i\theta}),
             </md>
             und die Funktion <m>|f(e^{i\theta})|^2</m> ist <m>(L)</m> integrabel. Man hat
-            ferner nach der Parsevalschen Formel<fn xml:id="szego-1921-corrected-1">The original prints <m>\frac{1}{2\pi}\int_0^{2\pi} |f(e^{i\theta})|^2\, d\theta</m>, an apparent misprint. As printed the left side does not depend on <m>\nu</m>, but the right side does. The next sentence restates the formula as an instance of <xref ref="szego-1921-eq-1"/>, which has the factor <m>e^{i\nu\theta}</m>.</fn>
+            ferner nach der Parsevalschen Formel<fn xml:id="szego-1921-corrected-1">The original prints <m>\frac{1}{2\pi}\int_0^{2\pi} |f(e^{i\theta})|^2\, d\theta</m>, an apparent misprint for <m>\frac{1}{2\pi} \int_0^{2\pi} |f(e^{i\theta})|^2 e^{i\nu\theta}\, d\theta</m>. As printed the left side does not depend on <m>\nu</m>, but the right side does. The next sentence restates the formula as an instance of <xref ref="szego-1921-eq-1"/>, which has the factor <m>e^{i\nu\theta}</m>.</fn>
             <md>
                 <mrow>\frac{1}{2\pi} \int_0^{2\pi} |f(e^{i\theta})|^2 e^{i\nu\theta}\, d\theta = a_0 \bar{a}_\nu + a_1 \bar{a}_{\nu+1} + \ldots + a_n \bar{a}_{\nu+n} + \ldots</mrow>
                 <mrow>(\nu = 0, 1, 2, \ldots)</mrow>
@@ -639,7 +639,7 @@
                 </md>
                 <em>damit völlig gleichwertig ist, daß die Reihensumme</em>
                 <m>\sum_{n=0}^{\infty} |a_n|^2</m> <em>konvergiert, und fast überall die
-                Gleichung</em><fn xml:id="szego-1921-corrected-2">The original prints <m>\lim_{n=\infty}</m>, an apparent misprint. Here <m>n</m> is the summation index and the expression depends on <m>r</m>. The limit must be <m>r \to 1</m>, as in the first display of this subsection.</fn>
+                Gleichung</em><fn xml:id="szego-1921-corrected-2">The original prints <m>\lim_{n=\infty}</m>, an apparent misprint for <m>\lim_{r=1}</m>. Here <m>n</m> is the summation index and the expression depends on <m>r</m>. The limit must be <m>r \to 1</m>, as in the first display of this subsection.</fn>
                 <!-- The upper limit of the sum is blurred and looks like an x; read \infty, as in the other sums (PDF 246). -->
                 <md>
                     \lim_{r=1} \left| \sum_{n=0}^{\infty} a_n r^n e^{in\theta} \right|^2 = \varphi(\theta)
@@ -769,7 +769,7 @@
                         <!-- page 242 (PDF 248) -->
                         unter der Nebenbedingung <m>x_0 + x_1 \alpha + \ldots + x_n \alpha^n = 1</m>;
                         dann existiert <m>\lim_{n=\infty} \mu_n(\alpha) = \mu(\alpha) \geqq 0</m> und
-                        es ist<fn xml:id="szego-1921-corrected-3">The original prints <q>gehör</q>, an apparent typo.</fn>
+                        es ist<fn xml:id="szego-1921-corrected-3">The original prints <q>gehör</q>, an apparent typo for <q>gehört</q>.</fn>
                         <!-- The letter before (\alpha) on the left of this display is broken in the print and looks like an iota (PDF 248, zoomed at 800 dpi); the sentence just before defines \mu(\alpha), so it is read \mu. -->
                         <md>
                             \mu(\alpha) = \begin{cases} (1 - r^2)\, e^{\frac{1}{2\pi} \int_0^{2\pi} \log \varphi(\theta) \frac{1 - r^2}{1 - 2r \cos(\theta - \theta_0) + r^2}\, d\theta}, \amp \text{wenn } \varphi(\theta) \text{ zur Klasse } (K) \text{ gehört} \\ 0, \amp \text{im entgegengesetzten Falle} \end{cases}

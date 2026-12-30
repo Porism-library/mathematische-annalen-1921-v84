@@ -252,7 +252,7 @@
             Fourierschen Integrals, wenn man den Satz über den Mittelwert und den
             <xref ref="alexandrow-1921-zusatz" text="custom">Zusatz</xref> des
             <xref ref="alexandrow-1921-section-1" text="custom">§ 1</xref> benutzt.
-            Ebenso genügt z. B. für <m>y > 0</m><fn xml:id="alexandrow-1921-corrected-1">The original prints <m>e^{-\nu y}\, dy</m>, an apparent misprint. The outer integral runs over <m>\nu</m> from <m>0</m> to <m>\infty</m>, while <m>y &gt; 0</m> is a fixed parameter on which the result depends, as in the corresponding formula for <m>u(x, t)</m> just above.</fn>
+            Ebenso genügt z. B. für <m>y > 0</m><fn xml:id="alexandrow-1921-corrected-1">The original prints <m>e^{-\nu y}\, dy</m>, an apparent misprint for <m>e^{-\nu y}\, d\nu</m>. The outer integral runs over <m>\nu</m> from <m>0</m> to <m>\infty</m>, while <m>y &gt; 0</m> is a fixed parameter on which the result depends, as in the corresponding formula for <m>u(x, t)</m> just above.</fn>
             <md>
                 <mrow>u(x, y) = \frac{1}{\pi} \int_0^\infty e^{-\nu y}\, d\nu \int_{-\infty}^{+\infty} f(\alpha) \cos \nu (x - \alpha)\, d\alpha = \frac{1}{\pi} \int_{-\infty}^{+\infty} f(\alpha)\, d\left(\operatorname{arctg} \frac{\alpha - x}{y}\right)</mrow>
             </md>
