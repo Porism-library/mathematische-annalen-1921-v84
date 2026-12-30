@@ -120,7 +120,7 @@
             Ausführung dieses Vorganges empfiehlt sich die Einführung von Minimalkoordinaten
             <!-- page 145 (PDF 151) -->
             an Stelle von <m>\xi</m> und <m>\eta</m>, indem wir wieder zur Variablen <m>\zeta</m>
-            zurückkehren; wir setzen hierzu<fn xml:id="poschl-1921-corrected-1">The original prints <m>\bar{w}(\bar{\xi})</m>, an apparent misprint. The second line of <xref ref="poschl-1921-eq-9"/> is the complex conjugate of the first, <m>w(\zeta)</m>, and <xref ref="poschl-1921-eq-11"/> differentiates <m>\bar{w}</m> with respect to <m>\bar{\zeta}</m>.</fn>
+            zurückkehren; wir setzen hierzu<fn xml:id="poschl-1921-corrected-1">The original prints <m>\bar{w}(\bar{\xi})</m>, an apparent misprint for <m>\bar{w}(\bar{\zeta})</m>. The second line of <xref ref="poschl-1921-eq-9"/> is the complex conjugate of the first, <m>w(\zeta)</m>, and <xref ref="poschl-1921-eq-11"/> differentiates <m>\bar{w}</m> with respect to <m>\bar{\zeta}</m>.</fn>
             <!-- Original: (9) -->
             <md>
                 <mrow xml:id="poschl-1921-eq-9" number="yes">\left\{ \begin{aligned} u_\xi - i u_\eta \amp = w(\zeta), \\ u_\xi + i u_\eta \amp = \bar{w}(\bar{\zeta}), \end{aligned} \right.</mrow>

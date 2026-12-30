@@ -112,7 +112,7 @@
             <m>P(u,v)</m> in der <m>\alpha</m>-ten Potenz enthält, sagen wir <m>R</m> enthält
             den Primteiler <m>P</m> in der <m>\alpha</m>-ten Potenz. Es gilt der Satz,
             <em>daß sich jede Funktion aus <m>T</m> auf eine und nur eine Art in eine
-            endliche Zahl von Primteilern erster Art zerlegen läßt.</em><fn xml:id="jung-1921-corrected-4">The original prints <q>jede Funktion aus <m>R</m></q>, an apparent misprint. In the sentence before, <m>R</m> names a single function of the field <m>T</m>; the theorem is about every function of <m>T</m>.</fn>
+            endliche Zahl von Primteilern erster Art zerlegen läßt.</em><fn xml:id="jung-1921-corrected-4">The original prints <q>jede Funktion aus <m>R</m></q>, an apparent misprint for <q>jede Funktion aus <m>T</m></q>. In the sentence before, <m>R</m> names a single function of the field <m>T</m>; the theorem is about every function of <m>T</m>.</fn>
         </p>
 
         <p>
@@ -342,7 +342,7 @@
             </md>
             <!-- page 167 (PDF 173) -->
             und haben wegen <xref ref="jung-1921-eq-6" text="custom">(6)</xref> und
-            <xref ref="jung-1921-eq-7" text="custom">(7)</xref><fn xml:id="jung-1921-corrected-1">The original prints <m>v = (c_1 l_1 + d_1 + c_1 \mu)</m>, an apparent misprint. Substituting <m>u_1 = \lambda</m>, <m>v_1 = l_1 + \mu</m> from (7) into <m>v = c_1 u' + d_1 v'</m> of <xref ref="jung-1921-eq-6"/> gives the factor <m>\lambda</m>, as in the first equation of (8).</fn>
+            <xref ref="jung-1921-eq-7" text="custom">(7)</xref><fn xml:id="jung-1921-corrected-1">The original prints <m>v = (c_1 l_1 + d_1 + c_1 \mu)</m>, an apparent misprint for <m>v = (c_1 l_1 + d_1 + c_1 \mu) \lambda</m>. Substituting <m>u_1 = \lambda</m>, <m>v_1 = l_1 + \mu</m> from (7) into <m>v = c_1 u' + d_1 v'</m> of <xref ref="jung-1921-eq-6"/> gives the factor <m>\lambda</m>, as in the first equation of (8).</fn>
             <!-- Original: (8) -->
             <md xml:id="jung-1921-eq-8" number="yes">
                 u = (a_1 l_1 + b_1 + a_1 \mu) \lambda, \qquad v = (c_1 l_1 + d_1 + c_1 \mu) \lambda.
@@ -883,7 +883,7 @@
             <xref ref="jung-1921-eq-28" text="custom">(28)</xref> gegeben ist, eine Lösung von
             <m>P(u, v) = 0</m>. Wir bilden einen Divisor <m>\mathfrak{d}_P</m> des Körpers
             <m>P</m>, in den wir den durch <m>v_1</m> definierten Primteiler <m>\mathfrak{p}</m>
-            so oft aufnehmen<fn xml:id="jung-1921-corrected-2">The original prints <q>aufaufnehmen</q>, an apparent typo.</fn>, wie er in
+            so oft aufnehmen<fn xml:id="jung-1921-corrected-2">The original prints <q>aufaufnehmen</q>, an apparent typo for <q>aufnehmen</q>.</fn>, wie er in
             <!-- Original: (32) -->
             <md xml:id="jung-1921-eq-32" number="yes">
                 \frac{1}{du} \frac{\partial P}{\partial v}
@@ -2131,7 +2131,7 @@
             <md xml:id="jung-1921-eq-115" number="yes">
                 b_{i1} - b_{i\varrho} b_{\varrho 1}, \quad b_{i2} - b_{i\varrho} b_{\varrho 2}, \quad \ldots, \quad b_{ii} - b_{i\varrho} b_{\varrho i}, \quad \ldots, \quad b_{i\varrho} - b_{i\varrho} b_{\varrho\varrho}.
             </md>
-            Ferner ist <xref ref="jung-1921-eq-114" text="custom">(114)</xref><fn xml:id="jung-1921-corrected-5">The original prints <q>(113)</q>, an apparent misprint. The <m>i</m>-th column of <m>\bar{g}_1</m> is the <m>i</m>-th row <xref ref="jung-1921-eq-114"/> of <m>g_1</m>, and the next sentence multiplies the rows (114) and (115); (113) defines the <m>c^{(k)}</m>.</fn> auch die
+            Ferner ist <xref ref="jung-1921-eq-114" text="custom">(114)</xref><fn xml:id="jung-1921-corrected-5">The original prints <q>(113)</q>, an apparent misprint for <q>(114)</q>. The <m>i</m>-th column of <m>\bar{g}_1</m> is the <m>i</m>-th row <xref ref="jung-1921-eq-114"/> of <m>g_1</m>, and the next sentence multiplies the rows (114) and (115); (113) defines the <m>c^{(k)}</m>.</fn> auch die
             <m>i</m>-te Kolonne von <m>\bar{g}_1</m>. Wir erhalten also das <m>i</m>-te Element
             der <m>i</m>-ten Zeile von <m>g_1 b \bar{g}_1 = b^{(1)}</m>, also das Element
             <m>b_{ii}^{(1)}</m> durch Multiplikation der beiden Reihen
@@ -2233,7 +2233,7 @@
         <p>
             Es ist aber nach Definition die <m>k</m>-te Spalte von <m>h_{\varrho-k+1}</m> gleich
             der <m>k</m>-ten Spalte von <m>b^{(\varrho-k)}</m>. Es ist daher die
-            <m>k</m>-te Spalte<fn xml:id="jung-1921-corrected-3">The original prints <q><m>k</m>-Spalte</q>, an apparent misprint.</fn> von
+            <m>k</m>-te Spalte<fn xml:id="jung-1921-corrected-3">The original prints <q><m>k</m>-Spalte</q>, an apparent misprint for <q><m>k</m>-te Spalte</q>.</fn> von
             <m>h_{\varrho-k+1}</m> und nach dem eben Bewiesenen auch die von <m>h</m> gleich
             <md>
                 b_{1k}^{(\varrho-k)}, \quad b_{2k}^{(\varrho-k)}, \quad \ldots, \quad b_{k-1,k}^{(\varrho-k)}, \quad b_{k,k}^{(\varrho-k)}, \quad 0, \quad 0, \quad \ldots, \quad 0.
@@ -2804,7 +2804,7 @@
                 2 \sigma_0(\mathfrak{Q}) = 0, \qquad (\mathfrak{P}, \mathfrak{Q})_0 = 0.
             </md>
             Nach <xref ref="jung-1921-eq-45" text="custom">(45)</xref>, Nr.
-            <xref ref="jung-1921-section-7" text="custom">7</xref><fn xml:id="jung-1921-corrected-6">The original prints <q>(47)</q>, an apparent misprint. The formula that follows is <xref ref="jung-1921-eq-45"/>; (47) concerns <m>\sigma_P</m>.</fn> wird unter Benutzung von
+            <xref ref="jung-1921-section-7" text="custom">7</xref><fn xml:id="jung-1921-corrected-6">The original prints <q>(47)</q>, an apparent misprint for <q>(45)</q>. The formula that follows is <xref ref="jung-1921-eq-45"/>; (47) concerns <m>\sigma_P</m>.</fn> wird unter Benutzung von
             <xref ref="jung-1921-eq-157" text="custom">(157)</xref>,
             <xref ref="jung-1921-eq-158" text="custom">(158)</xref> und von
             <xref ref="jung-1921-eq-108" text="custom">(108)</xref>, Nr.

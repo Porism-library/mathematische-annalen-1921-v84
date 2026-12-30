@@ -26,7 +26,7 @@
             gegenüber einer endlichen zehngliedrigen Gruppe, der sogenannten Lorentzgruppe,
             die aus den reellen <q>Bewegungen</q> des vierdimensionalen
             <m>x, y, z, t</m>-Raumes besteht, wobei der Maßbestimmung der im Unendlichen
-            gelegene Teil des Gebildes<fn xml:id="bessel-hagen-1921-corrected-1">The original prints <m>c^4 t^2</m>, an apparent misprint. The quadric at infinity of the Lorentz metric is <m>x^2 + y^2 + z^2 - c^2 t^2 = 0</m>, as the equation <m>dx^2 + dy^2 + dz^2 - c^2 dt^2 = 0</m> on the next page shows.</fn>
+            gelegene Teil des Gebildes<fn xml:id="bessel-hagen-1921-corrected-1">The original prints <m>c^4 t^2</m>, an apparent misprint for <m>c^2 t^2</m>. The quadric at infinity of the Lorentz metric is <m>x^2 + y^2 + z^2 - c^2 t^2 = 0</m>, as the equation <m>dx^2 + dy^2 + dz^2 - c^2 dt^2 = 0</m> on the next page shows.</fn>
             <md>
                 x^2 + y^2 + z^2 - c^2 t^2 = 0
             </md>
@@ -107,7 +107,7 @@
                 v_\varrho(y) = B_\varrho\left(x, u, \frac{\partial u}{\partial x}, \ldots\right) \amp [\varrho = 1, 2, \ldots, \mu]
                 \end{array}\right.
             </md>
-            und ihre Erweiterungen<fn xml:id="bessel-hagen-1921-corrected-2">The original prints <q>Erweitungen</q>, an apparent typo.</fn> für die Transformation der Ableitungen
+            und ihre Erweiterungen<fn xml:id="bessel-hagen-1921-corrected-2">The original prints <q>Erweitungen</q>, an apparent typo for <q>Erweiterungen</q>.</fn> für die Transformation der Ableitungen
             <m>\frac{\partial v}{\partial y}, \frac{\partial^2 v}{\partial y^2}, \ldots</m>
             geht <xref ref="bessel-hagen-1921-eq-1" text="custom">(1)</xref> über in
             <md>
@@ -286,7 +286,7 @@
                 <mrow xml:id="bessel-hagen-1921-eq-9" number="yes">\delta u_i = \sum_{\lambda=1}^{\varrho} \left\{ a_i^{(\lambda)}(x, u, \ldots)\, p^{(\lambda)}(x) + b_i^{(\lambda)}(x, u, \ldots) \frac{\partial p^{(\lambda)}}{\partial x} + \ldots \right.</mrow>
                 <mrow>\qquad\qquad \left. + c_i^{(\lambda)}(x, u, \ldots) \frac{\partial^\sigma p^{(\lambda)}}{\partial x^\sigma} \right\}.</mrow>
             </md>
-            Dann lauten die Abhängigkeiten einfach:<fn xml:id="bessel-hagen-1921-corrected-3">The original prints <m>(-1)^r</m>, an apparent misprint. The last term comes from the <m>\sigma</m>-th derivative <m>\partial^\sigma p^{(\lambda)}/\partial x^\sigma</m> in <xref ref="bessel-hagen-1921-eq-9"/> by <m>\sigma</m> integrations by parts, so its sign is <m>(-1)^\sigma</m>; <m>r</m> occurs nowhere else here.</fn>
+            Dann lauten die Abhängigkeiten einfach:<fn xml:id="bessel-hagen-1921-corrected-3">The original prints <m>(-1)^r</m>, an apparent misprint for <m>(-1)^\sigma</m>. The last term comes from the <m>\sigma</m>-th derivative <m>\partial^\sigma p^{(\lambda)}/\partial x^\sigma</m> in <xref ref="bessel-hagen-1921-eq-9"/> by <m>\sigma</m> integrations by parts, so its sign is <m>(-1)^\sigma</m>; <m>r</m> occurs nowhere else here.</fn>
             <!-- Original: (10) -->
             <md>
                 <mrow xml:id="bessel-hagen-1921-eq-10" number="yes">\sum_i \left\{ \left(a_i^{(\lambda)} \psi_i\right) - \frac{\partial}{\partial x}\left(b_i^{(\lambda)} \psi_i\right) + \ldots + (-1)^\sigma \frac{\partial^\sigma}{\partial x^\sigma}\left(c_i^{(\lambda)} \psi_i\right) \right\} = 0</mrow>
@@ -747,7 +747,7 @@
                 \sum_i \sum_\lambda \psi_i f_{i\lambda} \Delta x_\lambda = \sum_i \frac{\partial}{\partial x_i}\left(\sum_\lambda S_{\lambda i} \Delta x_\lambda\right).
             </md>
             Setzen wir jetzt die Ausdrücke
-            <xref ref="bessel-hagen-1921-eq-17" text="custom">(17)</xref> ein, so erhalten wir<fn xml:id="bessel-hagen-1921-corrected-4">The original prints <m>\partial</m> over the fraction bar and only the subscript <m>i</m> under it, an apparent misprint. With <m>\Delta x_\lambda</m> constant, <xref ref="bessel-hagen-1921-eq-22"/> gives exactly this relation with <m>\partial/\partial x_i</m>, the operator that parts b) to d) of <xref ref="bessel-hagen-1921-eq-23"/> also print.</fn>
+            <xref ref="bessel-hagen-1921-eq-17" text="custom">(17)</xref> ein, so erhalten wir<fn xml:id="bessel-hagen-1921-corrected-4">The original prints <m>\partial</m> over the fraction bar and only the subscript <m>i</m> under it, an apparent misprint for <m>\frac{\partial}{\partial x_i}</m>. With <m>\Delta x_\lambda</m> constant, <xref ref="bessel-hagen-1921-eq-22"/> gives exactly this relation with <m>\partial/\partial x_i</m>, the operator that parts b) to d) of <xref ref="bessel-hagen-1921-eq-23"/> also print.</fn>
             <!-- Original: (23). In a) the denominator of the first fraction prints only the subscript i under the bar (PDF 278); the "\partial x" of b) to d) is missing. -->
             <md>
                 <mrow xml:id="bessel-hagen-1921-eq-23" number="yes">\text{a)} \amp \quad \sum_i \frac{\partial}{\partial x_i} S_{\lambda i} = \sum_i \psi_i f_{i\lambda} \qquad [\lambda = 1, 2, 3, 4],</mrow>
@@ -932,7 +932,7 @@
             erleichtern, wollen wir uns auf den Fall beschränken, daß wir es nur mit den
             Erscheinungen im freien Äther zu tun haben, und daß keine ponderablen Massen
             durch das Feld bewegt werden. Dann wird <m>K = 0</m> und wir haben wieder reine
-            Erhaltungssätze, die wir in der Form schreiben können<fn xml:id="bessel-hagen-1921-corrected-5">The original prints <m>\mathfrak{r} \frac{W_e}{c^2}</m>, an apparent misprint. Integrating row d_z) of <xref ref="bessel-hagen-1921-eq-25"/> over <m>B</m> and using (27 c) gives <m>\iiint \mathfrak{r}^2 \frac{W_e}{c^2}\,d\tau = C_2 + 2C_1 t + E_e t^2</m>, a scalar, which the text calls half the sum of the principal moments of inertia.</fn>
+            Erhaltungssätze, die wir in der Form schreiben können<fn xml:id="bessel-hagen-1921-corrected-5">The original prints <m>\mathfrak{r} \frac{W_e}{c^2}</m>, an apparent misprint for <m>\mathfrak{r}^2 \frac{W_e}{c^2}</m>. Integrating row d_z) of <xref ref="bessel-hagen-1921-eq-25"/> over <m>B</m> and using (27 c) gives <m>\iiint \mathfrak{r}^2 \frac{W_e}{c^2}\,d\tau = C_2 + 2C_1 t + E_e t^2</m>, a scalar, which the text calls half the sum of the principal moments of inertia.</fn>
             <!-- Original: (27) c), d_r), d_z), the label (27) printed a second time -->
             <md>
                 <mrow xml:id="bessel-hagen-1921-eq-27cd">\mathrm{c}) \amp \quad \iiint\limits_B (\mathfrak{r}\mathfrak{g}_e)\, d\tau = C_1 + E_e t, \tag{27}</mrow>

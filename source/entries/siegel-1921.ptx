@@ -7,7 +7,7 @@
     <introduction>
         <!-- page 80 (PDF 86) -->
         <p>
-            In meiner Dissertation<!-- Original: footnote 1 --><fn xml:id="siegel-1921-fn-1"><pubtitle>Approximation algebraischer Zahlen</pubtitle> (Göttingen 1920); (<pubtitle>Mathematische Zeitschrift</pubtitle> 10 (1921)). Dort findet sich ausführliche Angabe der Literatur.</fn><fn xml:id="siegel-1921-corrected-1">The original prints <q>Matbematische</q>, an apparent typo.</fn>
+            In meiner Dissertation<!-- Original: footnote 1 --><fn xml:id="siegel-1921-fn-1"><pubtitle>Approximation algebraischer Zahlen</pubtitle> (Göttingen 1920); (<pubtitle>Mathematische Zeitschrift</pubtitle> 10 (1921)). Dort findet sich ausführliche Angabe der Literatur.</fn><fn xml:id="siegel-1921-corrected-1">The original prints <q>Matbematische</q>, an apparent typo for <q>Mathematische</q>.</fn>
             bewies ich als Spezialfall allgemeinerer Sätze: Für jede algebraische Zahl
             <m>\xi</m> vom Grade <m>n \geqq 2</m> hat die Ungleichung
             <md>
@@ -327,7 +327,7 @@
                     ausgeübt und <xref ref="siegel-1921-eq-13" text="custom">(13)</xref>,
                     <xref ref="siegel-1921-eq-14" text="custom">(14)</xref> beachtet wird.
                     Ferner ist nach <xref ref="siegel-1921-eq-3" text="custom">(3)</xref> und
-                    <xref ref="siegel-1921-eq-14" text="custom">(14)</xref><fn xml:id="siegel-1921-corrected-2">The original prints <m>R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)|</m>, an apparent misprint. The closing bar and the inequality <xref ref="siegel-1921-eq-17"/>, which this line proves, require the absolute value.</fn>
+                    <xref ref="siegel-1921-eq-14" text="custom">(14)</xref><fn xml:id="siegel-1921-corrected-2">The original prints <m>R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)|</m>, an apparent misprint for <m>|R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)|</m>. The closing bar and the inequality <xref ref="siegel-1921-eq-17"/>, which this line proves, require the absolute value.</fn>
                     <md>
                         <mrow>\siegelhouse{R_{\varrho_1 \ldots \varrho_k}} \lt c_1^r \prod_{\nu=1}^{k} \binom{m_\nu + r_\nu}{\varrho_\nu} \lt c_1^r 2^{\sum\limits_{\nu=1}^{k} (m_\nu + r_\nu)} \lt c_{10}^r,</mrow>
                         <mrow>|R_{\varrho_1 \ldots \varrho_k}(x_1, \ldots, x_k)| \lt c_{10}^r \sum_{\lambda_1=0}^{m_1+r_1} \cdots \sum_{\lambda_k=0}^{m_k+r_k} |x_1^{\lambda_1} \ldots x_k^{\lambda_k}| \leqq c_{10}^r \prod_{\mu=1}^{k} (1 + |x_\mu|)^{m_\mu + r_\mu}.</mrow>
@@ -1329,7 +1329,7 @@
                         1 \lt \frac{\log Q_\sigma}{\log Q_\varrho} \lt n^{2m}
                     </md>
                     im Widerspruch zu
-                    <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref><fn xml:id="siegel-1921-corrected-3">The original prints <q>Satz 4</q>, an apparent misprint. The argument contradicts the <m>\varlimsup = \infty</m> of <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref>; Satz 4 concerns the equation <m>U(x, y) = V(x, y)</m>.</fn>.
+                    <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref><fn xml:id="siegel-1921-corrected-3">The original prints <q>Satz 4</q>, an apparent misprint for <q>Satz 3</q>. The argument contradicts the <m>\varlimsup = \infty</m> of <xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref>; Satz 4 concerns the equation <m>U(x, y) = V(x, y)</m>.</fn>.
                 </p>
             </proof>
         </theorem>

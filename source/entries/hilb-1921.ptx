@@ -504,7 +504,7 @@
                 <md xml:id="hilb-1921-eq-48" number="yes">
                     \varlimsup_{l \to \infty} \sqrt[l]{\left| \frac{d^l f(x)}{dx^l} \right|} \lt q,
                 </md>
-                so gibt es nur das Lösungssystem<fn xml:id="hilb-1921-corrected-1">The original prints <m>f^{(l-1)}(z)</m>, an apparent misprint. The solution is the one of <xref ref="hilb-1921-eq-20"/>, whose terms are <m>f^{(l-1)}(x)</m>, and <xref ref="hilb-1921-eq-52"/> differentiates it with respect to <m>x</m> with the argument <m>x</m>.</fn>
+                so gibt es nur das Lösungssystem<fn xml:id="hilb-1921-corrected-1">The original prints <m>f^{(l-1)}(z)</m>, an apparent misprint for <m>f^{(l-1)}(x)</m>. The solution is the one of <xref ref="hilb-1921-eq-20"/>, whose terms are <m>f^{(l-1)}(x)</m>, and <xref ref="hilb-1921-eq-52"/> differentiates it with respect to <m>x</m> with the argument <m>x</m>.</fn>
                 <!-- Original: (49) -->
                 <md xml:id="hilb-1921-eq-49" number="yes">
                     \xi_k = \sum_{l=1}^{\infty} \varphi_{kl}\, f^{(l-1)}(x),
@@ -527,7 +527,7 @@
                 <md xml:id="hilb-1921-eq-52" number="yes">
                     \frac{d\xi_k}{dx} = \sum_{l=1}^{\infty} \left( \frac{d\varphi_{kl}}{dx} + \varphi_{k\,l-1} \right) f^{(l-1)}(x) = \sum_{l=1}^{\infty} \chi_{k+1\,l}\, f^{(l-1)}(x),
                 </md>
-                also <xref ref="hilb-1921-eq-51" text="custom">(51)</xref> sicher erfüllt, wenn<fn xml:id="hilb-1921-corrected-2">The original prints <m>z \varphi(z)</m>, an apparent misprint. The coefficient of <m>z^{l-1}</m> must be <m>\frac{d\varphi_{kl}}{dx} + \varphi_{k\,l-1}</m> as in <xref ref="hilb-1921-eq-52"/>, which needs <m>z\varphi_k(z)</m>.</fn>
+                also <xref ref="hilb-1921-eq-51" text="custom">(51)</xref> sicher erfüllt, wenn<fn xml:id="hilb-1921-corrected-2">The original prints <m>z \varphi(z)</m>, an apparent misprint for <m>z \varphi_k(z)</m>. The coefficient of <m>z^{l-1}</m> must be <m>\frac{d\varphi_{kl}}{dx} + \varphi_{k\,l-1}</m> as in <xref ref="hilb-1921-eq-52"/>, which needs <m>z\varphi_k(z)</m>.</fn>
                 <!-- Original: (53) -->
                 <md xml:id="hilb-1921-eq-53" number="yes">
                     \frac{d\varphi_k(z)}{dx} + z \varphi_k(z) \equiv \sum_{l=1}^{\infty} \chi_{k+1\,l}\, z^{l-1} \equiv \chi_{k+1}(z) = \varphi_{k+1}(z)
@@ -701,7 +701,7 @@
                     \sum_{k=1}^{\infty} \varphi_{n+ik}\, z^{k-1} = \varphi_{n+i}(z),
                 </md>
                 so genügt <m>\varphi_{n+i}(z)</m> wegen
-                <xref ref="hilb-1921-eq-69" text="custom">(69)</xref> der Differentialgleichung<fn xml:id="hilb-1921-corrected-3">The original prints <m>\sum_{\lambda=1}^{p}</m>, an apparent misprint. <xref ref="hilb-1921-eq-69"/> defines <m>E_{n+k\nu}</m> only for <m>\nu = 1, \ldots, n</m>, and <xref ref="hilb-1921-eq-75"/> and <xref ref="hilb-1921-eq-76"/>, which integrate this equation, sum to <m>n</m>.</fn>
+                <xref ref="hilb-1921-eq-69" text="custom">(69)</xref> der Differentialgleichung<fn xml:id="hilb-1921-corrected-3">The original prints <m>\sum_{\lambda=1}^{p}</m>, an apparent misprint for <m>\sum_{\lambda=1}^{n}</m>. <xref ref="hilb-1921-eq-69"/> defines <m>E_{n+k\nu}</m> only for <m>\nu = 1, \ldots, n</m>, and <xref ref="hilb-1921-eq-75"/> and <xref ref="hilb-1921-eq-76"/>, which integrate this equation, sum to <m>n</m>.</fn>
                 <!-- Original: (74) -->
                 <md xml:id="hilb-1921-eq-74" number="yes">
                     L(\varphi_{n+i}(z)) = z^{n+i-1} + \sum_{\lambda=1}^{n} E_{n+i\lambda}\, z^{\lambda-1} \qquad (i = 1, 2, \ldots),
@@ -831,7 +831,7 @@
                 definiert ist, statt <m>z_1</m> immer <m>z_1, z_2, \ldots, z_p</m> zu setzen ist,
                 zeigt man, daß das allgemeine Integral von
                 <xref ref="hilb-1921-eq-70" text="custom">(70)</xref> eine ganze transzendente
-                Funktion ist, die sich in der Form<fn xml:id="hilb-1921-corrected-4">The original prints <m>\sum_{l+1}^{\infty}</m>, an apparent misprint. A lower limit must assign the index a value; the corresponding sums in <xref ref="hilb-1921-eq-70"/> and <xref ref="hilb-1921-eq-20"/> start at <m>l = 1</m>.</fn>
+                Funktion ist, die sich in der Form<fn xml:id="hilb-1921-corrected-4">The original prints <m>\sum_{l+1}^{\infty}</m>, an apparent misprint for <m>\sum_{l=1}^{\infty}</m>. A lower limit must assign the index a value; the corresponding sums in <xref ref="hilb-1921-eq-70"/> and <xref ref="hilb-1921-eq-20"/> start at <m>l = 1</m>.</fn>
                 <!-- Original: (85) -->
                 <md xml:id="hilb-1921-eq-85" number="yes">
                     y = \sum_{l=1}^{\infty} \varphi^*_{1l}\, f^{(l-1)}(x) + \sum_{j=1}^{n} c_j Y_j(x)
@@ -911,7 +911,7 @@
                     <mrow>\amp = \left[ \sum_{s=1}^{\nu-1} (-1)^{s-1} \frac{d^{\nu-s-1} e^{xz}}{dz^{\nu-s-1}}\, \frac{d^{s-1}}{dz^{s-1}} \left( \frac{z^{k-1} \Psi(z)}{h_{p+1}(z)} \right) \right]</mrow>
                     <mrow>\amp \quad + (-1)^{\nu-1} \int\limits_C e^{xz}\, \frac{d^{\nu-1}}{dz^{\nu-1}} \left( z^{k-1} \frac{\Psi(z)}{h_{p+1}(z)} \right) dz,</mrow>
                 </md>
-                wobei in <m>[\;]</m> die Differenz der Werte<fn xml:id="hilb-1921-corrected-7">The original prints <q>der Wert</q>, an apparent typo.</fn> im Endpunkt und Anfangspunkt von
+                wobei in <m>[\;]</m> die Differenz der Werte<fn xml:id="hilb-1921-corrected-7">The original prints <q>der Wert</q>, an apparent typo for <q>der Werte</q>.</fn> im Endpunkt und Anfangspunkt von
                 <m>C</m> zu nehmen ist. Setzt man <m>T</m> in
                 <xref ref="hilb-1921-eq-87" text="custom">(87)</xref> ein und sieht zunächst von
                 dem Beitrage der <m>[\;]</m> ab, so wird
@@ -921,12 +921,12 @@
                 <md xml:id="hilb-1921-eq-91" number="yes">
                     \sum_{k=1}^{\infty} \sum_{\nu=1}^{p+1} \alpha_{k\nu} (-1)^{\nu-1} \frac{d^{\nu-1}}{dz^{\nu-1}} \left( z^{k-1} \frac{\Psi(z)}{h_{p+1}(z)} \right) = 0
                 </md>
-                genügt. Nun ist aber nach <xref ref="hilb-1921-eq-5" text="custom">(5)</xref><fn xml:id="hilb-1921-corrected-5">The original prints <m>\sum_{\nu=1}^{\infty}</m>, an apparent misprint. By (2) and (5), <m>h_\nu(z) = \sum_{k} \alpha_{k\nu} z^{k-1}</m>, so the sum runs over <m>k</m>, the index of the power <m>z^{k-1}</m>.</fn>
+                genügt. Nun ist aber nach <xref ref="hilb-1921-eq-5" text="custom">(5)</xref><fn xml:id="hilb-1921-corrected-5">The original prints <m>\sum_{\nu=1}^{\infty}</m>, an apparent misprint for <m>\sum_{k=1}^{\infty}</m>. By (2) and (5), <m>h_\nu(z) = \sum_{k} \alpha_{k\nu} z^{k-1}</m>, so the sum runs over <m>k</m>, the index of the power <m>z^{k-1}</m>.</fn>
                 <!-- Original: (92) -->
                 <md xml:id="hilb-1921-eq-92" number="yes">
                     \sum_{k=1}^{\infty} \alpha_{k\nu}\, z^{k-1} = h_\nu(z),
                 </md>
-                also geht <xref ref="hilb-1921-eq-91" text="custom">(91)</xref> über in<fn xml:id="hilb-1921-corrected-6">The original prints <m>\sum_{k=1}^{p+1}</m>, an apparent misprint. After summing (91) over <m>k</m> by (92), only the index <m>\nu</m> of (91) remains, and the summand of (93) depends on <m>\nu</m> alone.</fn>
+                also geht <xref ref="hilb-1921-eq-91" text="custom">(91)</xref> über in<fn xml:id="hilb-1921-corrected-6">The original prints <m>\sum_{k=1}^{p+1}</m>, an apparent misprint for <m>\sum_{\nu=1}^{p+1}</m>. After summing (91) over <m>k</m> by (92), only the index <m>\nu</m> of (91) remains, and the summand of (93) depends on <m>\nu</m> alone.</fn>
                 <!-- Original: (93) -->
                 <md xml:id="hilb-1921-eq-93" number="yes">
                     \sum_{\nu=1}^{p+1} (-1)^{\nu-1} \frac{d^{\nu-1}}{dz^{\nu-1}} \left( \frac{h_\nu(z)}{h_{p+1}(z)}\, \Psi(z) \right) = 0,
