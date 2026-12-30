@@ -83,7 +83,8 @@ decisions:
     where: "Kap. II, § 2, text after (90): 'die Differenz der Wert im Endpunkt'"
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'der Wert<!-- CORRECTED 5 -->'
     corrected: 'der Werte<!-- CORRECTED 5 -->'
@@ -122,7 +123,9 @@ decisions:
     where: "Kap. II, § 2, text after (96): 'eliminiert man die γ_ϱ'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: rejected
+    cause: settled
+    settled: "Left as printed: another letter for the same constants is unusual notation, not a sure misprint. The reader's note stays and no longer points to a question."
     source: page
     printed: '\gamma_\varrho'
     corrected: '\gamma_\sigma'

@@ -156,10 +156,10 @@
             <md xml:id="hilb-1921-2-eq-11" number="yes">
                 \Phi(x, \zeta) = \sum_{i=n+1}^{\infty} \sum_{k=1}^{\infty} \frac{\varphi_{ik}\, q^{k-1}}{q^{i-1}}\, x_i \zeta_k
             </md>
-            besitzt, so daß<fn xml:id="hilb-1921-2-reading-1">The original prints <m>x_i y_k</m>, perhaps a misprint for <m>x_i y_l</m>. Composing <xref ref="hilb-1921-2-eq-11"/> with <xref ref="hilb-1921-2-eq-10"/> gives the factor <m>x_i y_l</m>, which the summation over <m>l</m> and the conditions <xref ref="hilb-1921-2-eq-13"/> require. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/20" visual="the question on GitHub">See the question on GitHub</url></fn>
+            besitzt, so daß<fn xml:id="hilb-1921-2-corrected-2">In the middle member the original prints <m>x_i y_k</m>, an apparent misprint. Composing <xref ref="hilb-1921-2-eq-11"/> with <xref ref="hilb-1921-2-eq-10"/> gives the factor <m>x_i y_l</m>, which the summation over <m>l</m> and the conditions <xref ref="hilb-1921-2-eq-13"/> require.</fn>
             <!-- Original: (12) -->
             <md xml:id="hilb-1921-2-eq-12" number="yes">
-                \Phi(x, \zeta) A_n(\zeta, y) = \sum_{i=n+1}^{\infty} \sum_{k=1}^{\infty} \sum_{l=n+1}^{\infty} \varphi_{ik}\, a_{l-k+1} \frac{q^{l-1}}{q^{i-1}}\, x_i y_k = \sum_{i=n+1}^{\infty} x_i y_i,
+                \Phi(x, \zeta) A_n(\zeta, y) = \sum_{i=n+1}^{\infty} \sum_{k=1}^{\infty} \sum_{l=n+1}^{\infty} \varphi_{ik}\, a_{l-k+1} \frac{q^{l-1}}{q^{i-1}}\, x_i y_l = \sum_{i=n+1}^{\infty} x_i y_i,
             </md>
             d. h.
             <!-- Original: (13) -->
@@ -483,7 +483,7 @@
 
         <p>
             <em>Wir nehmen also an, daß</em> <xref ref="hilb-1921-2-eq-33" text="custom">(33)</xref>
-            <em>kein für <m>z \leqq q</m> reguläres Integral hat.</em> Sei dann
+            <em>kein für <m>|z| \leqq q</m> reguläres Integral hat.</em><fn xml:id="hilb-1921-2-corrected-3">The original prints <m>z \leqq q</m>, an apparent misprint. The condition on the integrals of <xref ref="hilb-1921-2-eq-33"/> is <m>|z| \leqq q</m> everywhere else, and <m>z</m> is complex.</fn> Sei dann
             <m>E_{1,s+1}</m> das letzte der Folge <m>E_{11}, E_{12}, \ldots</m>, das nicht
             identisch in <m>x_0</m> verschwindet, also für geeignetes <m>x_0</m> sicher von
             Null verschieden ist, so daß wir <xref ref="hilb-1921-2-eq-32" text="custom">(32)</xref>
@@ -605,10 +605,10 @@
             </md>
             ab, die alle die Bedingungen (<m>\alpha</m>) erfüllende, für <m>|z| \leqq q</m>
             reguläre Integrale haben. Entsprechend
-            <xref ref="hilb-1921-2-eq-38" text="custom">(38)</xref> erhält man<fn xml:id="hilb-1921-2-reading-2">The original prints <m>H_{k1} \xi_1 + H_{k2} \xi_2 + H_{ks} \xi_s + \xi_{s+k+1} = 0</m>, perhaps a misprint for <m>H_{k1} \xi_1 + H_{k2} \xi_2 + \ldots + H_{ks} \xi_s + \xi_{s+k+1} = 0</m>. The equation comes from <xref ref="hilb-1921-2-eq-41"/>, whose right side runs through all <m>s</m> coefficients <m>H_{k1}, \ldots, H_{ks}</m>, as in the parallel <xref ref="hilb-1921-2-eq-38"/>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/20" visual="the question on GitHub">See the question on GitHub</url></fn>
+            <xref ref="hilb-1921-2-eq-38" text="custom">(38)</xref> erhält man<fn xml:id="hilb-1921-2-corrected-4">The original prints <m>H_{k2} \xi_2 + H_{ks} \xi_s</m>, without the dots, an apparent misprint. The equation comes from <xref ref="hilb-1921-2-eq-41"/>, whose right side runs through all <m>s</m> coefficients <m>H_{k1}, \ldots, H_{ks}</m>, as in the parallel <xref ref="hilb-1921-2-eq-38"/>.</fn>
             <!-- Original: (42) -->
             <md xml:id="hilb-1921-2-eq-42" number="yes">
-                H_{k1} \xi_1 + H_{k2} \xi_2 + H_{ks} \xi_s + \xi_{s+k+1} = 0 \qquad (k = 0, 1, 2, \ldots),
+                H_{k1} \xi_1 + H_{k2} \xi_2 + \ldots + H_{ks} \xi_s + \xi_{s+k+1} = 0 \qquad (k = 0, 1, 2, \ldots),
             </md>
             woraus aber folgt, daß <xref ref="hilb-1921-2-eq-1a" text="custom">(1a)</xref>
             höchstens <m>s</m> linear unabhängige Integrale der Klasse <m>q</m> hat. Da es

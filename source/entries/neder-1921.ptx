@@ -689,7 +689,7 @@
                         ein Teilintervall <m>(\alpha, \beta)</m>, worin die Partialsummen von
                         <m>\mathfrak{T}(x)</m> gleichbeschränkt sind. Daher und wegen
                         <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref> ist die Reihe
-                        <m>\mathfrak{T}(x)</m><fn xml:id="neder-1921-reading-1">The original prints <m>\mathfrak{T}(x)</m>, perhaps a misprint for <m>\mathfrak{T}_0(x)</m>. Dirichlet's test, applied to the bounded partial sums of <m>\mathfrak{T}(x)</m> and the monotone factors <m>1/m_n</m> of <xref ref="neder-1921-equation-II-1" text="custom">(1)</xref>, gives the uniform convergence of <m>\mathfrak{T}_0(x)</m>, which is what Satz I asserts. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/27" visual="the question on GitHub">See the question on GitHub</url></fn> nach dem Dirichletschen Kriterium gleichmäßig
+                        <m>\mathfrak{T}_0(x)</m><fn xml:id="neder-1921-corrected-3">The original prints <m>\mathfrak{T}(x)</m>, an apparent misprint. Dirichlet's test, applied to the bounded partial sums of <m>\mathfrak{T}(x)</m> and the monotone factors <m>1/m_n</m>, gives the uniform convergence of <m>\mathfrak{T}_0(x)</m>, which is what Satz I asserts.</fn> nach dem Dirichletschen Kriterium gleichmäßig
                         konvergent in <m>(\alpha, \beta)</m>.
                     </p>
                 </proof>

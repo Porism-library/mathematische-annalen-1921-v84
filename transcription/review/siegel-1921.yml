@@ -58,7 +58,8 @@ decisions:
     where: "end of the proof of Satz 5, 'im Widerspruch zu Satz 4'"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: '<xref ref="siegel-1921-theorem-4" text="custom">Satz 4</xref>'
     corrected: '<xref ref="siegel-1921-theorem-3" text="custom">Satz 3</xref>'

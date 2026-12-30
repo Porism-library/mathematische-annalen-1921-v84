@@ -246,7 +246,8 @@ decisions:
     where: "§ 9, adiabatic hypothesis, \"in quantentheoretische erlaubte Zustände\""
     reviewers: [claude]
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions."
     source: page
     printed: 'in quantentheoretische'
     corrected: 'in quantentheoretisch'

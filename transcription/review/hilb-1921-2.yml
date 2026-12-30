@@ -4,7 +4,8 @@ decisions:
     where: "§ 1, display (12), middle term"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'x_i y_k'
     corrected: 'x_i y_l'
@@ -30,7 +31,8 @@ decisions:
     where: "§ 2, italic sentence \"kein für z ≦ q reguläres Integral hat\""
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'z \leqq q'
     corrected: '|z| \leqq q'
@@ -44,7 +46,8 @@ decisions:
     where: "§ 2, display (42)"
     reviewers: [claude]
     severity: meaning
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'H_{k2} \xi_2 + H_{ks} \xi_s'
     corrected: 'H_{k2} \xi_2 + \ldots + H_{ks} \xi_s'
