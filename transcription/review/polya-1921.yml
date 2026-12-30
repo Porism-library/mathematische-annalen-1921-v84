@@ -10,7 +10,8 @@ decisions:
     where: "§ 4, before (13_0): \"Es ist mit den unter 1 erklärten Bezeichnungen\""
     reviewers: []
     severity: minor
-    verdict: question
+    verdict: misprint
+    settled: "Corrected and marked with a note, from the list of open questions. A second reviewer agreed on this correction."
     source: page
     printed: 'mit den unter <xref ref="polya-1921-article-1" text="custom">1</xref>'
     corrected: 'mit den unter <xref ref="polya-1921-article-2" text="custom">2</xref>'

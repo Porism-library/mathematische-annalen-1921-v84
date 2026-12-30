@@ -911,7 +911,7 @@
                     <mrow>\amp = \left[ \sum_{s=1}^{\nu-1} (-1)^{s-1} \frac{d^{\nu-s-1} e^{xz}}{dz^{\nu-s-1}}\, \frac{d^{s-1}}{dz^{s-1}} \left( \frac{z^{k-1} \Psi(z)}{h_{p+1}(z)} \right) \right]</mrow>
                     <mrow>\amp \quad + (-1)^{\nu-1} \int\limits_C e^{xz}\, \frac{d^{\nu-1}}{dz^{\nu-1}} \left( z^{k-1} \frac{\Psi(z)}{h_{p+1}(z)} \right) dz,</mrow>
                 </md>
-                wobei in <m>[\;]</m> die Differenz der Wert im Endpunkt und Anfangspunkt von
+                wobei in <m>[\;]</m> die Differenz der Werte<fn xml:id="hilb-1921-corrected-7">The original prints <q>der Wert</q>, an apparent typo.</fn> im Endpunkt und Anfangspunkt von
                 <m>C</m> zu nehmen ist. Setzt man <m>T</m> in
                 <xref ref="hilb-1921-eq-87" text="custom">(87)</xref> ein und sieht zunächst von
                 dem Beitrage der <m>[\;]</m> ab, so wird
@@ -963,7 +963,7 @@
                     \sum_{\sigma=1}^{p} \gamma_\sigma c^{(\sigma)}_{s1} + \gamma_{p+\kappa} c^{(p+\kappa)}_{s1} = 0 \qquad (s = 1, 2, \ldots, p).
                 </md>
                 Setzt man <m>\gamma_{p+\kappa} = 1</m> und eliminiert man die
-                <m>\gamma_\varrho</m><fn xml:id="hilb-1921-reading-3">The original prints <m>\gamma_\varrho</m>, perhaps a misprint for <m>\gamma_\sigma</m>. The constants to be eliminated are the <m>\gamma_\sigma</m> of <xref ref="hilb-1921-eq-94"/> and <xref ref="hilb-1921-eq-96"/>; <m>\varrho</m> denotes the exponents <m>\varrho_\sigma</m>. <url href="https://github.com/Porism-library/mathematische-annalen-1921-v84/issues/18" visual="the question on GitHub">See the question on GitHub</url></fn> aus <xref ref="hilb-1921-eq-94" text="custom">(94)</xref>
+                <m>\gamma_\varrho</m><fn xml:id="hilb-1921-reading-3">The original prints <m>\gamma_\varrho</m>, perhaps a misprint for <m>\gamma_\sigma</m>. The constants to be eliminated are the <m>\gamma_\sigma</m> of <xref ref="hilb-1921-eq-94"/> and <xref ref="hilb-1921-eq-96"/>; <m>\varrho</m> denotes the exponents <m>\varrho_\sigma</m>.</fn> aus <xref ref="hilb-1921-eq-94" text="custom">(94)</xref>
                 und <xref ref="hilb-1921-eq-96" text="custom">(96)</xref>, so erhält man
                 <!-- Original: (97) -->
                 <!-- The determinant is printed with an empty row between its second and last rows, with no dots in it (PDF 36). -->

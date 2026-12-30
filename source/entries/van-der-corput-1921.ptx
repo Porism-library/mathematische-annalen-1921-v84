@@ -371,7 +371,7 @@
                     mit <m>n = \beta</m> bzw. <m>n = \alpha</m> mitgezählt
                     <!-- page 59 (PDF 65) -->
                     wird oder nicht. Da
-                    bekanntlich<!-- Original: footnote 10 --><fn xml:id="van-der-corput-1921-fn-10">Vgl. z. B. E. Landau, <articletitle>Die Bedeutung der Pfeifferschen Methode für die analytische Zahlentheorie</articletitle> [<pubtitle>Sitzungsberichte der Akademie der Wissenschaften in Wien, mathematisch-naturwissenschaftliche Klasse</pubtitle> 71, Abt. IIa (1912), S. 2195<ndash/>2332], S. 2209 (Hilfssatz 4) und S. 2207 (Hilfssatz 1). In diesen Hilfssätzen ist <!-- Displayed on its own line in the original; PreTeXt allows no md inside fn, so it is inline here. --><m>\varphi_m(u) = 1 - \chi_m'(u)</m> gesetzt.</fn>
+                    bekanntlich<!-- Original: footnote 10 --><fn xml:id="van-der-corput-1921-fn-10">Vgl. z. B. E. Landau, <articletitle>Die Bedeutung der Pfeifferschen Methode für die analytische Zahlentheorie</articletitle> [<pubtitle>Sitzungsberichte der Akademie der Wissenschaften in Wien, mathematisch-naturwissenschaftliche Klasse</pubtitle> 121, Abt. IIa (1912), S. 2195<ndash/>2332], S. 2209 (Hilfssatz 4) und S. 2207 (Hilfssatz 1). In diesen Hilfssätzen ist <!-- Displayed on its own line in the original; PreTeXt allows no md inside fn, so it is inline here. --><m>\varphi_m(u) = 1 - \chi_m'(u)</m> gesetzt.</fn><fn xml:id="van-der-corput-1921-corrected-8">In the footnote just before, the original prints <q>71</q> for the volume, an apparent misprint. Landau's paper is in volume 121.</fn>
                     <m>\chi(u)</m> und <m>\chi_m(u)</m> beschränkt sind, und falls <m>u</m>
                     nicht ganz ist, der Beziehung
                     <md>
